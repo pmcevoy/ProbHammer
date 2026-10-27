@@ -110,6 +110,26 @@ Some real abilities (e.g. a Marshal's "+1 Attacks per enemy unit within 6\", to 
 are permanently uncomputable (no positional data modeled) and will render caveated forever, by
 design, not as a gap to eventually close.
 
+## `/Import`
+
+- **Upload an export file, not just paste.** NewRecruit JSON is now the main import path, and getting
+  it from NR into the textarea on a phone (open the file, select all, copy, switch apps, paste) is a
+  palaver. Add an `<input type="file" accept=".json,.txt">` beside the textarea, reading the file
+  into the same `ExportText` so both pipelines' format detection is untouched. Either read it
+  client-side (`FileReader` filling the textarea, so the user still sees what's submitted) or post it
+  as `IFormFile` (`enctype="multipart/form-data"`). Check that iOS Files offers NR's export to the
+  picker.
+
+## Rules glossary / popovers
+
+- **Show the core rule a weapon ability points to.** 11e keyword text often just cites a section,
+  e.g. [ASSAULT]: "can shoot using **assault shooting** (10.05)". 10e's text said what the rule
+  did, so opening the popover was enough. Now the player has to look the rule up as well. BSData's
+  `Warhammer 40,000.json` cites 11 distinct `(NN.NN)` sections but has no entry for any of them, so
+  the text can't come from the corpus. Option: a small hand-written table of short summaries, keyed
+  by section number, that resolves `(10.05)` as a nested popover the way `[BRACKET]` tokens already
+  work. Paraphrase it rather than copying GW's wording, and keep it tiny so it's cheap to maintain.
+
 ## Domain / data pipeline
 
 - **Ability classification schema and prompt gaps:**
