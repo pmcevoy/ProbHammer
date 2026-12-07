@@ -181,6 +181,46 @@ public class ArmyListParserTests
     }
 
     [Fact]
+    public void RealExport_WarlordLineInsideAModelGroup_IsSkippedNotParsedAsWargear()
+    {
+        var army = ParseDataFile("gw-templars-2026-12.txt");
+
+        var grimaldus = army.AttachmentGroups[0].Attached.Single(u => u.Name == "Chaplain Grimaldus");
+
+        grimaldus.ModelGroups.Should().BeEquivalentTo([
+            new ParsedModelGroup("Cenobyte Servitor", 3, ["Close combat weapon"]),
+            new ParsedModelGroup("Chaplain Grimaldus", 1, ["Artificer crozius", "Plasma Pistol"])
+        ]);
+    }
+
+    [Fact]
+    public void EnhancementLineInsideAModelGroup_IsCapturedAsTheUnitsEnhancement()
+    {
+        var army = new ArmyListParser().Parse(
+            """
+            Army (100 Points)
+
+            Space Marines
+            Gladius Task Force (1 Detachment Points)
+            Strike Force (2,000 Points)
+
+            CHARACTERS
+
+            Chaplain Grimaldus (120 Points)
+              • 3x Cenobyte Servitor
+                 ◦ 3x Close combat weapon
+              • 1x Chaplain Grimaldus
+                 • Enhancements: Litany of Hate
+                 ◦ 1x Artificer crozius
+            """);
+
+        var grimaldus = army.StandaloneUnits.Single();
+
+        grimaldus.Enhancements.Should().Equal("Litany of Hate");
+        grimaldus.ModelGroups.Single(g => g.ModelName == "Chaplain Grimaldus").Weapons.Should().Equal("Artificer crozius");
+    }
+
+    [Fact]
     public void RealExport_TrailerLine_StopsParsingWithoutError()
     {
         var act = () => ParseFixture("gw-app-export.txt");
@@ -220,6 +260,7 @@ public class ArmyListParserTests
 
     [Theory]
     [InlineData("gw-templars-for-unit-tests.txt")]
+    [InlineData("gw-templars-2026-12.txt")]
     [InlineData("gw-app-export-chaos-lord-terminator-armour.txt")]
     [InlineData("gw-app-export-masters-of-the-maelstrom.txt")]
     public void EveryRealTextExport_ParsesWithoutThrowing(string fileName)

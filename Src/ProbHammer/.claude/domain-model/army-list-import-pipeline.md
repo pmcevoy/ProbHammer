@@ -31,7 +31,10 @@ ArmyListParser                        // the only implementation - see the class
                                        // attachment-role line, an Enhancement list, an explicit
                                        // "Nx ModelName" model-group header, or a direct weapon
                                        // selection - see PartitionModelGroup's own doc comment for
-                                       // its still-open Custodian Guard partition-ambiguity gap.
+                                       // its still-open Custodian Guard partition-ambiguity gap. A
+                                       // model group's nested lines get the same treatment: an
+                                       // Enhancement is captured, "Warlord" (on a multi-model
+                                       // character's own model line, app v2.8.1) is skipped.
 
 ArmyListParseException(message, unitName?, rawText?)
 ```

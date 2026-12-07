@@ -1,0 +1,112 @@
+Templars November (1,540 Points)
+
+Space Marines
+Black Templars
+Assault Brethren, Fist of the God-Emperor, and Marshal's Household (3 Detachment Points)
+Take and Hold
+Strike Force (2,000 Points)
+
+ATTACHED UNITS
+
+Attached unit 1
+
+Chaplain Grimaldus (120 Points)
+  • Attached as: Leader (Character)
+  • 3x Cenobyte Servitor
+     ◦ 3x Close combat weapon
+  • 1x Chaplain Grimaldus
+     • Warlord
+     ◦ 1x Artificer crozius
+     ◦ 1x Plasma Pistol
+
+Crusader Squad (305 Points)
+  • Attached as: Bodyguard (Battleline)
+  • 1x Sword Brother
+     ◦ 1x Hand Flamer
+     ◦ 1x Master-crafted Power Weapon
+  • 11x Initiate
+     ◦ 11x Bolt Pistol
+     ◦ 11x Close combat weapon
+     ◦ 11x Heavy Bolt Pistol
+     ◦ 7x Initiate Chainsword
+     ◦ 4x Power Fist
+  • 8x Neophyte
+     ◦ 8x Bolt Pistol
+     ◦ 8x Neophyte Chainsword
+
+Attached unit 2
+
+Marshal (80 Points)
+  • Attached as: Leader (Character)
+  • 1x Master-crafted Power Weapon
+  • 1x Plasma Pistol
+
+Crusader Squad (160 Points)
+  • Attached as: Bodyguard (Battleline)
+  • 1x Sword Brother
+     ◦ 1x Heavy Bolt Pistol
+     ◦ 1x Master-crafted Power Weapon
+  • 5x Initiate
+     ◦ 5x Bolt Pistol
+     ◦ 5x Close combat weapon
+     ◦ 5x Heavy Bolt Pistol
+     ◦ 3x Initiate Chainsword
+     ◦ 2x Power Fist
+  • 4x Neophyte
+     ◦ 4x Bolt Pistol
+     ◦ 4x Neophyte Chainsword
+
+Attached unit 3
+
+High Marshal Helbrecht (125 Points)
+  • Attached as: Leader (Character)
+  • 1x Ferocity
+  • 1x Sword of the High Marshals
+
+Sword Brethren Squad (115 Points)
+  • Attached as: Bodyguard
+  • 4x Sword Brother
+     ◦ 4x Heavy Bolt Pistol
+     ◦ 3x Master-crafted Power Weapon
+     ◦ 1x Thunder Hammer
+
+CHARACTERS
+
+Emperor's Champion (100 Points)
+  • 1x Black Sword
+  • 1x Bolt Pistol
+
+DEDICATED TRANSPORTS
+
+Impulsor (80 Points)
+  • 1x Armoured Hull
+  • 1x Fragstorm Grenade Launchers
+  • 1x Multi-melta
+  • 1x Shield Dome
+
+OTHER DATASHEETS
+
+Repulsor Executioner (275 Points)
+  • 1x Armoured Hull
+  • 1x Defensive Array
+  • 1x Heavy Laser Destroyer
+  • 1x Heavy Onslaught Gatling Cannon
+  • 1x Multi-melta
+  • 1x Twin Heavy Bolter
+
+Scout Squad (65 Points)
+  • 1x Scout Sergeant
+     ◦ 1x Bolt Pistol
+     ◦ 1x Boltgun
+     ◦ 1x Chainsword
+  • 4x Scout
+     ◦ 4x Bolt Pistol
+     ◦ 4x Combat Knife
+     ◦ 4x Shotgun
+
+Sword Brethren Squad (115 Points)
+  • 4x Sword Brother
+     ◦ 4x Heavy Bolt Pistol
+     ◦ 4x Master-crafted Power Weapon
+
+Exported with App Version: v2.8.1 (1), Data Version: v995

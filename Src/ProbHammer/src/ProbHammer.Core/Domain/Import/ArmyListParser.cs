@@ -168,7 +168,12 @@ public sealed partial class ArmyListParser : IArmyListParser
 
             if (nested.Count > 0)
             {
-                var weapons = nested.Select(ParseWeaponCountLine).ToList();
+                // A multi-model character's own model line can carry "Warlord" or an Enhancement.
+                enhancements.AddRange(nested
+                    .Select(n => EnhancementRegex().Match(n))
+                    .Where(m => m.Success)
+                    .Select(m => m.Groups[1].Value.Trim()));
+                var weapons = nested.Where(n => WeaponCountRegex().IsMatch(n)).Select(ParseWeaponCountLine).ToList();
                 explicitGroups.AddRange(PartitionModelGroup(unitName, itemName, count, weapons));
             }
             else

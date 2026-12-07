@@ -32,6 +32,22 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
     }
 
     [Fact]
+    public async Task CurrentAppVersionExport_ImportsEveryAttachedUnit()
+    {
+        var client = _factory.CreateClient();
+
+        var response = await ImportAsync(client, ReadRealExport("gw-templars-2026-12.txt"));
+
+        response.EnsureSuccessStatusCode();
+        response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/LivePlay");
+        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
+        html.Should().Contain("Crusader Squad with Chaplain Grimaldus")
+            .And.Contain("Crusader Squad with Marshal")
+            .And.Contain("Sword Brethren Squad with High Marshal Helbrecht")
+            .And.Contain("Repulsor Executioner");
+    }
+
+    [Fact]
     public async Task SuccessfulBattleScribeJsonImport_RedirectsToLivePlay_MatchingTheEquivalentTextImport()
     {
         // nr-templars-for-unit-tests.json is the same list as gw-templars-for-unit-tests.txt, exported
