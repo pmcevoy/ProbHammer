@@ -37,6 +37,18 @@ public class AbilityClassificationTests
         ability.Origin.Should().Be(AbilityOrigin.Enhancement);
     }
 
+    [Theory]
+    [InlineData("Suffixed Upgrade (Upgrade)")]
+    [InlineData("Suffixed Upgrade")]
+    public void AnEnhancementWhoseEntryNameDiffersFromItsProfile_ResolvesByEitherName(string name)
+    {
+        var sheet = Build();
+
+        sheet.TryResolveAbility(name, out var ability).Should().BeTrue();
+        ability.Name.Should().Be("Suffixed Upgrade");
+        ability.Origin.Should().Be(AbilityOrigin.Enhancement);
+    }
+
     [Fact]
     public void AnAbilityNestedInANonEnhancementGroup_IsExtractedAsAPlainOptionalGrant()
     {

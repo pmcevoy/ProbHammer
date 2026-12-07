@@ -33,6 +33,16 @@
                     "characteristics": [ { "name": "Description", "$text": "An Enhancement." } ] }
                 ],
                 "selectionEntries": [], "selectionEntryGroups": [], "entryLinks": [], "infoLinks": []
+              },
+              {
+                "id": "e-suffixed-upgrade",
+                "name": "Suffixed Upgrade (Upgrade)",
+                "type": "upgrade",
+                "profiles": [
+                  { "id": "p-suffixed-upgrade", "name": "Suffixed Upgrade", "typeName": "Abilities",
+                    "characteristics": [ { "name": "Description", "$text": "An Upgrade whose entry name carries a suffix." } ] }
+                ],
+                "selectionEntries": [], "selectionEntryGroups": [], "entryLinks": [], "infoLinks": []
               }
             ],
             "selectionEntryGroups": [], "entryLinks": [], "infoLinks": []

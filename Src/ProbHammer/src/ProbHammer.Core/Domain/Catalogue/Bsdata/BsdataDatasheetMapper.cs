@@ -62,7 +62,8 @@ public static partial class BsdataDatasheetMapper
             statlines: context.Statlines,
             weaponProfiles: context.Weapons.Values,
             optionalAbilities: context.OptionalAbilities.Values,
-            modelKeywords: context.ModelKeywords);
+            modelKeywords: context.ModelKeywords,
+            optionalAbilityAliases: context.OptionalAbilityAliases);
     }
 
     /// <summary>Maps a `categoryLinks` list into a Keywords set: each entry's `name`, with a
@@ -131,6 +132,8 @@ public static partial class BsdataDatasheetMapper
         /// own dedup convention exactly - no separate "Seen" set needed since Dictionary.TryAdd
         /// already provides it.</summary>
         public Dictionary<string, Ability> OptionalAbilities { get; } = new(StringComparer.OrdinalIgnoreCase);
+
+        public List<(string Alias, string AbilityName)> OptionalAbilityAliases { get; } = [];
 
         public HashSet<string> VisitedEntryIds { get; } = new(StringComparer.OrdinalIgnoreCase);
         public HashSet<string> VisitedGroupIds { get; } = new(StringComparer.OrdinalIgnoreCase);
@@ -464,6 +467,11 @@ public static partial class BsdataDatasheetMapper
             ? AbilityOrigin.Enhancement
             : AbilityOrigin.OptionalGrant;
         ctx.OptionalAbilities.TryAdd(profile.Name, MapAbility(profile, origin));
+
+        // Exports name the selection entry, which can differ: "Furious Assault (Upgrade)".
+        var entry = ancestry[^1];
+        if (entry.Profiles.Count(p => p.TypeName == "Abilities") == 1)
+            ctx.OptionalAbilityAliases.Add((entry.Name, profile.Name));
     }
 
     private static Statline MapStatline(BsProfile profile, IReadOnlyList<BsSelectionEntry> ancestry, WalkContext ctx) =>

@@ -69,7 +69,8 @@ public sealed class Datasheet
         IReadOnlyList<(string Name, Statline Statline)> statlines,
         IEnumerable<WeaponProfile> weaponProfiles,
         IEnumerable<Ability>? optionalAbilities = null,
-        IEnumerable<(string Name, IReadOnlySet<string> Keywords)>? modelKeywords = null)
+        IEnumerable<(string Name, IReadOnlySet<string> Keywords)>? modelKeywords = null,
+        IEnumerable<(string Alias, string AbilityName)>? optionalAbilityAliases = null)
     {
         Name = name;
         Keywords = new HashSet<string>(keywords, StringComparer.OrdinalIgnoreCase);
@@ -77,9 +78,15 @@ public sealed class Datasheet
         Statlines = statlines;
         _statlinesByName = statlines.ToDictionary(x => x.Name, x => x.Statline, StringComparer.OrdinalIgnoreCase);
         _weaponProfiles = weaponProfiles.ToDictionary(x => x.Name, StringComparer.OrdinalIgnoreCase);
-        _optionalAbilities = (optionalAbilities ?? [])
+        var optionalByName = (optionalAbilities ?? [])
             .Where(a => !IsExcludedFromGeneralAbilityWalk(a.Name))
             .ToDictionary(x => x.Name, StringComparer.OrdinalIgnoreCase);
+        foreach (var (alias, abilityName) in optionalAbilityAliases ?? [])
+        {
+            if (optionalByName.TryGetValue(abilityName, out var ability))
+                optionalByName.TryAdd(alias, ability);
+        }
+        _optionalAbilities = optionalByName;
         _modelKeywordsByName =
             (modelKeywords ?? []).ToDictionary(x => x.Name, x => x.Keywords, StringComparer.OrdinalIgnoreCase);
     }

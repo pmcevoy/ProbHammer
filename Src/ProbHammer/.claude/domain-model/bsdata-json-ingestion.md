@@ -61,7 +61,10 @@ Intrinsic-vs-optional classification, and the further Enhancement-vs-OptionalGra
 `ProcessAbilityProfile`'s own doc comment exactly (see also catalogue-context.md's `AbilityOrigin`)
 — optional abilities route to the on-demand index (`TryResolveAbility`/`OptionalAbilityNames`,
 mirroring `WeaponProfile`). Fixes a real bug where unselected Enhancements leaked onto every
-eligible unit.
+eligible unit. An optional ability is also reachable by its selection entry's name when that entry
+holds only that one ability profile, because GW exports use the entry name, which can differ from
+the profile name (entry "Furious Assault (Upgrade)", profile "Furious Assault"). These aliases are
+passed to `Datasheet` separately, so each ability is still keyed by its own `Name`.
 
 **Attachment-Eligibility Ability Exclusion** (`resolve-known-ability-effects`): an ability named
 exactly "Leader", "Support", or "Attached Unit" never appears in `Datasheet.Abilities`, regardless
