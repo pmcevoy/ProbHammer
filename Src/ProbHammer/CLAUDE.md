@@ -109,10 +109,3 @@ docker compose up           # subsequent runs
 
 - **AP is stored as a negative integer** throughout (e.g. AP-2 → `-2`), matching the game value —
   see `WeaponProfile.Ap` and `.claude/implementation-notes.md`.
-
----
-
-## Build State
-
-See `PROGRESS.md` for current session state, spec gaps discovered during
-generation, and the resume prompt for the next session.
