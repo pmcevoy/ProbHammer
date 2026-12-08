@@ -59,7 +59,9 @@ SHALL leave the existing snapshot unchanged.
 At refresh time, the tool SHALL resolve every datasheet composition model type to exactly one of
 that datasheet's statlines and record the result in the snapshot. Matching ignores case, footnote
 asterisks, apostrophe style and a plural `s`, then accepts an exact name, then a name containing the
-other, then a datasheet's only statline. Each remaining case needs an entry in a maintained override
+other, then a datasheet's only statline. An override list entry wins over everything, and
+Warmind's own `statMatch` hint for the model type, when it names one of the datasheet's statlines,
+wins over the matching steps. Each remaining case needs an entry in a maintained override
 list, or the refresh fails.
 
 #### Scenario: Singular and plural names match

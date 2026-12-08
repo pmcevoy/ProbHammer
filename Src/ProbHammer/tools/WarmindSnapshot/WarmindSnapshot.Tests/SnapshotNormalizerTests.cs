@@ -1,0 +1,94 @@
+using System.Text.Json.Nodes;
+using FluentAssertions;
+
+namespace ProbHammer.Tools.WarmindSnapshot.Tests;
+
+public class SnapshotNormalizerTests
+{
+    private static readonly DateTimeOffset Now = new(2026, 12, 8, 12, 0, 0, TimeSpan.Zero);
+
+    [Fact]
+    public void Normalize_FailsNamingAMissingCompositionField()
+    {
+        var source = BundleFixture.Source.Replace("composition:", "kompozition:");
+
+        var act = () => SnapshotNormalizer.Normalize(BundleTables.Locate(source), StatlineResolver.NoOverrides);
+
+        act.Should().Throw<SnapshotRefreshException>().WithMessage("*crusader-squad*missing field 'composition'*");
+    }
+
+    [Fact]
+    public void Normalize_KeepsADatasheetsStatlinesWeaponsAbilitiesAndModelTypes()
+    {
+        var squad = CrusaderSquad();
+
+        squad["statlines"]!.AsArray().Select(s => s!["label"]!.GetValue<string>())
+            .Should().Equal("Neophytes", "Initiate", "Sword Brother");
+        squad["abilities"]!.AsArray().Select(a => a!["name"]!.GetValue<string>())
+            .Should().Equal("Righteous Zeal", "Combat Doctrines");
+        squad["composition"]!["models"]!.AsArray().Select(m => m!["name"]!.GetValue<string>())
+            .Should().Equal("Sword Brother", "Initiates", "Initiate with Special Weapon", "Neophytes");
+        squad["composition"]!["models"]![0]!["weaponGroups"]![0]!["options"]![0]!["weapons"]![0]!["name"]!
+            .GetValue<string>().Should().Be("Heavy Bolt Pistol");
+        squad.ContainsKey("ruleRefs").Should().BeFalse();
+    }
+
+    [Fact]
+    public void Normalize_KeepsRetiredOptionNames()
+    {
+        var migration = CrusaderSquad()["composition"]!["optionMigrations"]![0]!;
+
+        migration["model"]!.GetValue<string>().Should().Be("Initiates");
+        migration["from"]![0]!.GetValue<string>().Should().Be("heavy bolt pistol and Astartes chainsword");
+        migration["to"]![0]!.GetValue<string>().Should().Be("heavy bolt pistol and Initiate chainsword");
+    }
+
+    [Fact]
+    public void Normalize_KeepsADetachmentsRulesStratagemsAndEnhancements()
+    {
+        var snapshot = SnapshotNormalizer.Normalize(BundleTables.Locate(BundleFixture.Source),
+            StatlineResolver.NoOverrides);
+        var detachment = snapshot.Factions[0]["detachments"]![0]!;
+
+        detachment["rules"]![0]!["name"]!.GetValue<string>().Should().Be("Assault Mastery");
+        detachment["stratagems"]![0]!["target"]!.GetValue<string>().Should().Be("That unit.");
+        detachment["enhancements"]![0]!["grantsWeapon"]![0]!["a"]!.GetValue<string>().Should().Be("6");
+        detachment["upgrades"]![0]!["name"]!.GetValue<string>().Should().Be("Furious Assault");
+    }
+
+    [Fact]
+    public void Write_TwiceFromTheSameBundle_ProducesByteIdenticalFiles()
+    {
+        var directory = BundleFixture.TempDirectory();
+
+        SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides, Now);
+        var first = BundleFixture.ReadAllFiles(directory);
+        var report = SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides,
+            Now.AddDays(1));
+        var second = BundleFixture.ReadAllFiles(directory);
+
+        second.Keys.Should().BeEquivalentTo(first.Keys);
+        foreach (var (path, bytes) in first)
+            second[path].Should().Equal(bytes, because: path);
+        report.Should().Be("No changes.");
+    }
+
+    [Fact]
+    public void Write_ProducesTheSnapshotLayout()
+    {
+        var directory = BundleFixture.TempDirectory();
+
+        SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides, Now);
+
+        BundleFixture.ReadAllFiles(directory).Keys.Should().BeEquivalentTo(
+            Path.Combine("factions", "black-templars.json"), "weapon-keywords.json", "manifest.json");
+        var manifest = JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "manifest.json")))!;
+        manifest["bundle"]!.GetValue<string>().Should().Be("index-a.js");
+        manifest["factions"]!["black-templars"]!.GetValue<string>().Should().Be("2026-12-07");
+    }
+
+    private static JsonObject CrusaderSquad() =>
+        SnapshotNormalizer.Normalize(BundleTables.Locate(BundleFixture.Source), StatlineResolver.NoOverrides)
+            .Factions[0]["units"]!.AsArray().Single(u => u!["id"]!.GetValue<string>() == "crusader-squad")!
+            .AsObject();
+}
