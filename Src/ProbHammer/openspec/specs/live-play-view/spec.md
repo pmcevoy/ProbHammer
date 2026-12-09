@@ -62,35 +62,14 @@ requirement) rather than rendering an empty or erroring page.
 - **WHEN** a user with no prior successful import navigates to `/LivePlay`
 - **THEN** they are redirected to the import page instead of seeing a roster
 
-### Requirement: Narrow-Viewport Orientation Gate
-When `/LivePlay` is viewed on a narrow viewport (phone-class, at or below a width threshold at
-which the page's layout is known to lose or garble information — max-width ~600px) in portrait
-orientation, the system SHALL render a rotate-device prompt in place of the roster, rather than
-the roster itself. A viewport wider than that threshold (tablet-class) SHALL render the roster
-normally regardless of orientation. The system SHALL detect the viewport's current width and
-orientation and update which of the two (prompt or roster) is shown automatically as the device is
-rotated or resized, without requiring a page reload or losing any in-progress casualty/status
-state.
+### Requirement: Any Orientation
+`/LivePlay` SHALL render the roster in both portrait and landscape orientation, at any viewport
+width, with no prompt to rotate the device.
 
-#### Scenario: A narrow viewport in portrait shows the rotate prompt
-- **WHEN** a session with a phone-class viewport (at or below the width threshold) navigates to
-  `/LivePlay` while held in portrait orientation
-- **THEN** the page shows a rotate-device prompt and does not render the roster
-
-#### Scenario: A narrow viewport in landscape shows the roster
-- **WHEN** a session with a phone-class viewport is in landscape orientation
-- **THEN** the page renders the roster normally, with no rotate prompt
-
-#### Scenario: A wide viewport in portrait is exempt
-- **WHEN** a session with a tablet-class viewport (above the width threshold) is in portrait
+#### Scenario: A phone in portrait shows the roster
+- **WHEN** a session with a phone-class viewport navigates to `/LivePlay` while held in portrait
   orientation
-- **THEN** the page renders the roster normally, with no rotate prompt
-
-#### Scenario: Rotating the device reveals the roster without a reload
-- **WHEN** a phone-class session is showing the rotate prompt and the player physically rotates
-  the device to landscape
-- **THEN** the roster becomes visible in place of the prompt without a page reload, and any
-  casualty/status state already recorded for the session is unaffected
+- **THEN** the page renders the roster, with no rotate prompt
 
 ### Requirement: Selection-Scoped Weapon Filtering
 Each unit block SHALL maintain one shared statline/loadout selection state, driving both its

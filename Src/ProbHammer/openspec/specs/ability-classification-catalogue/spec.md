@@ -25,8 +25,8 @@ fail startup.
 - **THEN** it resolves to the same catalogue record
 
 #### Scenario: Surrounding whitespace does not change the lookup
-- **WHEN** BSData's text for an ability ends in whitespace and a NewRecruit export carries the same
-  text trimmed
+- **WHEN** the catalogue's text for an ability ends in whitespace and an imported list carries the
+  same text trimmed
 - **THEN** the imported ability resolves to that text's catalogue record
 
 #### Scenario: Every record's key is reproducible from its own text
@@ -121,7 +121,7 @@ and every Name the extractor saw it under. A classified hash that is stale or ab
 SHALL be left out of the export but kept in the classification results, and the export SHALL report
 how many it left out. Wherever the classification's name resolution
 resolved a name - a weapon keyword, a named weapon, a target keyword, a granted or removed ability
-name - the exported record SHALL carry the canonical BSData spelling in place of the verbatim one; an
+name - the exported record SHALL carry the canonical catalogue spelling in place of the verbatim one; an
 unresolved name SHALL be exported verbatim. Review metadata, the prompt version and model SHALL NOT
 be exported.
 
@@ -138,7 +138,7 @@ be exported.
 - **WHEN** the export runs twice against unchanged classification results
 - **THEN** both runs write byte-identical files
 
-#### Scenario: A classification of text no longer in BSData is left out
+#### Scenario: A classification of text no longer in the catalogue is left out
 - **WHEN** the classification results hold a record whose hash the corpus still keeps but the
   latest extraction did not see
 - **THEN** the exported catalogue has no record for that hash, the classification results still

@@ -2,37 +2,13 @@
 
 ## Purpose
 
-Resolves BSData's rule-text sources (`sharedRules` at the game-system level, `rules` at the
-faction/library level) into a name/alias-queryable glossary over a catalogue closure, and
+Builds a name/alias-queryable glossary of rule text for an imported roster from the Warmind
+catalogue snapshot (army rules, the selected Detachments' rules, weapon keywords and datasheet
+abilities), and
 mechanically extracts `[BRACKET]`-style cross-reference tokens from a piece of ability/rule text
 for lookup against that glossary — text lookup and display only, never behavioral interpretation.
 
 ## Requirements
-
-### Requirement: Universal Rule Text Extraction
-The system SHALL extract a `RuleDefinition` (Name, Aliases, Text) from every entry in the closure's
-game-system file's top-level `sharedRules` array, carrying that entry's `description` through as
-`Text` verbatim and its `alias` values through as `Aliases`, without parsing either for behavioral
-effect.
-
-#### Scenario: A universal special rule resolves with its alias
-- **WHEN** the closure's game-system file's `sharedRules` array contains an entry named
-  `"Lethal Hits"` with `alias: ["LETHAL HITS"]`
-- **THEN** a `RuleDefinition` is produced with `Name` "Lethal Hits", `Aliases` containing
-  `"LETHAL HITS"`, and `Text` equal to that entry's `description` unchanged
-
-### Requirement: Faction and Library Rule Text Extraction
-The system SHALL extract a `RuleDefinition` from every entry in the top-level `rules` array of
-every catalogue file in the closure (faction and library files, not only the closure's starting
-file), reached the same way any other closure-wide name is reached — no traversal beyond the
-existing import-closure walk `catalogue-json-ingestion` already performs.
-
-#### Scenario: A detachment rule defined on an imported library file resolves
-- **WHEN** the closure for a Black Templars import includes `Library - Astartes Heresy Legends`
-  (reached transitively through Black Templars' import of Space Marines), and that file's `rules`
-  array contains an entry named `"Templar Vows"`
-- **THEN** a `RuleDefinition` named `"Templar Vows"` is produced from that entry, available for
-  lookup against the Black Templars closure
 
 ### Requirement: Glossary Lookup By Normalized Name Or Alias
 Given a closure, the system SHALL build one glossary queryable by a normalized-key match against
@@ -115,10 +91,7 @@ is normalized the same way before lookup - there is no separate "raw" or case-se
 
 #### Scenario: A rule with no declared Alias still resolves via its own Name
 - **WHEN** querying the glossary for `"CLEAVE 1"` and it contains a `RuleDefinition` named
-  `"Cleave"` with no `Alias` entries at all (confirmed real BSData data gap - the "Cleave"
-  sharedRules entry carries no `alias` array, even though its own description text
-  self-references itself as `**[CLEAVE X]**`, the same convention every other generic mechanic
-  uses)
+  `"Cleave"` with no `Alias` entries at all
 - **THEN** that `RuleDefinition` is returned - the glossary indexes every `RuleDefinition` by its
   normalized `Name` in addition to its normalized `Aliases`, so a rule with no declared alias
   still resolves through the name it consistently references itself by
@@ -206,3 +179,32 @@ display text; it SHALL NOT derive game behavior, modifiers, or effects from it, 
 - **WHEN** a `RuleDefinition`'s text is resolved and its cross-references extracted
 - **THEN** no `WeaponProfile`, `Statline`, or other rules-bearing domain object is modified as a
   result — this system only produces text and references for display
+
+### Requirement: Weapon-Keyword Rule Text From The Snapshot
+The system SHALL build a `RuleDefinition` from every entry of the snapshot's weapon-keyword glossary,
+with the entry's display title as `Name` (its `{X}`/`{Y}`/`{KW}` placeholders removed), its glossary
+key as an `Alias`, and its text carried through verbatim.
+
+#### Scenario: A parameterized keyword resolves from its own references
+- **WHEN** the snapshot glossary has the entry "Sustained Hits {X}" with text "On a critical hit, the
+  attack scores {X} more hits."
+- **THEN** querying the glossary for `"SUSTAINED HITS 1"` returns a `RuleDefinition` with that text
+
+#### Scenario: Anti resolves from its referenced form
+- **WHEN** the snapshot glossary has the entry "Anti-{KW} {Y}"
+- **THEN** querying the glossary for `"ANTI-VEHICLE 3+"` returns that entry's `RuleDefinition`
+
+### Requirement: Faction Rule Text From The Snapshot
+For the list's faction, the system SHALL build a `RuleDefinition` from each army rule, each selected
+Detachment's rules, and each distinct ability name carried by any of the faction's datasheets,
+taking the first text found for a name. An army or Detachment rule SHALL win over a datasheet
+ability of the same name.
+
+#### Scenario: A core ability referenced in brackets resolves
+- **WHEN** an ability's text references `[DEEP STRIKE]` and some datasheet of the list's faction
+  carries a "Deep Strike" ability
+- **THEN** the reference resolves to a `RuleDefinition` with that ability's text
+
+#### Scenario: A Detachment rule resolves by name
+- **WHEN** the list selects Marshal's Household
+- **THEN** querying the glossary for "Faith-Fuelled Resolve" returns that rule's text

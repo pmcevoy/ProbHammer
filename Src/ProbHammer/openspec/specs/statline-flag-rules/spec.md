@@ -85,7 +85,7 @@ scope). A matched record whose own classified target is a set of keywords, or is
 roster-wide with no bearer/unit qualifier at all, SHALL NOT produce a flagged value — the same
 outcome as an unmatched ability — since no roster-wide keyword-predicate evaluation exists in this
 capability, with two exceptions: an ability whose Origin is Detachment Rule (per
-`army-roster-enrichment`'s Detachment Rule Keyword Target Resolution) has already had its own
+`roster-model`'s Detachment Rule Keyword Target Resolution) has already had its own
 keyword target evaluated against the resolved roster before it was ever attached as a present
 ability on this unit, and an ability whose Origin is Army Rule is only ever present on a unit whose
 own datasheet or roster entry carries it. Either SHALL be treated as WholeUnit-scoped for the

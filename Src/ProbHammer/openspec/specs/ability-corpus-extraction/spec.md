@@ -3,8 +3,8 @@
 ## Purpose
 
 Produces a single, human-readable, hash-keyed file covering every distinct rule/ability/Enhancement
-text in the BSData corpus, so corpus content can be inspected, searched, and fed to downstream
-classification without hand-parsing the multi-file catalogue structure each time.
+text in the Warmind catalogue snapshot, so corpus content can be inspected, searched, and fed to
+downstream classification without hand-parsing the catalogue structure each time.
 
 ## Requirements
 
@@ -22,8 +22,8 @@ regardless of how many differently-named datasheets or wargear items reference t
 Each extraction record SHALL be keyed by a stable hash computed over the normalized text alone, not
 over the text's associated name(s).
 
-#### Scenario: Re-running extraction against unchanged BSData
-- **WHEN** the extraction tool is run twice against an unchanged BSData corpus
+#### Scenario: Re-running extraction against an unchanged snapshot
+- **WHEN** the extraction tool is run twice against an unchanged catalogue snapshot
 - **THEN** every record's hash key is identical across both runs
 
 ### Requirement: Source-kind tagging
@@ -34,22 +34,13 @@ ability, Enhancement, Detachment rule, Core rule, Army rule, raw shared rule).
 - **WHEN** the corpus contains both a Detachment rule and a Datasheet ability
 - **THEN** their extraction records carry different source-kind tags, even if unrelated in content
 
-### Requirement: Reuse of existing corpus-resolution logic
-The extraction tool SHALL resolve corpus content using the project's existing BSData
-closure-resolution and rule-walking logic, and SHALL NOT implement independent parsing of
-`catalogueLinks`, `infoLink`, or `infoGroup` structures.
-
-#### Scenario: A rule reachable only through catalogueLink resolution
-- **WHEN** a rule's text is only reachable by following a `catalogueLink` from one file into another
-- **THEN** the extraction tool's output still includes that rule's text, correctly resolved
-
 ### Requirement: Presence tracking across runs
 Each extraction record SHALL track when it was first observed and when it was most recently observed,
 so content that disappears from a later corpus version is detectable rather than silently dropped.
 
-#### Scenario: An ability is removed in a later BSData update
-- **WHEN** an ability present in one extraction run is absent from a subsequent run against updated
-  BSData
+#### Scenario: An ability is removed in a later snapshot refresh
+- **WHEN** an ability present in one extraction run is absent from a subsequent run against a
+  refreshed catalogue snapshot
 - **THEN** that ability's record is not deleted, and its last-observed timestamp does not advance on
   the later run, making the removal visible
 
@@ -71,3 +62,17 @@ of the corpus without inspecting individual records.
 - **WHEN** the extraction tool completes a run
 - **THEN** it reports how many distinct records exist per source kind, and how many raw occurrences
   collapsed into that distinct count, without requiring the person to write an ad hoc query first
+
+### Requirement: Extraction From The Warmind Snapshot
+The extraction tool SHALL read its corpus from the checked-in Warmind catalogue snapshot, covering
+every datasheet ability, army rule, Detachment rule, Enhancement and upgrade text, and every text an
+Enhancement or upgrade grants, and SHALL NOT read any other catalogue source.
+
+#### Scenario: An upgrade's text is extracted
+- **WHEN** the snapshot's Assault Brethren Detachment has the upgrade "Furious Assault"
+- **THEN** the extraction output has a record for its text, tagged as an Enhancement
+
+#### Scenario: A granted ability's text is extracted
+- **WHEN** the snapshot's Marshal's Household upgrade "Inheritors of Sigismund" grants "Fights First"
+  with its own text
+- **THEN** the extraction output has a record for that granted text
