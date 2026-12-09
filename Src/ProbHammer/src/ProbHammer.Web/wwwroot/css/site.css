@@ -85,47 +85,6 @@ h2 { color: var(--accent); font-size: 1rem; margin-bottom: 0.5rem; }
 
 .live-play-page h1 { color: var(--text); }
 
-/* ── Orientation gate ──
-   The app's core layout - an ability rendered in its own column, row-aligned beside the specific
-   unit/model-line that grants it - is inherently wide-format; a narrow portrait viewport clips
-   stat tiles and garbles weapon-keyword chips rather than degrading gracefully. CSS-only
-   detect-and-overlay, not a JS/server gate: both elements below always render (LivePlay.cshtml),
-   and this @media rule alone decides which one shows - rotating the device re-evaluates it live
-   with no JS listener, satisfying "no reload, no state loss" for free. 600px sits comfortably
-   between the confirmed-broken real phone width (375px) and a typical tablet's own portrait width
-   (768px+) - a content-driven threshold, not a device-catalog one. */
-.rotate-prompt {
-    display: none;
-}
-
-@media (orientation: portrait) and (max-width: 600px) {
-    .rotate-prompt {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 1rem;
-        min-height: 80vh;
-        padding: 2rem;
-        text-align: center;
-    }
-    .live-play-content {
-        display: none;
-    }
-}
-
-.rotate-prompt-icon {
-    width: 3rem;
-    height: 3rem;
-    fill: var(--accent);
-}
-
-.rotate-prompt-text {
-    max-width: 20rem;
-    font-size: 1rem;
-    color: var(--text-dim);
-}
-
 /* ── Army header ──
    Same card shape as .unit-block (bg2 surface, --border outline, 4px radius) - the header reads as
    a peer of the unit blocks below it, not a page-chrome element. .army-header is itself a

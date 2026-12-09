@@ -87,6 +87,10 @@ record, not this file).
   `RuleGlossary.Normalize` to strip a trailing `9"`-style value so `Scouts 9"` resolves),
   `NamedAbilityRemoval` (hide or strike the removed ability).
 
+- **Portrait layout for `/LivePlay`.** The landscape-only gate was removed 2026-12-09 so the user could
+  try portrait on a newer phone; it loads and is "good enough for now". Next: tune the statline grid,
+  ability column and weapon tables for a narrow portrait width.
+
 ## `WeaponProfile`-targeting rule effects — deferred coverage
 
 Real corpus shapes the weapon-effect vocabulary can't express yet (a schema change plus prompt v3
