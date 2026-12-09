@@ -42,7 +42,7 @@ public static class ClassificationFixtures
             effects: [new ScalarCharacteristicEffect("Oc", EffectVerb.Improve, 1)])
     ]);
 
-    /// <summary>The exported catalogue the app ships, for tests driving real BSData end to end.</summary>
+    /// <summary>The exported catalogue the app ships, for tests that read real classifications.</summary>
     public static AbilityClassificationCatalogue CheckedIn => CheckedInCatalogue.Value;
 
     private static readonly Lazy<AbilityClassificationCatalogue> CheckedInCatalogue =

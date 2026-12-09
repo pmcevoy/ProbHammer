@@ -3,13 +3,8 @@ using ProbHammer.Core.Domain.Import;
 
 namespace ProbHammer.Web.Services;
 
-/// <summary>Stores a session's successfully-parsed army import - the format-discriminated
-/// <see cref="StoredArmyImport"/> wrapper around a <see cref="ParsedArmyList"/> (GW-app text) or a
-/// BattleScribe roster JSON, never a built
-/// <see cref="ProbHammer.Core.Domain.Roster.ArmyRoster"/> itself: the session stores
-/// the intermediate, not the graph. Plain JSON round-trip via ASP.NET Core Session's string
-/// storage, using System.Text.Json's polymorphic serialization (<see cref="StoredArmyImport"/>'s
-/// own <c>[JsonDerivedType]</c> attributes) to preserve which variant was stored.</summary>
+/// <summary>Stores a session's imported list as JSON in ASP.NET Core Session: the
+/// <see cref="StoredArmyImport"/>, never a built roster.</summary>
 public interface ISessionArmyListStore
 {
     void Save(ISession session, StoredArmyImport import);

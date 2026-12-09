@@ -43,7 +43,18 @@ public class WarmindShareInputTests
     [Fact]
     public void AGwAppTextExport_IsRejectedWithGuidance()
     {
-        var export = File.ReadAllText(WarmindTestData.RepoPath("data", "gw-templars-multi-weapons-2026-12.txt"));
+        const string export = """
+            Templars November (1550 Points)
+
+            Black Templars
+            Strike Force (2000 Points)
+            Godhammer Assault Force
+
+            CHARACTERS
+
+            Chaplain Grimaldus (110 Points)
+              • 1x Plasma pistol
+            """;
 
         var act = () => WarmindShareInput.Recognize(export);
 

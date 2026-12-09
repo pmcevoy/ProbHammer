@@ -32,9 +32,7 @@ RuleGlossary                          // Domain/Catalogue/Rules/RuleGlossary.cs
                                        // qualifier appended (e.g. "SUSTAINED HITS 1", "LETHAL HITS:
                                        // non-MONSTER/VEHICLE") - see the method's own
                                        // comment for the exact ordering constraints and real
-                                       // examples. Dropped the full-corpus scan's (below) unresolved
-                                       // bracket-token count from 1,964 to 2 - see
-                                       // rules-glossary-popovers/design.md for the full before/after.
+                                       // examples.
 
 RuleTextTokenizer                     // Domain/Catalogue/Rules/RuleTextTokenizer.cs - see the
                                        // class's own doc comment
@@ -105,46 +103,16 @@ review found the two stacked, near-identical disclosure bars ("Details" over "Ru
 redundant chrome rather than solving the actual want (collapsing the whole thing to see the unit
 list).
 
-### Full-Corpus Bracket-Token-Resolution Scan
-
-`tests/ProbHammer.Tests/Domain/Catalogue/Bsdata/CorpusScan/BracketTokenResolutionScanTests.cs` —
-same permanent, manually-triggered `[Fact(Explicit = true)]` pattern as the other CorpusScan tests.
-Walks every closure's local `rules` text, the game system's `sharedRules` text (once, not per
-starting file), and every locally-defined entry's resolved `Ability.Text`, extracting bracket
-tokens and resolving each against that closure's glossary. `RuleGlossary.Normalize`'s landing
-dropped the unresolved-occurrence count from 1,964 to 2, individually allowlisted in
-`BracketTokenResolutionAllowlist.cs` as one-off BSData authoring anomalies — see
-`rules-glossary-popovers/design.md` for the full before/after and what the two remaining anomalies
-are.
-
 ### Remaining Scalar Characteristics Retyped
 
 `Statline.M`/`T`/`Sv`/`W`/`Ld` and `WeaponProfile.S`/`Ap`/`Bs`/`Ws` (`Bs` on `RangedWeapon`, `Ws` on
 `MeleeWeapon`) are `ScalarCharacteristicView`, not plain `int` — the same shape `Oc`/`InSv` already
 had (`unify-objective-control-characteristic-view`/`unify-invulnerable-save-characteristic-view`).
-`InSv` itself is untouched (still `ResolveInvulnerableSave`'s own dedicated path). Every real BSData
-mapping call site (`MapStatline`/weapon profile parsing) wraps its parsed base value as a plain,
+`InSv` itself is untouched (still `ResolveInvulnerableSave`'s own dedicated path). The Warmind
+datasheet factory wraps its parsed base value as a plain,
 non-caveated view (`ContributingAbilities: []`) — nothing populates a real caveat on any of these
 five characteristics yet. `/LivePlay`'s rendering (`LivePlayModel.GetScalarField`/`GroupStatlines`,
 `_UnitBlock.cshtml`'s `RenderScalarTile`) already reads and displays all six scalar characteristics
 uniformly through the same flagged-tile-and-legend mechanism `Oc`/`InSv` established, so a real
 caveat source landing on any of `M`/`T`/`Sv`/`W`/`Ld` in the future needs no rendering change — only
 something that actually populates `ContributingAbilities`.
-
-A structured-BSData-modifier resolver (baking/deferring `BsModifier` data into these fields) was
-built and then reverted (2026-09-07) — see `project_resolve_structured_characteristic_modifiers_change`
-memory for the full history. Two independent, real-data-confirmed defects killed it: (1) its
-condition-tree check recognized only Force-type gates, silently treating BSData's other condition
-shapes (a specific other unit/character present, a sibling relic selection, a live attachment
-state) as unconditional; (2) its "is this optional" signal (`entry.Type == "upgrade"`) is
-unreliable — a real, capped, player-chosen squad slot (Adeptus Custodes' "Allarus Custodian
-(Vexilla & Misericordia)") is typed `"model"`, not `"upgrade"`, causing its OC+1 to bake into every
-model in the squad unconditionally. Both defects trace to the same root cause: `Datasheet` is a
-selection-blind catalog (see `project_datasheet_selection_blind_catalog_boundary`), and this
-resolver existed specifically to bypass that boundary for cases it judged "safe" — no BSData signal
-proved reliable enough to make that judgment. The planned replacement (not yet built) instead
-extends the existing caveat/resolved vocabulary (`CharacteristicView.IsCaveated`) uniformly: first
-identify that an ability/rule/enhancement/wargear targets a specific characteristic ("caveated"),
-strictly presence-gated at the `AttachedUnitAggregator` roster layer like `StatlineFlagRule` already
-is — never baked into the shared `Datasheet` — with computing an actual derived value ("resolved")
-as an explicit later step.

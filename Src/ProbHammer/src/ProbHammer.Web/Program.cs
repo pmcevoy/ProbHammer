@@ -4,7 +4,6 @@ using Google.Cloud.Storage.V1;
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.Extensions.Caching.Distributed;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Warmind;
 using ProbHammer.Core.Domain.Import;
 using ProbHammer.Web.Pages;
@@ -19,21 +18,12 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.ConfigureHttpJsonOptions(options =>
     options.SerializerOptions.Converters.Add(new JsonStringEnumConverter(JsonNamingPolicy.CamelCase)));
 
-var bsdataRoot = Path.Combine(
-    builder.Environment.ContentRootPath,
-    builder.Configuration["Bsdata:RootDirectory"] ?? "BsData");
-var bsdataSource = new LocalDiskBsdataCatalogueSource(bsdataRoot);
-
-builder.Services.AddSingleton<IBsdataCatalogueSource>(bsdataSource);
-builder.Services.AddSingleton(new BsdataCatalogueCache(bsdataSource));
-
 // Exported by the ability pipeline (Classifier export); a missing file loads as an empty catalogue.
 var abilityClassificationsPath = Path.Combine(
     builder.Environment.ContentRootPath,
     builder.Configuration["AbilityClassifications:FilePath"] ?? "Data/ability-classifications.json");
 builder.Services.AddSingleton(AbilityClassificationCatalogue.Load(abilityClassificationsPath));
 
-builder.Services.AddSingleton<IArmyListParser, ArmyListParser>();
 builder.Services.AddSingleton<IArmyRosterProvider, ArmyRosterProvider>();
 builder.Services.AddSingleton(new WarmindCatalogue(Path.Combine(
     builder.Environment.ContentRootPath, builder.Configuration["Warmind:RootDirectory"] ?? "Warmind")));

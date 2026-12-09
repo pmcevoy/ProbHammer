@@ -53,8 +53,8 @@ ApplyScalarEffect(statline, effect, sourceAbility) -> Statline
 
 AttachedUnitAggregator.ResolveCaveatedInvulnerableSaves(statlines, classifications)
                                        // a companion step: for every AggregateStatlineEntry whose
-                                       // Statline.InSv is still caveated (set at parse time - see
-                                       // "BSData JSON Ingestion"), looks up its single
+                                       // Statline.InSv is still caveated (set when the datasheet is
+                                       // built - see warmind-catalogue-snapshot.md), looks up its single
                                        // ContributingAbilities[0] and applies the classification's
                                        // first unconditional InvulnerableSaveCharacteristicEffect.
                                        // A conditional or missing one leaves it caveated. No

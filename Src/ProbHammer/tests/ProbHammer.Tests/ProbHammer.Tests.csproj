@@ -30,6 +30,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\ProbHammer.Core\ProbHammer.Core.csproj" />
     <ProjectReference Include="..\..\src\ProbHammer.Web\ProbHammer.Web.csproj" />
+    <ProjectReference Include="..\..\tools\AbilityPipeline\Extractor\Extractor.csproj" />
   </ItemGroup>
 
 </Project>

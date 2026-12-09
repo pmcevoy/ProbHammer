@@ -3,7 +3,6 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Web.Pages;
@@ -27,7 +26,7 @@ public class LivePlayFlaggedStatlineRenderingTests : IClassFixture<WebApplicatio
         var renderer = scope.ServiceProvider.GetRequiredService<IRazorPartialRenderer>();
 
         var unitBlock = LivePlayModel.BuildUnitBlock(view);
-        var glossary = RuleGlossary.Build(new BsdataClosure([]));
+        var glossary = RuleGlossary.BuildFrom([]);
         var model = new UnitBlockRenderModel(0, unitBlock, glossary);
         return await renderer.RenderAsync(httpContext, "/Pages/Shared/_UnitBlock.cshtml", model);
     }

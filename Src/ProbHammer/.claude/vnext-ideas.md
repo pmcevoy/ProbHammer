@@ -124,9 +124,9 @@ design, not as a gap to eventually close.
 
 - **Show the core rule a weapon ability points to.** 11e keyword text often just cites a section,
   e.g. [ASSAULT]: "can shoot using **assault shooting** (10.05)". 10e's text said what the rule
-  did, so opening the popover was enough. Now the player has to look the rule up as well. BSData's
-  `Warhammer 40,000.json` cites 11 distinct `(NN.NN)` sections but has no entry for any of them, so
-  the text can't come from the corpus. Option: a small hand-written table of short summaries, keyed
+  did, so opening the popover was enough. Now the player has to look the rule up as well. The old BSData
+  corpus cited 11 distinct `(NN.NN)` sections with no entry for any of them; Warmind's weapon-keyword
+  glossary is not yet checked. Option: a small hand-written table of short summaries, keyed
   by section number, that resolves `(10.05)` as a nested popover the way `[BRACKET]` tokens already
   work. Paraphrase it rather than copying GW's wording, and keep it tiny so it's cheap to maintain.
 
@@ -158,20 +158,6 @@ design, not as a gap to eventually close.
   force as a phase-aware reminder, e.g. an "info" area in the statline cell or a section-level strip
   in the weapon panel. The simulation is the other consumer; netting and capping per the 11e stacking
   rule belong there.
-- **BattleScribe import renders a unit's duplicated rule twice.** With a Judiciar attached to Sword
-  Brethren, NewRecruit's export lists Fights First twice in the Judiciar's own `rules` and once in
-  the Sword Brethren's (same id `24-c886-e8ba-5a89`). The source is BSData: the Judiciar model links
-  Fights First, and an `add-info` modifier with `affects: "group"`, conditioned on having an
-  association, adds it again to the Judiciar and its attached unit. `BattleScribeRosterMapper.BuildUnit`
-  maps every `rules[]` entry. Fix: de-duplicate a unit's rules by id before mapping, so the Judiciar
-  lists it once.
-  - The Sword Brethren copy stays (user decision 2026-10-27). Ideally a Leader's grant shows only in
-    the Leader's cell, like other "while leading" abilities, and dies with it, but the export can't
-    tell a group-added rule from the Bodyguard's own. GW text imports never show it, because Core
-    ignores `associations` and `add-info` modifiers.
-  - The whole-unit area is for abilities arriving from outside the attached unit (Army and
-    Detachment rules today, keyword grants from other units later), not for a Leader's grants.
-  - Seen in `nr-templars-for-unit-tests.json`.
 - **Enhancement Model/Unit scope classification.** Every Enhancement renders at Unit scope
   unconditionally today, even though real rules text sometimes signals Model scope instead (e.g.
   "this model's Objective Control"). Could be a new field on the LLM classification schema.
@@ -205,7 +191,7 @@ design, not as a gap to eventually close.
   it `unclassifiable` anyway (`b00ea448…`), so its provenance line carries "nothing can be
   classified… needs human review" beside a resolved value. Either suppress the note when the
   structural rule resolves, or keep such texts out of `submit`.
-- **Plural keyword resolution in `NameResolver`.** Rules text can pluralize a keyword BSData spells
+- **Plural keyword resolution in `NameResolver`.** Rules text can pluralize a keyword the catalogue spells
   singular ("Aspect Warriors" vs. "Aspect Warrior", `47c806a8…`), which leaves the target keyword
   unresolved and matching no unit. Try a singular fallback when the exact name misses.
 - **Detachment-rule structural-modifier detection.** A real minority of Detachments carry a

@@ -15,7 +15,7 @@ EXPOSE 8080
 LABEL org.opencontainers.image.source=https://github.com/pmcevoy/probhammer
 
 #Baking in app data so that we don't need to manage an external volume while running in CloudRun
-COPY --link src/ProbHammer.Web/BsData/ /app/BsData/
+COPY --link src/ProbHammer.Web/Warmind/ /app/Warmind/
 COPY --link src/ProbHammer.Web/Data/ /app/Data/
 
 COPY --link --from=build /app/publish .

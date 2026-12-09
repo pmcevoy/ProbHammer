@@ -17,7 +17,7 @@ public static partial class WarmindRuleGlossaryBuilder
         var factionRules = faction.ArmyRules
             .Concat(faction.Detachments.Where(d => selected.Contains(d.Name)).SelectMany(d => d.Rules));
         var keywordRules = weaponKeywords.Select(entry =>
-            new RuleDefinition(KeywordName(entry.Value.Title), [entry.Key], entry.Value.Text, []));
+            new RuleDefinition(KeywordName(entry.Value.Title), [entry.Key], entry.Value.Text));
         var abilities = faction.Units.SelectMany(u => u.Abilities);
 
         return RuleGlossary.BuildFrom(factionRules.Select(Definition)
@@ -28,7 +28,7 @@ public static partial class WarmindRuleGlossaryBuilder
     /// <summary>A keyword title without its placeholders: "Anti-{KW} {Y}" → "Anti", "Sustained Hits {X}" → "Sustained Hits".</summary>
     public static string KeywordName(string title) => Placeholder().Replace(title, "").TrimEnd(' ', '-');
 
-    private static RuleDefinition Definition(WarmindRule rule) => new(rule.Name, [], rule.Description, []);
+    private static RuleDefinition Definition(WarmindRule rule) => new(rule.Name, [], rule.Description);
 
     [GeneratedRegex(@"\{[^}]*\}")]
     private static partial Regex Placeholder();

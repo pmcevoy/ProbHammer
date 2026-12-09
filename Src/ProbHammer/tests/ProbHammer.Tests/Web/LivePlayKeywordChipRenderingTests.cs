@@ -4,7 +4,6 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Web.Pages;
@@ -18,7 +17,7 @@ public class LivePlayKeywordChipRenderingTests(WebApplicationFactory<Program> fa
     private const string LethalHitsText = "Each time an attack is made with this weapon, a Critical Hit automatically wounds.";
 
     private static readonly RuleGlossary Glossary = RuleGlossary.BuildFrom(
-        [new RuleDefinition("Lethal Hits", [], LethalHitsText, [])]);
+        [new RuleDefinition("Lethal Hits", [], LethalHitsText)]);
 
     private static readonly Ability DetachmentRule = new()
     {

@@ -1,6 +1,5 @@
 using FluentAssertions;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Web.Pages;
 using ProbHammer.Web.Rendering;
@@ -19,7 +18,7 @@ public class RulePopoverRendererTests
         };
         var provenance = new ValueProvenance("S · Power fist", "Original", "8",
             [new ProvenanceLine(crusadeOfWrath, "Crusade of Wrath", "+1", [], ProvenanceLineKind.Applied)], "Total", "9");
-        var renderer = new RulePopoverRenderer(RuleGlossary.Build(new BsdataClosure([])), "u0");
+        var renderer = new RulePopoverRenderer(RuleGlossary.BuildFrom([]), "u0");
 
         var (trigger, trailer) = renderer.BuildProvenancePopover("9", "provenance-tile", provenance);
 

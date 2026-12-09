@@ -1,8 +1,7 @@
 namespace ProbHammer.Core.Domain.Catalogue;
 
 /// <summary>Distinguishes an intrinsic, always-true fact about a Datasheet from an optional,
-/// player-selectable ability grant - see Datasheet's On-Demand Ability Resolution and
-/// BsdataDatasheetMapper's classification of a "type: upgrade" selection entry's own profiles.</summary>
+/// player-selectable ability grant - see Datasheet's On-Demand Ability Resolution.</summary>
 public enum AbilityOrigin
 {
     Intrinsic,
@@ -10,14 +9,8 @@ public enum AbilityOrigin
     OptionalGrant,
 
     /// <summary>A datasheet-wide reference to a separately-defined Core rule (e.g. Deadly Demise,
-    /// Firing Deck, Infiltrators) - see BsdataDatasheetMapper's resolution of a "type: rule"
-    /// infoLink via RuleGlossary. Always-exposed, like Intrinsic, not one of the on-demand
-    /// optional grants. Distinguished from <see cref="ArmyRule"/> purely by name, not by gating
-    /// shape: several mustering/composition rules (e.g. Assigned Agents) share the same
-    /// primary-catalogue-scoped gating as a genuine army rule without being one, so the resolved
-    /// rule's own Name is checked against <c>ArmyRuleNameLookup.Resolve(Faction)</c>'s curated
-    /// per-faction table instead - CoreRule otherwise. See ArmyRuleNameLookup's own doc
-    /// comment.</summary>
+    /// Firing Deck, Infiltrators). Always-exposed, like Intrinsic, not one of the on-demand
+    /// optional grants.</summary>
     CoreRule,
 
     /// <summary>A datasheet-wide reference to a Core rule that IS one of the roster's Faction's

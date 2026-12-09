@@ -11,9 +11,9 @@ After every implementation change — feature, bug fix, or design decision — u
 A live-game tool for use on a phone or tablet at the Warhammer 40K table. The end goal: paste
 two army list exports (attacker and defender), enrich them against catalogue data, and use the
 resulting page to select weapons and run instant Monte Carlo simulations for expected damage and
-kills. Today's app implements the first half of this — paste a real GW-app 11e export at `/Import`,
-have it parsed and resolved against real BSData catalogue data, and view the result at
-`/LivePlay`: a read-only reference view with live casualty tracking, per user session. No attacker
+kills. Today's app implements the first half of this — paste a Warmind share link or code at
+`/Import`, have it decoded and built against a checked-in Warmind catalogue snapshot, and view the
+result at `/LivePlay`: a read-only reference view with live casualty tracking, per user session. No attacker
 + defender two-roster flow or simulation wired up yet.
 
 ---
@@ -41,15 +41,14 @@ wh40k-army-enricher/
 ## Architecture Overview
 
 `ProbHammer.Core` holds the live 11e domain model — `Domain/Catalogue` (Datasheet, Statline,
-WeaponProfile, plus `Domain/Catalogue/Bsdata` for real BSData JSON ingestion), `Domain/Roster`
-(Unit, AttachedUnit, per-model-line remaining-count tracking, `ArmyRosterEnricher` for resolving a
-parsed army list against BSData), `Domain/Import` (`ArmyListParser`, parsing a raw GW-app 11e
-export into a structured intermediate), `Domain/Examples` (hand-authored fixture army, no longer
+WeaponProfile, plus `Domain/Catalogue/Warmind` for the Warmind snapshot and `Domain/Catalogue/Rules`
+for rule text), `Domain/Roster` (Unit, AttachedUnit, per-model-line remaining-count tracking),
+`Domain/Import/Warmind` (share link/code decoding and `WarmindRosterMapper`), `Domain/Examples` (hand-authored fixture army, no longer
 wired into `Web`, kept for future domain-model exploration). `ProbHammer.Web` serves two pages:
-`/Import` (paste an export, parsed + enriched + stored in ASP.NET Core Session) and `/LivePlay` (a
+`/Import` (paste a share link or code, built and stored in ASP.NET Core Session) and `/LivePlay` (a
 read-only reference view over the current session's imported army, with live casualty tracking —
 browser `localStorage` plus a full-map POST that rebuilds and re-renders server-side from the
-session's stored parsed list, no server-held roster state between requests). No simulation wiring
+session's stored share code, no server-held roster state between requests). No simulation wiring
 exists yet.
 
 Full domain model detail: @.claude/domain-model-11e.md  
@@ -70,15 +69,10 @@ auto-load limit. Each topic file is loaded on demand, by path, not by `@`-includ
   snapshot: layout, model-type → statline resolution and overrides, refresh procedure.
 - `.claude/domain-model/warmind-roster-import.md` — the Warmind share link/code import: decoding,
   loadout and option-migration rules, attachments, Enhancements, invulnerable-save phrasings, glossary.
-- `.claude/domain-model/bsdata-json-ingestion.md` — the BSData catalogue JSON loader: closure
-  resolution, `Datasheet` mapping, ability/core-rule/army-rule extraction, `InvulnerableSave`
-  resolution, weapon keyword parsing, full-corpus scan tests.
 - `.claude/domain-model/rules-glossary-and-popovers.md` — `RuleGlossary`, `[BRACKET]` token
   resolution, `/LivePlay`'s popover wiring, the Army Header.
-- `.claude/domain-model/army-list-import-pipeline.md` — the GW-app text export pipeline: parsing,
-  BSData enrichment, Detachment resolution, session-backed storage.
-- `.claude/domain-model/battlescribe-import-pipeline.md` — the independent BattleScribe/NewRecruit
-  JSON import pipeline (BSData only for core rule text).
+- `.claude/domain-model/army-list-import-pipeline.md` — the import flow end to end: share input,
+  link resolution, Detachment rule targets, session-backed storage.
 - `.claude/domain-model/roster-context.md` — `Unit`/`AttachedUnit`/`ModelLine`/`ICombatUnit`,
   `AttachedUnitAggregator`'s aggregate view, `ArmyRoster`.
 - `.claude/domain-model/statline-flag-rules.md` — how an ability's classification derives a

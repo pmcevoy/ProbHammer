@@ -2,14 +2,13 @@ using System.Diagnostics.CodeAnalysis;
 using FluentAssertions;
 using Microsoft.AspNetCore.Http;
 using ProbHammer.Core.Domain.Import;
-using ProbHammer.Core.Domain.Import.BattleScribe.Json;
 using ProbHammer.Web.Services;
 
 namespace ProbHammer.Tests.Web;
 
 public class SessionArmyListStoreTests
 {
-    private static readonly StoredArmyImport AnyImport = new BattleScribeArmyImport(new BsRoster());
+    private static readonly StoredArmyImport AnyImport = new WarmindArmyImport("WMR1test");
 
     [Fact]
     public void EachSave_GetsANewImportId()

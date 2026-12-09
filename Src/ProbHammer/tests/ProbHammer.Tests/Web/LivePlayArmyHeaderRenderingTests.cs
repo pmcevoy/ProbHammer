@@ -4,7 +4,6 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Web.Pages;
@@ -35,7 +34,7 @@ public class LivePlayArmyHeaderRenderingTests : IClassFixture<WebApplicationFact
     private async Task<string> RenderHeaderAsync(ArmyRoster roster)
     {
         var header = LivePlayModel.BuildArmyHeader(roster);
-        var glossary = RuleGlossary.Build(new BsdataClosure([]));
+        var glossary = RuleGlossary.BuildFrom([]);
         return await RenderAsync("/Pages/Shared/_ArmyHeader.cshtml", new ArmyHeaderRenderModel(header, glossary));
     }
 
@@ -125,7 +124,7 @@ public class LivePlayArmyHeaderRenderingTests : IClassFixture<WebApplicationFact
     {
         // "Corsairs and Travelling Players" is a mustering rule (composition eligibility for
         // allied units), never genuinely ArmyRule-origin in real data - using Tyranids' own real,
-        // confirmed pair instead, "Synapse" and "Shadow in the Warp" (see ArmyRuleNameLookup.cs),
+        // confirmed pair instead, "Synapse" and "Shadow in the Warp",
         // a genuine single-faction case of two simultaneous ArmyRule-origin abilities.
         var synapse = new Ability
             { Name = "Synapse", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.ArmyRule };
@@ -167,7 +166,7 @@ public class LivePlayArmyHeaderRenderingTests : IClassFixture<WebApplicationFact
         headerHtml.Should().Contain("Templar Vows");
 
         var unitBlocks = LivePlayModel.BuildUnitBlocks(roster, AbilityClassificationCatalogue.Empty);
-        var glossary = RuleGlossary.Build(new BsdataClosure([]));
+        var glossary = RuleGlossary.BuildFrom([]);
         var unitHtml = await RenderAsync("/Pages/Shared/_UnitBlock.cshtml",
             new UnitBlockRenderModel(0, unitBlocks[0], glossary));
         unitHtml.Should().Contain("Templar Vows");

@@ -51,18 +51,24 @@
 
 ## 5. Remove BSData and the old pipelines
 
-- [ ] 5.1 Delete the GW-text pipeline (`ArmyListParser`, `ParsedArmyList`, `ArmyRosterEnricher`, `DetachmentNameResolver`, name resolution/suggestion) and its tests, using Rider safe-delete; verify the solution builds and tests pass
-- [ ] 5.2 Delete the BattleScribe/New Recruit pipeline and its tests; verify build and tests pass
-- [ ] 5.3 Delete `Domain/Catalogue/Bsdata/`, `ArmyRuleNameLookup`, the corpus scans and BSData fixtures, `src/ProbHammer.Web/BsData/`, its csproj exclusion and Dockerfile copy, and the BSData DI registrations; add the `Warmind/` Dockerfile copy; verify build, tests and `docker compose up --build` serve `/Import`
-- [ ] 5.4 Delete the BSData-era captures in `data/` (`gw-*.txt`, `nr-*.json`) once no test reads them; verify with a grep that nothing references them
-- [ ] 5.5 Delete the retired `.claude/domain-model/` topic files (`bsdata-json-ingestion.md`, `battlescribe-import-pipeline.md`, BSData-specific parts of the others) and update `CLAUDE.md`, `domain-model-11e.md` and `implementation-notes.md` (the BSData source-locations memory notes become historical); verify with a grep for `BSData`/`Bsdata` under `.claude/` and `CLAUDE.md`
+- [x] 5.1 Delete the GW-text pipeline (`ArmyListParser`, `ParsedArmyList`, `ArmyRosterEnricher`, `DetachmentNameResolver`, name resolution/suggestion) and its tests, using Rider safe-delete; verify the solution builds and tests pass
+- [x] 5.2 Delete the BattleScribe/New Recruit pipeline and its tests; verify build and tests pass
+- [x] 5.3 Delete `Domain/Catalogue/Bsdata/`, `ArmyRuleNameLookup`, the corpus scans and BSData fixtures, `src/ProbHammer.Web/BsData/`, its csproj exclusion and Dockerfile copy, and the BSData DI registrations; add the `Warmind/` Dockerfile copy; verify build, tests and `docker compose up --build` serve `/Import`
+  - 2026-12-09: Docker Desktop was not running, so `docker compose up --build` is still to run. Instead: a Release
+    `dotnet publish` (no `Warmind/` or `BsData/` in the output), the Dockerfile's `Warmind/` and `Data/` layers copied
+    in by hand, run in Production on :8080: `/Import` served and a share code imported (8 units, 1550 / 2000 pts).
+- [x] 5.4 Delete the BSData-era captures in `data/` (`gw-*.txt`, `nr-*.json`) once no test reads them; verify with a grep that nothing references them
+- [x] 5.5 Delete the retired `.claude/domain-model/` topic files (`bsdata-json-ingestion.md`, `battlescribe-import-pipeline.md`, BSData-specific parts of the others) and update `CLAUDE.md`, `domain-model-11e.md` and `implementation-notes.md` (the BSData source-locations memory notes become historical); verify with a grep for `BSData`/`Bsdata` under `.claude/` and `CLAUDE.md`
 
 ## 6. Extractor
 
-- [ ] 6.1 Rewrite `CorpusWalker` and `CorpusVocabulary` to read the Warmind snapshot (source kinds per design), keeping `AbilityTextKey` hashing and the output format; verify with an Extractor test over the Black Templars file (Furious Assault tagged Enhancement, Inheritors of Sigismund's granted Fights First extracted)
-- [ ] 6.2 Run the Extractor over the full snapshot; verify it completes and reports per-kind counts, then commit the output so change 2 can start from it
+- [x] 6.1 Rewrite `CorpusWalker` and `CorpusVocabulary` to read the Warmind snapshot (source kinds per design), keeping `AbilityTextKey` hashing and the output format; verify with an Extractor test over the Black Templars file (Furious Assault tagged Enhancement, Inheritors of Sigismund's granted Fights First extracted)
+- [x] 6.2 Run the Extractor over the full snapshot; verify it completes and reports per-kind counts, then commit the output so change 2 can start from it
+  - 2026-12-09: 7,535 occurrences → 2,901 distinct texts (Datasheet ability 1,600, Enhancement 787, Detachment rule
+    278, Optional grant 111, Army rule 96, raw shared rule 29). Only 13 match a previous text; the 4,299 BSData-era
+    records stay in the file, as the Extractor merges rather than prunes.
 
 ## 7. Integration and archive preparation
 
-- [ ] 7.1 Run the whole test suite and `openspec validate replace-bsdata-with-warmind-import --strict`; verify both are clean
+- [x] 7.1 Run the whole test suite and `openspec validate replace-bsdata-with-warmind-import --strict`; verify both are clean
 - [ ] 7.2 At archive: move the six removed-capability delta dirs aside, run `openspec archive`, delete those six main spec dirs by hand, move the deltas back into the archived change; update the `army-list-import` and `rules-glossary` main specs' Purpose text to stop naming BSData; grep `openspec/specs` and `.claude/` for the retired capability names and fix stale references

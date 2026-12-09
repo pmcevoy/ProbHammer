@@ -10,9 +10,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="BSData\" />
-    <!--Don't copy the BSData implicitly into the image: we'll link in the Dockerfile-->
-    <Content Remove="BsData/**" />
+    <!--Don't copy the Warmind snapshot implicitly into the image: we'll link in the Dockerfile-->
+    <Content Remove="Warmind/**" />
     <!--Don't copy Data/ implicitly into the image either: we'll link in the Dockerfile-->
     <Content Remove="Data/**" />
   </ItemGroup>

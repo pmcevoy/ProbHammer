@@ -2,7 +2,6 @@ using System.Runtime.CompilerServices;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Web.Services;
@@ -173,8 +172,8 @@ public class LivePlayModel(
     // values it used to construct the key - CasualtyKey exists only for the DOM data-* attribute and
     // the localStorage map's key, both client-side-only concerns.
 
-    // Rebuilds the roster from scratch (a fresh ArmyRoster re-enriched from the session's stored
-    // ParsedArmyList - the session stores the intermediate, not the graph) and replays
+    // Rebuilds the roster from scratch (a fresh ArmyRoster rebuilt from the session's stored
+    // import - the session stores the intermediate, not the graph) and replays
     // every adjustment in the batch onto it before aggregating. The server holds no state between
     // requests, so the caller (the casualty sync endpoint) must always pass the *entire* current
     // adjustment set, not just the newest one. An adjustment

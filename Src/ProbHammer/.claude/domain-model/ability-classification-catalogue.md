@@ -9,7 +9,7 @@ AbilityTextKey.Normalize(text) / .Hash(text)   // Domain/Catalogue - SHA-256 hex
                                                // text. The pipeline's extractor keys its corpus on
                                                // the same method; any drift empties every lookup.
                                                // Folds curly apostrophes, NBSP, and surrounding
-                                               // whitespace (NewRecruit trims what BSData keeps).
+                                               // whitespace (source catalogues disagree on these).
 AbilityClassificationCatalogue                 // Load(path) (missing -> Empty), FromRecords,
                                                // FromTexts (tests), TryGet(abilityText, out ...)
 AbilityClassificationRecord(Hash, Text, Names, Classification)
@@ -28,7 +28,7 @@ RuleEffect          // Scalar | InvulnerableSave | WeaponCharacteristic | FeelNo
 
 **The file** is `src/ProbHammer.Web/Data/ability-classifications.json`, written by
 `dotnet run --project tools/AbilityPipeline/Classifier -- export` (run `resolve` first after a
-vocabulary refresh). The export substitutes each resolved name's canonical BSData spelling
+vocabulary refresh). The export substitutes each resolved name's canonical catalogue spelling
 (`"heavy bolters"` -> `Heavy bolter`, `[BLAST 1]` -> `BLAST 1`), reshapes the classifier's flat
 invulnerable-save effect into Core's `InvulnerableSave` value, turns each weapon effect's flat
 `weaponClass`/`weaponName` into Core's `selector` (the classifier has no selector union: one per
@@ -94,6 +94,4 @@ shared via `TryGetApplicableClassification`).
 `TurnOwnership` for phase highlighting, and the three data-only effect kinds.
 
 **Tests** build catalogues with `ClassificationFixtures` (`Entry(text, target, effects,
-conditional)` / `Catalogue([...])`), including `RealCorpusExcerpt` - real ability texts the
-real-BSData tests resolve against until the full-corpus catalogue is exported and those tests can
-read the checked-in file instead.
+conditional)` / `Catalogue([...])`); `CheckedIn` loads the exported file the app ships.

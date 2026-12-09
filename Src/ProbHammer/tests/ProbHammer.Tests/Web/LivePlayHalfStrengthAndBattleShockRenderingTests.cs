@@ -4,7 +4,6 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Tests.Domain.Fixtures;
@@ -37,7 +36,7 @@ public class LivePlayHalfStrengthAndBattleShockRenderingTests : IClassFixture<We
         var classifications = scope.ServiceProvider.GetRequiredService<AbilityClassificationCatalogue>();
         var view = AttachedUnitAggregator.Build(unit, classifications);
         var unitBlock = LivePlayModel.BuildUnitBlock(view, unit);
-        var glossary = RuleGlossary.Build(new BsdataClosure([]));
+        var glossary = RuleGlossary.BuildFrom([]);
         var model = new UnitBlockRenderModel(0, unitBlock, glossary);
         return await renderer.RenderAsync(httpContext, "/Pages/Shared/_UnitBlock.cshtml", model);
     }

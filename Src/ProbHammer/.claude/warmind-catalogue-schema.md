@@ -1,8 +1,9 @@
 # Warmind Catalogue & Share-Link Format (investigation, 2026-12-08)
 
 Findings from a read-only investigation of https://warmind.online, a fan-made 11e listbuilder that
-is still online after BSData/New Recruit went offline. Nothing here is adopted yet. It is input to a
-decision on replacing BSData with Warmind as ProbHammer's catalogue and import source.
+is still online after BSData/New Recruit went offline. This investigation led to
+`replace-bsdata-with-warmind-import`; what was adopted is in `domain-model/warmind-catalogue-snapshot.md`
+and `domain-model/warmind-roster-import.md`.
 
 ToS (https://warmind.online/terms): personal, non-commercial use. It forbids breaking, overloading
 or unauthorized access, and says nothing explicit about scraping.

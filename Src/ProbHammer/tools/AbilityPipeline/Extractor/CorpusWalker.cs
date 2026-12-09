@@ -1,6 +1,6 @@
+using System.Globalization;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
-using ProbHammer.Core.Domain.Catalogue.Rules;
+using ProbHammer.Core.Domain.Catalogue.Warmind;
 
 namespace ProbHammer.Tools.AbilityPipeline.Extractor;
 
@@ -8,125 +8,93 @@ namespace ProbHammer.Tools.AbilityPipeline.Extractor;
 /// into a single <see cref="AbilityCorpusRecord"/> once grouped by normalized-text hash.</summary>
 public readonly record struct RawOccurrence(string Name, string Text, string SourceKind, string Location);
 
-/// <summary>Walks the entire BSData corpus once, reusing ProbHammer.Core's own corpus-resolution calls
-/// (local + shared rules, always-enumerated <see cref="Datasheet.Abilities"/>, on-demand
-/// Enhancement/OptionalGrant abilities, Detachment rule text) - no independent parsing of
-/// <c>catalogueLinks</c>/<c>infoLink</c>/<c>infoGroup</c> structures, per this pipeline's own
-/// design decision to reuse Domain.Catalogue.Bsdata rather than re-derive it.</summary>
+/// <summary>Walks the Warmind catalogue snapshot once: army rules, Detachment rules, Enhancements and
+/// their grants, datasheet abilities (wargear grants as Optional grant) and the weapon-keyword glossary.
+/// Legends datasheets are skipped, since import rejects them.</summary>
 public static class CorpusWalker
 {
-    public const string ExcludedFileName = "Warhammer 40,000.json";
-
-    public static IEnumerable<RawOccurrence> Walk(string clonePath, TextWriter log, CorpusVocabulary vocabulary)
+    public static IEnumerable<RawOccurrence> Walk(string snapshotPath, TextWriter log, CorpusVocabulary vocabulary,
+        IReadOnlyCollection<string>? factionIds = null)
     {
-        var source = new LocalDiskBsdataCatalogueSource(clonePath);
-        var fileNames = source.ListFileNames()
-            .Where(name => !string.Equals(name, ExcludedFileName, StringComparison.OrdinalIgnoreCase))
-            .OrderBy(name => name, StringComparer.OrdinalIgnoreCase)
-            .ToList();
+        var catalogue = new WarmindCatalogue(snapshotPath);
 
-        var scannedSharedRules = false;
-
-        foreach (var fileName in fileNames)
+        foreach (var (key, keyword) in catalogue.WeaponKeywords)
         {
-            BsdataClosure closure;
-            try
-            {
-                closure = BsdataClosureResolver.Resolve(source, fileName);
-            }
-            catch (Exception ex)
-            {
-                log.WriteLine($"  Skipping '{fileName}': closure resolution failed ({ex.Message})");
-                continue;
-            }
+            var name = WarmindRuleGlossaryBuilder.KeywordName(keyword.Title);
+            CorpusVocabulary.Count(vocabulary.AbilityNames, name);
+            yield return new RawOccurrence(name, keyword.Text, SourceKinds.RawSharedRule, $"weapon keyword '{key}'");
+        }
 
-            var glossary = RuleGlossary.Build(closure);
-            var idIndex = BsdataNameResolver.BuildIdIndex(closure);
-            var groupIndex = BsdataNameResolver.BuildGroupIdIndex(closure);
-            var profileIndex = BsdataNameResolver.BuildProfileIdIndex(closure);
+        foreach (var factionId in catalogue.FactionIds.Where(id => factionIds is null || factionIds.Contains(id)))
+        {
+            var faction = catalogue.FindFaction(factionId)!;
+            log.WriteLine($"  {faction.Name}");
 
-            foreach (var rule in closure.Files[0].Catalogue.Rules)
+            foreach (var rule in faction.ArmyRules)
             {
-                CountRuleNames(vocabulary, rule.Name, rule.Alias);
-                yield return new RawOccurrence(rule.Name, rule.Description, SourceKinds.RawSharedRule,
-                    $"{fileName} :: rule '{rule.Name}'");
+                CorpusVocabulary.Count(vocabulary.AbilityNames, rule.Name);
+                yield return new RawOccurrence(rule.Name, rule.Description, SourceKinds.ArmyRule,
+                    $"{factionId} :: army rule '{rule.Name}'");
             }
 
-            if (!scannedSharedRules && closure.GameSystem is not null)
+            foreach (var detachment in faction.Detachments)
             {
-                scannedSharedRules = true;
-                foreach (var rule in closure.GameSystem.SharedRules)
+                foreach (var rule in detachment.Rules)
+                    yield return new RawOccurrence(rule.Name, rule.Description, SourceKinds.DetachmentRule,
+                        $"{factionId} :: detachment '{detachment.Name}' :: '{rule.Name}'");
+
+                foreach (var enhancement in detachment.Enhancements.Concat(detachment.Upgrades))
                 {
-                    CountRuleNames(vocabulary, rule.Name, rule.Alias);
-                    yield return new RawOccurrence(rule.Name, rule.Description, SourceKinds.RawSharedRule,
-                        $"(game system) :: shared rule '{rule.Name}'");
+                    CorpusVocabulary.Count(vocabulary.AbilityNames, enhancement.Name);
+                    yield return new RawOccurrence(enhancement.Name, enhancement.Text, SourceKinds.Enhancement,
+                        $"{factionId} :: detachment '{detachment.Name}' :: enhancement '{enhancement.Name}'");
+
+                    foreach (var grant in enhancement.Grants)
+                        yield return new RawOccurrence(grant.Name, grant.Description, SourceKinds.Enhancement,
+                            $"{factionId} :: enhancement '{enhancement.Name}' grants '{grant.Name}'");
                 }
             }
 
-            foreach (var detachmentEntry in BsdataNameResolver.ResolveDetachmentEntries(closure))
+            foreach (var sheet in faction.Units.Where(u => !u.Legends))
             {
-                foreach (var (name, text) in DetachmentRuleTextExtractor.Extract(detachmentEntry, glossary))
-                    yield return new RawOccurrence(name, text, SourceKinds.DetachmentRule,
-                        $"{fileName} :: detachment '{detachmentEntry.Name}' :: '{name}'");
-            }
-
-            foreach (var entry in closure.Files[0].Catalogue.SharedSelectionEntries)
-            {
-                Datasheet datasheet;
-                try
-                {
-                    // glossary must be passed for a "type: rule" infoLink (Core Rule / Army Rule
-                    // Ability Extraction) to resolve at all - ProcessRuleInfoLink no-ops on a null
-                    // Glossary. knownArmyRuleNames uses the *global* union across every faction
-                    // (ArmyRuleNameLookup.AllKnownNames), not one resolved Faction's own subset,
-                    // since a corpus walk has no roster to resolve a Faction from - an approximation
-                    // accepted here because these names are curated to be faction-specific in
-                    // practice, and it's strictly better than the previous unconditional CoreRule.
-                    datasheet = BsdataDatasheetMapper.BuildDatasheet(entry, idIndex, groupIndex, profileIndex,
-                        glossary: glossary, knownArmyRuleNames: ArmyRuleNameLookup.AllKnownNames);
-                }
-                catch
-                {
-                    // Characteristic-resolution failures are covered by CharacteristicResolutionScanTests -
-                    // an entry that fails to build a Datasheet at all has no Ability.Text to collect here.
-                    continue;
-                }
-
-                CountDatasheetNames(vocabulary, datasheet);
-
-                foreach (var ability in datasheet.Abilities)
-                    yield return new RawOccurrence(ability.Name, ability.Text, SourceKinds.ForOrigin(ability.Origin),
-                        $"{fileName} :: '{entry.Name}' ability '{ability.Name}'");
-
-                // A footnoted InSv's linked ability isn't in Abilities, but LivePlay resolves the
-                // caveat through its classification.
-                foreach (var (statlineName, statline) in datasheet.Statlines)
-                {
-                    if (!statline.InSv.IsCaveated)
-                        continue;
-                    foreach (var caveat in statline.InSv.ContributingAbilities)
-                        yield return new RawOccurrence(caveat.Name, caveat.Text, SourceKinds.ForOrigin(caveat.Origin),
-                            $"{fileName} :: '{entry.Name}' statline '{statlineName}' InSv caveat '{caveat.Name}'");
-                }
-
-                foreach (var optionalName in datasheet.OptionalAbilityNames)
-                {
-                    if (datasheet.TryResolveAbility(optionalName, out var ability))
-                    {
-                        yield return new RawOccurrence(ability.Name, ability.Text,
-                            SourceKinds.ForOrigin(ability.Origin),
-                            $"{fileName} :: '{entry.Name}' optional ability '{ability.Name}'");
-                    }
-                }
+                foreach (var occurrence in WalkDatasheet(faction, sheet, vocabulary))
+                    yield return occurrence;
             }
         }
     }
 
-    private static void CountRuleNames(CorpusVocabulary vocabulary, string name, IEnumerable<string> aliases)
+    private static IEnumerable<RawOccurrence> WalkDatasheet(WarmindFaction faction, WarmindDatasheet sheet,
+        CorpusVocabulary vocabulary)
     {
-        CorpusVocabulary.Count(vocabulary.AbilityNames, name);
-        foreach (var alias in aliases)
-            CorpusVocabulary.Count(vocabulary.AbilityNames, alias);
+        var datasheet = WarmindDatasheetFactory.Create(faction, sheet);
+        CountDatasheetNames(vocabulary, datasheet);
+
+        var options = sheet.Composition.Models.SelectMany(m => m.WeaponGroups).SelectMany(g => g.Options).ToList();
+        var granted = options.SelectMany(o => o.GrantsAbility).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var location = $"{faction.Id} :: '{sheet.Name}'";
+
+        foreach (var ability in datasheet.Abilities)
+        {
+            var kind = granted.Contains(ability.Name)
+                ? SourceKinds.OptionalGrant
+                : SourceKinds.ForOrigin(ability.Origin);
+            yield return new RawOccurrence(ability.Name, ability.Text, kind, $"{location} ability '{ability.Name}'");
+        }
+
+        var abilityNames = sheet.Abilities.Select(a => a.Name).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        foreach (var option in options.Where(o => !string.IsNullOrWhiteSpace(o.Text)))
+        {
+            var names = option.GrantsAbility.Where(n => !abilityNames.Contains(n)).ToList();
+            if (option.Weapons.Count == 0 && option.GrantsAbility.Count == 0)
+                names.Add(CultureInfo.InvariantCulture.TextInfo.ToTitleCase(option.Name));
+
+            foreach (var name in names)
+            {
+                CorpusVocabulary.Count(vocabulary.AbilityNames, name);
+                yield return new RawOccurrence(name, option.Text!, SourceKinds.OptionalGrant,
+                    $"{location} option '{option.Name}' grants '{name}'");
+            }
+        }
     }
 
     private static void CountDatasheetNames(CorpusVocabulary vocabulary, Datasheet datasheet)
@@ -136,8 +104,6 @@ public static class CorpusWalker
 
         foreach (var ability in datasheet.Abilities)
             CorpusVocabulary.Count(vocabulary.AbilityNames, ability.Name);
-        foreach (var optionalName in datasheet.OptionalAbilityNames)
-            CorpusVocabulary.Count(vocabulary.AbilityNames, optionalName);
 
         foreach (var weaponName in datasheet.WeaponNames)
         {

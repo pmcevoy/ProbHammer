@@ -1,7 +1,6 @@
 using System.Net;
 using System.Text;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Web.Pages;
 

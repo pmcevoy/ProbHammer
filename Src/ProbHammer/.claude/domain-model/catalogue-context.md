@@ -25,7 +25,7 @@ Statline(M, T, Sv, W, Ld, Oc: ScalarCharacteristicView)   // value object — fi
   InSv: InvulnerableSaveCharacteristicView   // init-only, defaults to absent/non-caveated/no
                                          // contributing abilities (unify-invulnerable-save-
                                          // characteristic-view); see the Invulnerable Save
-                                         // discussion in bsdata-json-ingestion.md and
+                                         // phrasings in warmind-roster-import.md and
                                          // characteristic-value-domain-model.md's own
                                          // InvulnerableSaveCharacteristicView entry
 
@@ -58,17 +58,12 @@ Ability(Name, Text, Choices: IReadOnlyList<AbilityChoice>, Scope: Model | Unit, 
 AbilityOrigin = Intrinsic | Enhancement | OptionalGrant | CoreRule | ArmyRule
 ```
 
-`AbilityOrigin` classifies where an ability came from during `BsdataDatasheetMapper`'s walk, not a
-player-facing concept the export text states directly. **Intrinsic**, **Enhancement**, and
-**OptionalGrant** — see `ProcessAbilityProfile`'s own doc comment for the exact classification
-mechanics (the `type: upgrade` signal, and the case-insensitive "Enhancements" substring match
-needed for a nested sub-pool like "Legends of Saga and Song Enhancements"). **CoreRule**: a
-datasheet-wide reference to a separately-defined Core/faction rule (Oath of Moment, a Chapter's own
-Vows, Deadly Demise, Firing Deck, Infiltrators, Scouts) — see `AbilityOrigin.CoreRule`'s own doc
-comment for why it's always exposed rather than an on-demand grant. **ArmyRule**: a CoreRule-shaped
-reference whose Name matches `classify-known-army-rules`' curated per-faction `ArmyRuleNameLookup`
-table (e.g. Combat Doctrines, Nurgle's Gift (Aura)) — see "Core Versus Army Rule Origin
-Classification" in bsdata-json-ingestion.md.
+`AbilityOrigin` records where an ability came from, as the Warmind import sees it:
+**Intrinsic** (a datasheet ability), **ArmyRule** (a datasheet ability whose name is one of the
+faction's army rules), **OptionalGrant** (granted by a chosen wargear option, carried on the
+`ModelLine`), **Enhancement** (the Enhancement and anything it grants) and **DetachmentRule**
+(synthesized by `DetachmentRuleInboundAbilityResolver`). **CoreRule** is no longer produced by any
+import. See `warmind-roster-import.md`.
 
 **Key design points:**
 - A Datasheet can have any number of named statlines (not "1 or sometimes 2") — a Chaos Space

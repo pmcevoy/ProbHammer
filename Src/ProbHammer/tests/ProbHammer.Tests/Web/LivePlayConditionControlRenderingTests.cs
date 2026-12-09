@@ -4,7 +4,6 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Tests.Domain.Fixtures;
@@ -90,7 +89,7 @@ public class LivePlayConditionControlRenderingTests(WebApplicationFactory<Progra
         var httpContext = new DefaultHttpContext { RequestServices = scope.ServiceProvider };
         var renderer = scope.ServiceProvider.GetRequiredService<IRazorPartialRenderer>();
         var model = new UnitBlockRenderModel(0, LivePlayModel.BuildUnitBlock(view, unit, Catalogue),
-            RuleGlossary.Build(new BsdataClosure([])));
+            RuleGlossary.BuildFrom([]));
         return await renderer.RenderAsync(httpContext, "/Pages/Shared/_UnitBlock.cshtml", model);
     }
 
@@ -243,7 +242,7 @@ public class LivePlayConditionControlRenderingTests(WebApplicationFactory<Progra
         var renderer = scope.ServiceProvider.GetRequiredService<IRazorPartialRenderer>();
         var html = await renderer.RenderAsync(httpContext, "/Pages/Shared/_ArmyHeader.cshtml",
             new ArmyHeaderRenderModel(LivePlayModel.BuildArmyHeader(roster),
-                RuleGlossary.Build(new BsdataClosure([]))));
+                RuleGlossary.BuildFrom([])));
 
         html.Should().Contain("Dark Pacts rules text.").And.NotContain("apply-section");
     }

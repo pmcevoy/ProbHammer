@@ -28,14 +28,8 @@ public sealed class Datasheet
     private static readonly HashSet<string> ExcludedAttachmentAbilityNames =
         new(StringComparer.OrdinalIgnoreCase) { "Leader", "Support", "Attached Unit" };
 
-    // The generic InSv-caveat-internal naming convention -
-    // every real corpus occurrence of this exact name is BsdataDatasheetMapper.ResolveCaveatAbility's
-    // own internal mechanism, never a player-facing ability (see that method's own doc comment for
-    // the base-catalogue collision - two different profiles both named "Invulnerable Save (4+*)"
-    // with opposite melee/ranged meanings - that makes it nonsensical as a genuinely independently-
-    // readable ability). Excluding it here, alongside ExcludedAttachmentAbilityNames, is what stops
-    // it being independently rediscovered by the general ability walk at component-wide scope once
-    // Statline.InSv.ContributingAbilities already carries it at its one correct, per-Statline scope.
+    // An invulnerable-save caveat is carried by Statline.InSv.ContributingAbilities, so the general
+    // ability walk must not list it again at component-wide scope.
     private const string InvulnerableSaveCaveatAbilityName = "*Invulnerable Save";
 
     // The digit-parameterized InSv-caveat-internal naming convention, e.g. "Invulnerable Save

@@ -13,9 +13,7 @@ public interface ICombatUnit
 
     /// <summary>
     /// Computed display name, derived fresh from the current components' Datasheets on every read
-    /// rather than stored - neither BattleScribe/NewRecruit exports nor GW's own app support
-    /// free-form per-instance unit naming, so there is no external source a stored value could
-    /// ever be populated from.
+    /// rather than stored: imported lists carry no per-unit names.
     /// </summary>
     string Name { get; }
 

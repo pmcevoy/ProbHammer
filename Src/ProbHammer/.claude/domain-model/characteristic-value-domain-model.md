@@ -6,7 +6,7 @@ unconsumed) and `unify-invulnerable-save-characteristic-view/` (first real consu
 "Statline-Flag Rules" in statline-flag-rules.md). `CharacteristicValue`/`ScalarCharacteristicView` are
 no longer unconsumed — `Statline.M`/`T`/`Sv`/`W`/`Ld`/`Oc` and `WeaponProfile.S`/`Ap`/`Bs`/`Ws` are
 all `ScalarCharacteristicView` now (see "Remaining Scalar Characteristics Retyped" in
-rules-glossary-and-popovers.md); every real BSData/BattleScribe mapping call site still just wraps
+rules-glossary-and-popovers.md); the Warmind datasheet factory still just wraps
 its parsed base value as a plain, non-caveated view, so nothing populates a real caveat on any of
 these fields yet.
 

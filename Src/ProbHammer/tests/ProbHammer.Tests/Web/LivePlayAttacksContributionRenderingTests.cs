@@ -4,7 +4,6 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Web.Pages;
@@ -49,7 +48,7 @@ public class LivePlayAttacksContributionRenderingTests : IClassFixture<WebApplic
             Keywords: new HashSet<string>());
 
         var model = new UnitBlockRenderModel(0, LivePlayModel.BuildUnitBlock(view),
-            RuleGlossary.Build(new BsdataClosure([])));
+            RuleGlossary.BuildFrom([]));
         return await renderer.RenderAsync(httpContext, "/Pages/Shared/_UnitBlock.cshtml", model);
     }
 

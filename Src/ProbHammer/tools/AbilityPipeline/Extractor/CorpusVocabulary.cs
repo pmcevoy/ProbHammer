@@ -3,7 +3,7 @@ using System.Text.Json;
 
 namespace ProbHammer.Tools.AbilityPipeline.Extractor;
 
-/// <summary>Every BSData name the classifier's collect-time resolution checks model output against,
+/// <summary>Every catalogue name the classifier's collect-time resolution checks model output against,
 /// each spelling counted by occurrence so the classifier can pick the most common one as canonical.
 /// Written by the extractor because the classifier deliberately doesn't reference ProbHammer.Core.</summary>
 public sealed class CorpusVocabulary

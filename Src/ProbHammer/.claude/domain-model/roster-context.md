@@ -186,7 +186,7 @@ AggregateAbilityEntry(ComponentName: string?, StatlineName: string?, Ability: Ab
     `"BS"` and `"WS"` both name the weapon's one `Skill`: `WeaponEffectMatches` adds
     `WeaponCharacteristicEffectResolver.SkillEffectApplies` to the selector match, so a `"BS"`
     effect reaches only ranged weapons and a `"WS"` effect only melee ones, applied or not. A Skill of
-    0 (BSData "N/A", e.g. a Torrent weapon) is never reached.
+    0 ("N/A", e.g. a Torrent weapon) is never reached.
   - **Attacks ("A")** (`ResolveAttacksContributions`) — never mutates `WeaponProfile.A` (a bare
     `DiceExpression`, excluded from `EqualityKey` since it's the summed quantity, not part of the
     weapon's identity — `WeaponCharacteristicEffectResolver` still throws for it). Instead resolves
@@ -236,7 +236,7 @@ AggregateAbilityEntry(ComponentName: string?, StatlineName: string?, Ability: Ab
   (`Ability.Origin == Enhancement`) with a leading `✦ ` wherever an ability name renders (including
   a popover's title bar) — see `_UnitBlock.cshtml`'s `AbilityDisplayName` helper. Renders in the
   merged abilities column (`live-play-landscape-only`) since `Ability.Scope` is always `Unit` for
-  every BSData-resolved ability; a genuine per-Enhancement Model/Unit scope is deferred
+  every imported ability; a genuine per-Enhancement Model/Unit scope is deferred
   (`.claude/vnext-ideas.md`). Since `apply-detachment-rule-keyword-targets`, `BuildAbilities` also
   appends one entry per `combatUnit.InboundAbilities` (`ComponentName: null, StatlineName: null` —
   the same "belongs to no single component" slot an Army Rule promotion occupies), read directly
@@ -244,7 +244,9 @@ AggregateAbilityEntry(ComponentName: string?, StatlineName: string?, Ability: Ab
   of which (if any) present component contributed the keyword that produced the match — but only
   while some component of the combat unit is still present (`combatUnit.Components.Any(c =>
   c.IsPresent)`), since this source has no per-component `IsPresent` gate of its own to fall through
-  the way the rest of `BuildAbilities` naturally does.
+  the way the rest of `BuildAbilities` naturally does. The whole-unit slot is for abilities arriving
+  from outside the attached unit (Army and Detachment rules today, keyword grants from other units
+  later), never for a Leader's own grants, which stay in the Leader's cell (user decision 2026-10-27).
 - `Keywords` — wired directly to `KeywordResolution.EffectiveKeywords`.
 
 `AttachedUnitAggregator.Build` computes one `RemainingCount > 0`-filtered `presentLines` list from
