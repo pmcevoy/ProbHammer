@@ -1,0 +1,5400 @@
+{
+  "id": "genestealer-cults",
+  "name": "Genestealer Cults",
+  "version": "1.6",
+  "generatedAt": "2026-11-19T01:54:11.434Z",
+  "armyRules": [
+    {
+      "name": "Cult Ambush",
+      "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• A new unit identical to the destroyed one (excluding CHARACTER models) joins your army in Cult Ambush at its Starting Strength, with every wound intact and any [ONE SHOT] weapons its models carry counted as unfired.\n• Put down one Cult Ambush marker anywhere on the battlefield more than 8\" horizontally from every enemy unit (where that is impossible, place no marker)."
+    },
+    {
+      "name": "Resurgence Point Costs",
+      "description": "• Aberrants: 5 models cost 4 points, 10 models cost 8.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 4.\n• Atalan Jackals: 5 models cost 2 points, 10 models cost 6.\n• Neophyte Hybrids: 10 models cost 3 points, 20 models cost 6.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 6."
+    },
+    {
+      "name": "Units in Cult Ambush",
+      "description": "Cult Ambush counts as Strategic Reserves. The Rapid Ingress Stratagem cannot target a unit in Cult Ambush, which arrives through a Cult Ambush marker or, in a later turn, under the usual Strategic Reserves rules. A unit still in Cult Ambush when the third battle round ends is not destroyed for that reason."
+    },
+    {
+      "name": "Cult Ambush Markers",
+      "description": "Cult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. Once your opponent's next Movement phase has had its Reinforcements step, each marker of yours still in play lets you place one of your units in Cult Ambush on it: more than 8\" horizontally from every enemy unit, one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
+    }
+  ],
+  "detachments": [
+    {
+      "name": "Biosanctic Broodsurge",
+      "rules": [
+        {
+          "name": "Hypermorphic Fury",
+          "description": "Charge rolls made for your Aberrants, Biophagus and Purestrain Genestealers units add 1. Additionally, when such a unit is picked to fight after making a Charge move this turn, the melee weapons its models carry get +1 Attacks until the end of the phase."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Evasive Vanguard",
+          "cost": 1,
+          "turn": "either",
+          "when": "Any phase, as soon as an enemy unit ends a move within 8\" of at least one Cult Ambush marker of yours, before the markers are taken off the battlefield.",
+          "effect": "Put that Cult Ambush marker wherever you like on the battlefield, as long as it is more than 8\" horizontally from every enemy unit.",
+          "target": "Select one of those Cult Ambush markers.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Saintly Paroxysm",
+          "cost": 1,
+          "turn": "either",
+          "when": "Fight phase, the moment a GENESTEALER CULTS CHARACTER model from your army is destroyed by an enemy unit.",
+          "effect": "Roll one D6 for that enemy unit: on a 2+ it suffers D3 mortal wounds, or 2D3 mortal wounds instead if that Character model is an ABOMINANT or PATRIARCH.",
+          "target": "That CHARACTER model, destroyed only a moment ago; the Stratagem can still be used on it.",
+          "category": "Epic Deed"
+        },
+        {
+          "name": "Gene-twisted Muscle",
+          "cost": 1,
+          "turn": "either",
+          "when": "Fight phase.",
+          "effect": "Until the phase ends, attacks by models in your unit against a MONSTER or VEHICLE add 1 to their Wound rolls.",
+          "target": "One ABERRANTS, BIOPHAGUS or PURESTRAIN GENESTEALERS unit from your army, not yet picked this phase to fight.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Hyper-metabolic Vigour",
+          "cost": 1,
+          "turn": "either",
+          "when": "Fight phase.",
+          "effect": "Until the phase ends, models in your unit can make Pile-in and Consolidation moves of up to 6\" instead of 3\", and such a move need not end nearer the nearest enemy model, as long as it ends as near as it can to whichever enemy unit is closest.",
+          "target": "One ABERRANTS, BIOPHAGUS or PURESTRAIN GENESTEALERS unit from your army, not yet picked this phase to fight.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Stimulated Bio-surge",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Charge phase.",
+          "effect": "Your unit has +2 to Charge rolls.",
+          "target": "One of your ABERRANTS, BIOPHAGUS or PURESTRAIN GENESTEALERS units that has yet to declare a charge this phase.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Bio-horror Revelation",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Start of your opponent's Shooting phase.",
+          "effect": "Until the phase ends, whenever an enemy unit within 9\" of your unit is picked to shoot, a Leadership test comes first, with 1 subtracted from the result. If the test fails, its models' attacks against your unit subtract 1 from their Hit rolls until the phase ends.",
+          "target": "One ABERRANTS, BIOPHAGUS or PURESTRAIN GENESTEALERS unit from your army.",
+          "category": "Strategic Ploy"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "Alien Majesty",
+          "points": 15,
+          "text": "Abominant, Biophagus or Patriarch only. Enemy units within Engagement Range of the equipped model's unit have their models' Objective Control reduced by 1 (minimum 1).",
+          "restrictedTo": [
+            "abominant/biophagus/patriarch"
+          ]
+        },
+        {
+          "name": "Biomorph Adaptation",
+          "points": 25,
+          "text": "The equipped model's melee weapons improve their Armour Penetration and Damage by 1.",
+          "restrictedTo": [
+            "abominant or patriarch"
+          ]
+        },
+        {
+          "name": "Mutagenic Regeneration",
+          "points": 10,
+          "text": "Abominant, Biophagus or Patriarch only. In each Command phase, one model in the equipped model's unit regains 1 lost wound.",
+          "restrictedTo": [
+            "abominant/biophagus/patriarch"
+          ]
+        },
+        {
+          "name": "Predatory Instincts",
+          "points": 20,
+          "text": "The equipped model's unit has Infiltrators on all its models. The Heroic Intervention Stratagem can also be used on that unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+          "restrictedTo": [
+            "abominant/biophagus/patriarch"
+          ],
+          "grants": [
+            {
+              "name": "Infiltrators",
+              "description": "When every model in this unit has this ability, it can be set up during deployment wherever it is more than 8\" horizontally away from your opponent's deployment zone and from all enemy units."
+            }
+          ]
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "name": "Brood Brothers Auxilia",
+      "rules": [
+        {
+          "name": "Integrated Tactics",
+          "description": "When an Astra Militarum unit of yours (see Brood Brothers, below) is chosen to shoot, you may pick one enemy unit that it can see within 18\". If you do, for the rest of the phase the models in that Astra Militarum unit may target only that enemy unit (provided it remains an eligible target). That enemy unit is now caught in overlapping fire, and every ranged attack a Genestealer Cults model from your army makes against it adds 1 to the Hit roll.\n\nBROOD BROTHERS\nAstra Militarum units may be included in your army despite lacking the Genestealer Cults Faction keyword. The battle size caps their combined points cost:\n• Incursion: 500 pts at most\n• Strike Force: 1000 pts at most\n• Onslaught: 1500 pts at most\nYour Warlord must be a Genestealer Cults model, and any Astra Militarum model from your army with the Voice of Command ability loses it. This rule cannot bring in units with any of these keywords: Ministorum Priest; Tech-Priest Enginseer; Ratling; Ogryn; Militarum Tempestus; Epic Hero; Commissar; Aircraft."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "In the Shadow of Iron",
+          "cost": 1,
+          "turn": "either",
+          "when": "Any phase, as soon as an enemy unit ends a move within 8\" of at least one Cult Ambush marker of yours.",
+          "effect": "Choose one of those Cult Ambush markers and put it wherever you like on the battlefield, as long as it is more than 8\" horizontally from every enemy unit and wholly within 6\" of your unit.",
+          "target": "One ASTRA MILITARUM VEHICLE unit from your army.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Regimental Reinforcements",
+          "cost": 1,
+          "turn": "either",
+          "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an ASTRA MILITARUM INFANTRY REGIMENT unit from your army (excluding ARTILLERY and CHARACTER units) is destroyed.",
+          "effect": "Roll one D6: a 3+ lets you place one Cult Ambush marker anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room), and a new unit identical to your destroyed unit joins your army in Cult Ambush, at Starting Strength, every wound intact and its [ONE SHOT] weapons counting as not yet shot. Restrictions: This Stratagem can be used only once per battle.",
+          "target": "That INFANTRY unit, destroyed only a moment ago; the Stratagem can still be used on it.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Suppress and Overwhelm",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Shooting phase, right after an ASTRA MILITARUM unit from your army shoots.",
+          "effect": "Choose one enemy unit hit by at least one of those attacks. Until the end of the turn, the Fire Overwatch Stratagem cannot target it, and a GENESTEALER CULTS unit from your army that picks it as a charge target can re-roll the Charge roll.",
+          "target": "That ASTRA MILITARUM unit.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Acceptable Losses",
+          "cost": 2,
+          "turn": "your",
+          "when": "Your Shooting phase.",
+          "effect": "Pick an enemy unit that is in Engagement Range of at least one GENESTEALER CULTS unit from your army. Until the phase ends, your unit is allowed to make ranged attacks against it. Once your unit has resolved those attacks, each GENESTEALER CULTS unit of yours in Engagement Range of that enemy unit suffers D3+1 mortal wounds on a D6 roll of 5+.",
+          "target": "One ASTRA MILITARUM unit from your army.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Symbiotic Destruction",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Shooting phase.",
+          "effect": "Choose one enemy unit; it must be visible to both of those units, and at least one ranged weapon from each of them must have it in range. Until the phase ends, that enemy unit is the only target the models of those units can attack at all (provided it is an eligible target), and such attacks re-roll Wound rolls of 1.",
+          "target": "One ASTRA MILITARUM unit and one GENESTEALER CULTS unit from your army, neither yet picked to shoot this phase.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "A Dark Network",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent's Movement phase's Reinforcements step, as soon as an enemy unit from Reserves has been set up on the battlefield.",
+          "effect": "Right away, your unit may make a Normal move of up to 6\".",
+          "target": "One ASTRA MILITARUM or GENESTEALER CULTS unit from your army (MONSTERS and VEHICLES excluded) within 12\" of that enemy unit.",
+          "category": "Strategic Ploy"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "Adaptive Reprisal",
+          "points": 15,
+          "text": "The Heroic Intervention Stratagem costs 1CP less when it is used on the unit the equipped model is in.",
+          "restrictedTo": [
+            "genestealer cults infantry"
+          ]
+        },
+        {
+          "name": "Fire-point Commander",
+          "points": 10,
+          "text": "When the equipped model's unit Fires Overwatch, an unmodified 5+ on a Hit roll is enough for its attacks to hit.",
+          "restrictedTo": [
+            "genestealer cults infantry"
+          ]
+        },
+        {
+          "name": "Martial Espionage",
+          "points": 25,
+          "text": "Once per turn, as you pick a friendly Astra Militarum unit that is Infantry or Mounted and within 9\" of the equipped model to shoot, you can give its ranged weapons +1 Armour Penetration until the end of the phase.",
+          "restrictedTo": [
+            "genestealer cults infantry"
+          ]
+        },
+        {
+          "name": "The Hero Returned",
+          "points": 20,
+          "text": "The equipped model's unit improves its Leadership and Objective Control by 1.",
+          "restrictedTo": [
+            "genestealer cults infantry"
+          ]
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "name": "Final Day",
+      "rules": [
+        {
+          "name": "Psionic Parasitism",
+          "description": "At the end of your Movement phase, for each of your Tyranids Synapse units, you may pick one friendly Genestealer Cults unit (Purestrain Genestealers and Patriarchs excluded) and one friendly Tyranids unit, each visible to and within 9\" of that Synapse unit. The Genestealer Cults unit suffers D3+1 mortal wounds; one model in the chosen Tyranids unit regains up to that many lost wounds, and that Tyranids unit's attacks add 1 to their Hit rolls until the start of your next Movement phase. Your Tyranids units also have the following ability: Catalyst (Aura): attacks by friendly Genestealer Cults units against enemy units within 6\" of this unit add 1 to their Hit rolls.\n\nTHE STAR CHILDREN'S BLESSINGS\nYour army can include Tyranids Vanguard Invader units (Aircraft, Broodlords and Genestealers excluded). The battle size caps their combined points cost:\n• Incursion: 500 pts at most\n• Strike Force: 1000 pts at most\n• Onslaught: 1500 pts at most\nA Tyranids model from your army cannot be your Warlord."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Hyperferocity",
+          "cost": 1,
+          "turn": "either",
+          "when": "Fight phase.",
+          "effect": "Until the phase ends, attacks made by models in your unit re-roll Wound rolls of 1, or can re-roll the Wound roll instead if the target is within 6\" of one or more friendly Tyranids units.",
+          "target": "One Genestealer Cults unit from your army not yet picked to fight this phase.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Psi Surge",
+          "cost": 1,
+          "turn": "either",
+          "when": "Start of any phase.",
+          "effect": "Until the start of your next Command phase, your unit's Catalyst ability reaches 3\" further. Restrictions: After using this Stratagem, you cannot use it again until the end of your next Command phase.",
+          "target": "One Tyranids unit from your army.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Avenge the Star Children",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an enemy unit finishes its shooting or fighting.",
+          "effect": "For the rest of the battle, attacks by Genestealer Cults models from your army against that enemy unit add 1 to their Hit rolls and 1 to their Wound rolls.",
+          "target": "One Tyranids Character unit from your army that the enemy unit destroyed in this phase; the Stratagem can still be used on it.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Divine Imperative",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Charge phase, as one of your Genestealer Cults units declares a charge from 12\" or less away from a friendly Tyranids unit that is engaged.",
+          "effect": "• Your unit adds 1 to its charge rolls.\n• This part of the stratagem may also be used; if so:\n• Your unit can re-roll charge rolls.\n• Your unit's charge move must end with it engaged with an enemy unit that is engaged with that friendly Tyranids unit.",
+          "target": "That Genestealer Cults unit.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Darting Attacks",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Shooting phase or your Charge phase.",
+          "effect": "Until the phase ends, your unit is eligible to shoot and declare a charge even though it Fell Back this turn.",
+          "target": "One Tyranids unit from your army.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Resistance Tunnels",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "End of your opponent's Fight phase.",
+          "effect": "Your unit leaves the battlefield for Strategic Reserves.",
+          "target": "One Genestealer Cults or Tyranids unit from your army not within Engagement Range of any enemy units.",
+          "category": "Strategic Ploy"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "Enraptured Damnation",
+          "points": 10,
+          "text": "Enemy units can't target the equipped model's unit with the Fire Overwatch Stratagem.",
+          "restrictedTo": [
+            "genestealer cults"
+          ]
+        },
+        {
+          "name": "Inhuman Integration",
+          "points": 20,
+          "text": "Weapons carried by models in the equipped model's unit have [SUSTAINED HITS 1] against enemy units within 6\" of any friendly Tyranids units.",
+          "restrictedTo": [
+            "genestealer cults"
+          ]
+        },
+        {
+          "name": "Synaptic Auger",
+          "points": 15,
+          "text": "Whenever the Psionic Parasitism Detachment rule would let the equipped model regain lost wounds, it can regain up to double that number instead.",
+          "restrictedTo": [
+            "tyranids"
+          ]
+        },
+        {
+          "name": "Vanguard Tyrant",
+          "points": 25,
+          "text": "The equipped model's melee weapons improve their Strength and Armour Penetration by 1.",
+          "restrictedTo": [
+            "winged hive tyrant"
+          ]
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "name": "Heroes of the Uprising",
+      "rules": [
+        {
+          "name": "Killer Reputation",
+          "description": "• Friendly KELERMORPH/LOCUS/REDUCTUS SABOTEUR/SANCTUS models have KILLER.\n• Attacks by friendly KILLER models can:\n◦ Re-roll Hit rolls of 1.\n◦ Re-roll Wound rolls of 1."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Living Up to Legend",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Shooting phase or either player's Fight phase, as soon as a friendly KILLER unit has finished its attacks, provided they destroyed an enemy unit or an enemy CHARACTER model.",
+          "effect": "Each friendly battle-shocked GENESTEALER CULTS unit within 12\" of your unit that is visible stops being battle-shocked.",
+          "target": "That KILLER unit.",
+          "category": "Heroes of the Uprising"
+        },
+        {
+          "name": "Surging Broodworship",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Shooting phase or either player's Fight phase, as a friendly KILLER unit is chosen to attack.",
+          "effect": "Your unit's KILLER models have [DEVASTATING WOUNDS] on their attacks.",
+          "target": "That KILLER unit.",
+          "category": "Heroes of the Uprising"
+        },
+        {
+          "name": "Loyal to the End",
+          "cost": 1,
+          "turn": "either",
+          "when": "Fight phase, when an enemy unit picks a friendly KILLER unit as a target.",
+          "effect": "Should a KILLER model in your unit be destroyed before your unit has been picked to fight this phase, roll one D6:\n• 1: the enemy unit takes 1 mortal wound.\n• 2+: leave the model where it is; take it off the battlefield as soon as your unit has fought or the phase is over, whichever happens sooner.",
+          "target": "That KILLER unit.",
+          "category": "Heroes of the Uprising"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "Contraband Munitions",
+          "points": 20,
+          "text": "This unit's ranged attacks get +2 Strength.",
+          "restrictedTo": [
+            "kelermorph/reductus saboteur"
+          ]
+        },
+        {
+          "name": "Gene-tailored Toxins",
+          "points": 35,
+          "text": "This model's attacks get +1 Damage.",
+          "restrictedTo": [
+            "locus/sanctus"
+          ]
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "name": "Host of Ascension",
+      "rules": [
+        {
+          "name": "A Perfect Ambush",
+          "description": "When one of your Genestealer Cults units arrives on the battlefield as Reinforcements and is set up, the weapons its models carry have [SUSTAINED HITS 1] and [IGNORES COVER] until the end of your next Fight phase."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Coordinated Trap",
+          "cost": 2,
+          "turn": "either",
+          "when": "At the start of your Shooting phase or the Fight phase.",
+          "effect": "Choose one enemy unit (within Engagement Range of both your units if this Stratagem is used in the Fight phase). Until the phase ends, that enemy unit is the only target models in your units can pick (provided it is an eligible target for the attack), and such attacks add 1 to their Wound rolls.",
+          "target": "Two GENESTEALER CULTS units from your army, neither yet picked this phase to shoot or fight.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Primed and Readied",
+          "cost": 2,
+          "turn": "either",
+          "when": "Your Shooting phase or the Fight phase.",
+          "effect": "Until the phase ends, attacks by models in your unit score a Critical Hit on an unmodified Hit roll of 5+ instead of only a 6.",
+          "target": "One GENESTEALER CULTS unit from your army, not yet picked this phase to shoot or fight.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Tunnel Crawlers",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Movement phase.",
+          "effect": "Your unit can be set up anywhere you like on the battlefield, as long as it is more than 6\" horizontally from every enemy unit. Restrictions: A unit targeted by this Stratagem cannot declare a charge this turn.",
+          "target": "One GENESTEALER CULTS unit from your army arriving via the Deep Strike ability this phase.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Lying in Wait",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent’s Movement phase.",
+          "effect": "Until the phase ends, your unit, when it arrives via a Cult Ambush marker, can go anywhere on the battlefield that is wholly within 6\" of that Cult Ambush marker and outside Engagement Range of every enemy unit.",
+          "target": "One of your GENESTEALER CULTS BATTLELINE units that is in Cult Ambush.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Return to the Shadows",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "End of your opponent’s Fight phase.",
+          "effect": "Your unit leaves the battlefield for Strategic Reserves.",
+          "target": "One GENESTEALER CULTS INFANTRY unit from your army not within Engagement Range of any enemy units.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "A Deadly Snare",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent's Charge phase, as soon as an enemy unit has declared a charge.",
+          "effect": "Roll one D6: a 2-4 costs that enemy unit D3 mortal wounds, a 5+ costs it 3.",
+          "target": "One GENESTEALER CULTS INFANTRY unit from your army that the charging unit has named as a target of its charge.",
+          "category": "Strategic Ploy"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "A Chink in Their Armour",
+          "points": 20,
+          "text": "From the time the equipped model's unit is set up as Reinforcements until the end of your next Fight phase, ranged weapons carried by that unit's models have [LETHAL HITS].",
+          "restrictedTo": [
+            "genestealer cults"
+          ]
+        },
+        {
+          "name": "Assassination Edict",
+          "points": 15,
+          "text": "Attacks by models in the equipped model's unit against Character units add 1 to their Hit rolls.",
+          "restrictedTo": [
+            "genestealer cults"
+          ]
+        },
+        {
+          "name": "Our Time is Nigh",
+          "points": 20,
+          "text": "Once per battle, add 2 to a Charge roll for the equipped model's unit.",
+          "restrictedTo": [
+            "genestealer cults"
+          ]
+        },
+        {
+          "name": "Prowling Agitant",
+          "points": 15,
+          "text": "In your opponent's Movement phase, the equipped model's unit can move up to D6\" in a Normal move after any enemy unit finishes a move within 8\" of it, unless one or more enemy units are within its Engagement Range.",
+          "restrictedTo": [
+            "genestealer cults"
+          ]
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "name": "Outlander Claw",
+      "rules": [
+        {
+          "name": "Rapid Takeover",
+          "description": "A friendly Genestealer Cults Mounted or Genestealer Cults Vehicle model that is not Battle-shocked adds 1 to its Objective Control characteristic. Also, at the end of your Command phase, an objective marker you control that one or more Atalan Jackals units from your army are within range of stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Along Shadowed Trails",
+          "cost": 1,
+          "turn": "either",
+          "when": "Any phase, as soon as an enemy unit ends a move within 8\" of at least one Cult Ambush marker of yours.",
+          "effect": "Put that Cult Ambush marker wherever you like on the battlefield, as long as it is more than 8\" horizontally from every enemy unit.",
+          "target": "Select one of those Cult Ambush markers.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Devoted Crew",
+          "cost": 1,
+          "turn": "either",
+          "when": "Your opponent's Shooting phase or either player's Fight phase, when an enemy unit picks its targets.",
+          "effect": "Until the phase ends, attacks targeting your unit have their Damage characteristic reduced by 1.",
+          "target": "One GOLIATH ROCKGRINDER or GOLIATH TRUCK unit from your army, provided the attacking unit has targeted it with at least one attack.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Close-range Shoot-out",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Shooting phase.",
+          "effect": "Until the phase ends, ranged weapons equipped by models in your unit have [LETHAL HITS] while targeting an enemy unit within 18\".",
+          "target": "One GENESTEALER CULTS MOUNTED or GENESTEALER CULTS VEHICLE unit from your army, not yet picked this phase to shoot.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Rapid Feint",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent's Movement phase, right after an enemy unit finishes a Normal, Advance or Fall Back move.",
+          "effect": "Right away, your unit may make a Normal move of up to 6\".",
+          "target": "An ACHILLES RIDGERUNNERS or ATALAN JACKALS unit of yours no more than 8\" from the enemy unit that just moved.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Deft Manoeuvring",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent's Shooting phase, as soon as an enemy unit has chosen what it will target.",
+          "effect": "Until the phase ends, every model in your unit has a 4+ invulnerable save.",
+          "target": "One ACHILLES RIDGERUNNERS or ATALAN JACKALS unit from your army, provided the attacking unit has targeted it with at least one attack.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Encircling the Prey",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "End of your opponent's Fight phase.",
+          "effect": "Your unit leaves the battlefield for Strategic Reserves.",
+          "target": "One GENESTEALER CULTS MOUNTED or GENESTEALER CULTS VEHICLE unit from your army with no enemy units within its Engagement Range, if it is wholly within 9\" of one or more battlefield edges.",
+          "category": "Strategic Ploy"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "Assault Commando",
+          "points": 15,
+          "text": "In any turn in which the equipped model's unit disembarked from a Transport, Hit rolls for its models' ranged attacks can be re-rolled.",
+          "restrictedTo": [
+            "genestealer cults"
+          ]
+        },
+        {
+          "name": "Cartographic Data-leech",
+          "points": 10,
+          "text": "While the equipped model is embarked in a Transport, that Transport's Firing Deck attacks improve their Ballistic Skill by 1.",
+          "restrictedTo": [
+            "genestealer cults"
+          ]
+        },
+        {
+          "name": "Serpentine Tactics",
+          "points": 10,
+          "text": "The equipped model's unit may shoot in a turn in which it Fell Back.",
+          "restrictedTo": [
+            "genestealer cults mounted"
+          ]
+        },
+        {
+          "name": "Starfall Shells",
+          "points": 10,
+          "text": "In your Shooting phase, after the equipped model has shot, pick one enemy unit its cult sniper rifle hit: until your next Shooting phase begins, attacks by that unit's models subtract 1 from their Hit rolls.",
+          "restrictedTo": [
+            "genestealer cults mounted"
+          ]
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "name": "Purestrain Broodswarm",
+      "rules": [
+        {
+          "name": "Enemy Within",
+          "description": "At the end of your opponent's Fight phase, friendly units with the PURESTRAIN GENESTEALER keyword that are unengaged may be placed into strategic reserves."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Lurk and Strike",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Movement phase, when a friendly PURESTRAIN GENESTEALERS unit is picked to make a fall-back move.",
+          "effect": "That move doesn't stop your unit from declaring a charge.",
+          "target": "That PURESTRAIN GENESTEALERS unit.",
+          "category": "Purestrain Broodswarm"
+        },
+        {
+          "name": "Crawling Horror",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Start of your opponent's Movement phase.",
+          "effect": "Until the end of the turn, your unit's detection range is 6\" shorter.",
+          "target": "One friendly PURESTRAIN GENESTEALERS unit.",
+          "category": "Purestrain Broodswarm"
+        },
+        {
+          "name": "Inhuman Reactions",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent's Movement phase, as soon as an enemy unit finishes a move within 8\" of a friendly unengaged PURESTRAIN GENESTEALERS unit.",
+          "effect": "Right away, your unit may make a normal move of up to D3+3\".",
+          "target": "That PURESTRAIN GENESTEALERS unit.",
+          "category": "Purestrain Broodswarm"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "Talons of the Sire",
+          "points": 15,
+          "text": "Wound rolls of 1 for this unit's attacks can be re-rolled.",
+          "restrictedTo": [
+            "patriarch"
+          ]
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Mark of the Star Children",
+          "points": 30,
+          "text": "Grants the unit:\n• +1 Toughness.\n• A 4+ Save.\n• +1 Strength on its melee attacks.",
+          "restrictedTo": [
+            "purestrain genestealers"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Xenocreed Congregation",
+      "rules": [
+        {
+          "name": "Unquestioning Fanaticism",
+          "description": "An Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids unit from your army that one or more Character models are leading can re-roll its Advance and Charge rolls. A Magus, Primus or Acolyte Iconward leading such a unit has Feel No Pain 3+ while it does."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Vengeance for the Martyr!",
+          "cost": 1,
+          "turn": "either",
+          "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an enemy unit has destroyed a GENESTEALER CULTS CHARACTER model from your army.",
+          "effect": "For the rest of the battle, attacks by friendly ACOLYTE HYBRIDS, Hybrid Metamorphs or Neophyte Hybrids models against that enemy unit re-roll Hit rolls of 1, or can re-roll the Hit roll instead, if the destroyed model was a MAGUS, PRIMUS or ACOLYTE ICONWARD.",
+          "target": "One other GENESTEALER CULTS CHARACTER model from your army.",
+          "category": "Epic Deed"
+        },
+        {
+          "name": "Frenzied Devotion",
+          "cost": 1,
+          "turn": "either",
+          "when": "Fight phase.",
+          "effect": "Until the phase ends, melee weapons equipped by models in your unit (CHARACTERS excluded) improve their Attacks and Weapon Skill characteristics by 1 and have [HAZARDOUS].",
+          "target": "One ACOLYTE HYBRIDS, HYBRID METAMORPHS or NEOPHYTE HYBRIDS unit from your army, not yet picked this phase to fight.",
+          "category": "Battle Tactic"
+        },
+        {
+          "name": "Tireless Fervour",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Charge phase.",
+          "effect": "• If your unit Advanced or Fell Back this turn, it is still eligible to declare a charge.\n• Once your unit declares a charge, this part of the Stratagem may be used; if it is:\n◦ Its Charge roll can be re-rolled.\n◦ It must end that charge move engaged with an enemy unit that a friendly Character unit is engaged with.",
+          "target": "One of your ACOLYTE HYBRIDS, HYBRID METAMORPHS or NEOPHYTE HYBRIDS units that has yet to declare a charge this phase.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "Transcendent Celerity",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Shooting phase.",
+          "effect": "Until the phase ends, ranged weapons equipped by models in your unit have [ASSAULT].",
+          "target": "One ACOLYTE HYBRIDS, HYBRID METAMORPHS or NEOPHYTE HYBRIDS unit from your army, not yet picked this phase to shoot.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "The Downtrodden Rise",
+          "cost": 2,
+          "turn": "opponent",
+          "when": "End of your opponent's Movement phase.",
+          "effect": "Until the phase ends, your unit can be set up on the battlefield with no Cult Ambush marker: put it anywhere more than 6\" horizontally away from all enemy units.",
+          "target": "An ACOLYTE HYBRIDS, HYBRID METAMORPHS or NEOPHYTE HYBRIDS unit of yours, provided it is still in Cult Ambush.",
+          "category": "Strategic Ploy"
+        },
+        {
+          "name": "The Path of Anguish",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent's Shooting phase, right after an enemy unit shoots.",
+          "effect": "Your unit can move up to D6\", and that move must end as near as it can get to the closest enemy unit (AIRCRAFT excluded); on the way its models can move within Engagement Range of that enemy unit.",
+          "target": "One ACOLYTE HYBRIDS or NEOPHYTE HYBRIDS unit from your army, provided at least one of its models fell to the attacking unit's attacks.",
+          "category": "Strategic Ploy"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "Deeds that Speak to the Masses",
+          "points": 25,
+          "text": "Magus, Primus or Acolyte Iconward only. Your Resurgence points at the start of the battle are 2 higher.",
+          "restrictedTo": [
+            "magus/primus/acolyte iconward"
+          ]
+        },
+        {
+          "name": "Denunciator of Tyrants",
+          "points": 25,
+          "text": "Magus, Primus or Acolyte Iconward only. Attacks by models in the equipped model's unit against Character units add 1 to their Hit and Wound rolls.",
+          "restrictedTo": [
+            "magus/primus/acolyte iconward"
+          ]
+        },
+        {
+          "name": "Gene-sire's Reliquant",
+          "points": 5,
+          "text": "Magus, Primus or Acolyte Iconward only. You can re-roll Battle-shock tests taken for the equipped model's unit.",
+          "restrictedTo": [
+            "magus/primus/acolyte iconward"
+          ]
+        },
+        {
+          "name": "Incendiary Inspiration",
+          "points": 15,
+          "text": "Magus, Primus or Acolyte Iconward only. The equipped model's unit may declare a charge in a turn in which it Advanced.",
+          "restrictedTo": [
+            "magus/primus/acolyte iconward"
+          ]
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "name": "Xenocult Masses",
+      "rules": [
+        {
+          "name": "Hordes Of The Faithful",
+          "description": "In your Command phase, 3 wounds are healed on a friendly NEOPHYTE HYBRIDS unit that is within a terrain area. The HOSTS tag is on this detachment, which therefore cannot be paired with another HOSTS detachment."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Eyes of the Cult",
+          "cost": 1,
+          "turn": "your",
+          "when": "Start of your Shooting phase.",
+          "effect": "The detection range of enemy units within that terrain area grows by 6\".",
+          "target": "A NEOPHYTE HYBRIDS unit of yours that stands inside a terrain area.",
+          "category": "Xenocult Masses"
+        },
+        {
+          "name": "Fanatical Hail",
+          "cost": 1,
+          "turn": "your",
+          "when": "Your Shooting phase, when a friendly NEOPHYTE HYBRIDS unit is picked to shoot.",
+          "effect": "Pick one enemy unit. Your unit's ranged attacks against that enemy unit can re-roll hit rolls.",
+          "target": "That NEOPHYTE HYBRIDS unit.",
+          "category": "Xenocult Masses"
+        },
+        {
+          "name": "Slunk from the Underbelly",
+          "cost": 1,
+          "turn": "opponent",
+          "when": "Your opponent's Shooting phase, as soon as an enemy unit chooses to shoot at a friendly NEOPHYTE HYBRIDS unit that has all of its models within a terrain area.",
+          "effect": "Until that unit has made its attacks, ranged attacks targeting your unit have -1 AP.",
+          "target": "That NEOPHYTE HYBRIDS unit.",
+          "category": "Xenocult Masses"
+        }
+      ],
+      "enhancements": [
+        {
+          "name": "Inspired to Greatness",
+          "points": 15,
+          "text": "This unit's attacks can re-roll their Damage rolls.",
+          "restrictedTo": [
+            "magus/primus"
+          ]
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Devious Disguises",
+          "points": 15,
+          "text": "This unit's detection range is reduced by 3\".",
+          "restrictedTo": [
+            "neophyte hybrids"
+          ]
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "aberrants",
+      "name": "Aberrants",
+      "role": "Infantry",
+      "keywords": [
+        "Infantry",
+        "Great Devourer",
+        "Aberrants"
+      ],
+      "statlines": [
+        {
+          "label": "Aberrant Hypermorph",
+          "M": "6\"",
+          "T": "6",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        },
+        {
+          "label": "Aberrant",
+          "M": "6\"",
+          "T": "6",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Aberrant weapons",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "3+",
+          "s": "7",
+          "ap": "-2",
+          "d": "2",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Feel No Pain 5+",
+          "description": "Every model in this unit has the Feel No Pain 5+ ability."
+        },
+        {
+          "name": "Hulking Bodyguards",
+          "description": "While a CHARACTER leads this unit, each time it is targeted by an attack with a Strength greater than this unit's Toughness, subtract 1 from that attack's Wound roll."
+        },
+        {
+          "name": "Cult Ambush",
+          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Aberrant Hypermorph",
+            "statline": "Aberrant Hypermorph",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Aberrant weapons",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "7",
+                "ap": "-2",
+                "d": "2",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          },
+          {
+            "name": "Aberrants",
+            "statline": "Aberrant",
+            "min": 4,
+            "max": 9,
+            "fixedWeapons": [
+              {
+                "name": "Aberrant weapons",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "7",
+                "ap": "-2",
+                "d": "2",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 5,
+          "points": 140
+        },
+        {
+          "models": 10,
+          "points": 280
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "abominant",
+      "name": "Abominant",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Great Devourer",
+        "Abominant"
+      ],
+      "statlines": [
+        {
+          "label": "Abominant",
+          "M": "6\"",
+          "T": "6",
+          "Sv": "5+",
+          "W": "5",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Power sledgehammer",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "4",
+          "skill": "3+",
+          "s": "12",
+          "ap": "-2",
+          "d": "D6+1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Feel No Pain 5+",
+          "description": "This model has the Feel No Pain 5+ ability."
+        },
+        {
+          "name": "The Chosen One",
+          "description": "While this model leads a unit, whenever a melee attack destroys a model in that unit that is yet to fight this phase, roll one D6: a 4+ keeps it in play long enough to fight once the attacking model's unit is done attacking, after which it is removed from play."
+        },
+        {
+          "name": "Regenerating Gene-mass",
+          "description": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Leader",
+          "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Abominant",
+            "statline": "Abominant",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Power sledgehammer",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "4",
+                "skill": "3+",
+                "s": "12",
+                "ap": "-2",
+                "d": "D6+1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 85
+        }
+      ],
+      "attachTo": [
+        "Aberrants"
+      ]
+    },
+    {
+      "id": "achilles-ridgerunners",
+      "name": "Achilles Ridgerunners",
+      "role": "Vehicle",
+      "keywords": [
+        "Vehicle",
+        "Great Devourer",
+        "Achilles Ridgerunners"
+      ],
+      "statlines": [
+        {
+          "label": "Achilles Ridge Runner",
+          "M": "12\"",
+          "T": "7",
+          "Sv": "3+",
+          "W": "8",
+          "Ld": "7+",
+          "OC": "3"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Armoured hull",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "4+",
+          "s": "5",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Twin heavy stubber",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "3",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Twin-linked",
+            "Rapid Fire 3"
+          ]
+        },
+        {
+          "name": "Achilles missile launcher",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "3",
+          "skill": "4+",
+          "s": "9",
+          "ap": "-2",
+          "d": "3",
+          "keywords": []
+        },
+        {
+          "name": "Heavy mortar",
+          "kind": "ranged",
+          "range": "48\"",
+          "a": "D6+3",
+          "skill": "4+",
+          "s": "6",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Blast",
+            "Indirect Fire"
+          ]
+        },
+        {
+          "name": "Heavy mining laser",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "D3",
+          "skill": "4+",
+          "s": "12",
+          "ap": "-3",
+          "d": "D6+1",
+          "keywords": [
+            "Blast"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Crossfire",
+          "description": "Once this unit has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. Until the turn ends, whenever a friendly Genestealer Cults unit makes an attack targeting the chosen unit, improve the Armour Penetration characteristic of that attack by 1. Each enemy unit can be chosen for this ability only once per turn."
+        },
+        {
+          "name": "Flare Launcher",
+          "description": "The equipped model's unit has the SMOKE keyword, and the Smokescreen Stratagem costs 0CP when you use it on that unit."
+        },
+        {
+          "name": "Spotter",
+          "description": "The Ballistic Skill characteristic of the equipped model's ranged weapons is 3+."
+        },
+        {
+          "name": "Survey Augur",
+          "description": "Whenever the equipped model's unit has shot, pick one enemy unit that the equipped model hit with at least one attack this phase: until the end of the phase, attacks made by friendly GENESTEALER CULTS models against that unit have the [IGNORES COVER] ability."
+        },
+        {
+          "name": "Deadly Demise 1",
+          "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals 1 mortal wound to every unit within 6\"."
+        },
+        {
+          "name": "Scouts 9\"",
+          "description": "This works only if every model in the unit has it. As pre-battle abilities are resolved, you choose one: set the unit up from strategic reserves anywhere wholly within your deployment zone; or, with the unit wholly within your deployment zone, give it a scout move: up to 9\" as in the Movement phase, finishing more than 8\" horizontally from all enemy units; or give that scout move to a Dedicated Transport wholly within your deployment zone, if every model aboard it has this ability."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Achilles Ridgerunners",
+            "statline": "Achilles Ridge Runner",
+            "min": 1,
+            "max": 2,
+            "fixedWeapons": [
+              {
+                "name": "Twin heavy stubber",
+                "kind": "ranged",
+                "range": "36\"",
+                "a": "3",
+                "skill": "4+",
+                "s": "4",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Twin-linked",
+                  "Rapid Fire 3"
+                ]
+              },
+              {
+                "name": "Armoured hull",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "4+",
+                "s": "5",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Weapon",
+                "kind": "one",
+                "min": 0,
+                "max": 1,
+                "options": [
+                  {
+                    "name": "heavy mining laser",
+                    "weapons": [
+                      {
+                        "name": "Heavy mining laser",
+                        "kind": "ranged",
+                        "range": "36\"",
+                        "a": "D3",
+                        "skill": "4+",
+                        "s": "12",
+                        "ap": "-3",
+                        "d": "D6+1",
+                        "keywords": [
+                          "Blast"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "achilles missile launcher",
+                    "weapons": [
+                      {
+                        "name": "Achilles missile launcher",
+                        "kind": "ranged",
+                        "range": "36\"",
+                        "a": "3",
+                        "skill": "4+",
+                        "s": "9",
+                        "ap": "-2",
+                        "d": "3",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "heavy mortar",
+                    "weapons": [
+                      {
+                        "name": "Heavy mortar",
+                        "kind": "ranged",
+                        "range": "48\"",
+                        "a": "D6+3",
+                        "skill": "4+",
+                        "s": "6",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Blast",
+                          "Indirect Fire"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Battlegear",
+                "kind": "one",
+                "min": 0,
+                "max": 1,
+                "options": [
+                  {
+                    "name": "flare launcher",
+                    "weapons": []
+                  },
+                  {
+                    "name": "spotter",
+                    "weapons": []
+                  },
+                  {
+                    "name": "survey augur",
+                    "weapons": []
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 95
+        },
+        {
+          "models": 2,
+          "points": 160
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "acolyte-hybrids-with-autopistols",
+      "name": "Acolyte Hybrids with Autopistols",
+      "role": "Battleline",
+      "keywords": [
+        "Acolyte Hybrids",
+        "Infantry",
+        "Grenades",
+        "Great Devourer",
+        "Battleline",
+        "Acolyte Hybrids with Autopistols"
+      ],
+      "statlines": [
+        {
+          "label": "Acolyte Hybrid",
+          "M": "6\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "1",
+          "Ld": "7+",
+          "OC": "2"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "4+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Cult claws and knife",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "3+",
+          "s": "4",
+          "ap": "-1",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Heavy mining tool",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "3+",
+          "s": "5",
+          "ap": "-2",
+          "d": "3",
+          "keywords": [
+            "Anti-Vehicle 4+"
+          ]
+        },
+        {
+          "name": "Leader's Bio-weapons",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "5",
+          "skill": "3+",
+          "s": "5",
+          "ap": "-2",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Claimed for the Cult",
+          "description": "At the start of your Command phase, roll one D6 per objective marker you control that one or more of your units with this ability are within range of; should one or more of those results be a 4+, you gain 1CP."
+        },
+        {
+          "name": "Cult Ambush",
+          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Acolyte Leader",
+            "statline": "Acolyte Hybrid",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Melee weapon",
+                "kind": "one",
+                "options": [
+                  {
+                    "name": "cult claws and knife",
+                    "weapons": [
+                      {
+                        "name": "Cult claws and knife",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "3",
+                        "skill": "3+",
+                        "s": "4",
+                        "ap": "-1",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Leader's bio-weapons",
+                    "weapons": [
+                      {
+                        "name": "Leader's Bio-weapons",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "5",
+                        "skill": "3+",
+                        "s": "5",
+                        "ap": "-2",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Acolyte Hybrids",
+            "statline": "Acolyte Hybrid",
+            "min": 4,
+            "max": 9,
+            "fixedWeapons": [],
+            "weaponGroups": [
+              {
+                "name": "Weapons",
+                "kind": "one",
+                "options": [
+                  {
+                    "name": "autopistol and cult claws and knife",
+                    "weapons": [
+                      {
+                        "name": "Autopistol",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Pistol"
+                        ]
+                      },
+                      {
+                        "name": "Cult claws and knife",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "3",
+                        "skill": "3+",
+                        "s": "4",
+                        "ap": "-1",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "cult icon",
+                    "weapons": [
+                      {
+                        "name": "Cult claws and knife",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "3",
+                        "skill": "3+",
+                        "s": "4",
+                        "ap": "-1",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "heavy mining tool",
+                    "weapons": [
+                      {
+                        "name": "Heavy mining tool",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "2",
+                        "skill": "3+",
+                        "s": "5",
+                        "ap": "-2",
+                        "d": "3",
+                        "keywords": [
+                          "Anti-Vehicle 4+"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 5,
+          "points": 65
+        },
+        {
+          "models": 10,
+          "points": 120
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "acolyte-hybrids-with-hand-flamers",
+      "name": "Acolyte Hybrids with Hand Flamers",
+      "role": "Battleline",
+      "keywords": [
+        "Acolyte Hybrids",
+        "Infantry",
+        "Grenades",
+        "Great Devourer",
+        "Battleline",
+        "Acolyte Hybrids with Hand Flamers"
+      ],
+      "statlines": [
+        {
+          "label": "Acolyte Hybrid",
+          "M": "6\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "1",
+          "Ld": "7+",
+          "OC": "2"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Hand flamer",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "D6",
+          "skill": "N/A",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Ignores Cover",
+            "Pistol",
+            "Torrent"
+          ]
+        },
+        {
+          "name": "Cult claws and knife",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "3+",
+          "s": "4",
+          "ap": "-1",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Demolition charge",
+          "kind": "ranged",
+          "range": "8\"",
+          "a": "D6",
+          "skill": "5+",
+          "s": "9",
+          "ap": "-2",
+          "d": "2",
+          "keywords": [
+            "Assault",
+            "Blast",
+            "Hazardous",
+            "One Shot"
+          ]
+        },
+        {
+          "name": "Leader's bio-weapons",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "5",
+          "skill": "3+",
+          "s": "5",
+          "ap": "-2",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Industrialised Destruction",
+          "description": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker."
+        },
+        {
+          "name": "Cult Ambush",
+          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Acolyte Leader",
+            "statline": "Acolyte Hybrid",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Hand flamer",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "D6",
+                "skill": "N/A",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Ignores Cover",
+                  "Pistol",
+                  "Torrent"
+                ]
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Weapon",
+                "kind": "one",
+                "min": 0,
+                "max": 1,
+                "options": [
+                  {
+                    "name": "cult claws and knife",
+                    "weapons": [
+                      {
+                        "name": "Cult claws and knife",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "3",
+                        "skill": "3+",
+                        "s": "4",
+                        "ap": "-1",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Leader’s bio-weapons",
+                    "weapons": [
+                      {
+                        "name": "Leader's bio-weapons",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "5",
+                        "skill": "3+",
+                        "s": "5",
+                        "ap": "-2",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Acolyte Hybrids",
+            "statline": "Acolyte Hybrid",
+            "min": 4,
+            "max": 9,
+            "fixedWeapons": [
+              {
+                "name": "Cult claws and knife",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "4",
+                "ap": "-1",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Weapon",
+                "kind": "one",
+                "options": [
+                  {
+                    "name": "hand flamer",
+                    "weapons": [
+                      {
+                        "name": "Hand flamer",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "D6",
+                        "skill": "N/A",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Ignores Cover",
+                          "Pistol",
+                          "Torrent"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "cult icon",
+                    "weapons": []
+                  },
+                  {
+                    "name": "demolition charges",
+                    "weapons": [
+                      {
+                        "name": "Demolition charge",
+                        "kind": "ranged",
+                        "range": "8\"",
+                        "a": "D6",
+                        "skill": "5+",
+                        "s": "9",
+                        "ap": "-2",
+                        "d": "2",
+                        "keywords": [
+                          "Assault",
+                          "Blast",
+                          "Hazardous",
+                          "One Shot"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 5,
+          "points": 75
+        },
+        {
+          "models": 10,
+          "points": 140
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "acolyte-iconward",
+      "name": "Acolyte Iconward",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Grenades",
+        "Great Devourer",
+        "Acolyte Iconward"
+      ],
+      "statlines": [
+        {
+          "label": "Acolyte Iconward",
+          "M": "6\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "6+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Cult claws",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "4",
+          "skill": "3+",
+          "s": "4",
+          "ap": "-1",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Nexus of Devotion",
+          "description": "While this model leads a unit, models in that unit have the Feel No Pain 5+ ability, or the Feel No Pain 4+ ability instead if that unit has the HYBRID METAMORPHS keyword."
+        },
+        {
+          "name": "Summon the Cult",
+          "description": "Once per battle, when your opponent comes close enough to a Cult Ambush marker of yours that it must be removed, you can use this ability if one or more models with this ability from your army are on the battlefield. Rather than removing the marker, move it to a spot within 12\" of such a model and more than 8\" horizontally from all enemy units; if there is no such spot, remove it as normal and the ability is not used up."
+        },
+        {
+          "name": "Leader",
+          "description": "This model can lead any one of these units:\n• Acolyte Hybrids with Autopistols\n• Acolyte Hybrids with Hand Flamers\n• Hybrid Metamorphs\n• Neophyte Hybrids"
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Scouts 6\"",
+          "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Acolyte Iconward",
+            "statline": "Acolyte Iconward",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Cult claws",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "4",
+                "skill": "3+",
+                "s": "4",
+                "ap": "-1",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 50
+        }
+      ],
+      "attachTo": [
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs",
+        "Neophyte Hybrids"
+      ]
+    },
+    {
+      "id": "atalan-jackals",
+      "name": "Atalan Jackals",
+      "role": "Mounted",
+      "keywords": [
+        "Mounted",
+        "Grenades",
+        "Great Devourer",
+        "Atalan Jackals"
+      ],
+      "statlines": [
+        {
+          "label": "Atalan Jackal",
+          "M": "12\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "2",
+          "Ld": "7+",
+          "OC": "1"
+        },
+        {
+          "label": "Atalan Wolfquad",
+          "M": "12\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "4",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "➤ Grenade launcher - frag",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "D3",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Blast"
+          ]
+        },
+        {
+          "name": "➤ Grenade launcher - krak",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "1",
+          "skill": "4+",
+          "s": "9",
+          "ap": "-2",
+          "d": "D3",
+          "keywords": []
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "4+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Atalan small arms",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "2",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Atalan power weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "4+",
+          "s": "4",
+          "ap": "-2",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Mining laser",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "1",
+          "skill": "4+",
+          "s": "12",
+          "ap": "-3",
+          "d": "D6+1",
+          "keywords": []
+        },
+        {
+          "name": "Atalan incinerator",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "D6",
+          "skill": "N/A",
+          "s": "5",
+          "ap": "-1",
+          "d": "1",
+          "keywords": [
+            "Ignores Cover",
+            "Torrent"
+          ]
+        },
+        {
+          "name": "Heavy stubber",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "3",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Assault",
+            "Rapid Fire 3"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Outrider Gangs",
+          "description": "Whenever this unit returns to the battlefield through the Cult Ambush ability, the normal rules apply and, on top of them, every model must be set up wholly within 9\" of a battlefield edge, with at least one of them touching one of your markers for Cult Ambush, which then comes off the battlefield; if there is no way to do this, the unit cannot come back."
+        },
+        {
+          "name": "Demolition Run",
+          "description": "Once per battle round, in your Movement phase, when this unit finishes a Normal, Advance or Fall Back move, you can pick one enemy unit that is visible to this unit and within 6\" of it, then roll one D6 per ATALAN JACKALS model in this unit: every 4+ costs that enemy unit 1 mortal wound (6 at most)."
+        },
+        {
+          "name": "Cult Ambush",
+          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+        },
+        {
+          "name": "Scouts 9\"",
+          "description": "This works only if every model in the unit has it. As pre-battle abilities are resolved, you choose one: set the unit up from strategic reserves anywhere wholly within your deployment zone; or, with the unit wholly within your deployment zone, give it a scout move: up to 9\" as in the Movement phase, finishing more than 8\" horizontally from all enemy units; or give that scout move to a Dedicated Transport wholly within your deployment zone, if every model aboard it has this ability."
+        },
+        {
+          "name": "Stealth",
+          "description": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Atalan Jackals",
+            "statline": "Atalan Jackal",
+            "min": 4,
+            "max": 8,
+            "fixedWeapons": [
+              {
+                "name": "Atalan small arms",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "2",
+                "skill": "4+",
+                "s": "4",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "2",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          },
+          {
+            "name": "Atalan Jackal with Power Weapon",
+            "statline": "Atalan Jackal",
+            "min": 0,
+            "max": 2,
+            "fixedWeapons": [
+              {
+                "name": "Atalan small arms",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "2",
+                "skill": "4+",
+                "s": "4",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Atalan power weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "2",
+                "skill": "4+",
+                "s": "4",
+                "ap": "-2",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          },
+          {
+            "name": "Atalan Jackal with Grenade Launcher",
+            "statline": "Atalan Jackal",
+            "min": 0,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "➤ Grenade launcher - frag",
+                "kind": "ranged",
+                "range": "24\"",
+                "a": "D3",
+                "skill": "4+",
+                "s": "4",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Blast"
+                ]
+              },
+              {
+                "name": "➤ Grenade launcher - krak",
+                "kind": "ranged",
+                "range": "24\"",
+                "a": "1",
+                "skill": "4+",
+                "s": "9",
+                "ap": "-2",
+                "d": "D3",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Melee weapon",
+                "kind": "one",
+                "options": [
+                  {
+                    "name": "Close combat weapon",
+                    "weapons": [
+                      {
+                        "name": "Close combat weapon",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "2",
+                        "skill": "4+",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Atalan power weapon",
+                    "weapons": [
+                      {
+                        "name": "Atalan power weapon",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "2",
+                        "skill": "4+",
+                        "s": "4",
+                        "ap": "-2",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Atalan Wolfquads",
+            "statline": "Atalan Wolfquad",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Atalan small arms",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "2",
+                "skill": "4+",
+                "s": "4",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "2",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Heavy weapon",
+                "kind": "one",
+                "options": [
+                  {
+                    "name": "heavy stubber",
+                    "weapons": [
+                      {
+                        "name": "Heavy stubber",
+                        "kind": "ranged",
+                        "range": "36\"",
+                        "a": "3",
+                        "skill": "4+",
+                        "s": "4",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Assault",
+                          "Rapid Fire 3"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Atalan incinerator",
+                    "weapons": [
+                      {
+                        "name": "Atalan incinerator",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "D6",
+                        "skill": "N/A",
+                        "s": "5",
+                        "ap": "-1",
+                        "d": "1",
+                        "keywords": [
+                          "Ignores Cover",
+                          "Torrent"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "mining laser",
+                    "weapons": [
+                      {
+                        "name": "Mining laser",
+                        "kind": "ranged",
+                        "range": "24\"",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "12",
+                        "ap": "-3",
+                        "d": "D6+1",
+                        "keywords": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 5,
+          "points": 85
+        },
+        {
+          "models": 10,
+          "points": 150
+        },
+        {
+          "models": 9,
+          "points": 160
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "benefictus",
+      "name": "Benefictus",
+      "role": "Character",
+      "keywords": [
+        "Character",
+        "Infantry",
+        "Psyker",
+        "Great Devourer",
+        "Benefictus"
+      ],
+      "statlines": [
+        {
+          "label": "Benefictus",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "➤ Psionic cascade - witchfire",
+          "kind": "ranged",
+          "range": "18\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "12",
+          "ap": "-3",
+          "d": "D6+1",
+          "keywords": [
+            "Ignores Cover",
+            "Psychic"
+          ]
+        },
+        {
+          "name": "➤ Psionic cascade - focused witchfire",
+          "kind": "ranged",
+          "range": "18\"",
+          "a": "2",
+          "skill": "3+",
+          "s": "12",
+          "ap": "-3",
+          "d": "D6+1",
+          "keywords": [
+            "Hazardous",
+            "Ignores Cover",
+            "Psychic"
+          ]
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Bio-horror Disruption (Psychic)",
+          "description": "While this model leads a unit, that unit's ranged weapons gain the [LETHAL HITS] ability."
+        },
+        {
+          "name": "Psionic Shield (Psychic)",
+          "description": "Once per battle, as any phase starts, this model can call on this ability. If it does, this model has a 4+ invulnerable save until the end of the phase."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Leader",
+          "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 5+ invulnerable save."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Benefictus",
+            "statline": "Benefictus",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "➤ Psionic cascade - witchfire",
+                "kind": "ranged",
+                "range": "18\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "12",
+                "ap": "-3",
+                "d": "D6+1",
+                "keywords": [
+                  "Ignores Cover",
+                  "Psychic"
+                ]
+              },
+              {
+                "name": "➤ Psionic cascade - focused witchfire",
+                "kind": "ranged",
+                "range": "18\"",
+                "a": "2",
+                "skill": "3+",
+                "s": "12",
+                "ap": "-3",
+                "d": "D6+1",
+                "keywords": [
+                  "Hazardous",
+                  "Ignores Cover",
+                  "Psychic"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "2",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 75
+        }
+      ],
+      "attachTo": [
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs",
+        "Neophyte Hybrids"
+      ]
+    },
+    {
+      "id": "biophagus",
+      "name": "Biophagus",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Great Devourer",
+        "Biophagus"
+      ],
+      "statlines": [
+        {
+          "label": "Biophagus",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Injector goad",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "1",
+          "skill": "3+",
+          "s": "2",
+          "ap": "0",
+          "d": "D3",
+          "keywords": [
+            "Anti-Infantry 2+"
+          ]
+        },
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Chemical vials",
+          "kind": "ranged",
+          "range": "6\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "1",
+          "ap": "-1",
+          "d": "2",
+          "keywords": [
+            "Anti-Infantry 2+"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Twisted Science",
+          "description": "While this model leads a unit, melee weapons equipped by models in that unit gain the [LETHAL HITS] ability."
+        },
+        {
+          "name": "Biological Warfare",
+          "description": "Once per battle, this model can use this ability when its unit is picked to fight; until the end of the phase, improve by 3 the Attacks and Damage characteristics of its injector goad."
+        },
+        {
+          "name": "Alchemicus Familiar",
+          "description": "Once per battle, as the equipped model's unit is selected to fight, the equipped model can set its alchemicus familiar loose: until the end of the phase, you add 1 to the Wound roll whenever a model in the equipped model's unit makes an attack targeting an INFANTRY unit."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Support",
+          "description": "This Character unit can only be fielded attached to an eligible Bodyguard unit, and it can never fight as a separate unit."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Biophagus",
+            "statline": "Biophagus",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Chemical vials",
+                "kind": "ranged",
+                "range": "6\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "1",
+                "ap": "-1",
+                "d": "2",
+                "keywords": [
+                  "Anti-Infantry 2+"
+                ]
+              },
+              {
+                "name": "Injector goad",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "1",
+                "skill": "3+",
+                "s": "2",
+                "ap": "0",
+                "d": "D3",
+                "keywords": [
+                  "Anti-Infantry 2+"
+                ]
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 50
+        }
+      ],
+      "attachTo": [
+        "Aberrants",
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs",
+        "Neophyte Hybrids"
+      ]
+    },
+    {
+      "id": "clamavus",
+      "name": "Clamavus",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Great Devourer",
+        "Clamavus"
+      ],
+      "statlines": [
+        {
+          "label": "Clamavus",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "6+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Voice of New Truths",
+          "description": "In your Command phase, this ability can be used by one model from your army that has it; if it does, pick one enemy unit within 18\" of that model: it must take a Battle-shock test."
+        },
+        {
+          "name": "Scrambler Array",
+          "description": "Enemy Reinforcements arriving on the battlefield must be set up more than 12\" away from this model."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Support",
+          "description": "This Character unit can only be fielded attached to an eligible Bodyguard unit, and it can never fight as a separate unit."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Clamavus",
+            "statline": "Clamavus",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "2",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 50
+        }
+      ],
+      "attachTo": [
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs",
+        "Neophyte Hybrids"
+      ]
+    },
+    {
+      "id": "goliath-rockgrinder",
+      "name": "Goliath Rockgrinder",
+      "role": "Vehicle",
+      "keywords": [
+        "Vehicle",
+        "Great Devourer",
+        "Transport",
+        "Frame",
+        "Goliath Rockgrinder"
+      ],
+      "statlines": [
+        {
+          "label": "Goliath Rockgrinder",
+          "M": "12\"",
+          "T": "10",
+          "Sv": "3+",
+          "W": "10",
+          "Ld": "7+",
+          "OC": "3"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Drilldozer blade",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "8",
+          "skill": "3+",
+          "s": "10",
+          "ap": "-2",
+          "d": "2",
+          "keywords": []
+        },
+        {
+          "name": "Clearance incinerator",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "2D6",
+          "skill": "N/A",
+          "s": "6",
+          "ap": "-1",
+          "d": "1",
+          "keywords": [
+            "Ignores Cover",
+            "Torrent"
+          ]
+        },
+        {
+          "name": "Heavy seismic cannon",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "4",
+          "skill": "4+",
+          "s": "8",
+          "ap": "-2",
+          "d": "D3",
+          "keywords": [
+            "Rapid Fire 2"
+          ]
+        },
+        {
+          "name": "Heavy mining laser",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "D3",
+          "skill": "4+",
+          "s": "12",
+          "ap": "-3",
+          "d": "D6+1",
+          "keywords": [
+            "Blast"
+          ]
+        },
+        {
+          "name": "Heavy stubber",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "3",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Rapid Fire 3"
+          ]
+        },
+        {
+          "name": "Demolition charge cache",
+          "kind": "ranged",
+          "range": "8\"",
+          "a": "D6",
+          "skill": "5+",
+          "s": "9",
+          "ap": "-2",
+          "d": "2",
+          "keywords": [
+            "Assault",
+            "Blast",
+            "Hazardous"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Grinding Line-breaker",
+          "description": "When an enemy unit (excluding Monsters and Vehicles) Falls Back from within Engagement Range of this model, every model in it takes a Desperate Escape test, with 1 subtracted from each if that unit is Battle-shocked."
+        },
+        {
+          "name": "Damaged: 1-3 Wounds Remaining",
+          "description": "While this model has 1-3 wounds remaining, you subtract 1 from the Hit roll whenever it makes an attack."
+        },
+        {
+          "name": "Transport",
+          "description": "This model can transport up to 6 Genestealer Cults Infantry models."
+        },
+        {
+          "name": "Deadly Demise D3",
+          "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Firing Deck 6",
+          "description": "Only in your Shooting phase: whenever this Transport is picked to shoot while units are embarked within it, choose up to 6 of their models (none from a unit already picked to shoot this phase) and one ranged weapon from each, never a [ONE SHOT] weapon. Until its attacks are resolved, this Transport also has those weapons; for the rest of the turn, the units embarked within it cannot shoot."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Goliath Rockgrinder",
+            "statline": "Goliath Rockgrinder",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Heavy stubber",
+                "kind": "ranged",
+                "range": "36\"",
+                "a": "3",
+                "skill": "4+",
+                "s": "4",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Rapid Fire 3"
+                ]
+              },
+              {
+                "name": "Drilldozer blade",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "8",
+                "skill": "3+",
+                "s": "10",
+                "ap": "-2",
+                "d": "2",
+                "keywords": []
+              },
+              {
+                "name": "Demolition charge cache",
+                "kind": "ranged",
+                "range": "8\"",
+                "a": "D6",
+                "skill": "5+",
+                "s": "9",
+                "ap": "-2",
+                "d": "2",
+                "keywords": [
+                  "Assault",
+                  "Blast",
+                  "Hazardous"
+                ]
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Weapon",
+                "kind": "one",
+                "min": 0,
+                "max": 1,
+                "options": [
+                  {
+                    "name": "heavy mining laser",
+                    "weapons": [
+                      {
+                        "name": "Heavy mining laser",
+                        "kind": "ranged",
+                        "range": "36\"",
+                        "a": "D3",
+                        "skill": "4+",
+                        "s": "12",
+                        "ap": "-3",
+                        "d": "D6+1",
+                        "keywords": [
+                          "Blast"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "clearance incinerator",
+                    "weapons": [
+                      {
+                        "name": "Clearance incinerator",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "2D6",
+                        "skill": "N/A",
+                        "s": "6",
+                        "ap": "-1",
+                        "d": "1",
+                        "keywords": [
+                          "Ignores Cover",
+                          "Torrent"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "heavy seismic cannon",
+                    "weapons": [
+                      {
+                        "name": "Heavy seismic cannon",
+                        "kind": "ranged",
+                        "range": "24\"",
+                        "a": "4",
+                        "skill": "4+",
+                        "s": "8",
+                        "ap": "-2",
+                        "d": "D3",
+                        "keywords": [
+                          "Rapid Fire 2"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 110
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "goliath-truck",
+      "name": "Goliath Truck",
+      "role": "Dedicated Transport",
+      "keywords": [
+        "Vehicle",
+        "Dedicated Transport",
+        "Transport",
+        "Great Devourer",
+        "Frame",
+        "Goliath Truck"
+      ],
+      "statlines": [
+        {
+          "label": "Goliath Truck",
+          "M": "12\"",
+          "T": "9",
+          "Sv": "3+",
+          "W": "10",
+          "Ld": "7+",
+          "OC": "2"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Twin autocannon",
+          "kind": "ranged",
+          "range": "48\"",
+          "a": "2",
+          "skill": "4+",
+          "s": "9",
+          "ap": "-1",
+          "d": "3",
+          "keywords": [
+            "Twin-linked"
+          ]
+        },
+        {
+          "name": "Armoured hull",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "4+",
+          "s": "6",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Demolition charge cache",
+          "kind": "ranged",
+          "range": "8\"",
+          "a": "D6",
+          "skill": "5+",
+          "s": "9",
+          "ap": "-2",
+          "d": "2",
+          "keywords": [
+            "Assault",
+            "Blast",
+            "Hazardous"
+          ]
+        },
+        {
+          "name": "Heavy stubber",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "3",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Rapid Fire 3"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Fire Support",
+          "description": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. For the rest of the phase, whenever a friendly unit that disembarked from this TRANSPORT during this turn makes an attack targeting that unit, it can re-roll the Wound roll."
+        },
+        {
+          "name": "Transport",
+          "description": "This model can transport up to 12 Genestealer Cults Infantry models."
+        },
+        {
+          "name": "Deadly Demise D3",
+          "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Firing Deck 6",
+          "description": "Only in your Shooting phase: whenever this Transport is picked to shoot while units are embarked within it, choose up to 6 of their models (none from a unit already picked to shoot this phase) and one ranged weapon from each, never a [ONE SHOT] weapon. Until its attacks are resolved, this Transport also has those weapons; for the rest of the turn, the units embarked within it cannot shoot."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Goliath Truck",
+            "statline": "Goliath Truck",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Heavy stubber",
+                "kind": "ranged",
+                "range": "36\"",
+                "a": "3",
+                "skill": "4+",
+                "s": "4",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Rapid Fire 3"
+                ]
+              },
+              {
+                "name": "Twin autocannon",
+                "kind": "ranged",
+                "range": "48\"",
+                "a": "2",
+                "skill": "4+",
+                "s": "9",
+                "ap": "-1",
+                "d": "3",
+                "keywords": [
+                  "Twin-linked"
+                ]
+              },
+              {
+                "name": "Demolition charge cache",
+                "kind": "ranged",
+                "range": "8\"",
+                "a": "D6",
+                "skill": "5+",
+                "s": "9",
+                "ap": "-2",
+                "d": "2",
+                "keywords": [
+                  "Assault",
+                  "Blast",
+                  "Hazardous"
+                ]
+              },
+              {
+                "name": "Armoured hull",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "4+",
+                "s": "6",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 75
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "hybrid-metamorphs",
+      "name": "Hybrid Metamorphs",
+      "role": "Infantry",
+      "keywords": [
+        "Infantry",
+        "Grenades",
+        "Great Devourer",
+        "Hybrid Metamorphs"
+      ],
+      "statlines": [
+        {
+          "label": "Hybrid Leader",
+          "M": "6\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "1",
+          "Ld": "7+",
+          "OC": "1"
+        },
+        {
+          "label": "Hybrid Metamorph",
+          "M": "6\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "1",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "➤ Metamorph mutations - strike",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "3+",
+          "s": "5",
+          "ap": "-1",
+          "d": "2",
+          "keywords": []
+        },
+        {
+          "name": "➤ Metamorph mutations - sweep",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "5",
+          "skill": "3+",
+          "s": "4",
+          "ap": "-1",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "4+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Hand flamer",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "D6",
+          "skill": "N/A",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Ignores Cover",
+            "Pistol",
+            "Torrent"
+          ]
+        },
+        {
+          "name": "Leader's Bio-weapons",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "5",
+          "skill": "3+",
+          "s": "5",
+          "ap": "-1",
+          "d": "2",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Brood Surge",
+          "description": "In your opponent's Shooting phase, when an enemy unit's attacks have destroyed a model in this unit, it may make a D6\" Surge move."
+        },
+        {
+          "name": "Cult Ambush",
+          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Feel No Pain 5+",
+          "description": "Each time this model is about to lose a wound, a roll of 5+ on one D6 means it keeps that wound."
+        },
+        {
+          "name": "Scouts 6\"",
+          "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Metamorph Leader",
+            "statline": "Hybrid Leader",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Leader's Bio-weapons",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "5",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-1",
+                "d": "2",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Weapon",
+                "kind": "one",
+                "min": 0,
+                "max": 1,
+                "options": [
+                  {
+                    "name": "autopistol",
+                    "weapons": [
+                      {
+                        "name": "Autopistol",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Pistol"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "hand flamer",
+                    "weapons": [
+                      {
+                        "name": "Hand flamer",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "D6",
+                        "skill": "N/A",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Ignores Cover",
+                          "Pistol",
+                          "Torrent"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Hybrid Metamorphs",
+            "statline": "Hybrid Metamorph",
+            "min": 4,
+            "max": 9,
+            "fixedWeapons": [
+              {
+                "name": "➤ Metamorph mutations - strike",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-1",
+                "d": "2",
+                "keywords": []
+              },
+              {
+                "name": "➤ Metamorph mutations - sweep",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "5",
+                "skill": "3+",
+                "s": "4",
+                "ap": "-1",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Weapons",
+                "kind": "one",
+                "max": 2,
+                "options": [
+                  {
+                    "name": "autopistol",
+                    "weapons": [
+                      {
+                        "name": "Autopistol",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Pistol"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "hand flamer",
+                    "weapons": [
+                      {
+                        "name": "Hand flamer",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "D6",
+                        "skill": "N/A",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Ignores Cover",
+                          "Pistol",
+                          "Torrent"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "cult icon",
+                    "weapons": []
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 5,
+          "points": 75
+        },
+        {
+          "models": 10,
+          "points": 140
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "jackal-alphus",
+      "name": "Jackal Alphus",
+      "role": "Character",
+      "keywords": [
+        "Character",
+        "Grenades",
+        "Great Devourer",
+        "Mounted",
+        "Jackal Alphus"
+      ],
+      "statlines": [
+        {
+          "label": "Jackal Alphus",
+          "M": "12\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "4",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Cult sniper rifle",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "5",
+          "ap": "-2",
+          "d": "3",
+          "keywords": [
+            "Heavy",
+            "Precision"
+          ]
+        },
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Priority Target",
+          "description": "Once this model's unit has shot in your Shooting phase, choose one enemy unit that its cult sniper rifle attacks hit at least once. Until that phase ends, attacks made by friendly Genestealer Cults units can re-roll every Hit roll of 1 against that unit."
+        },
+        {
+          "name": "Master Outrider",
+          "description": "In your Shooting phase, once this model's unit has shot, if no enemy unit is within its Engagement Range, that unit can make a Normal move of up to 6\" as though it were your Movement phase, and doing so leaves it not eligible to declare a charge for the rest of the turn."
+        },
+        {
+          "name": "Leader",
+          "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        },
+        {
+          "name": "Scouts 9\"",
+          "description": "This works only if every model in the unit has it. As pre-battle abilities are resolved, you choose one: set the unit up from strategic reserves anywhere wholly within your deployment zone; or, with the unit wholly within your deployment zone, give it a scout move: up to 9\" as in the Movement phase, finishing more than 8\" horizontally from all enemy units; or give that scout move to a Dedicated Transport wholly within your deployment zone, if every model aboard it has this ability."
+        },
+        {
+          "name": "Stealth",
+          "description": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Jackal Alphus",
+            "statline": "Jackal Alphus",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Cult sniper rifle",
+                "kind": "ranged",
+                "range": "36\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-2",
+                "d": "3",
+                "keywords": [
+                  "Heavy",
+                  "Precision"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 55
+        }
+      ],
+      "attachTo": [
+        "Atalan Jackals"
+      ]
+    },
+    {
+      "id": "kelermorph",
+      "name": "Kelermorph",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Great Devourer",
+        "Kelermorph"
+      ],
+      "statlines": [
+        {
+          "label": "Kelermorph",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Liberator autostubs",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "6",
+          "skill": "2+",
+          "s": "6",
+          "ap": "-2",
+          "d": "1",
+          "keywords": [
+            "Devastating Wounds",
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Hypersensory Abilities",
+          "description": "Once per turn, during your opponent's Movement phase, this model's unit can react to an enemy unit that finishes a Normal, Advance or Fall Back move 8\" or less from this model: if no enemy unit is within its Engagement Range, it fires at that unit as if it were your Shooting phase, after which it moves up to D6\" as a Normal move, which cannot end with it embarking within a TRANSPORT."
+        },
+        {
+          "name": "Heroic Fusillade",
+          "description": "Once per turn, once one of your models with this ability has shot, you can pick one INFANTRY unit hit by at least one of those attacks: it must take a Battle-shock test."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 5+ invulnerable save."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Lone Operative",
+          "description": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Kelermorph",
+            "statline": "Kelermorph",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Liberator autostubs",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "6",
+                "skill": "2+",
+                "s": "6",
+                "ap": "-2",
+                "d": "1",
+                "keywords": [
+                  "Devastating Wounds",
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 60
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "locus",
+      "name": "Locus",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Great Devourer",
+        "Locus"
+      ],
+      "statlines": [
+        {
+          "label": "Locus",
+          "M": "6\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Locus blades",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "5",
+          "skill": "2+",
+          "s": "5",
+          "ap": "-2",
+          "d": "2",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Sudden Assault",
+          "description": "While this model leads a unit, every model in that unit gains the Fights First ability."
+        },
+        {
+          "name": "Bodyguard",
+          "description": "While this model leads a unit, every other Character model attached to that unit has the Feel No Pain 4+ ability."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 4+ invulnerable save."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Fights First",
+          "description": "This unit fights in the Fight phase's Fights First step when it is eligible to fight and each of its models has Fights First."
+        },
+        {
+          "name": "Support",
+          "description": "This Character unit can only be fielded attached to an eligible Bodyguard unit, and it can never fight as a separate unit."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Locus",
+            "statline": "Locus",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Locus blades",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "5",
+                "skill": "2+",
+                "s": "5",
+                "ap": "-2",
+                "d": "2",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 35
+        }
+      ],
+      "attachTo": [
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs",
+        "Neophyte Hybrids"
+      ]
+    },
+    {
+      "id": "magus",
+      "name": "Magus",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Psyker",
+        "Great Devourer",
+        "Magus"
+      ],
+      "statlines": [
+        {
+          "label": "Magus",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "4",
+          "Ld": "6+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Magus stave",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "3+",
+          "s": "5",
+          "ap": "-1",
+          "d": "D3",
+          "keywords": [
+            "Psychic"
+          ]
+        },
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Psychic Familiar",
+          "description": "Once per battle, as a Shooting phase of your opponent's starts, this model can bring its psychic familiar into play; if it does, its Mind Control ability reaches 6\" further until the end of the phase."
+        },
+        {
+          "name": "Mind Control (Psychic)",
+          "description": "At the start of your opponent's Shooting phase, one PSYKER model of yours that has this ability can use it to pick one enemy unit that is within 18\" of that PSYKER model and visible to it. Roll one D6: a 1 means that PSYKER model suffers D3 mortal wounds; a 2-5 means that, until the end of the phase, every attack by that enemy unit's models has 1 subtracted from its Hit roll; a 6 means 1 is subtracted from both the Hit roll and the Wound roll of each such attack instead."
+        },
+        {
+          "name": "Spiritual Leader",
+          "description": "Once per battle, as any phase starts, you can pick one Battle-shocked friendly GENESTEALER CULTS unit within 12\" of this model: that unit stops being Battle-shocked."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 5+ invulnerable save."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Leader",
+          "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Magus",
+            "statline": "Magus",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Magus stave",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-1",
+                "d": "D3",
+                "keywords": [
+                  "Psychic"
+                ]
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 50
+        }
+      ],
+      "attachTo": [
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs",
+        "Neophyte Hybrids"
+      ]
+    },
+    {
+      "id": "neophyte-hybrids",
+      "name": "Neophyte Hybrids",
+      "role": "Battleline",
+      "keywords": [
+        "Infantry",
+        "Grenades",
+        "Great Devourer",
+        "Battleline",
+        "Neophyte Hybrids"
+      ],
+      "statlines": [
+        {
+          "label": "Neophyte Hybrid",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "1",
+          "Ld": "7+",
+          "OC": "2"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Hybrid firearm",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "1",
+          "skill": "4+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Rapid Fire 1"
+          ]
+        },
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "4+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "1",
+          "skill": "4+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Mining laser",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "1",
+          "skill": "5+",
+          "s": "10",
+          "ap": "-3",
+          "d": "D6+1",
+          "keywords": [
+            "Heavy"
+          ]
+        },
+        {
+          "name": "Seismic cannon",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "2",
+          "skill": "5+",
+          "s": "6",
+          "ap": "-1",
+          "d": "D3",
+          "keywords": [
+            "Heavy",
+            "Rapid Fire 2"
+          ]
+        },
+        {
+          "name": "Heavy stubber",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "3",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Rapid Fire 3"
+          ]
+        },
+        {
+          "name": "Webber",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "D6",
+          "skill": "N/A",
+          "s": "2",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Devastating Wounds",
+            "Torrent"
+          ]
+        },
+        {
+          "name": "Flamer",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "D6",
+          "skill": "N/A",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Ignores Cover",
+            "Torrent"
+          ]
+        },
+        {
+          "name": "➤ Grenade launcher - frag",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "D3",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Blast"
+          ]
+        },
+        {
+          "name": "➤ Grenade launcher - krak",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "1",
+          "skill": "4+",
+          "s": "9",
+          "ap": "-2",
+          "d": "D3",
+          "keywords": []
+        },
+        {
+          "name": "Power weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "1",
+          "skill": "4+",
+          "s": "4",
+          "ap": "-2",
+          "d": "1",
+          "keywords": []
+        },
+        {
+          "name": "Anointed pistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "4+",
+          "s": "4",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Chainsword",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "4+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "A Plan Generations in the Making",
+          "description": "If this unit is in range of an objective marker that you control as your Command phase ends, you keep that marker even with none of your models in range of it, and it stays yours until your opponent takes it over when a turn starts or ends."
+        },
+        {
+          "name": "Cult Icon",
+          "description": "In your Command phase, up to 3 destroyed models can be returned to the equipped model's unit, or up to D3+3 destroyed models instead if that unit is within range of an objective marker you control. Destroyed CHARACTER models in Attached units cannot be returned this way, and the [ONE SHOT] weapons of returned models that were shot before those models were destroyed still count as having been shot."
+        },
+        {
+          "name": "Cult Ambush",
+          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Neophyte Leader",
+            "statline": "Neophyte Hybrid",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Weapon",
+                "kind": "one",
+                "options": [
+                  {
+                    "name": "Hybrid firearm and close combat weapon",
+                    "weapons": [
+                      {
+                        "name": "Hybrid firearm",
+                        "kind": "ranged",
+                        "range": "24\"",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Rapid Fire 1"
+                        ]
+                      },
+                      {
+                        "name": "Close combat weapon",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Anointed pistol and chainsword",
+                    "weapons": [
+                      {
+                        "name": "Anointed pistol",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "4",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Pistol"
+                        ]
+                      },
+                      {
+                        "name": "Chainsword",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "2",
+                        "skill": "4+",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Anointed pistol and power weapon",
+                    "weapons": [
+                      {
+                        "name": "Anointed pistol",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "4",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Pistol"
+                        ]
+                      },
+                      {
+                        "name": "Power weapon",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "4",
+                        "ap": "-2",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Neophyte Hybrids",
+            "statline": "Neophyte Hybrid",
+            "min": 7,
+            "max": 19,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Hybrid firearm",
+                "kind": "ranged",
+                "range": "24\"",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Rapid Fire 1"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Battlegear",
+                "kind": "optional",
+                "max": 1,
+                "options": [
+                  {
+                    "name": "Cult icon",
+                    "weapons": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Neophyte with Heavy Weapon",
+            "statline": "Neophyte Hybrid",
+            "min": 0,
+            "max": 2,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Heavy weapon",
+                "kind": "one",
+                "options": [
+                  {
+                    "name": "Heavy stubber",
+                    "weapons": [
+                      {
+                        "name": "Heavy stubber",
+                        "kind": "ranged",
+                        "range": "36\"",
+                        "a": "3",
+                        "skill": "4+",
+                        "s": "4",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Rapid Fire 3"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mining laser",
+                    "weapons": [
+                      {
+                        "name": "Mining laser",
+                        "kind": "ranged",
+                        "range": "24\"",
+                        "a": "1",
+                        "skill": "5+",
+                        "s": "10",
+                        "ap": "-3",
+                        "d": "D6+1",
+                        "keywords": [
+                          "Heavy"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Seismic cannon",
+                    "weapons": [
+                      {
+                        "name": "Seismic cannon",
+                        "kind": "ranged",
+                        "range": "24\"",
+                        "a": "2",
+                        "skill": "5+",
+                        "s": "6",
+                        "ap": "-1",
+                        "d": "D3",
+                        "keywords": [
+                          "Heavy",
+                          "Rapid Fire 2"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Neophyte with Special Weapon",
+            "statline": "Neophyte Hybrid",
+            "min": 0,
+            "max": 2,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "1",
+                "skill": "4+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": [
+              {
+                "name": "Special weapon",
+                "kind": "one",
+                "options": [
+                  {
+                    "name": "Flamer",
+                    "weapons": [
+                      {
+                        "name": "Flamer",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "D6",
+                        "skill": "N/A",
+                        "s": "4",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Ignores Cover",
+                          "Torrent"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Grenade launcher",
+                    "weapons": [
+                      {
+                        "name": "➤ Grenade launcher - frag",
+                        "kind": "ranged",
+                        "range": "24\"",
+                        "a": "D3",
+                        "skill": "4+",
+                        "s": "4",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Blast"
+                        ]
+                      },
+                      {
+                        "name": "➤ Grenade launcher - krak",
+                        "kind": "ranged",
+                        "range": "24\"",
+                        "a": "1",
+                        "skill": "4+",
+                        "s": "9",
+                        "ap": "-2",
+                        "d": "D3",
+                        "keywords": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Webber",
+                    "weapons": [
+                      {
+                        "name": "Webber",
+                        "kind": "ranged",
+                        "range": "12\"",
+                        "a": "D6",
+                        "skill": "N/A",
+                        "s": "2",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": [
+                          "Devastating Wounds",
+                          "Torrent"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 10,
+          "points": 70
+        },
+        {
+          "models": 20,
+          "points": 135
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "nexos",
+      "name": "Nexos",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Great Devourer",
+        "Nexos"
+      ],
+      "statlines": [
+        {
+          "label": "Nexos",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Battlefield Analysis",
+          "description": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less."
+        },
+        {
+          "name": "Cult Infiltration",
+          "description": "At the start of each player's Command phase, while this model has not left the battlefield, you can move one Cult Ambush marker of yours up to 6\", provided that marker is still in play and has yet to move this turn."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Support",
+          "description": "This Character unit can only be fielded attached to an eligible Bodyguard unit, and it can never fight as a separate unit."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Nexos",
+            "statline": "Nexos",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "2",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 50
+        }
+      ],
+      "attachTo": [
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs",
+        "Neophyte Hybrids"
+      ]
+    },
+    {
+      "id": "patriarch",
+      "name": "Patriarch",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Psyker",
+        "Great Devourer",
+        "Patriarch"
+      ],
+      "statlines": [
+        {
+          "label": "Patriarch",
+          "M": "8\"",
+          "T": "5",
+          "Sv": "4+",
+          "W": "6",
+          "Ld": "6+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Patriarch's claws",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "5",
+          "skill": "2+",
+          "s": "6",
+          "ap": "-2",
+          "d": "2",
+          "keywords": [
+            "Devastating Wounds",
+            "Twin-linked"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Might From Beyond",
+          "description": "While this model leads a unit, melee weapons equipped by models in that unit gain the [DEVASTATING WOUNDS] ability."
+        },
+        {
+          "name": "Cosmic Horror (Psychic)",
+          "description": "At the start of the Fight phase, a Battle-shock test is due from every enemy unit within 6\" of this model."
+        },
+        {
+          "name": "Psychic Familiar",
+          "description": "Once per battle, at the start of the Fight phase, this model can bring its psychic familiar into play, and if it does, the range of its Cosmic Horror ability grows by 6\" until the end of the phase."
+        },
+        {
+          "name": "Supreme Commander",
+          "description": "• Patriarch models are capped per army list: a list cannot include more than one.\n• Having this model in your army means that it must be your Warlord."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 4+ invulnerable save."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Infiltrators",
+          "description": "When every model in this unit has this ability, it can be set up during deployment wherever it is more than 8\" horizontally away from your opponent's deployment zone and from all enemy units."
+        },
+        {
+          "name": "Leader",
+          "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Patriarch",
+            "statline": "Patriarch",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Patriarch's claws",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "5",
+                "skill": "2+",
+                "s": "6",
+                "ap": "-2",
+                "d": "2",
+                "keywords": [
+                  "Devastating Wounds",
+                  "Twin-linked"
+                ]
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 80
+        }
+      ],
+      "attachTo": [
+        "Purestrain Genestealers"
+      ]
+    },
+    {
+      "id": "primus",
+      "name": "Primus",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Great Devourer",
+        "Primus"
+      ],
+      "statlines": [
+        {
+          "label": "Primus",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "4",
+          "Ld": "6+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Toxin injector claw",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "2+",
+          "s": "2",
+          "ap": "0",
+          "d": "D3",
+          "keywords": [
+            "Anti-Infantry 2+",
+            "Extra Attacks"
+          ]
+        },
+        {
+          "name": "Scoped needle pistol",
+          "kind": "ranged",
+          "range": "18\"",
+          "a": "1",
+          "skill": "2+",
+          "s": "1",
+          "ap": "0",
+          "d": "D3",
+          "keywords": [
+            "Anti-Infantry 2+",
+            "Ignores Cover",
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Cult bonesword",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "5",
+          "skill": "2+",
+          "s": "5",
+          "ap": "-2",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Cult Demagogue",
+          "description": "While this model is leading a unit, whenever a model in that unit makes an attack, you may add 1 to its Hit roll."
+        },
+        {
+          "name": "Decoys and Misdirection",
+          "description": "If one or more models with this ability are in your army, then after both players have deployed their armies, you can redeploy as many as three of your GENESTEALER CULTS units, and you can set them up in Strategic Reserves when you do, whatever the number of units already there."
+        },
+        {
+          "name": "Leader",
+          "description": "This model can lead any one of these units:\n• Acolyte Hybrids with Autopistols\n• Acolyte Hybrids with Hand Flamers\n• Hybrid Metamorphs\n• Neophyte Hybrids"
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 5+ invulnerable save."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Primus",
+            "statline": "Primus",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Scoped needle pistol",
+                "kind": "ranged",
+                "range": "18\"",
+                "a": "1",
+                "skill": "2+",
+                "s": "1",
+                "ap": "0",
+                "d": "D3",
+                "keywords": [
+                  "Anti-Infantry 2+",
+                  "Ignores Cover",
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Cult bonesword",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "5",
+                "skill": "2+",
+                "s": "5",
+                "ap": "-2",
+                "d": "1",
+                "keywords": []
+              },
+              {
+                "name": "Toxin injector claw",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "2",
+                "skill": "2+",
+                "s": "2",
+                "ap": "0",
+                "d": "D3",
+                "keywords": [
+                  "Anti-Infantry 2+",
+                  "Extra Attacks"
+                ]
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 60
+        }
+      ],
+      "attachTo": [
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs",
+        "Neophyte Hybrids"
+      ]
+    },
+    {
+      "id": "purestrain-genestealers",
+      "name": "Purestrain Genestealers",
+      "role": "Infantry",
+      "keywords": [
+        "Infantry",
+        "Great Devourer",
+        "Purestrain Genestealers"
+      ],
+      "statlines": [
+        {
+          "label": "Purestrain Genestealer",
+          "M": "8\"",
+          "T": "4",
+          "Sv": "5+",
+          "W": "2",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Cult claws and talons",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "4",
+          "skill": "2+",
+          "s": "4",
+          "ap": "-2",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Swift and Deadly",
+          "description": "Even in a turn in which it Advanced, this unit is eligible to declare a charge."
+        },
+        {
+          "name": "Cult Ambush",
+          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 5+ invulnerable save."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Infiltrators",
+          "description": "When every model in this unit has this ability, it can be set up during deployment wherever it is more than 8\" horizontally away from your opponent's deployment zone and from all enemy units."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Purestrain Genestealers",
+            "statline": "Purestrain Genestealer",
+            "min": 5,
+            "max": 10,
+            "fixedWeapons": [
+              {
+                "name": "Cult claws and talons",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "4",
+                "skill": "2+",
+                "s": "4",
+                "ap": "-2",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 5,
+          "points": 75
+        },
+        {
+          "models": 10,
+          "points": 140
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "reductus-saboteur",
+      "name": "Reductus Saboteur",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Grenades",
+        "Great Devourer",
+        "Reductus Saboteur"
+      ],
+      "statlines": [
+        {
+          "label": "Reductus Saboteur",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Demolition charges",
+          "kind": "ranged",
+          "range": "8\"",
+          "a": "D6",
+          "skill": "3+",
+          "s": "9",
+          "ap": "-2",
+          "d": "2",
+          "keywords": [
+            "Assault",
+            "Blast",
+            "One Shot"
+          ]
+        },
+        {
+          "name": "Autopistol",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "name": "Remote explosives",
+          "kind": "ranged",
+          "range": "24\"",
+          "a": "D6+3",
+          "skill": "3+",
+          "s": "5",
+          "ap": "0",
+          "d": "1",
+          "keywords": [
+            "Blast",
+            "Indirect Fire"
+          ]
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Primed and Ready",
+          "description": "In your Shooting phase, you can use the Grenade Stratagem for 0CP on one model of yours with this ability, as long as that Stratagem has not targeted that model yet this phase."
+        },
+        {
+          "name": "Planted Explosives",
+          "description": "Once per battle, as soon as an enemy unit within 8\" of this model finishes a Normal, Advance or Fall Back move, this model may set off its Reductus mine: roll one D6, and a 2+ costs that enemy unit D3+3 mortal wounds. In any single battle round, only one model of yours with this ability may use it."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 5+ invulnerable save."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Infiltrators",
+          "description": "When every model in this unit has this ability, it can be set up during deployment wherever it is more than 8\" horizontally away from your opponent's deployment zone and from all enemy units."
+        },
+        {
+          "name": "Lone Operative",
+          "description": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit."
+        },
+        {
+          "name": "Stealth",
+          "description": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Reductus Saboteur",
+            "statline": "Reductus Saboteur",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Autopistol",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Pistol"
+                ]
+              },
+              {
+                "name": "Demolition charges",
+                "kind": "ranged",
+                "range": "8\"",
+                "a": "D6",
+                "skill": "3+",
+                "s": "9",
+                "ap": "-2",
+                "d": "2",
+                "keywords": [
+                  "Assault",
+                  "Blast",
+                  "One Shot"
+                ]
+              },
+              {
+                "name": "Remote explosives",
+                "kind": "ranged",
+                "range": "24\"",
+                "a": "D6+3",
+                "skill": "3+",
+                "s": "5",
+                "ap": "0",
+                "d": "1",
+                "keywords": [
+                  "Blast",
+                  "Indirect Fire"
+                ]
+              },
+              {
+                "name": "Close combat weapon",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "2",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 70
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "sanctus",
+      "name": "Sanctus",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Great Devourer",
+        "Sanctus"
+      ],
+      "statlines": [
+        {
+          "label": "Sanctus",
+          "M": "6\"",
+          "T": "3",
+          "Sv": "5+",
+          "W": "3",
+          "Ld": "7+",
+          "OC": "1"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Sanctus bio-dagger",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "6",
+          "skill": "2+",
+          "s": "3",
+          "ap": "-2",
+          "d": "2",
+          "keywords": [
+            "Anti-Infantry 3+",
+            "Precision"
+          ]
+        },
+        {
+          "name": "Cult sniper rifle",
+          "kind": "ranged",
+          "range": "36\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "7",
+          "ap": "-2",
+          "d": "3",
+          "keywords": [
+            "Anti-Psyker 2+",
+            "Heavy",
+            "Precision"
+          ]
+        },
+        {
+          "name": "Close combat weapon",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "2",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Creeping Shadow",
+          "description": "With a cult sniper rifle among this model's equipment, should an enemy unit end a move within 8\" of this unit in your opponent's Movement phase, this unit may make a Normal move of up to 6\" unless one or more enemy units are within its Engagement Range."
+        },
+        {
+          "name": "Psychic Spoor",
+          "description": "At the start of the first battle round, pick one enemy unit as this model's prey. Each time this model makes an attack targeting its prey, you can re-roll the Hit roll and the Wound roll."
+        },
+        {
+          "name": "Cloaked Assassin",
+          "description": "While a Sanctus Bio-dagger is among this model's equipment, the Fire Overwatch Stratagem cannot be used to shoot at it."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 5+ invulnerable save."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Infiltrators",
+          "description": "When every model in this unit has this ability, it can be set up during deployment wherever it is more than 8\" horizontally away from your opponent's deployment zone and from all enemy units."
+        },
+        {
+          "name": "Lone Operative",
+          "description": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit."
+        },
+        {
+          "name": "Stealth",
+          "description": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Sanctus",
+            "statline": "Sanctus",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [],
+            "weaponGroups": [
+              {
+                "name": "Weapon",
+                "kind": "one",
+                "min": 0,
+                "max": 1,
+                "options": [
+                  {
+                    "name": "Sanctus bio-dagger",
+                    "weapons": [
+                      {
+                        "name": "Sanctus bio-dagger",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "6",
+                        "skill": "2+",
+                        "s": "3",
+                        "ap": "-2",
+                        "d": "2",
+                        "keywords": [
+                          "Anti-Infantry 3+",
+                          "Precision"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "cult sniper rifle and 1 close combat weapon",
+                    "weapons": [
+                      {
+                        "name": "Cult sniper rifle",
+                        "kind": "ranged",
+                        "range": "36\"",
+                        "a": "1",
+                        "skill": "3+",
+                        "s": "7",
+                        "ap": "-2",
+                        "d": "3",
+                        "keywords": [
+                          "Anti-Psyker 2+",
+                          "Heavy",
+                          "Precision"
+                        ]
+                      },
+                      {
+                        "name": "Close combat weapon",
+                        "kind": "melee",
+                        "range": "Melee",
+                        "a": "2",
+                        "skill": "3+",
+                        "s": "3",
+                        "ap": "0",
+                        "d": "1",
+                        "keywords": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 60
+        }
+      ],
+      "attachTo": []
+    },
+    {
+      "id": "tectonic-fragdrill",
+      "name": "Tectonic Fragdrill",
+      "role": "Fortification",
+      "keywords": [
+        "Fortification",
+        "Vehicle",
+        "Tectonic Fragdrill",
+        "Frame"
+      ],
+      "statlines": [
+        {
+          "label": "Tectonic Fragdrill",
+          "M": "-",
+          "T": "11",
+          "Sv": "3+",
+          "W": "14",
+          "Ld": "7+",
+          "OC": "0"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Fragdrill",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "6",
+          "skill": "6+",
+          "s": "12",
+          "ap": "-2",
+          "d": "D6",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Tectonic Fragdrill",
+          "description": "Friendly GENESTEALER CULT INFANTRY models may be set up on the floor sections of this FORTIFICATION, and may finish any kind of move on them."
+        },
+        {
+          "name": "Underground Egress",
+          "description": "Whenever one of your Cult Ambush markers is due to be removed because an enemy unit ended a move of any kind within 8\" of it, you may instead shift the marker so that this FORTIFICATION has it wholly within 8\" and no enemy unit is within 8\" of it horizontally (where that is impossible, the marker goes as normal)."
+        },
+        {
+          "name": "Manufactorum Cover",
+          "description": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models."
+        },
+        {
+          "name": "Fortification",
+          "description": "While an enemy unit is within Engagement Range of nothing but one or more FORTIFICATIONS from your army:\n• It remains a legal target for ranged attacks, though each of those attacks must subtract 1 from its Hit roll unless the weapon is a Pistol.\n• Its models skip the Desperate Escape tests that Falling Back while Battle-shocked would call for, apart from any model that would cross over enemy models on the way."
+        },
+        {
+          "name": "Deadly Demise D3",
+          "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Tectonic Fragdrill",
+            "statline": "Tectonic Fragdrill",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Fragdrill",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "6",
+                "skill": "6+",
+                "s": "12",
+                "ap": "-2",
+                "d": "D6",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 125
+        }
+      ],
+      "attachTo": []
+    }
+  ]
+}

@@ -7,7 +7,7 @@
 - [x] 1.3 Implement normalization to the snapshot layout (`factions/<id>.json`, `weapon-keywords.json`, `manifest.json`; fixed property order, source order, indented) including `optionMigrations`; verify a test asserting two runs on the same fixture produce byte-identical files
 - [x] 1.4 Implement model-type → statline resolution (normalization ladder plus `statline-overrides.json`), failing the refresh with faction/datasheet/model type for any unmatched case and leaving existing files untouched; verify with tests for the spec's Crusader Squad, Grimaldus, Scout Squad and unmatched scenarios
 - [x] 1.5 Implement bundle download (`/builder/index.html` → `assets/index-*.js`) and `--bundle <file>`, and the refresh report against the previous manifest (changed factions; added/removed datasheets, Detachments, Enhancements); verify the report with a fixture test that changes one faction
-- [ ] 1.6 Run a real refresh, add overrides for any unmatched model types it reports, and commit `src/ProbHammer.Web/Warmind/`; verify all 28 factions are present and the Black Templars Crusader Squad, Assault Brethren and the weapon-keyword glossary match `.claude/warmind-catalogue-schema.md`
+- [x] 1.6 Run a real refresh, add overrides for any unmatched model types it reports, and commit `src/ProbHammer.Web/Warmind/`; verify all 28 factions are present and the Black Templars Crusader Squad, Assault Brethren and the weapon-keyword glossary match `.claude/warmind-catalogue-schema.md`
 - [ ] 1.7 Write `.claude/domain-model/warmind-catalogue-snapshot.md` (layout, refresh procedure, overrides, refresh cadence) and link it from `.claude/domain-model-11e.md` and `CLAUDE.md`
 
 ## 2. One-off BSData cross-check (before anything is deleted)

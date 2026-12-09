@@ -1,0 +1,147 @@
+{
+  "anti": {
+    "title": "Anti-{KW} {Y}",
+    "kind": "weapon",
+    "text": "Against a unit with the {KW} keyword, an unmodified wound roll of {Y} counts as a critical wound."
+  },
+  "assault": {
+    "title": "Assault",
+    "kind": "weapon",
+    "text": "Allows the unit to fire weapons with this keyword in the same turn that it advanced. Only those weapons can fire, and the unit must be unengaged."
+  },
+  "blast": {
+    "title": "Blast",
+    "kind": "weapon",
+    "text": "For every 5 models the target unit had when targets were selected, add {X} attack dice."
+  },
+  "cleave": {
+    "title": "Cleave {X}",
+    "kind": "weapon",
+    "text": "If all of this weapon’s attacks are aimed at one unit, add {X} attack dice for every 5 models that unit had when targets were selected."
+  },
+  "close quarters": {
+    "title": "Close-quarters",
+    "kind": "weapon",
+    "text": "Can shoot while within engagement range, using weapons with this keyword against the units it is engaged with. The unit must not have advanced.\n\nMonsters and Vehicles can fire their other weapons too, at -1 to hit."
+  },
+  "devastating wounds": {
+    "title": "Devastating Wounds",
+    "kind": "weapon",
+    "text": "A critical wound ends the attack sequence and deals mortal wounds equal to this weapon’s Damage, after any normal damage.\n\nEach critical wound can only damage one model; leftover mortal wounds are lost."
+  },
+  "extra attacks": {
+    "title": "Extra Attacks",
+    "kind": "weapon",
+    "text": "Made in addition to the model’s other attacks. The model must use all of its [EXTRA ATTACKS] weapons, plus one of its other melee weapons if it has one."
+  },
+  "hazardous": {
+    "title": "Hazardous",
+    "kind": "weapon",
+    "text": "After the unit finishes attacking, make one hazard roll for each [HAZARDOUS] weapon it fired."
+  },
+  "heavy": {
+    "title": "Heavy",
+    "kind": "weapon",
+    "text": "+1 to hit in your Shooting phase, if the unit is unengaged, was not set up this turn, and no model in it moved more than 3\"."
+  },
+  "ignores cover": {
+    "title": "Ignores Cover",
+    "kind": "weapon",
+    "text": "The target gets no benefit of cover against this attack, whether that cover came from terrain or from a rule such as Stealth."
+  },
+  "indirect fire": {
+    "title": "Indirect Fire",
+    "kind": "weapon",
+    "text": "Can target a unit the firing model cannot see. The unit must be unengaged and must not have advanced this turn.\n\nEach such attack misses on an unmodified 1 to 5, so only a 6 can hit. If the unit remained stationary this turn and any friendly unit can see the target, only a 1 to 3 misses, so a 4 or more can hit. Hits cannot be re-rolled and the target has the benefit of cover. After shooting, the unit cannot start an action for the rest of the phase."
+  },
+  "lance": {
+    "title": "Lance",
+    "kind": "weapon",
+    "text": "+1 to wound if the attacking model’s unit charged this turn."
+  },
+  "lethal hits": {
+    "title": "Lethal Hits",
+    "kind": "weapon",
+    "text": "A critical hit can wound automatically instead of rolling.\n\nYou can decline. An automatic wound skips the wound roll, so it cannot be a critical wound or trigger [DEVASTATING WOUNDS]."
+  },
+  "melta": {
+    "title": "Melta {X}",
+    "kind": "weapon",
+    "text": "+{X} Damage if the target was within half range when targets were selected."
+  },
+  "one shot": {
+    "title": "One Shot",
+    "kind": "weapon",
+    "text": "Can only be fired once per battle. A destroyed model returned to its unit cannot re-use one it has already fired."
+  },
+  "pistol": {
+    "title": "Pistol",
+    "kind": "weapon",
+    "text": "Can shoot while within engagement range, using weapons with this keyword against the units it is engaged with. Identical to [CLOSE-QUARTERS]."
+  },
+  "precision": {
+    "title": "Precision",
+    "kind": "weapon",
+    "text": "If the target unit contains a CHARACTER an attacking model can see, you can allocate those attacks to that CHARACTER."
+  },
+  "psychic": {
+    "title": "Psychic",
+    "kind": "weapon",
+    "text": "You can switch off as many of this attack’s BS/WS and hit roll modifiers as you like. Counts as a psychic attack for other rules."
+  },
+  "rapid fire": {
+    "title": "Rapid Fire {X}",
+    "kind": "weapon",
+    "text": "Add {X} attack dice if the target was within half range when targets were selected."
+  },
+  "sustained hits": {
+    "title": "Sustained Hits {X}",
+    "kind": "weapon",
+    "text": "On a critical hit, the attack scores {X} more hits."
+  },
+  "torrent": {
+    "title": "Torrent",
+    "kind": "weapon",
+    "text": "Attacks with this weapon automatically hit."
+  },
+  "twin linked": {
+    "title": "Twin-linked",
+    "kind": "weapon",
+    "text": "Wound rolls with this weapon can be re-rolled."
+  },
+  "hunter": {
+    "title": "Hunter",
+    "kind": "weapon",
+    "text": "This profile can attack only a target carrying one of the keywords named by its Hunter rule."
+  },
+  "fly": {
+    "title": "Fly",
+    "kind": "keyword",
+    "text": "Before a normal, advance, fall-back or charge move, the unit can declare it takes to the skies. That costs 2\" off the move, and in exchange it ignores vertical distance and moves through any models and any terrain."
+  },
+  "aircraft": {
+    "title": "Aircraft",
+    "kind": "keyword",
+    "text": "Starts in strategic reserves and only ever makes ingress moves, returning to reserves at the end of your opponent’s turn.\n\nIt cannot charge, and only fights FLYING units. Likewise, only FLYING units can charge or fight it. Other units move through it freely and ignore it when picking the closest enemy, unless they can FLY."
+  },
+  "towering": {
+    "title": "Towering",
+    "kind": "keyword",
+    "text": "Plunging Fire: +1 BS when shooting a visible unit within 12\" that has one or more models on ground level."
+  },
+  "frame": {
+    "title": "Frame",
+    "kind": "keyword",
+    "text": "Measure to and from the closest point of the model itself, not its base. A FRAME model with no base can be turned any amount on its axis when it moves."
+  },
+  "mobile": {
+    "title": "Mobile",
+    "kind": "keyword",
+    "text": "Can move horizontally through dense terrain. Moving vertically through it stays limited to INFANTRY, BEASTS and SWARM."
+  },
+  "markerlight": {
+    "title": "Markerlight",
+    "kind": "keyword",
+    "text": "When this unit acts as an Observer (For the Greater Good) and marks a Spotted unit, attacks your Guided units make against that target ignore cover, on top of the +1 Ballistic Skill every Observer grants."
+  }
+}
