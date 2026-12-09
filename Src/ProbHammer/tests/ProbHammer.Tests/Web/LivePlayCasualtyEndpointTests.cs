@@ -4,18 +4,16 @@ using FluentAssertions;
 using Microsoft.AspNetCore.Mvc.Testing;
 using ProbHammer.Core.Domain.Catalogue;
 using ProbHammer.Core.Domain.Roster;
+using ProbHammer.Tests.Domain.Catalogue.Warmind;
+using ProbHammer.Tests.Domain.Fixtures;
+using ProbHammer.Tests.Domain.Import.Warmind;
 using ProbHammer.Web.Pages;
 using static ProbHammer.Tests.Web.ImportTestHelper;
 
 namespace ProbHammer.Tests.Web;
 
-/// <summary>Integration test for POST /api/live-play/casualties, exercising the real endpoint end
-/// to end (roster rebuild, adjustment resolution, and Razor-partial-to-string rendering via
-/// RazorPartialRenderer) rather than any one piece in isolation. Since `/LivePlay` now renders the
-/// session's own imported-and-enriched ArmyRoster (see live-play-view's Modified Requirements),
-/// each test first imports the real captured `gw-templars-for-unit-tests.txt` via the same client so the session
-/// this endpoint reads from has an active army list, matching the coordinates
-/// (`"Crusader Squad"`/`"Neophyte"`) this suite has always asserted against.</summary>
+/// <summary>POST /api/live-play/casualties end to end, after importing the December Templars list, whose
+/// first unit is Crusader Squad (8 Neophytes) led by Chaplain Grimaldus.</summary>
 public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory<Program>>
 {
     private readonly WebApplicationFactory<Program> _factory;
@@ -25,7 +23,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
     private async Task<HttpClient> ClientWithImportedArmyAsync()
     {
         var client = _factory.CreateClient();
-        var response = await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        var response = await ImportAsync(client, WarmindTestData.DecemberTemplarsCode);
         response.EnsureSuccessStatusCode();
         return client;
     }
@@ -36,7 +34,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         var client = await ClientWithImportedArmyAsync();
         var request = new LivePlaySyncRequest(
             CasualtyAdjustments:
-            [new CasualtyAdjustment(new CasualtyCoordinate(0, "Crusader Squad", "Neophyte", -1), RemainingCount: 2)],
+            [new CasualtyAdjustment(new CasualtyCoordinate(0, "Crusader Squad", "Neophytes", -1), RemainingCount: 2)],
             StatusAdjustments: []);
 
         var response = await client.PostAsJsonAsync("/api/live-play/casualties", request,
@@ -46,7 +44,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         var body = await response.Content.ReadFromJsonAsync<LivePlaySyncResponse>(TestContext.Current
             .CancellationToken);
         body!.Fragments.Should().ContainKey(0);
-        body.Fragments[0].Should().Contain("Neophyte").And.Contain("(2/4)");
+        body.Fragments[0].Should().Contain("Neophytes").And.Contain("(2/8)");
         body.ForcedSections.Should().BeEmpty(); // no PhaseTurnAdjustment in this request
     }
 
@@ -93,7 +91,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         var client = _factory.CreateClient();
         var request = new LivePlaySyncRequest(
             CasualtyAdjustments:
-            [new CasualtyAdjustment(new CasualtyCoordinate(0, "Crusader Squad", "Neophyte", -1), RemainingCount: 2)],
+            [new CasualtyAdjustment(new CasualtyCoordinate(0, "Crusader Squad", "Neophytes", -1), RemainingCount: 2)],
             StatusAdjustments: []);
 
         var response = await client.PostAsJsonAsync("/api/live-play/casualties", request,
@@ -129,7 +127,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         var client = await ClientWithImportedArmyAsync();
         var request = new LivePlaySyncRequest(
             CasualtyAdjustments:
-            [new CasualtyAdjustment(new CasualtyCoordinate(0, "Crusader Squad", "Neophyte", -1), RemainingCount: 2)],
+            [new CasualtyAdjustment(new CasualtyCoordinate(0, "Crusader Squad", "Neophytes", -1), RemainingCount: 2)],
             StatusAdjustments: [new UnitStatusAdjustment(0, IsHalfStrength: false, IsBattleShocked: true)]);
 
         var response = await client.PostAsJsonAsync("/api/live-play/casualties", request,
@@ -138,7 +136,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
 
         var body = await response.Content.ReadFromJsonAsync<LivePlaySyncResponse>(TestContext.Current
             .CancellationToken);
-        body!.Fragments[0].Should().Contain("(2/4)").And.Contain("status-glyph-battleshock is-active");
+        body!.Fragments[0].Should().Contain("(2/8)").And.Contain("status-glyph-battleshock is-active");
     }
 
     [Fact]
@@ -177,22 +175,31 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         return (await response.Content.ReadFromJsonAsync<LivePlaySyncResponse>(TestContext.Current.CancellationToken))!;
     }
 
+    private static string BlackTemplarsAbility(string datasheetId, string name) =>
+        CheckedInSnapshot.Catalogue.FindFaction("black-templars")!.Units.Single(u => u.Id == datasheetId)
+            .Abilities.Single(a => a.Name == name).Description;
+
     private static int CountOf(string html, string text) => Regex.Matches(html, Regex.Escape(text)).Count;
 
     [Fact]
     public async Task PostingAnActivationOnly_RerendersThatUnitWithTheEffectApplied()
     {
-        var client = _factory.CreateClient();
-        (await ImportAsync(client, ReadRealExport("gw-app-export-chaos-lord-terminator-armour.txt")))
-            .EnsureSuccessStatusCode();
+        var zeal = BlackTemplarsAbility("crusader-squad", "Righteous Zeal");
+        var classifications = ClassificationFixtures.Catalogue(
+        [
+            ClassificationFixtures.Entry(zeal, new SelfRuleTarget(),
+                [new ScalarCharacteristicEffect("Oc", EffectVerb.Improve, 1)], conditional: true)
+        ]);
+        var client = _factory.WithClassifications(classifications).CreateClient();
+        (await ImportAsync(client, WarmindTestData.DecemberTemplarsCode)).EnsureSuccessStatusCode();
         var baseline =
             await SyncAsync(client, new LivePlaySyncRequest([], [new UnitStatusAdjustment(0, false, false)]));
 
         var body = await SyncAsync(client, new LivePlaySyncRequest([], [],
-            ActivationAdjustments: [new ActivationAdjustment(0, "Chance for Glory", [""], null)]));
+            ActivationAdjustments: [new ActivationAdjustment(0, "Righteous Zeal", ["Test condition"], null)]));
 
         body.Fragments.Keys.Should().Equal(0);
-        body.Fragments[0].Should().Contain("Chaos Lord").And.Contain("class=\"provenance-tile\"");
+        body.Fragments[0].Should().Contain("Crusader Squad");
         CountOf(body.Fragments[0], "provenance-cond").Should()
             .BeLessThan(CountOf(baseline.Fragments[0], "provenance-cond"));
     }
@@ -203,12 +210,12 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         var client = await ClientWithImportedArmyAsync();
 
         var body = await SyncAsync(client, new LivePlaySyncRequest(
-            [new CasualtyAdjustment(new CasualtyCoordinate(0, "Crusader Squad", "Neophyte", -1), RemainingCount: 2)],
+            [new CasualtyAdjustment(new CasualtyCoordinate(0, "Crusader Squad", "Neophytes", -1), RemainingCount: 2)],
             [new UnitStatusAdjustment(0, IsHalfStrength: false, IsBattleShocked: true)],
             new PhaseTurnAdjustment(GameTurn.Mine, GamePhase.Shooting)));
 
         body.Fragments.Count.Should().BeGreaterThan(1);
-        body.Fragments[0].Should().Contain("(2/4)").And.Contain("status-glyph-battleshock is-active");
+        body.Fragments[0].Should().Contain("(2/8)").And.Contain("status-glyph-battleshock is-active");
     }
 
     [Fact]
@@ -217,7 +224,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         var client = await ClientWithImportedArmyAsync();
 
         var body = await SyncAsync(client, new LivePlaySyncRequest([], [],
-            ActivationAdjustments: [new ActivationAdjustment(99, "Chance for Glory", [""], null)]));
+            ActivationAdjustments: [new ActivationAdjustment(99, "Righteous Zeal", [""], null)]));
 
         body.Fragments.Should().BeEmpty();
     }

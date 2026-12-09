@@ -2,25 +2,21 @@ using Microsoft.AspNetCore.Antiforgery;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using ProbHammer.Core.Domain.Catalogue;
-using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Import;
-using ProbHammer.Core.Domain.Import.BattleScribe;
+using ProbHammer.Core.Domain.Import.Warmind;
 using ProbHammer.Web.Services;
 
 namespace ProbHammer.Web.Pages;
 
-/// <summary>The paste/submit page tying the GW-app text parsing/enrichment pipeline and the
-/// BattleScribe/NewRecruit JSON pipeline together. Format detection
-/// (<see cref="BattleScribeRosterFormat.TryParse"/>) runs first: a payload recognized as a
-/// BattleScribe roster export is routed to that pipeline; anything else falls through to the
-/// existing GW-app text parser unchanged. Enrichment/mapping is run here too - not deferred
-/// entirely to `/LivePlay` - so a resolution failure is caught and reported before anything is
-/// committed to session: only a fully-successful parse+build ever calls Save, leaving a
-/// previously-successful session import untouched.</summary>
+/// <summary>
+/// Takes a Warmind share link or share code. A link is resolved to its code first; the roster is then
+/// built once to validate it, and only a successful build is saved, so a failed import leaves the
+/// session's current list in place.
+/// </summary>
 // Validated in OnPostAsync instead, so a stale form re-renders with its text rather than a blank 400.
 [IgnoreAntiforgeryToken]
 public class ImportModel(
-    IArmyListParser parser,
+    IWarmindListLinkClient linkClient,
     IArmyRosterProvider rosterProvider,
     ISessionArmyListStore sessionStore,
     IPhaseTurnStore phaseTurnStore,
@@ -48,23 +44,21 @@ public class ImportModel(
 
         try
         {
-            var import = BattleScribeRosterFormat.TryParse(ExportText, out var roster)
-                ? new BattleScribeArmyImport(roster!)
-                : (StoredArmyImport)new TextArmyImport(parser.Parse(ExportText));
+            var input = WarmindShareInput.Recognize(ExportText);
+            var shareCode = input.Kind == WarmindShareInputKind.Link
+                ? await linkClient.ResolveAsync(input.Value, HttpContext.RequestAborted)
+                : input.Value;
+            var import = new WarmindArmyImport(shareCode);
 
             rosterProvider.Build(import); // validate before committing to session
             sessionStore.Save(HttpContext.Session, import);
             phaseTurnStore.Clear(HttpContext.Session);
             return RedirectToPage("/LivePlay");
         }
-        catch (Exception ex) when (IsExpectedImportFailure(ex))
+        catch (Exception ex) when (ex is WarmindImportException or AmbiguousCharacteristicException)
         {
             ErrorMessage = ex.Message;
             return Page();
         }
     }
-
-    private static bool IsExpectedImportFailure(Exception ex) =>
-        ex is ArmyListParseException or BsdataFactionResolutionException or BsdataNameResolutionException
-            or AmbiguousCharacteristicException or BattleScribeRosterParseException;
 }

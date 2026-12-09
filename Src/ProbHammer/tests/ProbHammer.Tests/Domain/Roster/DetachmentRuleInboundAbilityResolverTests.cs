@@ -1,95 +1,92 @@
 using FluentAssertions;
 using ProbHammer.Core.Domain.Catalogue;
+using ProbHammer.Core.Domain.Import.Warmind;
 using ProbHammer.Core.Domain.Roster;
+using ProbHammer.Tests.Domain.Catalogue.Warmind;
 using ProbHammer.Tests.Domain.Fixtures;
+using ProbHammer.Tests.Domain.Import.Warmind;
 
 namespace ProbHammer.Tests.Domain.Roster;
 
-/// <summary>Covers `army-roster-enrichment`'s Detachment Rule Keyword Target Resolution requirement
-/// - every scenario matches its own spec.md scenario name.</summary>
+/// <summary>`roster-model`'s Detachment Rule Keyword Target Resolution, on the December Templars list built from Warmind.</summary>
 public class DetachmentRuleInboundAbilityResolverTests
 {
-    private const string FaithFuelledResolveText = "Friendly SWORD BRETHREN SQUAD units have +1 OC.";
+    private static ArmyRoster DecemberTemplars() =>
+        WarmindRosterMapper.Map(WarmindShareCode.Decode(WarmindTestData.DecemberTemplarsCode),
+            CheckedInSnapshot.Catalogue);
 
-    private static readonly AbilityClassificationCatalogue KeywordClassifications = ClassificationFixtures.Catalogue(
-    [
-        ClassificationFixtures.Entry(
-            text: FaithFuelledResolveText,
-            target: new KeywordRuleTarget(["SWORD BRETHREN SQUAD"]),
-            effects: [new ScalarCharacteristicEffect("Oc", EffectVerb.Improve, 1)])
-    ]);
+    private static DetachmentRule FaithFuelledResolve(ArmyRoster roster) =>
+        roster.Detachments.Single(d => d.Name == "Marshal's Household").Rules.Single();
 
-    private static ResolvedDetachment MarshalsHousehold() =>
-        new("Marshal's Household", [new DetachmentRule("Faith-Fuelled Resolve", FaithFuelledResolveText)]);
+    private static AbilityClassificationCatalogue Classify(string text, RuleTarget target) =>
+        ClassificationFixtures.Catalogue([ClassificationFixtures.Entry(text: text, target: target, effects: [])]);
+
+    private static ICombatUnit Single(ArmyRoster roster, string name) => roster.Units.Single(u => u.Name == name);
 
     [Fact]
     public void AKeywordMatchedRule_AttachesToEveryUnitCarryingThatKeyword()
     {
-        var swordBrethren = UnitFixtures.SwordBrethrenSquadUniform();
+        var roster = DecemberTemplars();
+        var rule = FaithFuelledResolve(roster);
 
-        DetachmentRuleInboundAbilityResolver.Apply([swordBrethren], [MarshalsHousehold()], KeywordClassifications);
+        DetachmentRuleInboundAbilityResolver.Apply(roster.Units, roster.Detachments,
+            Classify(rule.Text, new KeywordRuleTarget(["SWORD BRETHREN SQUAD"])));
 
-        swordBrethren.InboundAbilities.Should().ContainSingle(a =>
+        Single(roster, "Sword Brethren Squad").InboundAbilities.Should().ContainSingle(a =>
             a.Name == "Faith-Fuelled Resolve" &&
-            a.Text == FaithFuelledResolveText &&
+            a.Text == rule.Text &&
             a.Scope == AbilityScope.Unit &&
             a.Origin == AbilityOrigin.DetachmentRule);
+        Single(roster, "Sword Brethren Squad with High Marshal Helbrecht").InboundAbilities.Should().ContainSingle();
     }
 
     [Fact]
     public void AMultiKeywordTarget_RequiresEveryKeyword()
     {
-        const string text = "Friendly INFANTRY SWORD BRETHREN SQUAD units have +1 OC.";
-        var classifications = ClassificationFixtures.Catalogue(
-        [
-            ClassificationFixtures.Entry(
-                text: text,
-                target: new KeywordRuleTarget(["infantry", "SWORD BRETHREN SQUAD"]),
-                effects: [new ScalarCharacteristicEffect("Oc", EffectVerb.Improve, 1)])
-        ]);
-        var swordBrethren = UnitFixtures.SwordBrethrenSquadUniform();
-        var assaultIntercessors = UnitFixtures.AssaultIntercessorSquadWithUnitLeader();
-        var detachment = new ResolvedDetachment("Some Detachment", [new DetachmentRule("Some Rule", text)]);
+        var roster = DecemberTemplars();
+        var rule = FaithFuelledResolve(roster);
 
-        DetachmentRuleInboundAbilityResolver.Apply([swordBrethren, assaultIntercessors], [detachment],
-            classifications);
+        DetachmentRuleInboundAbilityResolver.Apply(roster.Units, roster.Detachments,
+            Classify(rule.Text, new KeywordRuleTarget(["ADEPTUS ASTARTES", "infantry"])));
 
-        swordBrethren.InboundAbilities.Should().ContainSingle(a => a.Name == "Some Rule");
-        assaultIntercessors.InboundAbilities.Should().BeEmpty();
+        Single(roster, "Scout Squad").InboundAbilities.Should().ContainSingle();
+        Single(roster, "Impulsor").InboundAbilities.Should().BeEmpty();
     }
 
     [Fact]
     public void ANonMatchingUnit_IsUnaffected()
     {
-        var nonMatching = UnitFixtures.AssaultIntercessorSquadWithUnitLeader();
+        var roster = DecemberTemplars();
 
-        DetachmentRuleInboundAbilityResolver.Apply([nonMatching], [MarshalsHousehold()], KeywordClassifications);
+        DetachmentRuleInboundAbilityResolver.Apply(roster.Units, roster.Detachments,
+            Classify(FaithFuelledResolve(roster).Text, new KeywordRuleTarget(["SWORD BRETHREN SQUAD"])));
 
-        nonMatching.InboundAbilities.Should().BeEmpty();
+        Single(roster, "Scout Squad").InboundAbilities.Should().BeEmpty();
+        Single(roster, "Impulsor").InboundAbilities.Should().BeEmpty();
     }
 
     [Fact]
     public void AnAttachedUnit_GainsAKeywordMatchedRule_ViaAnyPresentComponent()
     {
-        var bodyguard = UnitFixtures.CrusaderSquadMixedLoadout();
-        var attachedSwordBrethren = UnitFixtures.SwordBrethrenSquadUniform();
-        var attachedUnit = new AttachedUnit(bodyguard, [attachedSwordBrethren]);
+        var roster = DecemberTemplars();
 
-        DetachmentRuleInboundAbilityResolver.Apply([attachedUnit], [MarshalsHousehold()], KeywordClassifications);
+        DetachmentRuleInboundAbilityResolver.Apply(roster.Units, roster.Detachments,
+            Classify(FaithFuelledResolve(roster).Text, new KeywordRuleTarget(["CHAPLAIN GRIMALDUS"])));
 
-        attachedUnit.InboundAbilities.Should().ContainSingle(a => a.Name == "Faith-Fuelled Resolve");
+        var attached = Single(roster, "Crusader Squad with Chaplain Grimaldus");
+        attached.InboundAbilities.Should().ContainSingle(a => a.Name == "Faith-Fuelled Resolve");
+        Single(roster, "Crusader Squad with Marshal").InboundAbilities.Should().BeEmpty();
     }
 
     [Fact]
     public void ADetachmentRuleWithNoClassification_AttachesNothing()
     {
-        var swordBrethren = UnitFixtures.SwordBrethrenSquadUniform();
-        var unclassified = new ResolvedDetachment("Unknown Detachment",
-            [new DetachmentRule("Unclassified Rule", "Some rule text with no classification.")]);
+        var roster = DecemberTemplars();
 
-        DetachmentRuleInboundAbilityResolver.Apply([swordBrethren], [unclassified], KeywordClassifications);
+        DetachmentRuleInboundAbilityResolver.Apply(roster.Units, roster.Detachments,
+            ClassificationFixtures.Catalogue([]));
 
-        swordBrethren.InboundAbilities.Should().BeEmpty();
+        roster.Units.Should().OnlyContain(u => u.InboundAbilities.Count == 0);
     }
 
     [Theory]
@@ -97,17 +94,11 @@ public class DetachmentRuleInboundAbilityResolverTests
     [InlineData(typeof(UnconditionalRuleTarget))]
     public void ADetachmentRuleClassifiedWithANonKeywordTarget_AttachesNothing(Type targetType)
     {
-        const string text = "Some other Detachment rule text.";
-        var target = (RuleTarget)Activator.CreateInstance(targetType)!;
-        var classifications = ClassificationFixtures.Catalogue(
-        [
-            ClassificationFixtures.Entry(text: text, target: target, effects: [])
-        ]);
-        var detachment = new ResolvedDetachment("Some Detachment", [new DetachmentRule("Some Rule", text)]);
-        var swordBrethren = UnitFixtures.SwordBrethrenSquadUniform();
+        var roster = DecemberTemplars();
 
-        DetachmentRuleInboundAbilityResolver.Apply([swordBrethren], [detachment], classifications);
+        DetachmentRuleInboundAbilityResolver.Apply(roster.Units, roster.Detachments,
+            Classify(FaithFuelledResolve(roster).Text, (RuleTarget)Activator.CreateInstance(targetType)!));
 
-        swordBrethren.InboundAbilities.Should().BeEmpty();
+        roster.Units.Should().OnlyContain(u => u.InboundAbilities.Count == 0);
     }
 }

@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.DataProtection;
 using Microsoft.Extensions.Caching.Distributed;
 using ProbHammer.Core.Domain.Catalogue;
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
+using ProbHammer.Core.Domain.Catalogue.Warmind;
 using ProbHammer.Core.Domain.Import;
 using ProbHammer.Web.Pages;
 using ProbHammer.Web.Services;
@@ -34,6 +35,12 @@ builder.Services.AddSingleton(AbilityClassificationCatalogue.Load(abilityClassif
 
 builder.Services.AddSingleton<IArmyListParser, ArmyListParser>();
 builder.Services.AddSingleton<IArmyRosterProvider, ArmyRosterProvider>();
+builder.Services.AddSingleton(new WarmindCatalogue(Path.Combine(
+    builder.Environment.ContentRootPath, builder.Configuration["Warmind:RootDirectory"] ?? "Warmind")));
+builder.Services.AddSingleton(
+    builder.Configuration.GetSection(WarmindOptions.SectionName).Get<WarmindOptions>() ?? new WarmindOptions());
+builder.Services.AddHttpClient<IWarmindListLinkClient, WarmindListLinkClient>(client =>
+    client.Timeout = WarmindListLinkClient.Timeout);
 builder.Services.AddSingleton<ISessionArmyListStore, SessionArmyListStore>();
 builder.Services.AddSingleton<IPhaseTurnStore, PhaseTurnStore>();
 

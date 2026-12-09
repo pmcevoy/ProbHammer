@@ -68,6 +68,8 @@ auto-load limit. Each topic file is loaded on demand, by path, not by `@`-includ
   applying an `Improve`/`Worsen`/`Set` verb to a characteristic.
 - `.claude/domain-model/warmind-catalogue-snapshot.md` — the checked-in Warmind 11e catalogue
   snapshot: layout, model-type → statline resolution and overrides, refresh procedure.
+- `.claude/domain-model/warmind-roster-import.md` — the Warmind share link/code import: decoding,
+  loadout and option-migration rules, attachments, Enhancements, invulnerable-save phrasings, glossary.
 - `.claude/domain-model/bsdata-json-ingestion.md` — the BSData catalogue JSON loader: closure
   resolution, `Datasheet` mapping, ability/core-rule/army-rule extraction, `InvulnerableSave`
   resolution, weapon keyword parsing, full-corpus scan tests.

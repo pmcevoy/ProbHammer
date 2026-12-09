@@ -34,7 +34,18 @@ public sealed class SessionArmyListStore : ISessionArmyListStore
     public StoredArmyImport? Load(ISession session)
     {
         var json = session.GetString(SessionKey);
-        return json is null ? null : JsonSerializer.Deserialize<StoredArmyImport>(json);
+        if (json is null)
+            return null;
+
+        // A list stored by a since-removed import format has no matching discriminator: treat it as no list.
+        try
+        {
+            return JsonSerializer.Deserialize<StoredArmyImport>(json);
+        }
+        catch (Exception e) when (e is JsonException or NotSupportedException)
+        {
+            return null;
+        }
     }
 
     public string GetOrAssignImportId(ISession session)

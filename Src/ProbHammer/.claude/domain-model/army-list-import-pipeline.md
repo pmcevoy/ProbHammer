@@ -1,168 +1,15 @@
 # Army List Import Pipeline
 
-Full requirements: `openspec/changes/import-army-list-for-live-play/`. Connects a pasted GW-app
-11e export to `/LivePlay`: `text → IArmyListParser → ParsedArmyList → ArmyRosterEnricher (against a
-ResolvedBsdataCatalogue) → ArmyRoster → /LivePlay`, with per-session storage holding only the
-`ParsedArmyList` intermediate — every request re-enriches fresh.
-
-### Army List Parsing (`ProbHammer.Core.Domain.Import`)
-
-```
-ParsedModelGroup(ModelName, Count, Weapons: IReadOnlyList<string>)
-                                       // see record's own doc comment
-ParsedUnit(Name, ModelGroups: IReadOnlyList<ParsedModelGroup>, Enhancements: IReadOnlyList<string>)
-                                       // see record's own doc comment
-ParsedAttachmentGroup(Bodyguard: ParsedUnit, Attached: IReadOnlyList<ParsedUnit>)
-                                       // see record's own doc comment
-ParsedArmyList(Name, PointsSpent, Faction, Detachments, ForceDisposition, BattleSize, PointsLimit,
-               AttachmentGroups: IReadOnlyList<ParsedAttachmentGroup>,
-               StandaloneUnits: IReadOnlyList<ParsedUnit>)
-                                       // Faction/Detachments/etc. mirror ArmyRoster's own field
-                                       // shapes - see Roster Context in roster-context.md
-
-IArmyListParser.Parse(exportText) -> ParsedArmyList
-ArmyListParser                        // the only implementation - see the class's own doc comment
-                                       // for the iOS/Android bullet+indentation classification
-                                       // algorithm (CollectBulletBlocks' own doc comment has the
-                                       // two-signal detail; harden-army-list-parsing-for-android-
-                                       // exports/design.md has the full format-difference catalogue).
-                                       // ForceDisposition is optional (a real Android export omits
-                                       // it entirely). A unit's top-level bullets classify as an
-                                       // attachment-role line, an Enhancement list, an explicit
-                                       // "Nx ModelName" model-group header, or a direct weapon
-                                       // selection - see PartitionModelGroup's own doc comment for
-                                       // its still-open Custodian Guard partition-ambiguity gap. A
-                                       // model group's nested lines get the same treatment: an
-                                       // Enhancement is captured, "Warlord" (on a multi-model
-                                       // character's own model line, app v2.8.1) is skipped.
-
-ArmyListParseException(message, unitName?, rawText?)
-```
-
-### Army Roster Enrichment (`ProbHammer.Core.Domain.Catalogue.Bsdata` + `Domain.Roster`)
-
-```
-BsdataFactionResolver.ResolveStartingFileName(faction, availableFileNames) -> string
-                                       // see class's own doc comment
-
-ResolvedBsdataCatalogue(Closure, IdIndex, GroupIdIndex, ProfileIdIndex)
-                                       // see class's own doc comment
-  Build(source, startingFileName) -> ResolvedBsdataCatalogue   // static factory
-  ResolveDatasheet(entryName) -> Datasheet   // throws BsdataNameResolutionException with a
-                                              // "did you mean...?" suggestion on a miss
-
-BsdataCatalogueCache(source)          // see class's own doc comment
-  GetOrBuild(startingFileName) -> ResolvedBsdataCatalogue
-                                       // see class's own doc comment (ConcurrentDictionary-backed,
-                                       // lazy, valid for the holding singleton's lifetime)
-
-BsdataNameNormalization.Normalize(text) -> string
-                                       // see class's own doc comment
-
-BsdataNameSuggestion.FindClosest(target, candidates, maxDistance = 3) -> string?
-                                       // see class's own doc comment (Levenshtein "did you mean...?"
-                                       // hint, diagnostic only, chosen over a curated mismatch map)
-
-ArmyRosterEnricher.Enrich(ParsedArmyList, ResolvedBsdataCatalogue) -> ArmyRoster
-                                       // Every name resolution is eager, each failure throwing
-                                       // BsdataNameResolutionException with a "did you mean...?"
-                                       // suggestion. Builds one AttachedUnit per
-                                       // ParsedAttachmentGroup and one plain Unit per standalone
-                                       // ParsedUnit. Statline name resolution tries an exact match
-                                       // first, then two independent fallbacks (see
-                                       // ResolveStatlineName's own doc comment for both real-data
-                                       // examples). Wargear resolution tries an exact WeaponProfile
-                                       // match, then multi-profile expansion, then a
-                                       // TryResolveAbility match by name (some "weapon" lines are
-                                       // actually wargear-granted abilities, e.g. Impulsor's
-                                       // "Shield Dome"). Enhancement resolution deliberately does
-                                       // NOT check the resolved ability's Origin is actually
-                                       // Enhancement vs. some other OptionalGrant - new eligibility-
-                                       // checking this project consistently declines to add
-                                       // elsewhere; an empty Enhancements list resolves to empty, no
-                                       // Enhancement is ever attached just because the Datasheet
-                                       // defines one available.
-
-BsdataFactionResolutionException(faction, message)   // see class's own doc comment
-BsdataNameResolutionException(text, message)         // see class's own doc comment
-```
-
-`Datasheet` also gained `TryGetStatline`/`TryResolveWeaponProfile` (non-throwing variants) and
-`WeaponNames` (`IReadOnlyList<string>`) to support the above, plus, since
-resolve-enhancement-abilities, `TryResolveAbility`/`OptionalAbilityNames` for the same reason on
-the optional-ability side.
-
-### Detachment Resolution
-
-Full requirements: `openspec/changes/display-army-header-and-detachment-rules/`. Resolves each
-entry in `ParsedArmyList.Detachments` (raw text that MAY name more than one Detachment in
-natural-language list form, e.g. "Fulguris Task Force, Marshal's Household, and Subversion
-Assets") against the faction's `ResolvedBsdataCatalogue` into `ArmyRoster.Detachments`'
-`ResolvedDetachment` shape (see "Roster Context" in roster-context.md).
-
-```
-BsdataNameResolver.ResolveDetachmentEntries(closure) -> IReadOnlyList<BsSelectionEntry>
-                                       // Locates the closure's Detachment-choice group and returns
-                                       // its direct children. Confirmed by a full-corpus scan
-                                       // (below) to need TWO real shapes, not the one originally
-                                       // assumed - a bare group named "Detachment"/"Detachments",
-                                       // or a same-named wrapper entry around one nested group.
-                                       // A handful of factions (Tyranids, Genestealer Cults,
-                                       // Drukhari) reach real choices only via a catalogueLink this
-                                       // loader doesn't follow - confirmed, allowlisted corpus gap,
-                                       // out of scope here. See the method's own doc comment for
-                                       // per-faction examples of both shapes.
-
-DetachmentGroupNameScanTests           // tests/.../CorpusScan/ - see the class's own doc comment
-                                       // for the permanent-scan shape. First run: 15 failures
-                                       // against the single-shape assumption; generalizing to
-                                       // shape 2 fixed 11; the remaining 4 are the confirmed
-                                       // importRootEntries gap above, allowlisted.
-
-ResolvedBsdataCatalogue.DetachmentEntries / .DetachmentNames / .ResolveDetachment(name)
-                                       // built once in Build() (same convention as the other
-                                       // indices) - see DetachmentEntries' and ResolveDetachment's
-                                       // own doc comments.
-
-DetachmentRuleTextExtractor.Extract(detachmentEntry, glossary) -> IReadOnlyList<(Name, Text)>
-                                       // Domain.Catalogue.Bsdata - see the class's own doc comment
-                                       // (a locally-declared rule and a "type": "rule" infoLink
-                                       // resolved via RuleGlossary.TryResolve, deliberately WITHOUT
-                                       // Core Rule Ability Extraction's "type: upgrade" ancestry
-                                       // guard). An unresolvable infoLink is skipped, not failed.
-
-RuleGlossary.Build's own generalization (this change)   // A catalogue file's own local sharedRules
-                                       // was assumed to appear only on the game-system file - real
-                                       // data contradicts that (Necrons.json defines its own local
-                                       // sharedRules, not rules). Build now reads every closure
-                                       // file's own SharedRules too, purely additive.
-
-DetachmentNameResolver.Resolve(text, catalogue) -> IReadOnlyList<ResolvedDetachment>
-                                       // Domain.Roster - see the class's own doc comment (greedy,
-                                       // longest-known-name-first "chomp"; masks matched spans with
-                                       // spaces, not splicing, so results stay ordered by position
-                                       // in the original text; the two real collision shapes this
-                                       // resolves and the failure contract).
-
-ArmyRosterEnricher.Enrich             // now also resolves each Detachments entry via
-                                       // DetachmentNameResolver.Resolve, flattened (SelectMany)
-                                       // into ArmyRoster.Detachments, since one entry may claim
-                                       // more than one ResolvedDetachment.
-
-BattleScribeRosterMapper.MapDetachment(selection) -> ResolvedDetachment
-                                       // BattleScribe pipeline - no BSData involvement; see
-                                       // method's own doc comment (rule text already inline on
-                                       // selections[].rules[]).
-                                       // FindGroup(force.Selections, "Detachment", "Detachments") -
-                                       // see that method's own doc comment for the matching
-                                       // convention and the real Custodes plural/singular bug it
-                                       // fixes.
-```
+Connects a Warmind share link or code to `/LivePlay`: `text → WarmindShareInput → (link:
+WarmindListLinkClient) → share code → WarmindShareCode.Decode → WarmindRosterMapper.Map (against the
+WarmindCatalogue snapshot) → ArmyRoster → /LivePlay`. The session holds only the share code; every
+request decodes and rebuilds fresh, without contacting Warmind again. Decoding and mapping rules are
+in `warmind-roster-import.md`; the snapshot in `warmind-catalogue-snapshot.md`.
 
 ### Detachment Rule Keyword Target Resolution (`apply-detachment-rule-keyword-targets`)
 
 Full requirements: `openspec/changes/apply-detachment-rule-keyword-targets/`. Once every unit and
-Detachment rule text is resolved (either pipeline), matches each Detachment rule's own text against
+Detachment rule text is resolved, matches each Detachment rule's own text against
 the resolved roster's units, so a rule like Marshal's Household's "Faith-Fuelled Resolve" ("Friendly
 SWORD BRETHREN SQUAD units have +1 OC.") - previously reference-only text printed in the Army Header
 - is actually applied to the matching unit(s).
@@ -170,8 +17,7 @@ SWORD BRETHREN SQUAD units have +1 OC.") - previously reference-only text printe
 ```
 DetachmentRuleInboundAbilityResolver.Apply(units: IReadOnlyList<ICombatUnit>,
     detachments: IReadOnlyList<ResolvedDetachment>, classifications: AbilityClassificationCatalogue)
-                                       // Domain.Roster, independent of Domain.Catalogue.Bsdata - so
-                                       // one implementation serves both import pipelines. For each
+                                       // Domain.Roster, independent of the import source. For each
                                        // DetachmentRule across every ResolvedDetachment, looks up its
                                        // Text in the ability-classification catalogue. When a
                                        // classification exists and its Target is a KeywordRuleTarget,
@@ -195,12 +41,11 @@ weapon (see ability-classification-catalogue.md).
 
 ### Session-Backed Import (`ProbHammer.Web`)
 
-`ISessionArmyListStore`/`IArmyRosterProvider` are not hard-typed to `ParsedArmyList` — they
-accept/return `StoredArmyImport` (`Domain.Import.StoredArmyImport`), a small `[JsonPolymorphic]`
-wrapper with two variants, `TextArmyImport(ParsedArmyList)` (the GW-app text pipeline, unchanged)
-and `BattleScribeArmyImport(BsRoster)` (see the BattleScribe pipeline section in
-battlescribe-import-pipeline.md) — so
-`/LivePlay`/`LivePlayCasualtyService` stay format-agnostic.
+`ISessionArmyListStore`/`IArmyRosterProvider` accept/return `StoredArmyImport`
+(`Domain.Import.StoredArmyImport`), a `[JsonPolymorphic]` wrapper whose live variant is
+`WarmindArmyImport(ShareCode)` (discriminator `warmind`); a link is stored as the code it resolved
+to. `SessionArmyListStore.Load` returns `null` when the stored discriminator is unknown (a list saved
+by a removed format), so such a session simply has no list.
 
 ```
 ISessionArmyListStore.Save(ISession, StoredArmyImport)
@@ -213,28 +58,20 @@ ISessionArmyListStore.Save(ISession, StoredArmyImport)
                                        // a session saved before ids existed is assigned one here.
 
 IArmyRosterProvider.Build(StoredArmyImport) -> ArmyRosterBuildResult
-                                       // see interface's own doc comment. Since
-                                       // apply-detachment-rule-keyword-targets, calls
+                                       // decodes the share code, runs WarmindRosterMapper.Map and
+                                       // WarmindRuleGlossaryBuilder.Build, then
                                        // DetachmentRuleInboundAbilityResolver.Apply(roster.Units,
-                                       // roster.Detachments, classifications) once, after either pipeline's
-                                       // BuildFromText/BuildFromBattleScribe has already constructed
-                                       // its own ArmyRoster - one shared call site for both
-                                       // pipelines, mutating each matched unit's InboundAbilities in
-                                       // place (see "Roster Context" in roster-context.md).
-                                       // ArmyRosterProvider takes the AbilityClassificationCatalogue
-                                       // constructor parameter (already a registered DI singleton).
+                                       // roster.Detachments, classifications), mutating each matched
+                                       // unit's InboundAbilities in place (see roster-context.md).
 
-ImportModel (/Import Razor Page)      // paste box + submit - see class's own doc comment (format
-                                       // detection via BattleScribeRosterFormat.TryParse - see
-                                       // battlescribe-import-pipeline.md; validates via
-                                       // IArmyRosterProvider.Build BEFORE ISessionArmyListStore.Save,
-                                       // so a failed re-import never touches a previously-successful
-                                       // session). Catches ArmyListParseException/
-                                       // BsdataFactionResolutionException/
-                                       // BsdataNameResolutionException/
-                                       // AmbiguousCharacteristicException/
-                                       // BattleScribeRosterParseException and reports the message
-                                       // on the page; any other exception type is an unhandled bug.
+ImportModel (/Import Razor Page)      // paste box + submit. WarmindShareInput.Recognize, then a
+                                       // link goes through IWarmindListLinkClient.ResolveAsync;
+                                       // validates via IArmyRosterProvider.Build BEFORE
+                                       // ISessionArmyListStore.Save, so a failed re-import never
+                                       // touches a previously-successful session. Catches
+                                       // WarmindImportException/AmbiguousCharacteristicException and
+                                       // reports the message on the page; any other exception type
+                                       // is an unhandled bug. A credit line names Warmind.
                                        // [IgnoreAntiforgeryToken] + a manual IAntiforgery check
                                        // first: a stale form (Safari restoring the tab after the
                                        // browser-session antiforgery cookie is gone) re-renders with
@@ -279,12 +116,14 @@ it keeps ASP.NET Core's own 20-minute default rather than promising a week it ca
 setting that actually matters for a returning player is `Cookie.MaxAge`: the session cookie is non-persistent
 by default (gone once the browser fully closes), so without it a week-old GCS object would be
 unreachable regardless of the bucket's own 14-day retention. `Program.cs` also registers
-`BsdataCatalogueCache` as a singleton over a
-`LocalDiskBsdataCatalogueSource` rooted at `Bsdata:RootDirectory` (default `"BsData"`, resolved
-against `IWebHostEnvironment.ContentRootPath`) — the bundled snapshot at
-`src/ProbHammer.Web/BsData/`, copied into the Docker image as its own layer, not a live GitHub
-fetch. The BattleScribe JSON pipeline reads `BsdataCatalogueCache` only for the game system's core-rule
-glossary (`GetGameSystemGlossary`), never a faction catalogue.
+`WarmindCatalogue` as a singleton rooted at `Warmind:RootDirectory` (default `"Warmind"`, resolved
+against `IWebHostEnvironment.ContentRootPath`), the checked-in snapshot at
+`src/ProbHammer.Web/Warmind/`. `IWarmindListLinkClient` is a typed `HttpClient` (5 s timeout) that
+POSTs `{"p_code": code}` to `Warmind:ListLinkUrl` with `Warmind:AnonKey` as `apikey` and `Bearer`
+(Warmind's public browser key, so configuration, not a secret). A `null` or empty reply is "not
+found"; a failed or timed-out request is "unreachable", suggesting the share code instead; anything
+not starting `WMR1` is "unexpected reply". Only link resolution uses the network, so Cloud Run needs
+outbound HTTPS to Warmind's Supabase host and nothing else.
 
 The site root `/` is a minimal-API redirect to `/LivePlay` (`Program.cs`), which itself falls back
 to `/Import` without a list - so `/Import` has exactly one route. A new list starts a fresh game:

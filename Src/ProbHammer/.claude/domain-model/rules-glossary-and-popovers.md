@@ -1,8 +1,9 @@
 # Rules Glossary & Popovers
 
-Full requirements: `openspec/changes/rules-glossary-popovers/`. Resolves BSData's `sharedRules`
-(game-system level) and `rules` (faction/library level) arrays — previously read by no code path —
-into a name/alias-queryable glossary, and mechanically extracts `[BRACKET]`-style cross-reference
+Full requirements: `openspec/specs/rules-glossary/`. Builds a name/alias-queryable glossary per
+roster from the Warmind snapshot (`WarmindRuleGlossaryBuilder`: the faction's army rules and the
+selected Detachments' rules, then the weapon-keyword glossary, then every datasheet ability of the
+faction, first definition per name winning), and mechanically extracts `[BRACKET]`-style cross-reference
 tokens from ability/rule text for lookup against it. Text lookup and display only, never
 behavioral interpretation, consistent with "ability text is never auto-parsed into behavior"
 (Deliberate Omissions, deliberate-omissions.md). Wired into `/LivePlay`: every weapon-keyword chip and ability name
@@ -10,20 +11,17 @@ is a tap trigger opening a native Popover-API panel with that keyword's/ability'
 a resolved `[BRACKET]` reference inside becomes a further nested trigger.
 
 ```
-RuleDefinition(Name, Aliases, Text, Modifiers)   // Domain/Catalogue/Bsdata/RuleDefinition.cs - see
+RuleDefinition(Name, Aliases, Text, Modifiers)   // Domain/Catalogue/Rules/RuleDefinition.cs - see
                                        // record's own doc comment
 
-RuleGlossary                          // Domain/Catalogue/Bsdata/RuleGlossary.cs
-  Build(BsdataClosure closure) -> RuleGlossary
-                                       // see method's own doc comment for the full resolution-order/
-                                       // indexing rationale (real Alias gaps: "Cleave",
-                                       // "Close-quarters")
+RuleGlossary                          // Domain/Catalogue/Rules/RuleGlossary.cs
+  BuildFrom(IEnumerable<RuleDefinition>) -> RuleGlossary
+                                       // indexes each definition by Name and every Alias,
+                                       // normalized, first occurrence wins
   TryResolve(string nameOrAlias) -> RuleDefinition?   // see method's own doc comment (non-throwing,
                                        // same Normalize pipeline)
   WithFallback(RuleGlossary fallback) -> RuleGlossary
-                                       // merged index, receiver's definition wins on a shared key;
-                                       // used to back a BattleScribe import's roster-scoped
-                                       // glossary with the game system's shared rules
+                                       // merged index, receiver's definition wins on a shared key
 
   Normalize(string text) -> string    // private; every Name/Alias and query goes through this
                                        // ordered pipeline (lowercase, drop a ": qualifier" via
@@ -38,7 +36,7 @@ RuleGlossary                          // Domain/Catalogue/Bsdata/RuleGlossary.cs
                                        // bracket-token count from 1,964 to 2 - see
                                        // rules-glossary-popovers/design.md for the full before/after.
 
-RuleTextTokenizer                     // Domain/Catalogue/Bsdata/RuleTextTokenizer.cs - see the
+RuleTextTokenizer                     // Domain/Catalogue/Rules/RuleTextTokenizer.cs - see the
                                        // class's own doc comment
   ExtractBracketTokens(text) -> IReadOnlyList<string>
                                        // simple non-nested "[...]" regex extraction; normalizes
@@ -47,15 +45,18 @@ RuleTextTokenizer                     // Domain/Catalogue/Bsdata/RuleTextTokeniz
                                        // RuleGlossary's own "aggressive" Normalize (a bracket goes
                                        // through this first, then that when resolving)
 
-RuleTextEmphasisRenderer              // Domain/Catalogue/Bsdata/RuleTextEmphasisRenderer.cs - see
+RuleTextEmphasisRenderer              // Domain/Catalogue/Rules/RuleTextEmphasisRenderer.cs - see
                                        // the class's own doc comment
   Render(text, renderBracket: Func<string, (string Inline, string Popovers)>)
     -> (string Inline, string Popovers)
                                        // see class's own doc comment
 
-ResolvedBsdataCatalogue.Glossary: RuleGlossary
-                                       // built alongside the rest of ResolvedBsdataCatalogue.Build
-                                       // - no new cache, rides BsdataCatalogueCache for free
+WarmindRuleGlossaryBuilder            // Domain/Catalogue/Warmind/WarmindRuleGlossaryBuilder.cs
+  Build(faction, selectedDetachments, weaponKeywords) -> RuleGlossary
+                                       // built per request by ArmyRosterProvider. A weapon keyword's
+                                       // Name is its title without {…} placeholders ("Anti-{KW} {Y}"
+                                       // → "Anti"), its glossary key an Alias, its text verbatim
+                                       // (placeholders like {X} stay in the text)
 ```
 
 **`/LivePlay` wiring** (`ProbHammer.Web`): `IArmyRosterProvider.Build` returns

@@ -13,8 +13,12 @@ namespace ProbHammer.Core.Domain.Import;
 [JsonPolymorphic]
 [JsonDerivedType(typeof(TextArmyImport), "text")]
 [JsonDerivedType(typeof(BattleScribeArmyImport), "battlescribe")]
+[JsonDerivedType(typeof(WarmindArmyImport), "warmind")]
 public abstract record StoredArmyImport;
 
 public sealed record TextArmyImport(ParsedArmyList ParsedArmyList) : StoredArmyImport;
 
 public sealed record BattleScribeArmyImport(BsRoster Roster) : StoredArmyImport;
+
+/// <summary>A Warmind list, stored as its share code (a link is stored as the code it resolved to).</summary>
+public sealed record WarmindArmyImport(string ShareCode) : StoredArmyImport;

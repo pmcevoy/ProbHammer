@@ -25,21 +25,29 @@
 - [x] 3.3 Move `RuleGlossary`, `RuleDefinition`, `RuleTextTokenizer`, `RuleTextEmphasisRenderer` and `WeaponKeywordParser` to `Domain/Catalogue/Rules` (Rider move-to-namespace), and extract the characteristic-text parsing helpers from `BsdataDatasheetMapper` into a shared `CharacteristicText`; verify the full test suite still passes unchanged
 - [x] 3.4 Add `WarmindShareInput.TryRecognize` and `WarmindShareCode.Decode` (512 KiB cap, edition and game-type checks) with `WarmindImportException`; verify with tests for every Share Input Recognition, Share Code Decoding and Only Standard Matched-Play Lists scenario, using `data/warmind-templars-multi-weapons-2026-12.wmr1` (captured from `/l/YV99UC46Y2`) as the real code
 - [x] 3.5 Add `WarmindDatasheetFactory` (keywords plus faction keywords, abilities with Army Rule origin by name and "Invulnerable Save" excluded, statlines, every weapon profile, the invulnerable-save phrasing table); verify with tests for each Invulnerable Save From Statline And Ability scenario and the Combat Doctrines Army Rule scenario
-- [ ] 3.6 Add `WarmindRosterMapper` loadout assembly (fixed weapons, option groups with migrations and `options[0]` default, `inst`, collapsing identical loadouts into model lines, wargear-granted abilities); verify with tests for every Model Lines and Loadouts, Wargear-Granted Abilities and Per-Model Loadouts scenario
-- [ ] 3.7 Add attachments, Enhancements/upgrades (with `grants` and `grantsWeapon`), Detachments, allied-faction resolution, Legends rejection and army metadata (battle size, points from tier, wargear, Enhancement and upgrade points); verify with tests for those spec scenarios, including a Legends unit being reported and the December Templars list reporting 1550 of 2000 points and three Attached Units
-- [ ] 3.8 Add `WarmindRuleGlossaryBuilder`; verify with tests for the rules-glossary delta's scenarios (Sustained Hits 1, ANTI-VEHICLE 3+, a `[DEEP STRIKE]` reference, Faith-Fuelled Resolve)
-- [ ] 3.9 Re-home the Detachment Rule Keyword Target Resolution tests (from `army-roster-enrichment`) onto a Warmind-built roster with seeded classifications; verify they pass
-- [ ] 3.10 Write `.claude/domain-model/warmind-roster-import.md` (decode format, mapping rules, loadout pairing rule, invulnerable-save phrasing table, ignored fields) and link it from `.claude/domain-model-11e.md`
+- [x] 3.6 Add `WarmindRosterMapper` loadout assembly (fixed weapons, option groups with migrations and `options[0]` default, `inst`, collapsing identical loadouts into model lines, wargear-granted abilities); verify with tests for every Model Lines and Loadouts, Wargear-Granted Abilities and Per-Model Loadouts scenario
+- [x] 3.7 Add attachments, Enhancements/upgrades (with `grants` and `grantsWeapon`), Detachments, allied-faction resolution, Legends rejection and army metadata (battle size, points from tier, wargear, Enhancement and upgrade points); verify with tests for those spec scenarios, including a Legends unit being reported and the December Templars list reporting 1550 of 2000 points and three Attached Units
+- [x] 3.8 Add `WarmindRuleGlossaryBuilder`; verify with tests for the rules-glossary delta's scenarios (Sustained Hits 1, ANTI-VEHICLE 3+, a `[DEEP STRIKE]` reference, Faith-Fuelled Resolve)
+- [x] 3.9 Re-home the Detachment Rule Keyword Target Resolution tests (from `army-roster-enrichment`) onto a Warmind-built roster with seeded classifications; verify they pass
+- [x] 3.10 Write `.claude/domain-model/warmind-roster-import.md` (decode format, mapping rules, loadout pairing rule, invulnerable-save phrasing table, ignored fields) and link it from `.claude/domain-model-11e.md`
 
 ## 4. Web: import page, link resolution and session
 
-- [ ] 4.1 Add the `Warmind` configuration section and `WarmindListLinkClient` (typed `HttpClient`, 5 s timeout); verify with stub-handler tests for success, not found, timeout and malformed reply
-- [ ] 4.2 Add `WarmindArmyImport(ShareCode)` to `StoredArmyImport`, build it in `ArmyRosterProvider` (mapper plus snapshot glossary, then `DetachmentRuleInboundAbilityResolver`), and make `SessionArmyListStore.Load` return null for an unknown discriminator; verify with tests, including the old-format-session scenario
-- [ ] 4.3 Switch `/Import` to Warmind only (recognize, resolve link, build, save the code; new failure handling and messages; page copy asking for a share link or code; credit line for Warmind); verify with the army-list-import delta's scenarios as `ImportFlowTests`
-- [ ] 4.4 Add a test-only `WarmindListBuilder` that encodes compact lists against real snapshot datasheets, plus a `WebApplicationFactory` hook to substitute a seeded `AbilityClassificationCatalogue`; verify with one rendering test using both
-- [ ] 4.5 Port every `/LivePlay` rendering test that imports a list to Warmind lists, seeding classifications keyed to Warmind text wherever an effect is asserted; verify the ported suite passes
-- [ ] 4.6 Run the app, import `https://warmind.online/l/YV99UC46Y2` through a real link, and check `/LivePlay` at 667×315 and 375×539 with chrome-devtools: units, attachments, loadouts, Furious Assault and casualty tracking all work; verify by recording what was checked in the task notes
-- [ ] 4.7 Update `.claude/domain-model/army-list-import-pipeline.md` (or replace it) and `.claude/domain-model/rules-glossary-and-popovers.md` for the Warmind path
+- [x] 4.1 Add the `Warmind` configuration section and `WarmindListLinkClient` (typed `HttpClient`, 5 s timeout); verify with stub-handler tests for success, not found, timeout and malformed reply
+- [x] 4.2 Add `WarmindArmyImport(ShareCode)` to `StoredArmyImport`, build it in `ArmyRosterProvider` (mapper plus snapshot glossary, then `DetachmentRuleInboundAbilityResolver`), and make `SessionArmyListStore.Load` return null for an unknown discriminator; verify with tests, including the old-format-session scenario
+- [x] 4.3 Switch `/Import` to Warmind only (recognize, resolve link, build, save the code; new failure handling and messages; page copy asking for a share link or code; credit line for Warmind); verify with the army-list-import delta's scenarios as `ImportFlowTests`
+- [x] 4.4 Add a test-only `WarmindListBuilder` that encodes compact lists against real snapshot datasheets, plus a `WebApplicationFactory` hook to substitute a seeded `AbilityClassificationCatalogue`; verify with one rendering test using both
+- [x] 4.5 Port every `/LivePlay` rendering test that imports a list to Warmind lists, seeding classifications keyed to Warmind text wherever an effect is asserted; verify the ported suite passes
+- [x] 4.6 Run the app, import `https://warmind.online/l/YV99UC46Y2` through a real link, and check `/LivePlay` at 667×315 and 375×539 with chrome-devtools: units, attachments, loadouts, Furious Assault and casualty tracking all work; verify by recording what was checked in the task notes
+  - Checked 2026-12-09 with `dotnet run` and chrome-devtools: the real link `/l/YV99UC46Y2` resolved through Warmind and imported
+    with no 404s; header "Templars November", Black Templars, Strike Force, 1550 / 2000 pts, Take and Hold; 8 combat
+    units, the three Attached Units named as expected; Crusader Squad loadouts split (Initiate Chainsword 7, Power Fist 4,
+    Neophytes 8); Sword Brethren `inst` loadouts as four lines; Furious Assault shown as an Enhancement (✦) on the other
+    Sword Brethren Squad; weapon-keyword chips open glossary text; removing a Neophyte gave 7/8 and survived a reload.
+    667×315 renders without overflow; at 375×539 `/LivePlay` shows its rotate prompt (landscape-only by design) and
+    `/Import` fits. Seen: a two-mode weapon's loadout label lists both raw mode names (`➤ Plasma pistol - supercharge,
+    ➤ Plasma pistol - standard`).
+- [x] 4.7 Update `.claude/domain-model/army-list-import-pipeline.md` (or replace it) and `.claude/domain-model/rules-glossary-and-popovers.md` for the Warmind path
 
 ## 5. Remove BSData and the old pipelines
 

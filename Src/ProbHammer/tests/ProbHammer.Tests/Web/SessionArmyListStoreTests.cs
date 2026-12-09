@@ -36,6 +36,27 @@ public class SessionArmyListStoreTests
         store.GetOrAssignImportId(session).Should().Be(assigned).And.NotBeEmpty();
     }
 
+    [Fact]
+    public void AWarmindImport_RoundTrips()
+    {
+        var store = new SessionArmyListStore();
+        var session = new FakeSession();
+
+        store.Save(session, new WarmindArmyImport("WMR1abc"));
+
+        store.Load(session).Should().Be(new WarmindArmyImport("WMR1abc"));
+    }
+
+    [Fact]
+    public void AnImportOfARemovedFormat_LoadsAsNoList()
+    {
+        var store = new SessionArmyListStore();
+        var session = new FakeSession();
+        session.SetString("ArmyImport", """{"$type":"retired-format","Anything":1}""");
+
+        store.Load(session).Should().BeNull();
+    }
+
     private sealed class FakeSession : ISession
     {
         private readonly Dictionary<string, byte[]> _values = [];

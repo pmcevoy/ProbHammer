@@ -1,167 +1,133 @@
 using System.Net.Http.Json;
 using FluentAssertions;
 using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using ProbHammer.Core.Domain.Catalogue;
+using ProbHammer.Core.Domain.Import.Warmind;
+using ProbHammer.Tests.Domain.Import.Warmind;
 using ProbHammer.Web.Pages;
+using ProbHammer.Web.Services;
 using static ProbHammer.Tests.Web.ImportTestHelper;
 
 namespace ProbHammer.Tests.Web;
 
-/// <summary>Integration tests for the real `/Import` -> `/LivePlay` flow (army-list-import,
-/// live-play-view's redirect requirement), exercising the actual HTTP pipeline - parsing,
-/// enrichment against the app's bundled BsData snapshot, session storage - rather than any one
-/// piece in isolation. Mirrors LivePlayCasualtyEndpointTests' existing
-/// WebApplicationFactory-based convention.</summary>
+/// <summary>The real `/Import` -> `/LivePlay` flow over HTTP, with Warmind's list-link service replaced by a stub.</summary>
 public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
 {
+    private const string DecemberLink = "https://warmind.online/l/YV99UC46Y2";
+    private const string UnknownLink = "https://warmind.online/l/AAAAAAAAAA";
+    private const string UnreachableLink = "https://warmind.online/l/ZZZZZZZZZZ";
+
+    private static readonly string Templars = WarmindTestData.DecemberTemplarsCode;
+
+    private static readonly string Custodes = WarmindTestData.Encode(
+        """{"n":"Custodes","f":"adeptus-custodes","e":"11e","l":1000,"d":["Shadowkeepers"],"u":[{"i":"custodian-guard","c":{"counts":{"Custodian Guard":4}}}]}""");
+
     private readonly WebApplicationFactory<Program> _factory;
+    private readonly StubLinkClient _links = new();
 
-    public ImportFlowTests(WebApplicationFactory<Program> factory) => _factory = factory;
+    public ImportFlowTests(WebApplicationFactory<Program> factory) =>
+        _factory = factory.WithWebHostBuilder(builder => builder.ConfigureServices(services =>
+            services.Replace(ServiceDescriptor.Singleton<IWarmindListLinkClient>(_links))));
 
-    [Fact]
-    public async Task SuccessfulImport_RedirectsToLivePlay_WhichRendersTheImportedArmy()
+    private sealed class StubLinkClient : IWarmindListLinkClient
     {
-        var client = _factory.CreateClient();
+        public int Calls;
 
-        var response = await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        public Task<string> ResolveAsync(string linkCode, CancellationToken cancellationToken = default)
+        {
+            Interlocked.Increment(ref Calls);
+            return linkCode switch
+            {
+                "YV99UC46Y2" => Task.FromResult(WarmindTestData.DecemberTemplarsCode),
+                "ZZZZZZZZZZ" => throw new WarmindImportException(WarmindListLinkClient.UnreachableMessage),
+                _ => throw new WarmindImportException(WarmindListLinkClient.NotFoundMessage)
+            };
+        }
+    }
 
+    private static async Task<string> HtmlOf(HttpResponseMessage response) =>
+        await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
+
+    private static async Task<string> ImportPageErrorFor(HttpClient client, string pasted)
+    {
+        var response = await ImportAsync(client, pasted);
         response.EnsureSuccessStatusCode();
-        response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/LivePlay");
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("Impulsor");
+        response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/Import");
+        var html = await HtmlOf(response);
+        html.Should().Contain("import-error");
+        return html;
     }
 
     [Fact]
-    public async Task CurrentAppVersionExport_ImportsEveryAttachedUnit()
+    public async Task ASuccessfulShareLinkImport_RedirectsToLivePlay_WhichRendersTheImportedArmy()
     {
         var client = _factory.CreateClient();
 
-        var response = await ImportAsync(client, ReadRealExport("gw-templars-2026-12.txt"));
+        var response = await ImportAsync(client, DecemberLink);
 
         response.EnsureSuccessStatusCode();
         response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/LivePlay");
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("Crusader Squad with Chaplain Grimaldus")
+        (await HtmlOf(response)).Should().Contain("Crusader Squad with Chaplain Grimaldus")
             .And.Contain("Crusader Squad with Marshal")
             .And.Contain("Sword Brethren Squad with High Marshal Helbrecht")
             .And.Contain("Repulsor Executioner");
     }
 
     [Fact]
-    public async Task SuccessfulBattleScribeJsonImport_RedirectsToLivePlay_MatchingTheEquivalentTextImport()
+    public async Task ASuccessfulShareCodeImport_RedirectsToLivePlay_WithoutContactingWarmind()
     {
-        // nr-templars-for-unit-tests.json is the same list as gw-templars-for-unit-tests.txt, exported
-        // from NewRecruit, so both pipelines should render the same army.
         var client = _factory.CreateClient();
 
-        var response = await ImportAsync(client, ReadRealExport("nr-templars-for-unit-tests.json"));
+        var response = await ImportAsync(client, Templars);
 
-        response.EnsureSuccessStatusCode();
         response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/LivePlay");
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("High Marshal Helbrecht").And.Contain("Crusader Squad").And
-            .Contain("Sword Brethren Squad").And.Contain("Impulsor");
+        (await HtmlOf(response)).Should().Contain("Impulsor");
+        _links.Calls.Should().Be(0);
+    }
+
+    [Theory]
+    [InlineData("this is not a Warmind share link or code at all")]
+    [InlineData("WMR1this-is-not-base64")]
+    public async Task UnparseableText_IsReportedOnTheImportPage_WithoutCrashing(string pasted)
+    {
+        await ImportPageErrorFor(_factory.CreateClient(), pasted);
     }
 
     [Fact]
-    public async Task CustodianWardens_ShowAQualifiedFeelNoPainTile_AndNoValuelessFeelNoPainEntry()
+    public async Task AnUnresolvableDatasheet_IsReportedOnTheImportPage_WithoutCrashing()
     {
-        var client = _factory.CreateClient();
+        var code = WarmindTestData.Encode(
+            """{"f":"black-templars","e":"11e","l":1000,"d":[],"u":[{"i":"nonexistent-warboss-xyz","c":{"counts":{}}}]}""");
 
-        var response = await ImportAsync(client, ReadRealExport("nr-custodes-for-unit-tests.json"));
-
-        response.EnsureSuccessStatusCode();
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("Custodian Wardens")
-            .And.Contain("class=\"stat-tile fnp-tile provenance-tile\"")
-            .And.Contain(">Aegis of the Emperor<")
-            .And.Contain("mortal wounds")
-            .And.NotContain("fnp-tile provenance-tile provenance-cond")
-            .And.NotContain(">Feel No Pain<");
+        (await ImportPageErrorFor(_factory.CreateClient(), code)).Should().Contain("nonexistent-warboss-xyz");
     }
 
     [Fact]
-    public async Task CombatDoctrines_OffersItsChoice_ThoughTheExportTrimsTheBsdataText()
+    public async Task AnUnknownLink_IsReportedAsNotFound()
     {
-        var client = _factory.CreateClient();
-
-        var response = await ImportAsync(client, ReadRealExport("nr-templars-for-unit-tests.json"));
-
-        response.EnsureSuccessStatusCode();
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("class=\"apply-section\"")
-            .And.Contain("Devastator Doctrine: the unit&#39;s ranged attacks have [ASSAULT]");
+        (await ImportPageErrorFor(_factory.CreateClient(), UnknownLink)).Should().Contain("was not found");
     }
 
     [Fact]
-    public async Task NonBattleScribeJson_FallsThroughToTheTextPipeline_AndFailsWithItsOwnDiagnostics()
+    public async Task AnUnreachableWarmind_IsReported_SuggestingTheShareCode()
     {
-        var client = _factory.CreateClient();
-
-        var response = await ImportAsync(client, """{"someOtherJson": true}""");
-
-        response.EnsureSuccessStatusCode();
-        response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/Import");
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("import-error");
-    }
-
-    [Fact]
-    public async Task UnparseableText_IsReportedOnTheImportPage_WithoutCrashing()
-    {
-        var client = _factory.CreateClient();
-
-        var response = await ImportAsync(client, "this is not a valid army list export at all");
-
-        response.EnsureSuccessStatusCode();
-        response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/Import");
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("import-error");
-    }
-
-    [Fact]
-    public async Task UnresolvableUnitName_IsReportedOnTheImportPage_WithoutCrashing()
-    {
-        var client = _factory.CreateClient();
-        const string unresolvableExport = """
-                                          Test Army (10 Points)
-
-                                          Orks
-
-                                          Test Detachment (1 Detachment Points)
-                                          Test Disposition
-                                          Incursion (1,000 Points)
-
-                                          CHARACTERS
-
-                                          Nonexistent Ork Warboss Xyz (10 Points)
-                                            • 1x Nonexistent Weapon
-
-                                          Exported with App Version: v2.4.0 (1), Data Version: v925
-                                          """;
-
-        var response = await ImportAsync(client, unresolvableExport);
-
-        response.EnsureSuccessStatusCode();
-        response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/Import");
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("Nonexistent Ork Warboss Xyz");
+        (await ImportPageErrorFor(_factory.CreateClient(), UnreachableLink))
+            .Should().Contain("could not be reached").And.Contain("share code");
     }
 
     [Fact]
     public async Task FailedImport_LeavesAPreviouslySuccessfulSessionImportUntouched()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
 
-        var failedResponse = await ImportAsync(client, "not a valid export");
-        failedResponse.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/Import");
+        await ImportPageErrorFor(client, UnknownLink);
 
         var liveResponse = await client.GetAsync("/LivePlay", TestContext.Current.CancellationToken);
-        liveResponse.EnsureSuccessStatusCode();
         liveResponse.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/LivePlay");
-        var html = await liveResponse.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("Impulsor");
+        (await HtmlOf(liveResponse)).Should().Contain("Impulsor");
     }
 
     [Fact]
@@ -170,16 +136,14 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
         var clientA = _factory.CreateClient();
         var clientB = _factory.CreateClient();
 
-        await ImportAsync(clientA, ReadRealExport("gw-templars-for-unit-tests.txt"));
-        await ImportAsync(clientB, ReadRealExport("nr-custodes-for-unit-tests.json"));
+        await ImportAsync(clientA, Templars);
+        await ImportAsync(clientB, Custodes);
 
-        var htmlA = await (await clientA.GetAsync("/LivePlay", TestContext.Current.CancellationToken))
-            .Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        var htmlB = await (await clientB.GetAsync("/LivePlay", TestContext.Current.CancellationToken))
-            .Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
+        var htmlA = await clientA.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken);
+        var htmlB = await clientB.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken);
 
-        htmlA.Should().Contain("Impulsor").And.NotContain("Vigilator Squad");
-        htmlB.Should().Contain("Vigilator Squad").And.NotContain("Impulsor");
+        htmlA.Should().Contain("Impulsor").And.NotContain("Custodian Guard");
+        htmlB.Should().Contain("Custodian Guard").And.NotContain("Impulsor");
     }
 
     [Fact]
@@ -194,30 +158,29 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
     }
 
     [Fact]
-    public async Task LivePlay_RebuildsFreshOnEveryRequest_AcrossRepeatedRenders()
+    public async Task LivePlay_RebuildsFromTheStoredCode_WithoutContactingWarmindAgain()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, DecemberLink);
 
-        var first = await (await client.GetAsync("/LivePlay", TestContext.Current.CancellationToken))
-            .Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        var second = await (await client.GetAsync("/LivePlay", TestContext.Current.CancellationToken))
-            .Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
+        var first = await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken);
+        var second = await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken);
 
         first.Should().Contain("Impulsor");
         second.Should().Contain("Impulsor");
+        _links.Calls.Should().Be(1);
     }
 
     [Fact]
     public async Task SiteRoot_WithACurrentList_LandsOnLivePlay()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
 
         var response = await client.GetAsync("/", TestContext.Current.CancellationToken);
 
         response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/LivePlay");
-        (await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken)).Should().Contain("Impulsor");
+        (await HtmlOf(response)).Should().Contain("Impulsor");
     }
 
     [Fact]
@@ -231,31 +194,30 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
     }
 
     [Fact]
-    public async Task ImportForm_PostsToImport()
+    public async Task ImportPage_AsksForAWarmindLinkOrCode_AndCreditsWarmind()
     {
-        var client = _factory.CreateClient();
+        var html = await _factory.CreateClient().GetStringAsync("/Import", TestContext.Current.CancellationToken);
 
-        var html = await client.GetStringAsync("/Import", TestContext.Current.CancellationToken);
-
-        html.Should().Contain("<form method=\"post\" action=\"/Import\">");
+        html.Should().Contain("<form method=\"post\" action=\"/Import\">")
+            .And.Contain("Warmind share link or share code")
+            .And.Contain("<a href=\"https://warmind.online\">Warmind</a>");
     }
 
     [Fact]
     public async Task ExpiredForm_ReRendersImport_WithThePasteKept_AndLeavesTheSessionListUnchanged()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
         var staleToken = ExtractAntiForgeryToken(
             await _factory.CreateClient().GetStringAsync("/Import", TestContext.Current.CancellationToken));
 
-        var response = await PostImportAsync(client, ReadRealExport("nr-custodes-for-unit-tests.json"), staleToken);
+        var response = await PostImportAsync(client, UnknownLink, staleToken);
 
         response.StatusCode.Should().Be(System.Net.HttpStatusCode.OK);
         response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/Import");
-        var html = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        html.Should().Contain("This page had expired").And.Contain("Vigilator Squad");
-        (await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken))
-            .Should().Contain("Impulsor").And.NotContain("Vigilator Squad");
+        (await HtmlOf(response)).Should().Contain("This page had expired").And.Contain(UnknownLink);
+        (await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken)).Should().Contain("Impulsor");
+        _links.Calls.Should().Be(0);
     }
 
     [Fact]
@@ -264,12 +226,9 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
         var client = _factory.CreateClient();
         var staleToken = ExtractAntiForgeryToken(
             await _factory.CreateClient().GetStringAsync("/Import", TestContext.Current.CancellationToken));
-        var reRendered =
-            await (await PostImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"), staleToken))
-                .Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
+        var reRendered = await HtmlOf(await PostImportAsync(client, Templars, staleToken));
 
-        var response = await PostImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"),
-            ExtractAntiForgeryToken(reRendered));
+        var response = await PostImportAsync(client, Templars, ExtractAntiForgeryToken(reRendered));
 
         response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/LivePlay");
     }
@@ -280,7 +239,7 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
         var client = _factory.CreateClient();
 
         var response = await client.PostAsync("/Import", new FormUrlEncodedContent(
-                new Dictionary<string, string> { ["ExportText"] = ReadRealExport("gw-templars-for-unit-tests.txt") }),
+                new Dictionary<string, string> { ["ExportText"] = Templars }),
             TestContext.Current.CancellationToken);
 
         response.RequestMessage!.RequestUri!.AbsolutePath.Should().Be("/Import");
@@ -295,11 +254,11 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
     public async Task EachSuccessfulImport_RendersADifferentImportId_StableAcrossRenders()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
         var first = ImportIdOf(await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken));
         var again = ImportIdOf(await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken));
 
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
         var second = ImportIdOf(await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken));
 
         first.Should().NotBeEmpty().And.Be(again);
@@ -319,12 +278,12 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
     public async Task ASuccessfulImport_ResetsPhaseTurnToDefault()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
         await SelectTheirChargeAsync(client);
         TheirChargeIsSelected(await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken))
             .Should().BeTrue();
 
-        await ImportAsync(client, ReadRealExport("nr-custodes-for-unit-tests.json"));
+        await ImportAsync(client, Custodes);
 
         TheirChargeIsSelected(await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken))
             .Should().BeFalse();
@@ -334,13 +293,13 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
     public async Task AFailedOrExpiredImport_KeepsPhaseTurn()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
         await SelectTheirChargeAsync(client);
         var staleToken = ExtractAntiForgeryToken(
             await _factory.CreateClient().GetStringAsync("/Import", TestContext.Current.CancellationToken));
 
-        await ImportAsync(client, "not a valid export");
-        await PostImportAsync(client, ReadRealExport("nr-custodes-for-unit-tests.json"), staleToken);
+        await ImportAsync(client, UnknownLink);
+        await PostImportAsync(client, Custodes, staleToken);
 
         TheirChargeIsSelected(await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken))
             .Should().BeTrue();
@@ -350,7 +309,7 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
     public async Task LivePlay_LinksToImport_AboveTheArmyHeader()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
 
         var html = await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken);
 
@@ -365,7 +324,7 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
         const string backLink = "<a href=\"/LivePlay\">Back to current list</a>";
 
         (await client.GetStringAsync("/Import", TestContext.Current.CancellationToken)).Should().NotContain(backLink);
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
         (await client.GetStringAsync("/Import", TestContext.Current.CancellationToken)).Should().Contain(backLink);
     }
 
@@ -373,7 +332,7 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
     public async Task VisitingImport_WithoutImporting_ChangesNoState()
     {
         var client = _factory.CreateClient();
-        await ImportAsync(client, ReadRealExport("gw-templars-for-unit-tests.txt"));
+        await ImportAsync(client, Templars);
         await SelectTheirChargeAsync(client);
         var before = ImportIdOf(await client.GetStringAsync("/LivePlay", TestContext.Current.CancellationToken));
 

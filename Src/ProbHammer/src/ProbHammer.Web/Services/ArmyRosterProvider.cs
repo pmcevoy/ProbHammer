@@ -1,8 +1,10 @@
 using ProbHammer.Core.Domain.Catalogue;
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Rules;
+using ProbHammer.Core.Domain.Catalogue.Warmind;
 using ProbHammer.Core.Domain.Import;
 using ProbHammer.Core.Domain.Import.BattleScribe;
+using ProbHammer.Core.Domain.Import.Warmind;
 using ProbHammer.Core.Domain.Roster;
 
 namespace ProbHammer.Web.Services;
@@ -32,6 +34,7 @@ public sealed record ArmyRosterBuildResult(ArmyRoster Roster, RuleGlossary Gloss
 public sealed class ArmyRosterProvider(
     BsdataCatalogueCache cache,
     IBsdataCatalogueSource source,
+    WarmindCatalogue warmind,
     AbilityClassificationCatalogue classifications)
     : IArmyRosterProvider
 {
@@ -41,12 +44,22 @@ public sealed class ArmyRosterProvider(
         {
             TextArmyImport text => BuildFromText(text.ParsedArmyList),
             BattleScribeArmyImport battleScribe => BuildFromBattleScribe(battleScribe),
+            WarmindArmyImport warmindImport => BuildFromWarmind(warmindImport.ShareCode),
             _ => throw new ArgumentOutOfRangeException(nameof(import), import,
                 "Unrecognized StoredArmyImport variant.")
         };
 
         DetachmentRuleInboundAbilityResolver.Apply(result.Roster.Units, result.Roster.Detachments, classifications);
         return result;
+    }
+
+    private ArmyRosterBuildResult BuildFromWarmind(string shareCode)
+    {
+        var list = WarmindShareCode.Decode(shareCode);
+        var roster = WarmindRosterMapper.Map(list, warmind);
+        var glossary = WarmindRuleGlossaryBuilder.Build(warmind.FindFaction(list.Faction)!, list.Detachments,
+            warmind.WeaponKeywords);
+        return new ArmyRosterBuildResult(roster, glossary);
     }
 
     private ArmyRosterBuildResult BuildFromText(ParsedArmyList parsedArmyList)

@@ -11,7 +11,7 @@
     }
 
     <h1>Import Army List</h1>
-    <p>Paste a GW-app 11th-edition army-list export below.</p>
+    <p>Paste a Warmind share link or share code below. In Warmind, open your list and choose Share.</p>
 
     @if (Model.ErrorMessage != null)
     {
@@ -19,7 +19,12 @@
     }
 
     <form method="post" asp-page="/Import">
-        <textarea asp-for="ExportText" rows="20" placeholder="Paste your exported army list here..."></textarea>
+        <textarea asp-for="ExportText" rows="6" placeholder="https://warmind.online/l/… or WMR1…"></textarea>
         <button type="submit">Import</button>
     </form>
+
+    <p class="import-credit">
+        Army lists and rules text come from <a href="https://warmind.online">Warmind</a>, a fan-made 11th
+        edition list builder.
+    </p>
 </main>
