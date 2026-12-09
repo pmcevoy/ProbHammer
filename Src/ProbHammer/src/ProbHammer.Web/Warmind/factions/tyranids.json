@@ -933,6 +933,9 @@
         "Barbed Hierodule",
         "Frame"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Barbed Hierodule",
@@ -1043,6 +1046,9 @@
         "Great Devourer",
         "Barbgaunts"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Barbgaunt",
@@ -1150,6 +1156,9 @@
         "Infantry",
         "Great Devourer",
         "Biovores"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -1275,6 +1284,9 @@
         "Synapse",
         "Broodlord"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Broodlord",
@@ -1378,6 +1390,9 @@
         "Monster",
         "Great Devourer",
         "Carnifexes"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -1806,6 +1821,9 @@
         "Vanguard Invader",
         "Deathleaper"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Deathleaper",
@@ -1915,6 +1933,9 @@
         "Dimachaeron",
         "Frame"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Dimachaeron",
@@ -2006,6 +2027,9 @@
         "Monster",
         "Great Devourer",
         "Exocrine"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -2123,6 +2147,9 @@
         "Vanguard Invader",
         "Gargoyles"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Gargoyles",
@@ -2234,6 +2261,9 @@
         "Vanguard Invader",
         "Genestealers"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Genestealers",
@@ -2324,6 +2354,9 @@
         "Great Devourer",
         "Vanguard Invader",
         "Harpy"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -2509,6 +2542,9 @@
         "Great Devourer",
         "Harridan"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Harridan",
@@ -2627,6 +2663,9 @@
         "Great Devourer",
         "Harvester",
         "Haruspex"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -2767,6 +2806,9 @@
         "Great Devourer",
         "Frame",
         "Hierophant"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -2946,6 +2988,9 @@
         "Great Devourer",
         "Vanguard Invader",
         "Hive Crone"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -3135,6 +3180,9 @@
         "Great Devourer",
         "Hive Guard"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Hive Guard",
@@ -3290,6 +3338,9 @@
         "Great Devourer",
         "Synapse",
         "Hive Tyrant"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -3614,6 +3665,9 @@
         "Endless Multitude",
         "Hormagaunts"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Hormagaunts",
@@ -3697,6 +3751,9 @@
         "Character",
         "Synapse",
         "Hyperadapted Raveners"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -3903,6 +3960,9 @@
         "Vanguard Invader",
         "Lictor"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Lictor",
@@ -4006,6 +4066,9 @@
         "Synapse",
         "Malanthrope"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Malanthrope",
@@ -4101,6 +4164,9 @@
         "Great Devourer",
         "Synapse",
         "Maleceptor"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -4246,6 +4312,9 @@
         "Burrower",
         "Mawloc"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Mawloc",
@@ -4361,6 +4430,9 @@
         "Great Devourer",
         "Mucolid Spores"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Mucolid Spore",
@@ -4425,6 +4497,9 @@
         "Great Devourer",
         "Endless Multitude",
         "Neurogaunts"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -4537,6 +4612,9 @@
         "Synapse",
         "Neurolictor"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Neurolictor",
@@ -4648,6 +4726,9 @@
         "Great Devourer",
         "Synapse",
         "Neurotyrant"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -4780,6 +4861,9 @@
         "Synapse",
         "Harvester",
         "Norn Assimilator"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -4930,6 +5014,9 @@
         "Great Devourer",
         "Synapse",
         "Norn Emissary"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -5139,6 +5226,9 @@
         "Great Devourer",
         "Old One Eye"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Old One Eye",
@@ -5254,6 +5344,9 @@
         "Vanguard Invader",
         "Synapse",
         "Parasite of Mortrex"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -5381,6 +5474,9 @@
         "Smoke",
         "Psychophage"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Psychophage",
@@ -5504,6 +5600,9 @@
         "Harvester",
         "Pyrovores"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Pyrovores",
@@ -5624,6 +5723,9 @@
         "Burrowers",
         "Raveners"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Raveners",
@@ -5708,6 +5810,9 @@
         "Great Devourer",
         "Harvester",
         "Ripper Swarms"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -5841,6 +5946,9 @@
         "Great Devourer",
         "Screamer-Killer"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Screamer-killer",
@@ -5949,6 +6057,9 @@
         "Great Devourer",
         "Scythed Hierodule",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -6060,6 +6171,9 @@
         "Great Devourer",
         "Fly",
         "Sky-slasher Swarms"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -6185,6 +6299,9 @@
         "Great Devourer",
         "Spore Mines"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Spore Mine",
@@ -6248,6 +6365,9 @@
         "Monster",
         "Great Devourer",
         "Sporocyst"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -6356,6 +6476,9 @@
         "Great Devourer",
         "Endless Multitude",
         "Termagants"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -6666,6 +6789,9 @@
         "Synapse",
         "Tervigon"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Tervigon",
@@ -6848,6 +6974,9 @@
         "Burrower",
         "The Red Terror"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "The Red Terror",
@@ -6966,6 +7095,9 @@
         "Psyker",
         "Hive Tyrant",
         "The Swarmlord"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -7102,6 +7234,9 @@
         "Frame",
         "Toxicrene"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Toxicrene",
@@ -7222,6 +7357,9 @@
         "Burrower",
         "Trygon"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Trygon",
@@ -7333,6 +7471,9 @@
         "Great Devourer",
         "Synapse",
         "Tyranid Prime with Lash Whip"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -7476,6 +7617,9 @@
         "Great Devourer",
         "Synapse"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Tyranid Prime",
@@ -7595,6 +7739,9 @@
         "Tyranid Warriors with Ranged Bio-weapons",
         "Synapse",
         "Great Devourer"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -7997,6 +8144,9 @@
         "Frame",
         "Tyrannocyte"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Tyrannocyte",
@@ -8107,6 +8257,9 @@
         "Great Devourer",
         "Frame",
         "Tyrannofex"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -8320,6 +8473,9 @@
         "Great Devourer",
         "Tyrant Guard"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Tyrant Guard",
@@ -8472,6 +8628,9 @@
         "Great Devourer",
         "Venomthropes"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Venomthropes",
@@ -8560,6 +8719,9 @@
         "Great Devourer",
         "Vanguard Invader",
         "Von Ryan's Leapers"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -8662,6 +8824,9 @@
         "Vanguard Invader",
         "Hive Tyrant",
         "Winged Hive Tyrant"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {
@@ -8896,6 +9061,9 @@
         "Vanguard Invader",
         "Winged Tyranid Prime"
       ],
+      "factionKeywords": [
+        "Tyranids"
+      ],
       "statlines": [
         {
           "label": "Winged Tyranid Prime",
@@ -8994,6 +9162,9 @@
         "Great Devourer",
         "Synapse",
         "Zoanthropes"
+      ],
+      "factionKeywords": [
+        "Tyranids"
       ],
       "statlines": [
         {

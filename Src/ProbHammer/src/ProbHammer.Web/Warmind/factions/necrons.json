@@ -1118,6 +1118,9 @@
         "Frame",
         "Annihilation Barge"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Annihilation Barge",
@@ -1303,6 +1306,9 @@
         "Noble",
         "Anrakyr the Traveller"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Anrakyr the Traveller",
@@ -1424,6 +1430,9 @@
         "Epic Hero",
         "Fly",
         "C'tan Shard of the Deceiver"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -1560,6 +1569,9 @@
         "Epic Hero",
         "Fly",
         "C'tan Shard of the Nightbringer"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -1710,6 +1722,9 @@
         "Epic Hero",
         "Fly",
         "C'tan Shard of the Void Dragon"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -1919,6 +1934,9 @@
         "Beasts",
         "Canoptek Acanthrites"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Canoptek Acanthrites",
@@ -2029,6 +2047,9 @@
         "Walker",
         "Canoptek",
         "Doomstalker"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -2176,6 +2197,9 @@
         "Canoptek",
         "Macrocytes",
         "Beasts"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -2391,6 +2415,9 @@
         "Canoptek",
         "Reanimator"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Canoptek Reanimator",
@@ -2494,6 +2521,9 @@
         "Canoptek",
         "Scarab Swarms"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Canoptek Scarab Swarms",
@@ -2582,6 +2612,9 @@
         "Fly",
         "Canoptek",
         "Spyders"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -2742,6 +2775,9 @@
         "Tomb Crawlers",
         "Beasts"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Canoptek Tomb Crawlers",
@@ -2892,6 +2928,9 @@
         "Tomb Sentinel",
         "Canoptek Tomb Sentinel"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Canoptek Tomb Sentinel",
@@ -3006,6 +3045,9 @@
         "Canoptek",
         "Tomb Stalker",
         "Canoptek Tomb Stalker"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -3125,6 +3167,9 @@
         "Canoptek",
         "Wraiths",
         "Beasts"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -3317,6 +3362,9 @@
         "Frame",
         "Noble",
         "Catacomb Command Barge"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -3554,6 +3602,9 @@
         "Cryptek",
         "Chronomancer"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Chronomancer",
@@ -3672,6 +3723,9 @@
         "Frame",
         "Convergence of Dominion"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Convergence of Dominion",
@@ -3766,6 +3820,9 @@
       "keywords": [
         "Infantry",
         "Cryptothralls"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -3871,6 +3928,9 @@
       "keywords": [
         "Infantry",
         "Deathmarks"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -3984,6 +4044,9 @@
         "Aircraft",
         "Fly",
         "Doom Scythe"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -4123,6 +4186,9 @@
         "Fly",
         "Frame",
         "Doomsday Ark"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -4267,6 +4333,9 @@
         "Infantry",
         "Flayed Ones"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Flayed Ones",
@@ -4363,6 +4432,9 @@
         "Titanic",
         "Gauss Pylon",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -4492,6 +4564,9 @@
         "Character",
         "Cryptek",
         "Geomancer"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -4642,6 +4717,9 @@
         "Frame",
         "Ghost Ark"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Ghost Ark",
@@ -4758,6 +4836,9 @@
         "Character",
         "Destroyer Cult",
         "Hexmark Destroyer"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -4876,6 +4957,9 @@
         "Epic Hero",
         "Cryptek",
         "Illuminor Szeras"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -5016,6 +5100,9 @@
         "Infantry",
         "Battleline",
         "Immortals"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -5172,6 +5259,9 @@
         "Noble",
         "Imotekh the Stormlord"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Imotekh the Stormlord",
@@ -5319,6 +5409,9 @@
         "Destroyer Cult",
         "Lokhust Destroyers"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Lokhust Destroyers",
@@ -5433,6 +5526,9 @@
         "Fly",
         "Destroyer Cult",
         "Lokhust Heavy Destroyers"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -5596,6 +5692,9 @@
         "Fly",
         "Destroyer Cult",
         "Lokhust Lord"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -5775,6 +5874,9 @@
         "Noble",
         "Lord"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Lord",
@@ -5944,6 +6046,9 @@
         "Infantry",
         "Lychguard"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Lychguard",
@@ -6074,6 +6179,9 @@
         "Towering",
         "Frame",
         "Monolith"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -6264,6 +6372,9 @@
         "Battleline",
         "Necron Warriors"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Necron Warriors",
@@ -6416,6 +6527,9 @@
         "Epic Hero",
         "Destroyer Cult",
         "Nekrosor Ammentar"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -6575,6 +6689,9 @@
         "Noble",
         "Nemesor Zahndrekh"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Nemesor Zahndrekh",
@@ -6689,6 +6806,9 @@
         "Fly",
         "Transport",
         "Night Scythe"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -6819,6 +6939,9 @@
         "Fly",
         "Night Shroud"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Night Shroud",
@@ -6933,6 +7056,9 @@
         "Towering",
         "Frame",
         "Obelisk"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -7050,6 +7176,9 @@
         "Destroyer Cult",
         "Ophydian Destroyers"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Ophydian Destroyers",
@@ -7148,6 +7277,9 @@
         "Chronomancer",
         "Orikan the Diviner"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Orikan the Diviner",
@@ -7243,6 +7375,9 @@
         "Character",
         "Noble",
         "Overlord"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -7473,6 +7608,9 @@
         "Overlord",
         "Overlord with Translocation Shroud"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Overlord with Translocation Shroud",
@@ -7573,6 +7711,9 @@
         "Character",
         "Cryptek",
         "Plasmancer"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -7684,6 +7825,9 @@
         "Cryptek",
         "Psychomancer"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Psychomancer",
@@ -7792,6 +7936,9 @@
         "Infantry",
         "Character",
         "Royal Warden"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -7909,6 +8056,9 @@
         "Sentry Pylon",
         "Frame",
         "Sentry Pylons"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -8079,6 +8229,9 @@
         "Towering",
         "Frame",
         "Seraptek Heavy Construct"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -8289,6 +8442,9 @@
         "Destroyer Cult",
         "Skorpekh Destroyers"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Skorpekh Destroyers",
@@ -8380,6 +8536,9 @@
         "Character",
         "Destroyer Cult",
         "Skorpekh Lord"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -8521,6 +8680,9 @@
         "Cryptek",
         "Technomancer"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Technomancer",
@@ -8630,6 +8792,9 @@
         "Vehicle",
         "Fly",
         "Tesseract Ark"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -8879,6 +9044,9 @@
         "Frame",
         "Tesseract Vault"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Tesseract Vault",
@@ -9089,6 +9257,9 @@
         "Epic Hero",
         "Triarch",
         "The Silent King"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -9319,6 +9490,9 @@
         "Mounted",
         "Fly",
         "Tomb Blades"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -9553,6 +9727,9 @@
         "Frame",
         "Tomb Citadel Walls"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Tomb Citadel Walls",
@@ -9732,6 +9909,9 @@
         "Fly",
         "Transcendent C'tan"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Transcendent C'tan",
@@ -9870,6 +10050,9 @@
         "Noble",
         "Trazyn the Infinite"
       ],
+      "factionKeywords": [
+        "Necrons"
+      ],
       "statlines": [
         {
           "label": "Trazyn the Infinite",
@@ -9966,6 +10149,9 @@
         "Fly",
         "Triarch",
         "Praetorians"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -10142,6 +10328,9 @@
         "Frame",
         "Triarch",
         "Stalker"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {
@@ -10363,6 +10552,9 @@
         "Character",
         "Epic Hero",
         "Vargard Obyron"
+      ],
+      "factionKeywords": [
+        "Necrons"
       ],
       "statlines": [
         {

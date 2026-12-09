@@ -841,6 +841,9 @@
         "Aeldari",
         "Archon"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Archon",
@@ -1096,6 +1099,9 @@
         "Beasts",
         "Beastmaster"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Beastmaster",
@@ -1350,6 +1356,9 @@
         "Aeldari",
         "Kabal",
         "Infantry"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -1624,6 +1633,9 @@
         "Fly",
         "Cronos"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Cronos",
@@ -1797,6 +1809,9 @@
         "Blades for Hire",
         "Drazhar"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Drazhar",
@@ -1921,6 +1936,9 @@
         "Aeldari",
         "Haemonculus Covens",
         "Infantry"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -2090,6 +2108,9 @@
         "Infantry",
         "Haemonculus"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Haemonculus",
@@ -2225,6 +2246,9 @@
         "Aeldari",
         "Grenades",
         "Hand of the Archon"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -2821,6 +2845,9 @@
         "Fly",
         "Hellions"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Hellions",
@@ -3163,6 +3190,9 @@
         "Blades for Hire",
         "Incubi"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Incubi",
@@ -3360,6 +3390,9 @@
         "Battleline",
         "Infantry",
         "Kabalite Warriors"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -3795,6 +3828,9 @@
         "Epic Hero",
         "Lady Malys"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Lady Malys",
@@ -3931,6 +3967,9 @@
         "Infantry",
         "Lelith Hesperax"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Lelith Hesperax",
@@ -4037,6 +4076,9 @@
         "Infantry",
         "Blades for Hire",
         "Mandrakes"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -4212,6 +4254,9 @@
         "Transport",
         "Frame",
         "Raider"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -4395,6 +4440,9 @@
         "Frame",
         "Ravager"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Ravager",
@@ -4556,6 +4604,9 @@
         "Aeldari",
         "Raven Strike Fighter"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Raven Strike Fighter",
@@ -4699,6 +4750,9 @@
         "Vehicle",
         "Fly",
         "Razorwing Jetfighter"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -5013,6 +5067,9 @@
         "Aeldari",
         "Reaper"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Reaper",
@@ -5188,6 +5245,9 @@
         "Fly",
         "Mounted",
         "Reavers"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -5547,6 +5607,9 @@
         "Jump Pack",
         "Blades for Hire",
         "Scourges with Heavy Weapons"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -6013,6 +6076,9 @@
         "Blades for Hire",
         "Scourges with Shardcarbines"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Scourges",
@@ -6358,6 +6424,9 @@
         "Infantry",
         "Succubus"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Succubus",
@@ -6459,6 +6528,9 @@
         "Monster",
         "Fly",
         "Talos"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -6853,6 +6925,9 @@
         "Aeldari",
         "Tantalus"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Tantalus",
@@ -6991,6 +7066,9 @@
         "Epic Hero",
         "Infantry"
       ],
+      "factionKeywords": [
+        "Drukhari"
+      ],
       "statlines": [
         {
           "label": "Urien Rakarth",
@@ -7128,6 +7206,9 @@
         "Vehicle",
         "Frame",
         "Venom"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -7327,6 +7408,9 @@
         "Vehicle",
         "Fly",
         "Voidraven Bomber"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -7552,6 +7636,9 @@
         "Battleline",
         "Infantry",
         "Wracks"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {
@@ -8200,6 +8287,9 @@
         "Infantry",
         "Grenades",
         "Wyches"
+      ],
+      "factionKeywords": [
+        "Drukhari"
       ],
       "statlines": [
         {

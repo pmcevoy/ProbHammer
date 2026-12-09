@@ -727,6 +727,9 @@
         "Acastus",
         "Frame"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Acastus Knight Asterius",
@@ -915,6 +918,9 @@
         "Acastus",
         "Knight Porphyrion",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -1203,6 +1209,9 @@
         "Helverin",
         "Armiger"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Armiger Helverin",
@@ -1385,6 +1394,9 @@
         "Imperium",
         "Armiger",
         "Moirax"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -1929,6 +1941,9 @@
         "Warglaive",
         "Armiger"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Armiger Warglaive",
@@ -2141,6 +2156,9 @@
         "Towering",
         "Questoris",
         "Canis Rex"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -2388,6 +2406,9 @@
         "Cerastus",
         "Knight Acheron"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Cerastus Knight Acheron",
@@ -2566,6 +2587,9 @@
         "Imperium",
         "Cerastus",
         "Knight Atrapos"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -2806,6 +2830,9 @@
         "Cerastus",
         "Knight Castigator"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Cerastus Knight Castigator",
@@ -2954,6 +2981,9 @@
         "Imperium",
         "Knight Lancer",
         "Cerastus"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -3109,6 +3139,9 @@
         "Imperium",
         "Dominus",
         "Knight Castellan"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -3419,6 +3452,9 @@
         "Imperium",
         "Questoris",
         "Knight Crusader"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -3825,6 +3861,9 @@
         "Questoris",
         "Knight Defender"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Knight Defender",
@@ -4069,6 +4108,9 @@
         "Imperium",
         "Bellatus",
         "Knight Destrier"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -4445,6 +4487,9 @@
         "Imperium",
         "Questoris",
         "Knight Errant"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -4826,6 +4871,9 @@
         "Questoris",
         "Knight Gallant"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Knight Gallant",
@@ -5177,6 +5225,9 @@
         "Imperium",
         "Questoris",
         "Knight Paladin"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -5570,6 +5621,9 @@
         "Imperium",
         "Questoris",
         "Knight Preceptor"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -6002,6 +6056,9 @@
         "Dominus",
         "Knight Valiant"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Knight Valiant",
@@ -6287,6 +6344,9 @@
         "Imperium",
         "Questoris",
         "Knight Warden"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -6690,6 +6750,9 @@
         "Questoris",
         "Knight Magaera"
       ],
+      "factionKeywords": [
+        "Imperial Knights"
+      ],
       "statlines": [
         {
           "label": "Questoris Knight Magaera",
@@ -6959,6 +7022,9 @@
         "Imperium",
         "Questoris",
         "Knight Styrix"
+      ],
+      "factionKeywords": [
+        "Imperial Knights"
       ],
       "statlines": [
         {
@@ -7231,6 +7297,9 @@
         "Imperium",
         "Adeptus Titanicus",
         "Reaver Titan"
+      ],
+      "factionKeywords": [
+        "Adeptus Titanicus"
       ],
       "statlines": [
         {
@@ -7715,6 +7784,9 @@
         "Imperium",
         "Adeptus Titanicus",
         "Warbringer Nemesis Titan"
+      ],
+      "factionKeywords": [
+        "Adeptus Titanicus"
       ],
       "statlines": [
         {
@@ -8247,6 +8319,9 @@
         "Adeptus Titanicus",
         "Warhound Titan"
       ],
+      "factionKeywords": [
+        "Adeptus Titanicus"
+      ],
       "statlines": [
         {
           "label": "Warhound Titan",
@@ -8692,6 +8767,9 @@
         "Imperium",
         "Adeptus Titanicus",
         "Warlord Titan"
+      ],
+      "factionKeywords": [
+        "Adeptus Titanicus"
       ],
       "statlines": [
         {

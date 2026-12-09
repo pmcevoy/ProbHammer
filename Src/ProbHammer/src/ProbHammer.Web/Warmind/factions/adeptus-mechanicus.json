@@ -954,6 +954,9 @@
         "Skitarii",
         "Archaeopter Fusilave"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Archaeopter Fusilave",
@@ -1091,6 +1094,9 @@
         "Fly",
         "Imperium",
         "Archaeopter Stratoraptor"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -1282,6 +1288,9 @@
         "Transport",
         "Archaeopter Transvector"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Archaeopter Transvector",
@@ -1433,6 +1442,9 @@
         "Cult Mechanicus",
         "Mobile",
         "Belisarius Cawl"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -1622,6 +1634,9 @@
         "Infantry",
         "Cult Mechanicus"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Corpuscarii Electro-Priests",
@@ -1745,6 +1760,9 @@
         "Vehicle",
         "Cybernetica Datasmith"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Cybernetica Datasmith",
@@ -1865,6 +1883,9 @@
         "Imperium",
         "Cult Mechanicus"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Fulgurite Electro-Priests",
@@ -1958,6 +1979,9 @@
         "Skitarii",
         "Hastarii",
         "Exterminators"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -2205,6 +2229,9 @@
         "Hastarii",
         "Fusiliers"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Hastarii Fusilier Alpha",
@@ -2404,6 +2431,9 @@
         "Imperium",
         "Ironstrider Ballistarii"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Ironstrider Ballistarii",
@@ -2574,6 +2604,9 @@
         "Walker",
         "Legio Cybernetica",
         "Kastelan Robots"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -2862,6 +2895,9 @@
         "Imperium",
         "Cult Mechanicus"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Kataphron Breachers",
@@ -3061,6 +3097,9 @@
         "Infantry",
         "Imperium",
         "Cult Mechanicus"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -3311,6 +3350,9 @@
         "Skitarii",
         "Smoke",
         "Onager Dunecrawler"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -3669,6 +3711,9 @@
         "Skitarii",
         "Pteraxii"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Pteraxii Skystalkers",
@@ -3852,6 +3897,9 @@
         "Jump Pack",
         "Skitarii",
         "Pteraxii"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -4050,6 +4098,9 @@
         "Infantry",
         "Imperium",
         "Skitarii"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -4315,6 +4366,9 @@
         "Secutarii Peltasts",
         "Skitarii",
         "Imperium"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -4613,6 +4667,9 @@
         "Mounted",
         "Serberys Raiders"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Serberys Raiders",
@@ -4816,6 +4873,9 @@
         "Skitarii",
         "Mounted",
         "Serberys Sulphurhounds"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -5113,6 +5173,9 @@
         "Cult Mechanicus",
         "Tech-Priest",
         "Servitor Battleclade"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -5468,6 +5531,9 @@
         "Sicarian",
         "Infiltrators"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Sicarian Infiltrators",
@@ -5735,6 +5801,9 @@
         "Skitarii",
         "Sicarian"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Sicarian Ruststalkers",
@@ -5944,6 +6013,9 @@
         "Character",
         "Infantry"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Skitarii Marshal",
@@ -6068,6 +6140,9 @@
         "Infantry",
         "Skitarii",
         "Battleline"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -6445,6 +6520,9 @@
         "Infantry",
         "Skitarii",
         "Battleline"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -6826,6 +6904,9 @@
         "Frame",
         "Skorpius Disintegrator"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Skorpius Disintegrator",
@@ -7042,6 +7123,9 @@
         "Frame",
         "Skorpius Dunerider"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Skorpius Dunerider",
@@ -7167,6 +7251,9 @@
         "Sydonian",
         "Dragoons with Radium Jezzails",
         "Smoke"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -7330,6 +7417,9 @@
         "Dragoons with Taser Lances",
         "Smoke"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Sydonian Dragoons (Radium Jezzail)",
@@ -7468,6 +7558,9 @@
         "Sydonian",
         "Character",
         "Skatros"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -7676,6 +7769,9 @@
         "Character",
         "Infantry",
         "Cult Mechanicus"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -7937,6 +8033,9 @@
         "Infantry",
         "Cult Mechanicus"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Tech-Priest Enginseer",
@@ -8097,6 +8196,9 @@
         "Character",
         "Infantry",
         "Cult Mechanicus"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -8274,6 +8376,9 @@
         "Cult Mechanicus",
         "Technoarcheologist"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Technoarcheologist",
@@ -8410,6 +8515,9 @@
         "Dedicated Transport",
         "Terrax-pattern Termite",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {
@@ -8647,6 +8755,9 @@
         "Mobile",
         "Thulia Ghuld"
       ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
+      ],
       "statlines": [
         {
           "label": "Thulia Ghuld",
@@ -8829,6 +8940,9 @@
         "Epic Hero",
         "X-101",
         "Cult Mechanicus"
+      ],
+      "factionKeywords": [
+        "Adeptus Mechanicus"
       ],
       "statlines": [
         {

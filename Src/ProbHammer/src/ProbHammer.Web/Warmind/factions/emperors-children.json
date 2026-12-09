@@ -905,6 +905,9 @@
         "Land Raider",
         "Frame"
       ],
+      "factionKeywords": [
+        "Emperor’s Children"
+      ],
       "statlines": [
         {
           "label": "Chaos Land Raider",
@@ -1159,6 +1162,9 @@
         "Smoke",
         "Slaanesh",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -1428,6 +1434,9 @@
         "Slaanesh",
         "Chaos Spawn"
       ],
+      "factionKeywords": [
+        "Emperor’s Children"
+      ],
       "statlines": [
         {
           "label": "Chaos Spawn",
@@ -1509,6 +1518,9 @@
         "Terminator",
         "Slaanesh",
         "Terminator Squad"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -2125,6 +2137,9 @@
         "Slaanesh",
         "Daemon Prince"
       ],
+      "factionKeywords": [
+        "Emperor’s Children"
+      ],
       "statlines": [
         {
           "label": "Daemon Prince of Slaanesh",
@@ -2265,6 +2280,9 @@
         "Fly",
         "Daemon Prince with Wings"
       ],
+      "factionKeywords": [
+        "Emperor’s Children"
+      ],
       "statlines": [
         {
           "label": "Daemon Prince of Slaanesh with Wings",
@@ -2404,6 +2422,9 @@
         "Slaanesh",
         "Summoned",
         "Daemonettes",
+        "Legions of Excess"
+      ],
+      "factionKeywords": [
         "Legions of Excess"
       ],
       "statlines": [
@@ -2555,6 +2576,9 @@
         "Daemon",
         "Slaanesh",
         "Defiler"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -3058,6 +3082,9 @@
         "Fiends",
         "Legions of Excess"
       ],
+      "factionKeywords": [
+        "Legions of Excess"
+      ],
       "statlines": [
         {
           "label": "Fiends",
@@ -3173,6 +3200,9 @@
         "Chaos",
         "Slaanesh",
         "Flawless Blades"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -3290,6 +3320,9 @@
         "Character",
         "Mobile",
         "Fulgrim"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -3488,6 +3521,9 @@
         "Slaanesh",
         "Heldrake"
       ],
+      "factionKeywords": [
+        "Emperor’s Children"
+      ],
       "statlines": [
         {
           "label": "Heldrake",
@@ -3657,6 +3693,9 @@
         "Chaos",
         "Slaanesh",
         "Infractors"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -3954,6 +3993,9 @@
         "Keeper of Secrets",
         "Legions of Excess"
       ],
+      "factionKeywords": [
+        "Legions of Excess"
+      ],
       "statlines": [
         {
           "label": "Keeper of Secrets",
@@ -4217,6 +4259,9 @@
         "Chaos",
         "Slaanesh",
         "Lord Exultant"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -4567,6 +4612,9 @@
         "Slaanesh",
         "Lord Kakophonist"
       ],
+      "factionKeywords": [
+        "Emperor’s Children"
+      ],
       "statlines": [
         {
           "label": "Lord Kakophonist",
@@ -4744,6 +4792,9 @@
         "Slaanesh",
         "Lucius the Eternal"
       ],
+      "factionKeywords": [
+        "Emperor’s Children"
+      ],
       "statlines": [
         {
           "label": "Lucius the Eternal",
@@ -4874,6 +4925,9 @@
         "Daemon",
         "Slaanesh",
         "Maulerfiend"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -5034,6 +5088,9 @@
         "Chaos",
         "Slaanesh",
         "Noise Marines"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {
@@ -5322,6 +5379,9 @@
         "Seekers",
         "Legions of Excess"
       ],
+      "factionKeywords": [
+        "Legions of Excess"
+      ],
       "statlines": [
         {
           "label": "Seeker",
@@ -5520,6 +5580,9 @@
         "Slaanesh",
         "Summoned",
         "Shalaxi Helbane",
+        "Legions of Excess"
+      ],
+      "factionKeywords": [
         "Legions of Excess"
       ],
       "statlines": [
@@ -5740,6 +5803,9 @@
         "Grenades",
         "Sorcerer"
       ],
+      "factionKeywords": [
+        "Emperor’s Children"
+      ],
       "statlines": [
         {
           "label": "Sorcerer",
@@ -5916,6 +5982,9 @@
         "Chaos",
         "Slaanesh",
         "Tormentors"
+      ],
+      "factionKeywords": [
+        "Emperor’s Children"
       ],
       "statlines": [
         {

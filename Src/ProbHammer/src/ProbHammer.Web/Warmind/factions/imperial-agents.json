@@ -548,6 +548,9 @@
         "Aquila Kill Team",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Kill Team Sergeant",
@@ -1338,6 +1341,9 @@
         "Callidus Assassin",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Callidus Assassin",
@@ -1484,6 +1490,9 @@
         "Corvus Blackstar",
         "Agents of the Imperium",
         "Smoke"
+      ],
+      "factionKeywords": [
+        "Agents of the Imperium"
       ],
       "statlines": [
         {
@@ -1761,6 +1770,9 @@
         "Culexus Assassin",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Culexus Assassin",
@@ -1913,6 +1925,9 @@
         "Daemonhost",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Daemonhost",
@@ -2042,6 +2057,9 @@
         "Imperium",
         "Retinue",
         "Damned Legionnaires",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -2619,6 +2637,9 @@
         "Ordo Xenos",
         "Deathwatch",
         "Kill Team",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -3447,6 +3468,9 @@
         "Ordo Xenos",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Deathwatch Terminator Sergeant",
@@ -4144,6 +4168,9 @@
         "Eversor Assassin",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Eversor Assassin",
@@ -4286,6 +4313,9 @@
         "Retinue",
         "Adeptus Arbites",
         "Exaction Squad",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -4725,6 +4755,9 @@
         "Ordo Xenos",
         "Retinue",
         "Kill Team",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -5366,6 +5399,9 @@
         "Grey Knights Terminator Squad",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Grey Knights Terminator Squad",
@@ -5653,6 +5689,9 @@
         "Smoke",
         "Voidfarers",
         "Imperial Navy Breachers",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -6240,6 +6279,9 @@
         "Imperial Rhino",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Imperial Rhino",
@@ -6398,6 +6440,9 @@
         "Kill Team",
         "Retinue",
         "Ordo Xenos",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -6985,6 +7030,9 @@
         "Inquisitor",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Inquisitor",
@@ -7298,6 +7346,9 @@
         "Ordo Malleus",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Inquisitor Coteaz",
@@ -7475,6 +7526,9 @@
         "Ordo Xenos",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Inquisitor Draxus",
@@ -7644,6 +7698,9 @@
         "Ordo Xenos",
         "Agents of the Imperium",
         "Inquisitor Eisenhorn"
+      ],
+      "factionKeywords": [
+        "Agents of the Imperium"
       ],
       "statlines": [
         {
@@ -7821,6 +7878,9 @@
         "Ordo Hereticus",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Inquisitor Greyfax",
@@ -7994,6 +8054,9 @@
         "Inquisitor",
         "Agents of the Imperium",
         "Inquisitor in Terminator Armour"
+      ],
+      "factionKeywords": [
+        "Agents of the Imperium"
       ],
       "statlines": [
         {
@@ -8309,6 +8372,9 @@
         "Agents of the Imperium",
         "Inquisitor Karamazov"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Inquisitor Karamazov",
@@ -8427,6 +8493,9 @@
         "Ordo Xenos",
         "Inquisitor",
         "Kroyle",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -8609,6 +8678,9 @@
         "Inquisitor Ostromandeus",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Inquisitor Ostromandeus",
@@ -8781,6 +8853,9 @@
         "Imperium",
         "Retinue",
         "Inquisitorial Agents",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -9198,6 +9273,9 @@
         "Inquisitorial Chimera",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Inquisitorial Chimera",
@@ -9566,6 +9644,9 @@
         "Voidfarers",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Janus Draik",
@@ -9693,6 +9774,9 @@
         "Imperium",
         "Character",
         "Jokaero Weaponsmith",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -9841,6 +9925,9 @@
         "Deathwatch",
         "Ordo Xenos",
         "Epic Hero",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -10578,6 +10665,9 @@
         "Ministorum Priest",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Ministorum Priest",
@@ -10773,6 +10863,9 @@
         "Navigator",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Navigator",
@@ -10900,6 +10993,9 @@
         "Voidfarer Character",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Neyam Shai Murad",
@@ -11025,6 +11121,9 @@
         "Kill Team",
         "Ordo Xenos",
         "Retinue",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -11992,6 +12091,9 @@
         "Rogue Trader Entourage",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Rogue Trader",
@@ -12309,6 +12411,9 @@
         "Imperium",
         "Retinue",
         "Sanctifiers",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -12832,6 +12937,9 @@
         "Sisters of Battle Immolator",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Immolator",
@@ -13092,6 +13200,9 @@
         "Ordo Hereticus",
         "Requisitioned",
         "Sisters of Battle Squad",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -13952,6 +14063,9 @@
         "Retinue",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Kill Team Infiltrator",
@@ -14515,6 +14629,9 @@
         "Subductor Squad",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Subductor Squad",
@@ -14709,6 +14826,9 @@
         "UR-025",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "UR-025",
@@ -14822,6 +14942,9 @@
         "Deathwatch",
         "Retinue",
         "Ordo Xenos",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -15169,6 +15292,9 @@
         "Retinue",
         "Adeptus Arbites",
         "Vigilant Squad",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -15560,6 +15686,9 @@
         "Vindicare Assassin",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Vindicare Assassin",
@@ -15726,6 +15855,9 @@
         "Retinue",
         "Voidfarers",
         "Voidsmen-At-Arms",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [
@@ -16017,6 +16149,9 @@
         "Watch Captain Artemis",
         "Agents of the Imperium"
       ],
+      "factionKeywords": [
+        "Agents of the Imperium"
+      ],
       "statlines": [
         {
           "label": "Watch Captain Artemis",
@@ -16149,6 +16284,9 @@
         "Deathwatch",
         "Ordo Xenos",
         "Watch Master",
+        "Agents of the Imperium"
+      ],
+      "factionKeywords": [
         "Agents of the Imperium"
       ],
       "statlines": [

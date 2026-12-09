@@ -910,6 +910,9 @@
         "Infantry",
         "Arkanyst Evaluator"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Arkanyst Evaluator",
@@ -1084,6 +1087,9 @@
         "Cthonian",
         "Berehk Stornbröw"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Berehk Stornbröw",
@@ -1231,6 +1237,9 @@
         "Infantry",
         "Character",
         "Brôkhyr"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {
@@ -1537,6 +1546,9 @@
         "Thunderkyn",
         "Brôkhyr"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Brôkhyr Thunderkyn",
@@ -1726,6 +1738,9 @@
         "Character",
         "Buri Aegnirssen"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Buri Aegnirssen",
@@ -1869,6 +1884,9 @@
         "Infantry",
         "Cthonian",
         "Beserks"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {
@@ -2117,6 +2135,9 @@
         "Cthonian",
         "Earthshakers"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Cthonian Earthshaker",
@@ -2303,6 +2324,9 @@
         "Exoarmour",
         "Einhyr Champion"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Einhyr Champion",
@@ -2471,6 +2495,9 @@
         "Infantry",
         "Exoarmour",
         "Einhyr Hearthguard"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {
@@ -2840,6 +2867,9 @@
         "Psyker",
         "Grimnyr"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Grimnyr",
@@ -3054,6 +3084,9 @@
         "Battleline",
         "Grenades",
         "Hearthkyn Warriors"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {
@@ -3578,6 +3611,9 @@
         "Frame",
         "Hekaton Land Fortress"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Hekaton Land Fortress",
@@ -3958,6 +3994,9 @@
         "Hernkyn",
         "Pioneers"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Hernkyn Pioneer",
@@ -4217,6 +4256,9 @@
         "Grenades",
         "Hernkyn",
         "Yaegirs"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {
@@ -4529,6 +4571,9 @@
         "Ironkin Steeljacks",
         "Ironkin Steeljacks with Heavy Volkanite Disintegrators"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
@@ -4737,6 +4782,9 @@
         "Infantry",
         "Ironkin Steeljacks",
         "Ironkin Steeljacks with Melee Weapons"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {
@@ -4960,6 +5008,9 @@
         "Character",
         "Kâhl"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Kâhl",
@@ -5171,6 +5222,9 @@
         "Kapricus",
         "Carrier"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Kapricus Carrier",
@@ -5329,6 +5383,9 @@
         "Hernkyn",
         "Kapricus",
         "Defenders"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {
@@ -5533,6 +5590,9 @@
         "Infantry",
         "Memnyr Strategist"
       ],
+      "factionKeywords": [
+        "Leagues of Votann"
+      ],
       "statlines": [
         {
           "label": "Memnyr Strategist",
@@ -5647,6 +5707,9 @@
         "Dedicated Transport",
         "Frame",
         "Sagitaur"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {
@@ -5903,6 +5966,9 @@
         "Epic Hero",
         "Kâhl",
         "ûthar the Destined"
+      ],
+      "factionKeywords": [
+        "Leagues of Votann"
       ],
       "statlines": [
         {

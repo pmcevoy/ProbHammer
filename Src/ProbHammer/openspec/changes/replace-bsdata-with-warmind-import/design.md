@@ -104,7 +104,9 @@ Per decoded unit:
    through the same parsers the BSData mapper used (`DiceExpression.Parse`; the threshold,
    measurement and int helpers move out of `BsdataDatasheetMapper` into a shared
    `CharacteristicText` helper). Keywords are joined with `", "` into `KeywordsText`, the
-   established single vocabulary.
+   established single vocabulary. `Datasheet.Keywords` is the datasheet's `keywords` plus its
+   `factionKeywords` (Warmind's `cardFactionKeywords`), so keyword targets such as ADEPTUS ASTARTES
+   still match.
 2. **Loadouts.**
    - Each model type with count > 0 gets per-model option lists. Recorded `inst` entries are used
      verbatim.

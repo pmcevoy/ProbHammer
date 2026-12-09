@@ -34,6 +34,18 @@ public class SnapshotNormalizerTests
     }
 
     [Fact]
+    public void Normalize_KeepsFactionKeywords_AndDefaultsThemToEmpty()
+    {
+        var snapshot = SnapshotNormalizer.Normalize(BundleTables.Locate(BundleFixture.Source),
+            StatlineResolver.NoOverrides);
+        var units = snapshot.Factions[0]["units"]!.AsArray();
+
+        units[0]!["factionKeywords"]!.AsArray().Select(k => k!.GetValue<string>())
+            .Should().Equal("Adeptus Astartes", "Black Templars");
+        units[1]!["factionKeywords"]!.AsArray().Should().BeEmpty();
+    }
+
+    [Fact]
     public void Normalize_KeepsRetiredOptionNames()
     {
         var migration = CrusaderSquad()["composition"]!["optionMigrations"]![0]!;

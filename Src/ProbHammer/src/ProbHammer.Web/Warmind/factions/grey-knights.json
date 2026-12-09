@@ -808,6 +808,9 @@
         "Grenades",
         "Brother-Captain"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Brother-Captain",
@@ -1050,6 +1053,9 @@
         "Terminator",
         "Brother-Captain Stern"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Brother-Captain Stern",
@@ -1177,6 +1183,9 @@
         "Imperium",
         "Grenades",
         "Brotherhood Champion"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -1308,6 +1317,9 @@
         "Character",
         "Brotherhood Chaplain"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Brotherhood Chaplain",
@@ -1431,6 +1443,9 @@
         "Character",
         "Psyker",
         "Brotherhood Librarian"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -1637,6 +1652,9 @@
         "Grenades",
         "Brotherhood Techmarine"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Brotherhood Techmarine",
@@ -1812,6 +1830,9 @@
         "Imperium",
         "Terminator",
         "Brotherhood Terminator Squad"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -2261,6 +2282,9 @@
         "Grenades",
         "Castellan Crowe"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Castellan Crowe",
@@ -2420,6 +2444,9 @@
         "Terminator",
         "Imperium",
         "Grand Master"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -2661,6 +2688,9 @@
         "Psyker",
         "Imperium",
         "Grand Master in Nemesis Dreadknight"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -3106,6 +3136,9 @@
         "Terminator",
         "Grand Master Voldus"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Grand Master Voldus",
@@ -3262,6 +3295,9 @@
         "Smoke",
         "Imperium",
         "Grey Knights Dreadnought"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -3791,6 +3827,9 @@
         "Frame",
         "Grey Knights Relic Razorback"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Grey Knights Relic Razorback [Legends]",
@@ -4122,6 +4161,9 @@
         "Transport",
         "Imperium"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Grey Knights Thunderhawk Gunship",
@@ -4380,6 +4422,9 @@
         "Fly",
         "Psyker",
         "Interceptor Squad"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -4672,6 +4717,9 @@
         "Imperium",
         "Kaldor Draigo"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Kaldor Draigo",
@@ -4835,6 +4883,9 @@
         "Imperium",
         "Frame",
         "Land Raider"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -5089,6 +5140,9 @@
         "Frame",
         "Land Raider",
         "Crusader"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -5350,6 +5404,9 @@
         "Land Raider",
         "Redeemer"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Land Raider Redeemer",
@@ -5606,6 +5663,9 @@
         "Psyker",
         "Imperium",
         "Nemesis Dreadknight"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -5909,6 +5969,9 @@
         "Psyker",
         "Terminator",
         "Paladin Squad"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -6356,6 +6419,9 @@
         "Infantry",
         "Purgation Squad"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Purgation Squad",
@@ -6643,6 +6709,9 @@
         "Grenades",
         "Infantry",
         "Purifier Squad"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -6994,6 +7063,9 @@
         "Frame",
         "Razorback"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Razorback",
@@ -7225,6 +7297,9 @@
         "Frame",
         "Rhino"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Rhino",
@@ -7398,6 +7473,9 @@
         "Infantry",
         "Imperium",
         "Servitors"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -7652,6 +7730,9 @@
         "Smoke",
         "Imperium",
         "Stormhawk Interceptor"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -7946,6 +8027,9 @@
         "Fly",
         "Imperium",
         "Stormraven Gunship"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -8359,6 +8443,9 @@
         "Imperium",
         "Stormtalon Gunship"
       ],
+      "factionKeywords": [
+        "Grey Knights"
+      ],
       "statlines": [
         {
           "label": "Stormtalon Gunship",
@@ -8622,6 +8709,9 @@
         "Battleline",
         "Infantry",
         "Strike Squad"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {
@@ -8916,6 +9006,9 @@
         "Imperium",
         "Character",
         "Venerable Dreadnought"
+      ],
+      "factionKeywords": [
+        "Grey Knights"
       ],
       "statlines": [
         {

@@ -1670,6 +1670,9 @@
         "Chaos",
         "Abaddon the Despoiler"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Abaddon the Despoiler",
@@ -1838,6 +1841,9 @@
         "Damned",
         "Accursed Cultists"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Torment",
@@ -1969,6 +1975,9 @@
         "Daemon",
         "Blood Slaughterer",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -2132,6 +2141,9 @@
         "Smoke",
         "Cerberus",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -2436,6 +2448,9 @@
         "Grenades",
         "Chaos",
         "Chaos Bikers"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -3036,6 +3051,9 @@
         "Frame",
         "Chaos Deimos Predator"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaos Deimos Predator",
@@ -3472,6 +3490,9 @@
         "Land Raider",
         "Frame"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaos Land Raider",
@@ -3723,6 +3744,9 @@
         "Grenades",
         "Chaos",
         "Chaos Lord"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -3987,6 +4011,9 @@
         "Terminator",
         "Chaos Lord",
         "Chaos Lord in Terminator Armour"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -4255,6 +4282,9 @@
         "Grenades",
         "Chaos",
         "Chaos Lord on Bike"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -4822,6 +4852,9 @@
         "Chaos Lord",
         "Disc of Tzeentch",
         "Chaos Lord on Disc of Tzeentch"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -5397,6 +5430,9 @@
         "Chaos Lord",
         "Juggernaut",
         "Chaos Lord on Juggernaut"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -5997,6 +6033,9 @@
         "Chaos Lord",
         "Palanquin of Nurgle",
         "Chaos Lord on Palanquin of Nurgle"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -6601,6 +6640,9 @@
         "Steed of Slaanesh",
         "Chaos Lord on Steed of Slaanesh"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaos Lord on Steed of Slaanesh",
@@ -7199,6 +7241,9 @@
         "Grenades",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaos Lord with Jump Pack",
@@ -7459,6 +7504,9 @@
         "Chaos",
         "Predator Annihilator",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -7750,6 +7798,9 @@
         "Chaos",
         "Predator Destructor",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -8044,6 +8095,9 @@
         "Smoke",
         "Frame"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaos Rhino",
@@ -8311,6 +8365,9 @@
         "Chaos",
         "Chaos Spawn"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaos Spawn",
@@ -8391,6 +8448,9 @@
         "Chaos",
         "Terminator",
         "Chaos Terminator Squad"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -9022,6 +9082,9 @@
         "Thunderhawk",
         "Chaos Thunderhawk"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaos Thunderhawk",
@@ -9284,6 +9347,9 @@
         "Vindicator",
         "Frame"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaos Vindicator",
@@ -9506,6 +9572,9 @@
         "Grenades",
         "Chaos",
         "Chosen"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -10017,6 +10086,9 @@
         "Damned",
         "Cultist Firebrand"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Cultist Firebrand",
@@ -10136,6 +10208,9 @@
         "Chaos",
         "Damned",
         "Cultist Mob"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -10332,6 +10407,9 @@
         "Chaos",
         "Damned",
         "Cultist Mob with Firearms"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -10750,6 +10828,9 @@
         "Fallen",
         "Cypher"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Cypher",
@@ -10930,6 +11011,9 @@
         "Chaos",
         "Dark Apostle"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Dark Apostle",
@@ -11100,6 +11184,9 @@
         "Chaos",
         "Psyker",
         "Dark Commune"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -11399,6 +11486,9 @@
         "Chaos",
         "Daemon",
         "Decimator"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -11746,6 +11836,9 @@
         "Chaos",
         "Daemon",
         "Defiler"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -12244,6 +12337,9 @@
         "Deredeo Dreadnought",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -12627,6 +12723,9 @@
         "Dreadclaw Drop Pod",
         "Frame"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Dreadclaw Drop Pod",
@@ -12716,6 +12815,9 @@
         "Grenades",
         "Chaos",
         "Exalted Champion"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -12861,6 +12963,9 @@
         "Chaos",
         "Chaos Undivided",
         "Fabius Bile"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -13057,6 +13162,9 @@
         "Smoke",
         "Falchion",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -13452,6 +13560,9 @@
         "Smoke",
         "Fellblade",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -14000,6 +14111,9 @@
         "Damned",
         "Fellgor Beastmen"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Fellgor Beastmen",
@@ -14354,6 +14468,9 @@
         "Fire Raptor Gunship",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -14622,6 +14739,9 @@
         "Daemon",
         "Forgefiend"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Forgefiend",
@@ -14829,6 +14949,9 @@
         "Gellerpox Infected",
         "Damned"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Gellerpox Mutant",
@@ -15000,6 +15123,9 @@
         "Daemon",
         "Greater Blight Drone"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Greater Blight Drone",
@@ -15148,6 +15274,9 @@
         "Daemon",
         "Greater Brass Scorpion",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -15348,6 +15477,9 @@
         "Chaos Undivided",
         "Haarken Worldclaimer"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Haarken Worldclaimer",
@@ -15503,6 +15635,9 @@
         "Infantry",
         "Chaos",
         "Havocs"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -16105,6 +16240,9 @@
         "Chaos",
         "Helbrute"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Helbrute",
@@ -16658,6 +16796,9 @@
         "Daemon",
         "Heldrake"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Heldrake",
@@ -16827,6 +16968,9 @@
         "Chaos",
         "Vehicle"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Hell Blade",
@@ -16983,6 +17127,9 @@
         "Fly",
         "Chaos",
         "Hell Talon"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -17167,6 +17314,9 @@
         "Daemon",
         "Daemon Prince"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Heretic Astartes Daemon Prince",
@@ -17325,6 +17475,9 @@
         "Daemon",
         "Fly",
         "Daemon Prince with Wings"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -17485,6 +17638,9 @@
         "Chaos Undivided",
         "Huron Blackheart"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Huron Blackheart",
@@ -17620,6 +17776,9 @@
         "Fly",
         "Kharybdis Assault Claw",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -17790,6 +17949,9 @@
         "Khorne",
         "Berzerkers",
         "Khorne Berzerkers"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -18167,6 +18329,9 @@
         "Lord of Skulls",
         "Frame"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Khorne Lord of Skulls",
@@ -18441,6 +18606,9 @@
         "Smoke",
         "Kratos",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -19183,6 +19351,9 @@
         "Terminator",
         "Kravek Morne"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Kravek Morne",
@@ -19369,6 +19540,9 @@
         "Daemon",
         "Kytan Ravager"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Kytan Ravager",
@@ -19506,6 +19680,9 @@
         "Smoke",
         "Land Raider Achilles",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -19803,6 +19980,9 @@
         "Smoke",
         "Land Raider Proteus",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -20152,6 +20332,9 @@
         "Chaos",
         "Grenades",
         "Legionaries"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -21119,6 +21302,9 @@
         "Leviathan Dreadnought",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Leviathan Dreadnought",
@@ -21532,6 +21718,9 @@
         "Daemon",
         "Lord Discordant"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Lord Discordant on Helstalker",
@@ -21811,6 +22000,9 @@
         "Chaos",
         "Master of Executions"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Master of Executions",
@@ -21933,6 +22125,9 @@
         "Psyker",
         "Chaos",
         "Master of Possession"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -22129,6 +22324,9 @@
         "Chaos Undivided",
         "Psyker",
         "Masters of the Maelstrom"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -22526,6 +22724,9 @@
         "Smoke",
         "Mastodon",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -22981,6 +23182,9 @@
         "Daemon",
         "Maulerfiend"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Maulerfiend",
@@ -23141,6 +23345,9 @@
         "Daemon",
         "Mutilators"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Mutilator",
@@ -23271,6 +23478,9 @@
         "Mutoid Vermin",
         "Damned"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Mutoid Vermin",
@@ -23355,6 +23565,9 @@
         "Chaos",
         "Negavolt Cultists",
         "Damned"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -23449,6 +23662,9 @@
         "Grenades",
         "Chaos",
         "Nemesis Claw"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -24231,6 +24447,9 @@
         "Frame",
         "Noctilith Crown"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Noctilith Crown",
@@ -24319,6 +24538,9 @@
         "Chaos",
         "Slaanesh",
         "Noise Marines"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -24604,6 +24826,9 @@
         "Daemon",
         "Obliterators"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Obliterators",
@@ -24768,6 +24993,9 @@
         "Grenades",
         "Battleline",
         "Plague Marines"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -25478,6 +25706,9 @@
         "Daemon",
         "Possessed"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Possessed",
@@ -25606,6 +25837,9 @@
         "Vehicle",
         "Rapier Carrier",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -25884,6 +26118,9 @@
         "Grenades",
         "Jump Packs",
         "Raptors"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -26475,6 +26712,9 @@
         "Chaos",
         "Red Corsairs Raiders"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Red Corsairs Raider Champion",
@@ -26826,6 +27066,9 @@
         "Chaos",
         "Red Corsairs Reave-Captain"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Red Corsairs Reave-Captain",
@@ -27059,6 +27302,9 @@
         "Dreadnought",
         "Relic Contemptor Dreadnought",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -27864,6 +28110,9 @@
         "Renegade Enforcer",
         "Damned"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Renegade Enforcer",
@@ -28155,6 +28404,9 @@
         "Chaos",
         "Renegade Heavy Weapons Squad",
         "Damned"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -28492,6 +28744,9 @@
         "Damned",
         "Beasts"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Ogryn Pack Master",
@@ -28612,6 +28867,9 @@
         "Chaos",
         "Renegade Ogryn Brutes",
         "Damned"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -28735,6 +28993,9 @@
         "Renegade Plague Ogryns",
         "Damned"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Renegade Plague Ogryns",
@@ -28825,6 +29086,9 @@
         "Chaos",
         "Rogue Psyker",
         "Damned"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -29010,6 +29274,9 @@
         "Rubricae",
         "Psyker",
         "Rubric Marines"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -29356,6 +29623,9 @@
         "Sicaran Battle Tank",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Sicaran Battle Tank",
@@ -29627,6 +29897,9 @@
         "Sicaran Punisher",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Sicaran Punisher",
@@ -29897,6 +30170,9 @@
         "Smoke",
         "Sicaran Venator",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -30172,6 +30448,9 @@
         "Aircraft",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -30351,6 +30630,9 @@
         "Chaos",
         "Sorcerer"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Sorcerer",
@@ -30528,6 +30810,9 @@
         "Chaos",
         "Terminator",
         "Sorcerer in Terminator Armour"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -30776,6 +31061,9 @@
         "Psyker",
         "Chaos",
         "Sorcerer on Bike"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -31189,6 +31477,9 @@
         "Disc of Tzeentch",
         "Sorcerer on Disc of Tzeentch"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Sorcerer on Disc of Tzeentch",
@@ -31590,6 +31881,9 @@
         "Sorcerer",
         "Palanquin of Nurgle",
         "Sorcerer on Palanquin of Nurgle"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -32020,6 +32314,9 @@
         "Steed of Slaanesh",
         "Sorcerer on Steed of Slaanesh"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Sorcerer on Steed of Slaanesh",
@@ -32442,6 +32739,9 @@
         "Spartan",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Spartan",
@@ -32810,6 +33110,9 @@
         "Storm Eagle Gunship",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -33137,6 +33440,9 @@
         "Terrax-pattern Termite",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -33425,6 +33731,9 @@
         "Grenades",
         "Traitor Enforcer"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Traitor Enforcer",
@@ -33582,6 +33891,9 @@
         "Chaos",
         "Damned",
         "Traitor Guardsmen Squad"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -34075,6 +34387,9 @@
         "Typhon",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Typhon",
@@ -34382,6 +34697,9 @@
         "Daemon",
         "Vashtorr the Arkifane"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Vashtorr the Arkifane",
@@ -34546,6 +34864,9 @@
         "Daemon",
         "Venomcrawler"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Venomcrawler",
@@ -34655,6 +34976,9 @@
         "Grenades",
         "Jump Packs",
         "Warp Talons"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -34780,6 +35104,9 @@
         "Chaos",
         "Grenades",
         "Warpsmith"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {
@@ -34992,6 +35319,9 @@
         "Whirlwind Scorpius",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Heretic Astartes"
+      ],
       "statlines": [
         {
           "label": "Whirlwind Scorpius",
@@ -35184,6 +35514,9 @@
         "Aircraft",
         "Xiphon Interceptor",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Heretic Astartes"
       ],
       "statlines": [
         {

@@ -9,11 +9,12 @@
 - [x] 1.5 Implement bundle download (`/builder/index.html` → `assets/index-*.js`) and `--bundle <file>`, and the refresh report against the previous manifest (changed factions; added/removed datasheets, Detachments, Enhancements); verify the report with a fixture test that changes one faction
 - [x] 1.6 Run a real refresh, add overrides for any unmatched model types it reports, and commit `src/ProbHammer.Web/Warmind/`; verify all 28 factions are present and the Black Templars Crusader Squad, Assault Brethren and the weapon-keyword glossary match `.claude/warmind-catalogue-schema.md`
 - [x] 1.7 Write `.claude/domain-model/warmind-catalogue-snapshot.md` (layout, refresh procedure, overrides, refresh cadence) and link it from `.claude/domain-model-11e.md` and `CLAUDE.md`
+- [x] 1.8 Keep each datasheet's faction keywords (`cardFactionKeywords`) in the snapshot as `factionKeywords`, found missing in the 2.2 triage; verify with a normalizer test and a re-refresh
 
 ## 2. One-off BSData cross-check (before anything is deleted)
 
 - [x] 2.1 Write a throwaway comparison (scratch console or explicit-only test; not kept) that loads both the BSData snapshot and the Warmind snapshot and matches datasheets by name per faction, then reports differences in statlines (M, T, Sv, W, Ld, OC, InSv), Feel No Pain, weapon profiles (A, BS/WS, S, AP, D, keywords), datasheet keywords and points; verify the report runs over every faction both sources have
-- [ ] 2.2 Triage the report: split expected differences (factions Warmind has updated since BSData's 2026-10-26 snapshot, deliberate rephrasing) from suspected errors on either side, and bring a summary to the user before continuing; record the agreed findings in `.claude/warmind-catalogue-schema.md`
+- [x] 2.2 Triage the report: split expected differences (factions Warmind has updated since BSData's 2026-10-26 snapshot, deliberate rephrasing) from suspected errors on either side, and bring a summary to the user before continuing; record the agreed findings in `.claude/warmind-catalogue-schema.md`
 
 ## 3. Core: catalogue model, decoding and mapping
 
@@ -21,7 +22,7 @@
 - [ ] 3.2 Add a fast snapshot-invariant test over every checked-in faction: each model type's `statline` names an existing statline, and every option's weapons are present; verify it passes on the committed snapshot
 - [ ] 3.3 Move `RuleGlossary`, `RuleDefinition`, `RuleTextTokenizer`, `RuleTextEmphasisRenderer` and `WeaponKeywordParser` to `Domain/Catalogue/Rules` (Rider move-to-namespace), and extract the characteristic-text parsing helpers from `BsdataDatasheetMapper` into a shared `CharacteristicText`; verify the full test suite still passes unchanged
 - [ ] 3.4 Add `WarmindShareInput.TryRecognize` and `WarmindShareCode.Decode` (512 KiB cap, edition and game-type checks) with `WarmindImportException`; verify with tests for every Share Input Recognition, Share Code Decoding and Only Standard Matched-Play Lists scenario, using `data/warmind-templars-multi-weapons-2026-12.wmr1` (captured from `/l/YV99UC46Y2`) as the real code
-- [ ] 3.5 Add `WarmindDatasheetFactory` (abilities with Army Rule origin by name and "Invulnerable Save" excluded, statlines, every weapon profile, the invulnerable-save phrasing table); verify with tests for each Invulnerable Save From Statline And Ability scenario and the Combat Doctrines Army Rule scenario
+- [ ] 3.5 Add `WarmindDatasheetFactory` (keywords plus faction keywords, abilities with Army Rule origin by name and "Invulnerable Save" excluded, statlines, every weapon profile, the invulnerable-save phrasing table); verify with tests for each Invulnerable Save From Statline And Ability scenario and the Combat Doctrines Army Rule scenario
 - [ ] 3.6 Add `WarmindRosterMapper` loadout assembly (fixed weapons, option groups with migrations and `options[0]` default, `inst`, collapsing identical loadouts into model lines); verify with tests for every Model Lines and Loadouts and Per-Model Loadouts scenario
 - [ ] 3.7 Add attachments, Enhancements/upgrades (with `grants` and `grantsWeapon`), Detachments, allied-faction resolution and army metadata (battle size, points from tier, wargear, Enhancement and upgrade points); verify with tests for those spec scenarios, including the December Templars list reporting 1550 of 2000 points and three Attached Units
 - [ ] 3.8 Add `WarmindRuleGlossaryBuilder`; verify with tests for the rules-glossary delta's scenarios (Sustained Hits 1, ANTI-VEHICLE 3+, a `[DEEP STRIKE]` reference, Faith-Fuelled Resolve)

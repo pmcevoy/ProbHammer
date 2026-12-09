@@ -901,6 +901,9 @@
         "Imperium",
         "Gyrfalcon Jetbike Sodality"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Gyrfalcon Jetbike Sodality",
@@ -1155,6 +1158,9 @@
         "Imperium",
         "Aleya"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Aleya",
@@ -1262,6 +1268,9 @@
         "Imperium",
         "Terminator",
         "Allarus Custodians"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -1500,6 +1509,9 @@
         "Transport",
         "Anathema Psykana Rhino"
       ],
+      "factionKeywords": [
+        "Anathema Psykana"
+      ],
       "statlines": [
         {
           "label": "Anathema Psykana Rhino",
@@ -1663,6 +1675,9 @@
         "Terminator",
         "Aquilon Terminators with Solarite Power Gauntlets"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Aquilon Terminators with Solarite Power Gauntlets",
@@ -1790,6 +1805,9 @@
         "Fly",
         "Imperium",
         "Ares Gunship"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -1924,6 +1942,9 @@
         "Character",
         "Imperium",
         "Blade Champion"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -2088,6 +2109,9 @@
         "Grav-Assault",
         "Imperium",
         "Caladius Grav-Tank"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -2294,6 +2318,9 @@
         "Imperium",
         "Walker",
         "Contemptor-Achillus Dreadnought"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -2560,6 +2587,9 @@
         "Walker",
         "Contemptor-Galatus Dreadnought"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Contemptor-Galatus Dreadnought",
@@ -2692,6 +2722,9 @@
         "Imperium",
         "Transport",
         "Coronus Grav-Carrier"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -2902,6 +2935,9 @@
         "Trusted Sentinel",
         "Custodian Guard Sodality"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Custodian Guard Sodality",
@@ -3044,6 +3080,9 @@
         "Trusted Sentinel",
         "Custodian Guard Sodality with Adrasite Spears"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Custodian Guard Sodality with Adrasite Spears",
@@ -3163,6 +3202,9 @@
         "Imperium",
         "Trusted Sentinel",
         "Custodian Wardens"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -3387,6 +3429,9 @@
         "Character",
         "Imperium",
         "Knight-Centura"
+      ],
+      "factionKeywords": [
+        "Anathema Psykana"
       ],
       "statlines": [
         {
@@ -3636,6 +3681,9 @@
         "Transport",
         "Orion Assault Dropship"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Orion Assault Dropship",
@@ -3812,6 +3860,9 @@
         "Imperium",
         "Pallas Grav-Attack"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Pallas Grav-attack",
@@ -3974,6 +4025,9 @@
         "Imperium",
         "Prosecutor Squad"
       ],
+      "factionKeywords": [
+        "Anathema Psykana"
+      ],
       "statlines": [
         {
           "label": "Prosecutor Squad",
@@ -4097,6 +4151,9 @@
         "Trusted Sentinel",
         "Sagittarum Custodians Sodality"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Sagittarum Custodians Sodality",
@@ -4216,6 +4273,9 @@
         "Character",
         "Imperium",
         "Shield-Captain"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -4522,6 +4582,9 @@
         "Terminator",
         "Shield-Captain in Allarus Terminator Armour"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Shield-Captain in Allarus Terminator Armour",
@@ -4759,6 +4822,9 @@
         "Shield-Captain",
         "Shield-Captain on Dawneagle Jetbike"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Shield-Captain on Dawneagle Jetbike",
@@ -4946,6 +5012,9 @@
         "Imperium",
         "Walker",
         "Telemon Heavy Dreadnought"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -5318,6 +5387,9 @@
         "Imperium",
         "Trajann Valoris"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Trajann Valoris",
@@ -5474,6 +5546,9 @@
         "Shield-Captain",
         "Valerian"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Valerian",
@@ -5617,6 +5692,9 @@
         "Jump Pack",
         "Venatari with Verutum Lances"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Venatari with Verutum Lances",
@@ -5754,6 +5832,9 @@
         "Imperium",
         "Walker",
         "Venerable Contemptor Dreadnought"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -5946,6 +6027,9 @@
         "Smoke",
         "Transport",
         "Venerable Land Raider"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -6167,6 +6251,9 @@
         "Imperium",
         "Vertus Praetors"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Vertus Praetors",
@@ -6343,6 +6430,9 @@
         "Imperium",
         "Vigilator Squad"
       ],
+      "factionKeywords": [
+        "Anathema Psykana"
+      ],
       "statlines": [
         {
           "label": "Vigilator Squad",
@@ -6441,6 +6531,9 @@
         "Anathema Psykana",
         "Imperium",
         "Witchseeker Squad"
+      ],
+      "factionKeywords": [
+        "Anathema Psykana"
       ],
       "statlines": [
         {
@@ -6571,6 +6664,9 @@
         "Imperium",
         "Trusted Sentinel",
         "Sentinel Guard Sodality"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -6705,6 +6801,9 @@
         "Imperium",
         "Terminator",
         "Aquilon Terminators with Solarite Power Talons"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -6874,6 +6973,9 @@
         "Jump Pack",
         "Venatari with Kinetic Destroyers"
       ],
+      "factionKeywords": [
+        "Adeptus Custodes"
+      ],
       "statlines": [
         {
           "label": "Venatari with Kinetic Destroyers",
@@ -7008,6 +7110,9 @@
         "Grav-Assault",
         "Imperium",
         "Caladius Annihilator Grav-tank"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {
@@ -7204,6 +7309,9 @@
         "Imperium",
         "Trusted Sentinel",
         "Custodian Guard Sodality with Pyrithite Spears"
+      ],
+      "factionKeywords": [
+        "Adeptus Custodes"
       ],
       "statlines": [
         {

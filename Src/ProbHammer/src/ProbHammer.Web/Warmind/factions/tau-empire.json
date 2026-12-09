@@ -595,6 +595,9 @@
         "Epic Hero",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Aun'shi",
@@ -701,6 +704,9 @@
         "Ethereal",
         "Infantry",
         "Aun'va"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -831,6 +837,9 @@
         "Fly",
         "Non-Kroot",
         "AX-1-0 Tiger Shark"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -1096,6 +1105,9 @@
         "Fly",
         "Barracuda",
         "Non-Kroot"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -1464,6 +1476,9 @@
         "Non-Kroot",
         "Breacher Team"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Breacher Fire Warrior",
@@ -1733,6 +1748,9 @@
         "Battlesuit",
         "Broadside",
         "Non-Kroot"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -2268,6 +2286,9 @@
         "Non-Kroot",
         "Cadre Fireblade"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Cadre Fireblade",
@@ -2436,6 +2457,9 @@
         "Non-Kroot",
         "Commander Farsight"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Commander Farsight",
@@ -2584,6 +2608,9 @@
         "Battlesuit",
         "Non-Kroot",
         "Commander in Coldstar Battlesuit"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -3006,6 +3033,9 @@
         "Commander in Crisis Battlesuit",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Commander in Crisis Battlesuit",
@@ -3408,6 +3438,9 @@
         "Non-Kroot",
         "Commander in Enforcer Battlesuit"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Commander in Enforcer Battlesuit",
@@ -3802,6 +3835,9 @@
         "Non-Kroot",
         "Commander Shadowsun"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Commander Shadowsun",
@@ -4009,6 +4045,9 @@
         "Crisis",
         "Non-Kroot",
         "Crisis Battlesuits"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -4625,6 +4664,9 @@
         "Fireknife",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Crisis Fireknife Shas’ui",
@@ -4929,6 +4971,9 @@
         "Crisis",
         "Starscythe",
         "Non-Kroot"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -5244,6 +5289,9 @@
         "Sunforge",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Crisis Sunforge Shas’ui",
@@ -5485,6 +5533,9 @@
         "Non-Kroot",
         "Darkstrider"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Darkstrider",
@@ -5608,6 +5659,9 @@
         "Non-Kroot",
         "Frame",
         "Devilfish"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -5829,6 +5883,9 @@
         "Non-Kroot",
         "Frame"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Drone Sentry Turret [Legends]",
@@ -6022,6 +6079,9 @@
         "Non-Kroot",
         "Ethereal"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Ethereal",
@@ -6181,6 +6241,9 @@
         "Non-Kroot",
         "Firesight Team"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Firesight Team",
@@ -6326,6 +6389,9 @@
         "Battlesuit",
         "Ghostkeel",
         "Non-Kroot"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -6635,6 +6701,9 @@
         "Great Knarloc",
         "Frame"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Great Knarloc [Legends]",
@@ -6847,6 +6916,9 @@
         "Non-Kroot",
         "Frame",
         "Hammerhead Gunship"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -7171,6 +7243,9 @@
         "Heavy Gun Drones",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Heavy Gun Drone",
@@ -7312,6 +7387,9 @@
         "Kroot",
         "Knarloc Riders"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Knarloc Riders [Legends]",
@@ -7444,6 +7522,9 @@
         "Grenades",
         "Kroot",
         "Carnivores"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -7700,6 +7781,9 @@
         "Grenades",
         "Kroot",
         "Farstalkers"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -8098,6 +8182,9 @@
         "Shaper",
         "Flesh Shaper"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Kroot Flesh Shaper",
@@ -8223,6 +8310,9 @@
         "Hounds",
         "Beasts"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Kroot Hounds",
@@ -8311,6 +8401,9 @@
         "Mounted",
         "Kroot",
         "Lone-spear"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -8529,6 +8622,9 @@
         "Shaper",
         "Trail Shaper"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Kroot Trail Shaper",
@@ -8651,6 +8747,9 @@
         "Kroot",
         "Shaper",
         "War Shaper"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -8847,6 +8946,9 @@
         "Kroot",
         "Krootox Rampagers"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Krootox Rampagers",
@@ -8987,6 +9089,9 @@
         "Kroot",
         "Grenades",
         "Krootox Riders"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -9173,6 +9278,9 @@
         "Vehicle",
         "Longstrike",
         "Non-Kroot"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -9514,6 +9622,9 @@
         "Frame",
         "Manta"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Manta",
@@ -9768,6 +9879,9 @@
         "Orca Dropship",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Orca Dropship",
@@ -9905,6 +10019,9 @@
         "Markerlight",
         "Non-Kroot",
         "Pathfinder Team"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -10455,6 +10572,9 @@
         "Frame",
         "Piranhas"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Piranha",
@@ -10685,6 +10805,9 @@
         "Non-Kroot",
         "R'varna Battlesuit"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "R'varna Battlesuit",
@@ -10845,6 +10968,9 @@
         "Non-Kroot",
         "Frame",
         "Razorshark Strike Fighter"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -11075,6 +11201,9 @@
         "Remora Stealth Drones",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Remora Stealth Drone",
@@ -11212,6 +11341,9 @@
         "Non-Kroot",
         "Frame"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Remote Sensor Tower [Legends]",
@@ -11270,6 +11402,9 @@
         "Battlesuit",
         "Riptide",
         "Non-Kroot"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -11597,6 +11732,9 @@
         "Battlesuit",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Shas'o R'alai",
@@ -11751,6 +11889,9 @@
         "Non-Kroot",
         "Frame",
         "Sky Ray Gunship"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -11972,6 +12113,9 @@
         "Grenades",
         "Markerlight",
         "Non-Kroot"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -12300,6 +12444,9 @@
         "Towering",
         "Non-Kroot",
         "Stormsurge"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -12693,6 +12840,9 @@
         "Non-Kroot",
         "Strike Team"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Strike Team",
@@ -13003,6 +13153,9 @@
         "Frame",
         "Sun Shark Bomber"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Sun Shark Bomber",
@@ -13237,6 +13390,9 @@
         "Non-Kroot",
         "Frame",
         "Ta'unar Supremacy Armour"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -13682,6 +13838,9 @@
         "Tetras",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Tetra",
@@ -13800,6 +13959,9 @@
         "Battlesuit",
         "Non-Kroot",
         "The Twin Lance"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -14177,6 +14339,9 @@
         "Frame",
         "Tidewall Droneport"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Tidewall Droneport",
@@ -14279,6 +14444,9 @@
         "Frame",
         "Tidewall Gunrig"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Tidewall Gunrig",
@@ -14377,6 +14545,9 @@
         "Frame",
         "Tidewall Shieldline"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "Tidewall Shieldline",
@@ -14463,6 +14634,9 @@
         "Fly",
         "Non-Kroot",
         "Tiger Shark"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -14872,6 +15046,9 @@
         "TX42 Piranha",
         "Non-Kroot"
       ],
+      "factionKeywords": [
+        "T’au Empire"
+      ],
       "statlines": [
         {
           "label": "TX42 Piranha",
@@ -15085,6 +15262,9 @@
         "Fly",
         "Non-Kroot",
         "Vespid Stingwings"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -15352,6 +15532,9 @@
         "Battlesuit",
         "Non-Kroot",
         "Xv9 Hazard Battlesuits"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {
@@ -15726,6 +15909,9 @@
         "Y'vahra",
         "Non-Kroot",
         "Y'vahra Battlesuit"
+      ],
+      "factionKeywords": [
+        "T’au Empire"
       ],
       "statlines": [
         {

@@ -16,8 +16,10 @@ never contacts Warmind for catalogue data; only a share link's resolution goes o
   - Detachment: `name, rules[], stratagems[], enhancements[], upgrades[]`. Stratagems keep `name,
     cost, turn, when, effect` plus optional `target, category`; Enhancements and upgrades keep
     `name, points, text, restrictedTo` plus optional `grants[]`, `grantsWeapon[]`;
-  - datasheet: `id, name, role, keywords, statlines[], weapons[], abilities[], composition,
-    pricing[], attachTo`;
+  - datasheet: `id, name, role, keywords, factionKeywords, statlines[], weapons[], abilities[],
+    composition, pricing[], attachTo`. `factionKeywords` is Warmind's `cardFactionKeywords`
+    ("Adeptus Astartes", "Black Templars"), kept apart from `keywords` in the bundle; empty on
+    the four Chaos Knights Titans, where Warmind has none;
   - `composition.models[]`: `name, statline, min?, max?, fixedWeapons[], weaponGroups[]`, where
     `statline` is the resolved statline label (see below);
   - `composition.optionMigrations[]`: `from, to`, optional `model`, `fromModel`.

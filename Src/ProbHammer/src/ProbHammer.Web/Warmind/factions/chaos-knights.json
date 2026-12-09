@@ -733,6 +733,9 @@
         "Knight Asterius",
         "Frame"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "Chaos Acastus Knight Asterius",
@@ -921,6 +924,9 @@
         "Acastus",
         "Knight Porphyrion",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -1212,6 +1218,9 @@
         "Knight Character",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "Chaos Cerastus Knight Acheron",
@@ -1391,6 +1400,9 @@
         "Cerastus",
         "Knight Atrapos",
         "Knight Character"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -1632,6 +1644,9 @@
         "Knight Castigator",
         "Knight Character"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "Chaos Cerastus Knight Castigator",
@@ -1781,6 +1796,9 @@
         "Cerastus",
         "Knight Lancer",
         "Knight Character"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -1937,6 +1955,9 @@
         "Abhorrent",
         "Knight Magaera",
         "Knight Character"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -2209,6 +2230,9 @@
         "Knight Styrix",
         "Knight Character"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "Chaos Questoris Knight Styrix",
@@ -2480,6 +2504,7 @@
         "Chaos",
         "Chaos Reaver Titan"
       ],
+      "factionKeywords": [],
       "statlines": [
         {
           "label": "Reaver Titan",
@@ -2963,6 +2988,7 @@
         "Chaos",
         "Chaos Warbringer Nemesis Titan"
       ],
+      "factionKeywords": [],
       "statlines": [
         {
           "label": "Warbringer Nemesis Titan",
@@ -3493,6 +3519,7 @@
         "Chaos",
         "Chaos Warhound Titan"
       ],
+      "factionKeywords": [],
       "statlines": [
         {
           "label": "Warhound Titan",
@@ -3938,6 +3965,7 @@
         "Chaos",
         "Chaos Warlord Titan"
       ],
+      "factionKeywords": [],
       "statlines": [
         {
           "label": "Warlord Titan",
@@ -4672,6 +4700,9 @@
         "Knight Character",
         "Knight Abominant"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "Knight Abominant",
@@ -4857,6 +4888,9 @@
         "Chaos",
         "Knight Character",
         "Knight Desecrator"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -5096,6 +5130,9 @@
         "Chaos",
         "Knight Character",
         "Knight Despoiler"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -5693,6 +5730,9 @@
         "Knight Character",
         "Knight Rampager"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "Knight Rampager",
@@ -5903,6 +5943,9 @@
         "Knight Character",
         "Knight Ruinator"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "Knight Ruinator",
@@ -6085,6 +6128,9 @@
         "Chaos",
         "Knight Character",
         "Knight Tyrant"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -6439,6 +6485,9 @@
         "War Dog",
         "Brigand"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "War Dog Brigand",
@@ -6650,6 +6699,9 @@
         "War Dog",
         "Executioner"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "War Dog Executioner",
@@ -6832,6 +6884,9 @@
         "Chaos",
         "War Dog",
         "Huntsman"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -7042,6 +7097,9 @@
         "War Dog",
         "Karnivore"
       ],
+      "factionKeywords": [
+        "Chaos Knights"
+      ],
       "statlines": [
         {
           "label": "War Dog Karnivore",
@@ -7234,6 +7292,9 @@
         "Chaos",
         "War Dog",
         "Moirax"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {
@@ -7777,6 +7838,9 @@
         "Chaos",
         "War Dog",
         "Stalker"
+      ],
+      "factionKeywords": [
+        "Chaos Knights"
       ],
       "statlines": [
         {

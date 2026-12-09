@@ -1022,6 +1022,9 @@
         "Grenades",
         "Officer"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "‘Iron Hand’ Straken",
@@ -1205,6 +1208,9 @@
         "Frame",
         "Aegis Defence Line"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Aegis Defence Line",
@@ -1270,6 +1276,9 @@
         "Aquila Lander",
         "Transport",
         "Imperium"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -1455,6 +1464,9 @@
         "Arkurian Stormhammer",
         "Smoke",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -1845,6 +1857,9 @@
         "Smoke",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Armageddon-pattern Medusa [Legends]",
@@ -2138,6 +2153,9 @@
         "Regiment",
         "Squadron",
         "Armoured Sentinels"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -2536,6 +2554,9 @@
         "Regiment",
         "Artillery Team"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Artillery Team",
@@ -2789,6 +2810,9 @@
         "Transport",
         "Arvus Lighter"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Arvus Lighter",
@@ -2875,6 +2899,9 @@
         "Squadron",
         "Smoke",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -3089,6 +3116,9 @@
         "Grenades",
         "Regiment",
         "Attilan Rough Riders"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -3458,6 +3488,9 @@
         "Frame",
         "Avenger Strike Fighter"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Avenger Strike Fighter",
@@ -3614,6 +3647,9 @@
         "Smoke",
         "Frame",
         "Baneblade"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -3981,6 +4017,9 @@
         "Frame",
         "Banehammer"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Banehammer",
@@ -4280,6 +4319,9 @@
         "Frame",
         "Banesword"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Banesword",
@@ -4574,6 +4616,9 @@
         "Frame",
         "Basilisk"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Basilisk",
@@ -4792,6 +4837,9 @@
         "Infantry",
         "Grenades",
         "Bullgryn Squad"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -5029,6 +5077,9 @@
         "Officer",
         "Grenades",
         "Cadian Castellan"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -5374,6 +5425,9 @@
         "Character",
         "Platoon",
         "Officer"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -6258,6 +6312,9 @@
         "Regiment",
         "Cadian Heavy Weapons Squad"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Heavy Weapons Team",
@@ -6560,6 +6617,9 @@
         "Regiment",
         "Smoke",
         "Cadian Recon Squad"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -7077,6 +7137,9 @@
         "Regiment",
         "Platoon",
         "Cadian Shock Troops"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -7607,6 +7670,9 @@
         "Carnodon",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Carnodon",
@@ -8053,6 +8119,9 @@
         "Platoon",
         "Catachan",
         "Officer"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -8744,6 +8813,9 @@
         "Regiment",
         "Catachan Heavy Weapons Squad"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Heavy Weapons Team",
@@ -9052,6 +9124,9 @@
         "Grenades",
         "Catachan Jungle Fighters"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Catachan Jungle Fighter",
@@ -9293,6 +9368,9 @@
         "Smoke",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Centaur Light Carrier",
@@ -9444,6 +9522,9 @@
         "Frame",
         "Centaur RSV"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Centaur RSV",
@@ -9558,6 +9639,9 @@
         "Smoke",
         "Frame",
         "Chimera"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -9947,6 +10031,9 @@
         "Officer",
         "Ciaphas Cain"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Ciaphas Cain",
@@ -10115,6 +10202,9 @@
         "Smoke",
         "Colossus",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -10335,6 +10425,9 @@
         "Character",
         "Officer",
         "Commissar"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -10575,6 +10668,9 @@
         "Frame",
         "Commissar Graves"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Commissar Graves",
@@ -10778,6 +10874,9 @@
         "Officer",
         "Commissar Graves on Foot"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Commissar Graves on Foot",
@@ -10910,6 +11009,9 @@
         "Epic Hero",
         "Officer",
         "Commissar Yarrick"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -11127,6 +11229,9 @@
         "Crassus",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Crassus",
@@ -11309,6 +11414,9 @@
         "Frame",
         "Cyclops Demolition Vehicle"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Cyclops Demolition Vehicle",
@@ -11372,6 +11480,9 @@
         "Platoon",
         "Death Korps Grenadier Squad",
         "Krieg"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -11865,6 +11976,9 @@
         "Regiment",
         "Platoon",
         "Death Korps of Krieg"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -12696,6 +12810,9 @@
         "Officer",
         "Death Rider Commissar"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Death Rider Commissar",
@@ -12845,6 +12962,9 @@
         "Grenades",
         "Regiment",
         "Death Riders"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -13072,6 +13192,9 @@
         "Frame",
         "Deathstrike"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Deathstrike",
@@ -13297,6 +13420,9 @@
         "Dominus Armoured Siege Bombard",
         "Imperium",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -13650,6 +13776,9 @@
         "Frame",
         "Doomhammer"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Doomhammer",
@@ -13952,6 +14081,9 @@
         "Earthshaker Carriage Battery",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Earthshaker Carriage Battery",
@@ -14055,6 +14187,9 @@
         "Artillery",
         "Earthshaker Platform",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -14171,6 +14306,9 @@
         "Squadron",
         "Smoke",
         "Regiment"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -14392,6 +14530,9 @@
         "Regiment",
         "Elysian Sniper Squad"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Elysian Sniper Team",
@@ -14528,6 +14669,9 @@
         "Grenades",
         "Regiment",
         "Field Ordnance Battery"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -14763,6 +14907,9 @@
         "Grenades",
         "Officer",
         "Gaunt's Ghosts"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -15169,6 +15316,9 @@
         "Titanic",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Gorgon Heavy Transport",
@@ -15469,6 +15619,9 @@
         "Smoke",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Griffon Mortar Carrier",
@@ -15717,6 +15870,9 @@
         "Hades Breaching Drill",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Hades Breaching Drill",
@@ -15795,6 +15951,9 @@
         "Imperium",
         "Regiment",
         "Infantry"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -15905,6 +16064,9 @@
         "Imperium",
         "Regiment"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Heavy Quad Launcher Team",
@@ -16013,6 +16175,9 @@
         "Hell's Last",
         "Epic Hero",
         "Officer"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -16344,6 +16509,9 @@
         "Smoke",
         "Frame",
         "Hellhammer"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -16712,6 +16880,9 @@
         "Frame",
         "Hellhound"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Hellhound",
@@ -17040,6 +17211,9 @@
         "Frame",
         "Hippogriff AFV"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Hippogriff AFV",
@@ -17330,6 +17504,9 @@
         "Frame",
         "Hydra"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Hydra",
@@ -17549,6 +17726,9 @@
         "Artillery",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Hydra Platform",
@@ -17662,6 +17842,9 @@
         "Grenades",
         "Infantry",
         "Kasrkin"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -18307,6 +18490,9 @@
         "Smoke",
         "Krieg Combat Engineers"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Krieg Combat Engineers",
@@ -18812,6 +18998,9 @@
         "Platoon",
         "Krieg",
         "Officer"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -19572,6 +19761,9 @@
         "Regiment",
         "Krieg Heavy Weapons Squad"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Fire Coordinator",
@@ -19826,6 +20018,9 @@
         "Smoke",
         "Frame",
         "Leman Russ Battle Tank"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -20280,6 +20475,9 @@
         "Squadron",
         "Frame",
         "Leman Russ Commander"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -20970,6 +21168,9 @@
         "Frame",
         "Leman Russ Demolisher"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Leman Russ Battle Tank",
@@ -21421,6 +21622,9 @@
         "Smoke",
         "Frame",
         "Leman Russ Eradicator"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -21875,6 +22079,9 @@
         "Vehicle",
         "Frame",
         "Leman Russ Executioner"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -22356,6 +22563,9 @@
         "Frame",
         "Leman Russ Exterminator"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Leman Russ Battle Tank",
@@ -22810,6 +23020,9 @@
         "Frame",
         "Leman Russ Punisher"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Leman Russ Battle Tank",
@@ -23257,6 +23470,9 @@
         "Vehicle",
         "Frame",
         "Leman Russ Vanquisher"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -23711,6 +23927,9 @@
         "Grenades",
         "Lord Marshal Dreir"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Lord Marshal Dreir",
@@ -23867,6 +24086,9 @@
         "Character",
         "Officer",
         "Lord Solar Leontus"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -24027,6 +24249,9 @@
         "Smoke",
         "Macharius",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -24371,6 +24596,9 @@
         "Smoke",
         "Macharius Omega",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -24723,6 +24951,9 @@
         "Macharius Vanquisher",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Macharius Vanquisher",
@@ -25067,6 +25298,9 @@
         "Macharius Vulcan",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Macharius Vulcan",
@@ -25408,6 +25642,9 @@
         "Smoke",
         "Malcador",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -25787,6 +26024,9 @@
         "Malcador Annihilator",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Malcador Annihilator",
@@ -26130,6 +26370,9 @@
         "Malcador Defender",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Malcador Defender",
@@ -26459,6 +26702,9 @@
         "Smoke",
         "Malcador Infernus",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -26833,6 +27079,9 @@
         "Frame",
         "Manticore"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Manticore",
@@ -27054,6 +27303,9 @@
         "Artillery",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Manticore Platform",
@@ -27168,6 +27420,9 @@
         "Aircraft",
         "Imperium",
         "Marauder Bomber"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -27320,6 +27575,9 @@
         "Aircraft",
         "Imperium",
         "Marauder Destroyer"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -27522,6 +27780,9 @@
         "Regiment",
         "Medusa Carriage Battery"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Medusa Carriage Battery",
@@ -27627,6 +27888,9 @@
         "Grenades",
         "Command Squad",
         "Officer"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -28243,6 +28507,9 @@
         "Grenades",
         "Ministorum Priest"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Ministorum Priest",
@@ -28434,6 +28701,9 @@
         "Artillery",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Minotaur",
@@ -28545,6 +28815,9 @@
         "Imperium",
         "Grenades",
         "Regiment"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -29056,6 +29329,9 @@
         "Imperium",
         "Infantry"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Munitorum Servitor",
@@ -29327,6 +29603,9 @@
         "Grenades",
         "Nork Deddog"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Nork Deddog",
@@ -29444,6 +29723,9 @@
         "Loyal Protector",
         "Ogryn",
         "Character"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -29690,6 +29972,9 @@
         "Ogryn",
         "Ogryn Squad"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Ogryn Squad",
@@ -29831,6 +30116,9 @@
         "Smoke",
         "Praetor",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -30077,6 +30365,9 @@
         "Psyker",
         "Primaris Psyker"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Primaris Psyker",
@@ -30260,6 +30551,9 @@
         "Grenades",
         "Provisionally Prepared"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Provisionally Prepared",
@@ -30381,6 +30675,9 @@
         "Regiment",
         "Quartermaster Cadre Squad",
         "Krieg"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -30535,6 +30832,9 @@
         "Imperium",
         "Rapier Laser Destroyer Battery"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Rapier Laser Destroyer Battery",
@@ -30642,6 +30942,9 @@
         "Imperium",
         "Infantry",
         "Ratlings"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -30824,6 +31127,9 @@
         "Imperium",
         "Infantry",
         "Psyker"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -31017,6 +31323,9 @@
         "Imperium",
         "Character",
         "Rein and Raus"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -31234,6 +31543,9 @@
         "Smoke",
         "Frame",
         "Rogal Dorn Battle Tank"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -31631,6 +31943,9 @@
         "Officer",
         "Frame",
         "Rogal Dorn Commander"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -32037,6 +32352,9 @@
         "Artillery",
         "Sabre Weapons Battery"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Sabre Weapons Battery",
@@ -32262,6 +32580,9 @@
         "Squadron",
         "Smoke",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -32506,6 +32827,9 @@
         "Squadron",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Salamander Scout Vehicle",
@@ -32747,6 +33071,9 @@
         "Squadron",
         "Smoke",
         "Scout Sentinels"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -33150,6 +33477,9 @@
         "Smoke",
         "Sentinel Powerlifter"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Sentinel Powerlifter",
@@ -33229,6 +33559,9 @@
         "Character",
         "Epic Hero",
         "Infantry"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -33356,6 +33689,9 @@
         "Titanic",
         "Frame",
         "Shadowsword"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -33651,6 +33987,9 @@
         "Regiment",
         "Sly Marbo"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Sly Marbo",
@@ -33783,6 +34122,9 @@
         "Smoke",
         "Vehicle",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -34074,6 +34416,9 @@
         "Smoke",
         "Stormblade",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -34502,6 +34847,9 @@
         "Frame",
         "Stormlord"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Stormlord",
@@ -34827,6 +35175,9 @@
         "Frame",
         "Stormsword"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Stormsword",
@@ -35120,6 +35471,9 @@
         "Imperium",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Stygies Destroyer Tank Hunter",
@@ -35336,6 +35690,9 @@
         "Imperium",
         "Tarantula Battery"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Tarantula Battery",
@@ -35495,6 +35852,9 @@
         "Imperium",
         "Tauros",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -35713,6 +36073,9 @@
         "Regiment",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Tauros Venator",
@@ -35903,6 +36266,9 @@
         "Frame",
         "Taurox"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Taurox",
@@ -36052,6 +36418,9 @@
         "Transport",
         "Frame",
         "Taurox Prime"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -36372,6 +36741,9 @@
         "Character",
         "Tech-Priest Enginseer"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Tech-Priest Enginseer",
@@ -36524,6 +36896,9 @@
         "Regiment",
         "Militarum Tempestus",
         "Tempestus Aquilons"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -37189,6 +37564,9 @@
         "Imperium",
         "Tempestus Scions"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Tempestus Scions",
@@ -37766,6 +38144,9 @@
         "Trojan Support Vehicle",
         "Frame"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Trojan Support Vehicle",
@@ -37957,6 +38338,9 @@
         "Imperium",
         "Ursula Creed"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Ursula Creed",
@@ -38080,6 +38464,9 @@
         "Valdor",
         "Frame",
         "Imperium"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -38425,6 +38812,9 @@
         "Imperium",
         "Valkyrie"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Valkyrie",
@@ -38683,6 +39073,9 @@
         "Transport",
         "Valkyrie Sky Talon"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Valkyrie Sky Talon",
@@ -38869,6 +39262,9 @@
         "Fly",
         "Imperium",
         "Transport"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -39081,6 +39477,9 @@
         "Imperium",
         "Voss-pattern Lightning"
       ],
+      "factionKeywords": [
+        "Astra Militarum"
+      ],
       "statlines": [
         {
           "label": "Voss-pattern Lightning",
@@ -39223,6 +39622,9 @@
         "Fly",
         "Imperium",
         "Vulture Gunship"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {
@@ -39432,6 +39834,9 @@
         "Smoke",
         "Frame",
         "Wyvern"
+      ],
+      "factionKeywords": [
+        "Astra Militarum"
       ],
       "statlines": [
         {

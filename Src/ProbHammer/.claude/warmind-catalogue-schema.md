@@ -138,6 +138,34 @@ hold non-static fragments, so extracting them needs more than the plain literal 
 also contains a regex-based parser from ability text to simulator modifiers (`critHitOn`,
 `ignoreDebuffs`…), which suggests Warmind has a damage calculator.
 
+### Comparison with BSData (2026-12-09)
+
+A throwaway comparison matched Warmind datasheets by name against the frozen BSData snapshot
+(2026-10-26), across all 28 factions. Agreed with the user:
+
+- **Faction keywords** live in `cardFactionKeywords`, not `keywords`. The snapshot keeps them as
+  `factionKeywords` and the import merges them into the datasheet's keywords.
+- **Mixed weapon profile generations: Warmind is taken as-is.** Within a faction, older or
+  Legends-style datasheets keep pre-codex profiles, and current ones have the new 11e profiles.
+  For example, in Space Marines 17 datasheets (Assault Squad, Bike Squad, Command Squad,
+  Tactical Squad…) have Bolt pistol S4 AP0 Pistol, and 18 (Intercessors, Eliminators…) have
+  S5 AP-1 Close-quarters. Storm bolter, Multi-melta, Heavy Flamer and Lascannon are split the same
+  way, as are Chaos vehicles (Falchion, Kratos, Cerberus). BSData showed the new profile everywhere.
+  Each datasheet uses its own profile. Errors are Warmind's to fix.
+- **Expected differences:**
+  - The Space Marine family's 2026-12-07 codex update (statlines, profiles, points).
+  - A ranged-only invulnerable save given as ability text rather than a footnoted value.
+  - "N/A"/"–" for torrent skill and aircraft M.
+  - Ork keywords written as "Lethal Hits (non-Monster/Vehicle)".
+  - Enhancement weapons kept on the Enhancement (`grantsWeapon`) rather than on every eligible
+    datasheet.
+  - "Leader"/"Support" are not keywords in Warmind (nothing in ProbHammer reads them). Warmind
+    adds "Frame", "Imperium" and "Chaos".
+  - 82 datasheets only in Warmind (Forge World Titans, other chapters' characters, Tyranids and
+    Orks the BSData closures didn't reach).
+- **Not checked:** 94 datasheets with Feel No Pain in Warmind and none in BSData. This is likely
+  an artifact of the comparison (BSData often names the ability a bare "Feel No Pain").
+
 ### Other tables (not 11e army data)
 
 Horus Heresy prompts (`YAe`), Kill Team (`Hsa`, `Fsa`), Combat Patrol (`b9e`), a game mode with

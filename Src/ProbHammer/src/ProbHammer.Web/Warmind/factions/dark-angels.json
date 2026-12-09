@@ -1223,6 +1223,9 @@
         "Imperium",
         "Aggressor Squad"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Aggressor Squad",
@@ -1558,6 +1561,9 @@
         "Tacticus",
         "Ancient"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Ancient",
@@ -1793,6 +1799,9 @@
         "Ancient in Terminator Armour",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Ancient in Terminator Armour",
@@ -1938,6 +1947,9 @@
         "Ancient",
         "Ravenwing",
         "Ancient on Bike"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -2365,6 +2377,9 @@
         "Tacticus",
         "Apothecary"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Apothecary",
@@ -2517,6 +2532,9 @@
         "Imperium",
         "Apothecary Biologis"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Apothecary Biologis",
@@ -2633,6 +2651,9 @@
         "Apothecary",
         "Ravenwing",
         "Apothecary on Bike"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -2779,6 +2800,10 @@
         "Tacticus",
         "Deathwing",
         "Asmodai"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -2942,6 +2967,9 @@
         "Imperium",
         "Tacticus",
         "Assault Intercessor Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -3296,6 +3324,9 @@
         "Jump Pack",
         "Tacticus",
         "Assault Intercessors with Jump Packs"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -3667,6 +3698,9 @@
         "Grenades",
         "Imperium",
         "Assault Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -4430,6 +4464,9 @@
         "Assault Squad with Jump Packs",
         "Jump Pack",
         "Fly"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -5195,6 +5232,9 @@
         "Imperium",
         "Astartes Servitors"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Astartes Servitors",
@@ -5462,6 +5502,9 @@
         "Imperium",
         "Frame",
         "Astraeus"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -5823,6 +5866,9 @@
         "Attack Bike Squad",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Attack Bike",
@@ -6036,6 +6082,10 @@
         "Deathwing",
         "Azrael"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Azrael",
@@ -6182,6 +6232,9 @@
         "Walker",
         "Ballistus Dreadnought",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -6368,6 +6421,10 @@
         "Deathwing",
         "Belial"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Belial",
@@ -6499,6 +6556,9 @@
         "Imperium",
         "Bike Squad",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -7411,6 +7471,9 @@
         "Bladeguard Ancient",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Bladeguard Ancient",
@@ -7530,6 +7593,9 @@
         "Tacticus",
         "Bladeguard Veteran Squad",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -7782,6 +7848,9 @@
         "Walker",
         "Brutalis Dreadnought",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -8064,6 +8133,9 @@
         "Caestus Assault Ram",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Caestus Assault Ram [Legends]",
@@ -8218,6 +8290,9 @@
         "Imperium",
         "Tacticus",
         "Captain"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -8657,6 +8732,9 @@
         "Imperium",
         "Captain in Gravis Armour"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Captain in Gravis Armour",
@@ -9030,6 +9108,9 @@
         "Phobos",
         "Captain in Phobos Armour"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Captain in Phobos Armour",
@@ -9211,6 +9292,9 @@
         "Terminator",
         "Captain in Terminator Armour",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -9477,6 +9561,9 @@
         "Imperium",
         "Captain on Bike",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -9771,6 +9858,9 @@
         "Jump Pack",
         "Tacticus",
         "Captain with Jump Pack"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -10153,6 +10243,9 @@
         "Carab Culln the Risen",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Carab Culln the Risen [Legends]",
@@ -10353,6 +10446,9 @@
         "Centurion",
         "Imperium",
         "Centurion Assault Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -10657,6 +10753,9 @@
         "Centurion",
         "Imperium",
         "Centurion Devastator Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -11040,6 +11139,9 @@
         "Smoke",
         "Cerberus"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Cerberus",
@@ -11346,6 +11448,9 @@
         "Tacticus",
         "Chaplain"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaplain",
@@ -11481,6 +11586,9 @@
         "Terminator",
         "Chaplain in Terminator Armour",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -11637,6 +11745,9 @@
         "Chaplain on Bike",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaplain on Bike",
@@ -11791,6 +11902,9 @@
         "Dreadnought",
         "Chaplain Venerable Dreadnought",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -12190,6 +12304,9 @@
         "Tacticus",
         "Chaplain with Jump Pack"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Chaplain with Jump Pack",
@@ -12333,6 +12450,9 @@
         "Grenades",
         "Imperium",
         "Command Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -13781,6 +13901,9 @@
         "Ravenwing",
         "Company Champion on Bike"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Company Champion on Bike [Legends]",
@@ -13930,6 +14053,9 @@
         "Imperium",
         "Tacticus",
         "Company Heroes"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -14227,6 +14353,9 @@
         "Company Veterans",
         "Ravenwing",
         "Company Veterans on Bikes"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -15104,6 +15233,9 @@
         "Deathstorm Drop Pod",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Deathstorm Drop Pod",
@@ -15237,6 +15369,10 @@
         "Deathwing",
         "Deathwing Command Squad",
         "Terminator"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -15840,6 +15976,10 @@
         "Deathwing",
         "Deathwing Knights"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Deathwing Knight",
@@ -16085,6 +16225,10 @@
         "Deathwing Strikemaster",
         "Terminator",
         "Lieutenant"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -16504,6 +16648,10 @@
         "Terminator",
         "Deathwing",
         "Deathwing Terminator Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -17016,6 +17164,9 @@
         "Deimos Predator",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Deimos Predator [Legends]",
@@ -17453,6 +17604,9 @@
         "Deathwing",
         "Imperium"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -17835,6 +17989,9 @@
         "Tacticus",
         "Desolation Squad"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Desolation Squad",
@@ -18161,6 +18318,9 @@
         "Grenades",
         "Imperium",
         "Devastator Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -19047,6 +19207,9 @@
         "Dreadnought",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Dreadnought",
@@ -19475,6 +19638,9 @@
         "Dreadnought Drop Pod",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Dreadnought Drop Pod",
@@ -19541,6 +19707,9 @@
         "Imperium",
         "Transport",
         "Drop Pod"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -19612,6 +19781,9 @@
         "Phobos",
         "Smoke",
         "Eliminator Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -19913,6 +20085,9 @@
         "Gravis",
         "Imperium",
         "Eradicator Squad with Melta Rifles"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -20223,6 +20398,9 @@
         "Imperium",
         "Eradicator Squad with Heavy Bolters"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Eradicator Squad with Heavy Bolters",
@@ -20413,6 +20591,10 @@
         "Tacticus",
         "Deathwing",
         "Ezekiel"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -20630,6 +20812,9 @@
         "Smoke",
         "Titanic",
         "Falchion"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -21026,6 +21211,9 @@
         "Fellblade",
         "Frame",
         "Imperium"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -21577,6 +21765,9 @@
         "Tacticus",
         "Ferren Areios"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Ferren Areios [Legends]",
@@ -21710,6 +21901,9 @@
         "Fire Raptor Gunship",
         "Imperium",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -21978,6 +22172,9 @@
         "Imperium",
         "Firestrike Servo-turrets"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Firestrike Servo-turrets",
@@ -22132,6 +22329,9 @@
         "Smoke",
         "Gladiator Lancer"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Gladiator Lancer",
@@ -22269,6 +22469,9 @@
         "Imperium",
         "Smoke",
         "Gladiator Reaper"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -22411,6 +22614,9 @@
         "Imperium",
         "Smoke",
         "Gladiator Valiant"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -22575,6 +22781,9 @@
         "Frame",
         "Imperium",
         "Hammerfall Bunker"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -22775,6 +22984,9 @@
         "Gravis",
         "Imperium",
         "Heavy Intercessor Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -23029,6 +23241,9 @@
         "Imperium",
         "Tacticus",
         "Hellblaster Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -23330,6 +23545,9 @@
         "Hunter",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Hunter",
@@ -23525,6 +23743,9 @@
         "Imperial Space Marine",
         "Grenades"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Imperial Space Marine [Legends]",
@@ -23677,6 +23898,9 @@
         "Imperium",
         "Transport",
         "Impulsor"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -24010,6 +24234,9 @@
         "Jump Pack",
         "Inceptor Squad"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Inceptor Squad",
@@ -24298,6 +24525,9 @@
         "Smoke",
         "Incursor Squad"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Incursor Squad",
@@ -24503,6 +24733,9 @@
         "Tacticus",
         "Infernus Squad"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Infernus Squad",
@@ -24686,6 +24919,9 @@
         "Phobos",
         "Smoke",
         "Infiltrator Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -24902,6 +25138,10 @@
         "Deathwing",
         "Inner Circle Companions"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Inner Circle Companion",
@@ -25044,6 +25284,9 @@
         "Imperium",
         "Tacticus",
         "Intercessor Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -25695,6 +25938,9 @@
         "Invader ATVs",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Invader ATVs",
@@ -25902,6 +26148,9 @@
         "Phobos",
         "Walker",
         "Invictor Tactical Warsuit"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -26146,6 +26395,9 @@
         "Ironclad Dreadnought",
         "Dreadnought",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -26539,6 +26791,9 @@
         "Javelin Attack Speeder",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Javelin Attack Speeder",
@@ -26823,6 +27078,9 @@
         "Tacticus",
         "Judiciar"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Judiciar",
@@ -26958,6 +27216,9 @@
         "Imperium",
         "Smoke",
         "Kratos"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -27700,6 +27961,9 @@
         "Land Raider",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Land Raider",
@@ -27961,6 +28225,9 @@
         "Land Raider Achilles",
         "Imperium",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -28262,6 +28529,9 @@
         "Land Raider Crusader",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Land Raider Crusader",
@@ -28527,6 +28797,9 @@
         "Smoke",
         "Transport",
         "Land Raider Excelsior"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -28879,6 +29152,9 @@
         "Land Raider Helios",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Land Raider Helios [Legends]",
@@ -29096,6 +29372,9 @@
         "Imperium",
         "Land Raider Prometheus",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -29333,6 +29612,9 @@
         "Land Raider Proteus",
         "Frame",
         "Imperium"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -29686,6 +29968,9 @@
         "Land Raider Redeemer",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Land Raider Redeemer",
@@ -29953,6 +30238,9 @@
         "Land Speeder",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Land Speeder",
@@ -30167,6 +30455,9 @@
         "Land Speeder Storm",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Land Speeder Storm",
@@ -30308,6 +30599,9 @@
         "Imperium",
         "Land Speeder Tempest",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -30468,6 +30762,9 @@
         "Imperium",
         "Land Speeder Tornado",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -30698,6 +30995,9 @@
         "Land Speeder Typhoon",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Land Speeder Typhoon",
@@ -30904,6 +31204,10 @@
         "Frame",
         "Speeder",
         "Land Speeder Vengeance"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -31131,6 +31435,10 @@
         "Deathwing",
         "Lazarus"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Lazarus",
@@ -31268,6 +31576,9 @@
         "Leviathan Dreadnought",
         "Imperium",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -31684,6 +31995,9 @@
         "Tacticus",
         "Librarian"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Librarian",
@@ -31882,6 +32196,9 @@
         "Phobos",
         "Psyker",
         "Librarian in Phobos Armour"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -32091,6 +32408,9 @@
         "Terminator",
         "Librarian in Terminator Armour",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -32302,6 +32622,9 @@
         "Librarian",
         "Ravenwing",
         "Librarian on Bike"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -32708,6 +33031,9 @@
         "Fly",
         "Jump Pack",
         "Librarian with Jump Pack"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -33156,6 +33482,9 @@
         "Tacticus",
         "Lieutenant"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Lieutenant",
@@ -33600,6 +33929,9 @@
         "Smoke",
         "Lieutenant in Phobos Armour"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Lieutenant in Phobos Armour",
@@ -33787,6 +34119,9 @@
         "Lieutenant",
         "Lieutenant in Reiver Armour"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Lieutenant in Reiver Armour",
@@ -33912,6 +34247,9 @@
         "Phobos",
         "Smoke",
         "Lieutenant with Combi-Weapon"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -34074,6 +34412,10 @@
         "Primarch",
         "Mobile",
         "Lion El'Jonson"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -34287,6 +34629,9 @@
         "Titanic",
         "Transport",
         "Mastodon"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -34743,6 +35088,9 @@
         "Mortis Dreadnought",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Mortis Dreadnought [Legends]",
@@ -35145,6 +35493,10 @@
         "Ravenwing",
         "Nephilim Jetfighter"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Nephilim Jetfighter",
@@ -35366,6 +35718,9 @@
         "Imperium",
         "Outrider Squad",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -35740,6 +36095,9 @@
         "Smoke",
         "Predator Annihilator"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Predator Annihilator",
@@ -35996,6 +36354,9 @@
         "Imperium",
         "Smoke",
         "Predator Destructor"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -36255,6 +36616,9 @@
         "Tacticus",
         "Primaris Company Champion"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Primaris Company Champion",
@@ -36378,6 +36742,9 @@
         "Frame",
         "Imperium",
         "Rapier Carrier"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -36655,6 +37022,10 @@
         "Imperium",
         "Ravenwing",
         "Ravenwing Black Knights"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -37027,6 +37398,10 @@
         "Imperium",
         "Ravenwing",
         "Ravenwing Command Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -37549,6 +37924,10 @@
         "Ravenwing",
         "Ravenwing Dark Talon"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Ravenwing Dark Talon",
@@ -37697,6 +38076,10 @@
         "Frame",
         "Speeder",
         "Ravenwing Darkshroud"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
       ],
       "statlines": [
         {
@@ -37867,6 +38250,10 @@
         "Ravenwing Talonmaster",
         "Imperium"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Ravenwing Talonmaster [Legends]",
@@ -38018,6 +38405,9 @@
         "Smoke",
         "Transport",
         "Razorback"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -38254,6 +38644,9 @@
         "Walker",
         "Redemptor Dreadnought",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -38639,6 +39032,9 @@
         "Smoke",
         "Reiver Squad"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Reiver Squad",
@@ -38944,6 +39340,9 @@
         "Relic Contemptor Dreadnought",
         "Imperium",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -39750,6 +40149,9 @@
         "Transport",
         "Relic Razorback"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Relic Razorback",
@@ -40052,6 +40454,9 @@
         "Terminator",
         "Relic Terminator Squad",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -40574,6 +40979,9 @@
         "Repulsor",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Repulsor",
@@ -40857,6 +41265,9 @@
         "Repulsor Executioner",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Repulsor Executioner",
@@ -41129,6 +41540,9 @@
         "Transport",
         "Rhino"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Rhino",
@@ -41284,6 +41698,9 @@
         "Smoke",
         "Transport",
         "Rhino Primaris"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -41478,6 +41895,10 @@
         "Frame",
         "Sammael"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Dark Angels"
+      ],
       "statlines": [
         {
           "label": "Sammael",
@@ -41660,6 +42081,9 @@
         "Smoke",
         "Scout Bike Squad",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -42469,6 +42893,9 @@
         "Smoke",
         "Scout Sniper Squad"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Scout Sniper Sergeant",
@@ -42755,6 +43182,9 @@
         "Imperium",
         "Smoke",
         "Scout Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -43288,6 +43718,9 @@
         "Smoke",
         "Sicaran"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Sicaran",
@@ -43723,6 +44156,9 @@
         "Imperium",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -43901,6 +44337,9 @@
         "Spartan",
         "Imperium",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -44269,6 +44708,9 @@
         "Stalker",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Stalker",
@@ -44460,6 +44902,9 @@
         "Tacticus",
         "Sternguard Veteran Squad",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -44968,6 +45413,9 @@
         "Imperium",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -45297,6 +45745,9 @@
         "Storm Speeder Hailstrike",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Storm Speeder Hailstrike",
@@ -45469,6 +45920,9 @@
         "Storm Speeder Hammerstrike",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Storm Speeder Hammerstrike",
@@ -45626,6 +46080,9 @@
         "Speeder",
         "Storm Speeder Thunderstrike",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -45788,6 +46245,9 @@
         "Smoke",
         "Stormhawk Interceptor",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -46089,6 +46549,9 @@
         "Transport",
         "Stormraven Gunship",
         "Ravenwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -46513,6 +46976,9 @@
         "Stormtalon Gunship",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Stormtalon Gunship",
@@ -46786,6 +47252,9 @@
         "Jump Pack",
         "Suppressor Squad"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Suppressor Sergeant",
@@ -46974,6 +47443,9 @@
         "Grenades",
         "Imperium",
         "Tactical Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -48145,6 +48617,9 @@
         "Imperium",
         "Tarantula Air Defence Battery"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Tarantula Air Defence Battery",
@@ -48254,6 +48729,9 @@
         "Frame",
         "Imperium",
         "Tarantula Sentry Battery"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -48413,6 +48891,9 @@
         "Tacticus",
         "Techmarine"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Techmarine",
@@ -48562,6 +49043,9 @@
         "Techmarine",
         "Ravenwing",
         "Techmarine on Bike"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -49148,6 +49632,9 @@
         "Terminator Assault Squad",
         "Deathwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Terminator Assault Squad",
@@ -49364,6 +49851,9 @@
         "Terminator",
         "Terminator Squad",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -49861,6 +50351,9 @@
         "Terminus Ultra",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Terminus Ultra [Legends]",
@@ -50141,6 +50634,9 @@
         "Imperium",
         "Transport",
         "Terrax-pattern Termite"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -50431,6 +50927,9 @@
         "Artillery",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Techmarine Gunner",
@@ -50677,6 +51176,9 @@
         "Imperium",
         "Ravenwing",
         "Thunderhawk Gunship"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -50941,6 +51443,9 @@
         "Thunderhawk Transporter",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Thunderhawk Transporter [Legends]",
@@ -51088,6 +51593,9 @@
         "Imperium",
         "Smoke",
         "Typhon"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -51392,6 +51900,9 @@
         "Explosives",
         "Imperium",
         "Vanguard Veteran Squad"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -51829,6 +52340,9 @@
         "Tacticus",
         "Vanguard Veteran Squad with Jump Packs",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -52279,6 +52793,9 @@
         "Walker",
         "Venerable Dreadnought",
         "Deathwing"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -52854,6 +53371,9 @@
         "Smoke",
         "Vindicator"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Vindicator",
@@ -53042,6 +53562,9 @@
         "Imperium",
         "Vindicator Laser Destroyer",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -53243,6 +53766,9 @@
         "Smoke",
         "Whirlwind"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Whirlwind",
@@ -53433,6 +53959,9 @@
         "Whirlwind Scorpius",
         "Frame",
         "Imperium"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {
@@ -53628,6 +54157,9 @@
         "Imperium",
         "Ravenwing"
       ],
+      "factionKeywords": [
+        "Adeptus Astartes"
+      ],
       "statlines": [
         {
           "label": "Xiphon Interceptor",
@@ -53764,6 +54296,9 @@
         "Explosives",
         "Imperium",
         "Damned Legionnaires"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes"
       ],
       "statlines": [
         {

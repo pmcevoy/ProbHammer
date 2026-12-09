@@ -61,6 +61,9 @@ public static class SnapshotNormalizer
         var unitId = Text(source, "id", parent);
         var context = $"{parent} datasheet '{unitId}'";
         var unit = Pick(source, context, ["id", "name", "role", "keywords"], []);
+        unit["factionKeywords"] = source["cardFactionKeywords"] is JsonArray factionKeywords
+            ? factionKeywords.DeepClone()
+            : new JsonArray();
         unit["statlines"] = Map(source, "statlines", context,
             (s, c) => Pick(s, c, ["label", "M", "T", "Sv", "W", "Ld", "OC"], ["InvSv"]));
         unit["weapons"] = Map(source, "weapons", context, Weapon);

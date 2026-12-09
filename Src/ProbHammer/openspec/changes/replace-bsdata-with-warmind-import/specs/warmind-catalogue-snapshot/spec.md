@@ -10,7 +10,7 @@ deliberately rather than read live.
 
 ### Requirement: Snapshot Content
 The refresh tool SHALL write a snapshot holding, for every 11e faction: its datasheets (id, name,
-role, keywords, statlines including invulnerable save, weapon profiles, abilities with text,
+role, keywords, faction keywords, statlines including invulnerable save, weapon profiles, abilities with text,
 composition model types with fixed weapons and option groups, Leader attach targets, points
 pricing), its army rules, and its Detachments (rules, Stratagems, Enhancements and upgrades with
 their text, granted abilities and granted weapons). It SHALL also hold the weapon-keyword glossary.
@@ -18,7 +18,7 @@ their text, granted abilities and granted weapons). It SHALL also hold the weapo
 #### Scenario: A datasheet carries everything a list needs
 - **WHEN** the snapshot is refreshed from a bundle containing Black Templars' Crusader Squad
 - **THEN** the snapshot's Crusader Squad has its three statlines, every weapon profile, both
-  abilities with their text, and model types Sword Brother, Initiates, Initiate with Special Weapon
+  abilities with their text, its faction keywords Adeptus Astartes and Black Templars, and model types Sword Brother, Initiates, Initiate with Special Weapon
   and Neophytes, each with its fixed weapons and option groups
 
 #### Scenario: A Detachment carries its Enhancements and Stratagems

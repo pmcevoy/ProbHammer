@@ -814,6 +814,9 @@
         "Beasts of Nurgle",
         "Plague Legions"
       ],
+      "factionKeywords": [
+        "Plague Legions"
+      ],
       "statlines": [
         {
           "label": "Beasts of Nurgle",
@@ -916,6 +919,9 @@
         "Nurgle",
         "Grenades",
         "Biologus Putrifier"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -1072,6 +1078,9 @@
         "Nurgle",
         "Terminator",
         "Blightlord Terminators"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -1530,6 +1539,9 @@
         "Nurgle",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Cerberus",
@@ -1837,6 +1849,9 @@
         "Land Raider",
         "Frame"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Chaos Land Raider",
@@ -2095,6 +2110,9 @@
         "Chaos Lord",
         "Palanquin of Nurgle",
         "Chaos Lord on Palanquin of Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -2693,6 +2711,9 @@
         "Predator Annihilator",
         "Frame"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Chaos Predator Annihilator",
@@ -2986,6 +3007,9 @@
         "Smoke",
         "Predator Destructor",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -3285,6 +3309,9 @@
         "Rhino",
         "Frame"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Chaos Rhino",
@@ -3557,6 +3584,9 @@
         "Spawn",
         "Chaos Spawn"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Chaos Spawn",
@@ -3649,6 +3679,9 @@
         "Chaos",
         "Thunderhawk",
         "Chaos Thunderhawk"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -3913,6 +3946,9 @@
         "Daemon",
         "Daemon Prince"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Daemon Prince of Nurgle",
@@ -4065,6 +4101,9 @@
         "Fly",
         "Daemon Prince with Wings"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Death Guard Daemon Prince with wings",
@@ -4216,6 +4255,9 @@
         "Grenades",
         "Chaos Lord",
         "Death Guard Chaos Lord"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -4661,6 +4703,9 @@
         "Terminator",
         "Death Guard Chaos Lord in Terminator Armour"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Death Guard Chaos Lord in Terminator Armour",
@@ -4957,6 +5002,9 @@
         "Nurgle",
         "Cultists",
         "Death Guard Cultists"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -5255,6 +5303,9 @@
         "Possessed",
         "Death Guard Possessed"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Death Guard Possessed",
@@ -5395,6 +5446,9 @@
         "Sorcerer",
         "Terminator",
         "Death Guard Sorcerer in Terminator Armour"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -5805,6 +5859,9 @@
         "Terminator",
         "Deathshroud Terminators"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Deathshroud Terminators",
@@ -6054,6 +6111,9 @@
         "Daemon",
         "Nurgle",
         "Defiler"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -6586,6 +6646,9 @@
         "Chaos",
         "Nurgle"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -6968,6 +7031,9 @@
         "Falchion",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -7364,6 +7430,9 @@
         "Fellblade",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -7913,6 +7982,9 @@
         "Nurgle",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -8182,6 +8254,9 @@
         "Daemon",
         "Foetid Bloat-Drone"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Foetid Bloat-drone",
@@ -8348,6 +8423,9 @@
         "Daemon",
         "Foetid Bloat-Drone with Heavy Blight Launcher"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Foetid Bloat-drone with heavy blight launcher",
@@ -8467,6 +8545,9 @@
         "Grenades",
         "Foul Blightspawn"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Foul Blightspawn",
@@ -8584,6 +8665,9 @@
         "Nurgle",
         "Gellerpox Infected",
         "Damned"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -8757,6 +8841,9 @@
         "Nurgle",
         "Summoned",
         "Great Unclean One",
+        "Plague Legions"
+      ],
+      "factionKeywords": [
         "Plague Legions"
       ],
       "statlines": [
@@ -9035,6 +9122,9 @@
         "Daemon",
         "Greater Blight Drone"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Greater Blight Drone",
@@ -9180,6 +9270,9 @@
         "Chaos",
         "Nurgle",
         "Helbrute"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -9832,6 +9925,9 @@
         "Fly",
         "Aircraft"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Hell Blade",
@@ -9989,6 +10085,9 @@
         "Chaos",
         "Hell Talon",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -10174,6 +10273,9 @@
         "Grenades",
         "Icon Bearer"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Icon Bearer",
@@ -10291,6 +10393,9 @@
         "Kratos",
         "Nurgle",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -11032,6 +11137,9 @@
         "Nurgle",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Land Raider Achilles",
@@ -11329,6 +11437,9 @@
         "Land Raider Proteus",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -11680,6 +11791,9 @@
         "Leviathan Dreadnought",
         "Nurgle",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -12096,6 +12210,9 @@
         "Terminator",
         "Lord of Contagion"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Lord of Contagion",
@@ -12223,6 +12340,9 @@
         "Chaos",
         "Nurgle",
         "Lord of Poxes"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -12377,6 +12497,9 @@
         "Terminator",
         "Lord of Virulence"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Lord of Virulence",
@@ -12510,6 +12633,9 @@
         "Nurgle",
         "Psyker",
         "Malignant Plaguecaster"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -12693,6 +12819,9 @@
         "Mastodon",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -13148,6 +13277,9 @@
         "Frame",
         "Miasmic Malignifier"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Miasmic Malignifier",
@@ -13253,6 +13385,9 @@
         "Nurgle",
         "Primarch",
         "Mortarion"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -13466,6 +13601,9 @@
         "Mutoid Vermin",
         "Damned"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Mutoid Vermin",
@@ -13552,6 +13690,9 @@
         "Daemon",
         "Smoke",
         "Myphitic Blight-Hauler"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -13749,6 +13890,9 @@
         "Nurgle",
         "Noxious Blightbringer"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Noxious Blightbringer",
@@ -13900,6 +14044,9 @@
         "Nurglings",
         "Plague Legions"
       ],
+      "factionKeywords": [
+        "Plague Legions"
+      ],
       "statlines": [
         {
           "label": "Nurglings",
@@ -13999,6 +14146,9 @@
         "Nurgle",
         "Summoned",
         "Plague Drones",
+        "Plague Legions"
+      ],
+      "factionKeywords": [
         "Plague Legions"
       ],
       "statlines": [
@@ -14226,6 +14376,9 @@
         "Grenades",
         "Battleline",
         "Plague Marines"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -14937,6 +15090,9 @@
         "Nurgle",
         "Plague Surgeon"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Plague Surgeon",
@@ -15058,6 +15214,9 @@
         "Nurgle",
         "Summoned",
         "Plaguebearers",
+        "Plague Legions"
+      ],
+      "factionKeywords": [
         "Plague Legions"
       ],
       "statlines": [
@@ -15197,6 +15356,9 @@
         "Daemon",
         "Frame",
         "Plagueburst Crawler"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -15460,6 +15622,9 @@
         "Nurgle",
         "Poxwalkers"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Poxwalkers",
@@ -15553,6 +15718,9 @@
         "Rapier Carrier",
         "Nurgle",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -15831,6 +15999,9 @@
         "Relic Contemptor Dreadnought",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -16640,6 +16811,9 @@
         "Rotigus",
         "Plague Legions"
       ],
+      "factionKeywords": [
+        "Plague Legions"
+      ],
       "statlines": [
         {
           "label": "Rotigus",
@@ -16805,6 +16979,9 @@
         "Sicaran Battle Tank",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -17078,6 +17255,9 @@
         "Chaos",
         "Nurgle"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Sicaran Punisher",
@@ -17349,6 +17529,9 @@
         "Sicaran Venator",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -17625,6 +17808,9 @@
         "Chaos",
         "Nurgle"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -17806,6 +17992,9 @@
         "Sorcerer",
         "Palanquin of Nurgle",
         "Sorcerer on Palanquin of Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -18230,6 +18419,9 @@
         "Chaos",
         "Nurgle"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Spartan",
@@ -18599,6 +18791,9 @@
         "Chaos",
         "Nurgle"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -18926,6 +19121,9 @@
         "Nurgle",
         "Tallyman"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Tallyman",
@@ -19068,6 +19266,9 @@
         "Terrax-pattern Termite",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -19355,6 +19556,9 @@
         "Typhon",
         "Chaos",
         "Nurgle"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -19664,6 +19868,9 @@
         "Terminator",
         "Typhus"
       ],
+      "factionKeywords": [
+        "Death Guard"
+      ],
       "statlines": [
         {
           "label": "Typhus",
@@ -19791,6 +19998,9 @@
         "Whirlwind Scorpius",
         "Nurgle",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {
@@ -19985,6 +20195,9 @@
         "Xiphon Interceptor",
         "Nurgle",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Death Guard"
       ],
       "statlines": [
         {

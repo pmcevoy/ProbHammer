@@ -730,6 +730,9 @@
         "Primarch",
         "Angron"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Angron",
@@ -875,6 +878,9 @@
         "Daemon",
         "Blood Slaughterer",
         "Frame"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -1040,6 +1046,9 @@
         "Khorne",
         "Summoned",
         "Bloodcrushers",
+        "Blood Legions"
+      ],
+      "factionKeywords": [
         "Blood Legions"
       ],
       "statlines": [
@@ -1222,6 +1231,9 @@
         "Bloodletters",
         "Blood Legions"
       ],
+      "factionKeywords": [
+        "Blood Legions"
+      ],
       "statlines": [
         {
           "label": "Bloodletters",
@@ -1355,6 +1367,9 @@
         "Khorne",
         "Summoned",
         "Bloodthirster",
+        "Blood Legions"
+      ],
+      "factionKeywords": [
         "Blood Legions"
       ],
       "statlines": [
@@ -1640,6 +1655,9 @@
         "Cerberus",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -1948,6 +1966,9 @@
         "Land Raider",
         "Frame"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Chaos Land Raider",
@@ -2206,6 +2227,9 @@
         "Khorne",
         "Predator Annihilator",
         "Frame"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -2501,6 +2525,9 @@
         "Predator Destructor",
         "Frame"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Chaos Predator Destructor",
@@ -2795,6 +2822,9 @@
         "Rhino",
         "Frame"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Chaos Rhino",
@@ -3063,6 +3093,9 @@
         "Khorne",
         "Spawn"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Chaos Spawn",
@@ -3148,6 +3181,9 @@
         "Khorne",
         "Terminator",
         "Terminator Squad"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -3772,6 +3808,9 @@
         "Thunderhawk",
         "Chaos Thunderhawk"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Chaos Thunderhawk",
@@ -4035,6 +4074,9 @@
         "Daemon",
         "Daemon Prince"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Daemon Prince of Khorne",
@@ -4179,6 +4221,9 @@
         "Daemon Prince",
         "Fly"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Daemon Prince of Khorne with wings",
@@ -4321,6 +4366,9 @@
         "Khorne",
         "Daemon",
         "Defiler"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -4845,6 +4893,9 @@
         "Khorne",
         "Chaos"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -5228,6 +5279,9 @@
         "Possessed",
         "Eightbound"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Eightbound",
@@ -5342,6 +5396,9 @@
         "Daemon",
         "Possessed",
         "Exalted Eightbound"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -5466,6 +5523,9 @@
         "Falchion",
         "Chaos",
         "Khorne"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -5862,6 +5922,9 @@
         "Fellblade",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -6411,6 +6474,9 @@
         "Chaos",
         "Khorne"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -6681,6 +6747,9 @@
         "Flesh Hounds",
         "Blood Legions"
       ],
+      "factionKeywords": [
+        "Blood Legions"
+      ],
       "statlines": [
         {
           "label": "Flesh Hounds",
@@ -6823,6 +6892,9 @@
         "Khorne",
         "Daemon",
         "Forgefiend"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -7037,6 +7109,9 @@
         "Chaos",
         "Khorne",
         "Goremongers"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -7284,6 +7359,9 @@
         "Greater Brass Scorpion",
         "Frame"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Greater Brass Scorpion",
@@ -7479,6 +7557,9 @@
         "Chaos",
         "Khorne",
         "Helbrute"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -8050,6 +8131,9 @@
         "Daemon",
         "Heldrake"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Heldrake",
@@ -8224,6 +8308,9 @@
         "Vehicle",
         "Aircraft"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Hell Blade",
@@ -8381,6 +8468,9 @@
         "Chaos",
         "Hell Talon",
         "Khorne"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -8564,6 +8654,9 @@
         "Khorne",
         "Grenades",
         "Jakhals"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -8833,6 +8926,9 @@
         "Khorne",
         "Khârn the Betrayer"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Khârn the Betrayer",
@@ -8983,6 +9079,9 @@
         "Chaos",
         "Khorne",
         "Berzerkers"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -9360,6 +9459,9 @@
         "Lord of Skulls",
         "Frame"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Khorne Lord of Skulls",
@@ -9651,6 +9753,9 @@
         "Kratos",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -10393,6 +10498,9 @@
         "Daemon",
         "Kytan Ravager"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Kytan Ravager",
@@ -10531,6 +10639,9 @@
         "Land Raider Achilles",
         "Chaos",
         "Khorne"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -10829,6 +10940,9 @@
         "Land Raider Proteus",
         "Chaos",
         "Khorne"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -11180,6 +11294,9 @@
         "Leviathan Dreadnought",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -11595,6 +11712,9 @@
         "Khorne",
         "Lord Invocatus"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Lord Invocatus",
@@ -11754,6 +11874,9 @@
         "Chaos",
         "Khorne",
         "Lord on Juggernaut"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -11931,6 +12054,9 @@
         "Khorne",
         "Master of Executions"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Master of Executions",
@@ -12052,6 +12178,9 @@
         "Mastodon",
         "Chaos",
         "Khorne"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -12508,6 +12637,9 @@
         "Daemon",
         "Maulerfiend"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Maulerfiend",
@@ -12674,6 +12806,9 @@
         "Rapier Carrier",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -12952,6 +13087,9 @@
         "Relic Contemptor Dreadnought",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -13756,6 +13894,9 @@
         "Khorne",
         "Chaos"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Sicaran Battle Tank",
@@ -14028,6 +14169,9 @@
         "Chaos",
         "Khorne"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Sicaran Punisher",
@@ -14299,6 +14443,9 @@
         "Sicaran Venator",
         "Chaos",
         "Khorne"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -14576,6 +14723,9 @@
         "Skarbrand",
         "Blood Legions"
       ],
+      "factionKeywords": [
+        "Blood Legions"
+      ],
       "statlines": [
         {
           "label": "Skarbrand",
@@ -14726,6 +14876,9 @@
         "Possessed",
         "Slaughterbound"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Slaughterbound",
@@ -14829,6 +14982,9 @@
         "Aircraft",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -15008,6 +15164,9 @@
         "Spartan",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -15378,6 +15537,9 @@
         "Chaos",
         "Khorne"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -15706,6 +15868,9 @@
         "Khorne",
         "Chaos"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -15992,6 +16157,9 @@
         "Typhon",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {
@@ -16298,6 +16466,9 @@
         "Chaos",
         "Khorne"
       ],
+      "factionKeywords": [
+        "World Eaters"
+      ],
       "statlines": [
         {
           "label": "Whirlwind Scorpius",
@@ -16491,6 +16662,9 @@
         "Xiphon Interceptor",
         "Khorne",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "World Eaters"
       ],
       "statlines": [
         {

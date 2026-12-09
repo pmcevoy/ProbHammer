@@ -680,6 +680,9 @@
         "Aestred Thurga",
         "Agathae Dolan"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Aestred Thurga",
@@ -856,6 +859,9 @@
         "Penitent",
         "Arco-Flagellants"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Arco-Flagellants",
@@ -950,6 +956,9 @@
         "Battle Sanctum",
         "Frame"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Battle Sanctum",
@@ -1015,6 +1024,9 @@
         "Grenades",
         "Imperium",
         "Battle Sisters Squad"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -1869,6 +1881,9 @@
         "Imperium",
         "Canoness"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Canoness",
@@ -2269,6 +2284,9 @@
         "Fly",
         "Imperium"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Canoness with Jump Pack",
@@ -2466,6 +2484,9 @@
         "Imperium",
         "Frame",
         "Castigator"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -2731,6 +2752,9 @@
         "Imperium",
         "Celestian",
         "Celestian Insidiants"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -3137,6 +3161,9 @@
         "Grenades",
         "Celestian Sacresant Aveline"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Celestian Sacresant Aveline",
@@ -3260,6 +3287,9 @@
         "Imperium",
         "Celestian",
         "Celestian Sacresants"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -3647,6 +3677,9 @@
         "Imperium",
         "Crusaders"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Crusader",
@@ -3737,6 +3770,9 @@
         "Character",
         "Imperium",
         "Daemonifuge"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -3910,6 +3946,9 @@
         "Imperium",
         "Death Cult Assassins"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Death Cult Assassin",
@@ -4010,6 +4049,9 @@
         "Character",
         "Imperium",
         "Dialogus"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -4135,6 +4177,9 @@
         "Imperium",
         "Dogmata"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Dogmata",
@@ -4256,6 +4301,9 @@
         "Grenades",
         "Imperium",
         "Dominion Squad"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -4943,6 +4991,9 @@
         "Frame",
         "Exorcist"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Exorcist",
@@ -5169,6 +5220,9 @@
         "Imperium",
         "Hospitaller"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Hospitaller",
@@ -5292,6 +5346,9 @@
         "Grenades",
         "Imperium",
         "Imagifier"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -5443,6 +5500,9 @@
         "Imperium",
         "Frame",
         "Immolator"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -5706,6 +5766,9 @@
         "Epic Hero",
         "Intranzia Fraye"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Intranzia Fraye",
@@ -5911,6 +5974,9 @@
         "Mounted",
         "Junith Eruita"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Junith Eruita",
@@ -6042,6 +6108,9 @@
         "Imperium",
         "Penitent",
         "Ministorum Priest"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -6238,6 +6307,9 @@
         "Imperium",
         "Penitent",
         "Mortifiers"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -6711,6 +6783,9 @@
         "Imperium",
         "Morvenn Vahl"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Morvenn Vahl",
@@ -6915,6 +6990,9 @@
         "Imperium",
         "Palatine"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Palatine",
@@ -7111,6 +7189,9 @@
         "Grenades",
         "Imperium",
         "Paragon Warsuits"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -7604,6 +7685,9 @@
         "Penitent",
         "Penitent Engines"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Penitent Engine",
@@ -7840,6 +7924,9 @@
         "Penitent",
         "Repentia Squad"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Sister Repentia",
@@ -8005,6 +8092,9 @@
         "Imperium",
         "Repressor",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -8255,6 +8345,9 @@
         "Grenades",
         "Imperium",
         "Retributor Squad"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -8838,6 +8931,9 @@
         "Jump Pack",
         "Saint Celestine"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Saint Celestine",
@@ -9035,6 +9131,9 @@
         "Grenades",
         "Imperium",
         "Sanctifiers"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -9558,6 +9657,9 @@
         "Jump Pack",
         "Seraphim Squad"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Seraphim",
@@ -10066,6 +10168,9 @@
         "Grenades",
         "Imperium",
         "Sisters Novitiate Squad"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {
@@ -10576,6 +10681,9 @@
         "Frame",
         "Sororitas Rhino"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Sororitas Rhino",
@@ -10737,6 +10845,9 @@
         "Imperium",
         "Triumph of Saint Katherine"
       ],
+      "factionKeywords": [
+        "Adepta Sororitas"
+      ],
       "statlines": [
         {
           "label": "Triumph of Saint Katherine",
@@ -10884,6 +10995,9 @@
         "Imperium",
         "Jump Pack",
         "Zephyrim Squad"
+      ],
+      "factionKeywords": [
+        "Adepta Sororitas"
       ],
       "statlines": [
         {

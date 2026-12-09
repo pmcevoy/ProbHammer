@@ -1412,6 +1412,9 @@
         "Amallyn Shadowguide",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Amallyn Shadowguide",
@@ -1542,6 +1545,9 @@
         "Asurmen",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Asurmen",
@@ -1666,6 +1672,9 @@
         "Aeldari",
         "Ynnari",
         "Autarch",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -2047,6 +2056,10 @@
         "Ynnari",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Autarch Skyrunner",
@@ -2296,6 +2309,9 @@
         "Jump Pack",
         "Ynnari",
         "Autarch Wayleaper",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -2671,6 +2687,9 @@
         "Avatar of Khaine",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Avatar of Khaine",
@@ -2819,6 +2838,9 @@
         "Baharroth",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Baharroth",
@@ -2949,6 +2971,10 @@
         "Ynnari",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Bonesinger",
@@ -3052,6 +3078,9 @@
         "Asuryani",
         "Ynnari",
         "Aeldari"
+      ],
+      "factionKeywords": [
+        "Asuryani"
       ],
       "statlines": [
         {
@@ -3198,6 +3227,10 @@
         "Fly",
         "Cobra",
         "Aeldari",
+        "Asuryani",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Asuryani",
         "Ynnari"
       ],
@@ -3495,6 +3528,10 @@
         "Aeldari",
         "Ynnari",
         "Asuryani"
+      ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
       ],
       "statlines": [
         {
@@ -4017,6 +4054,10 @@
         "Corsair Reaver Band",
         "Corsairs and Travelling Players",
         "Aeldari",
+        "Asuryani",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Asuryani",
         "Ynnari"
       ],
@@ -4673,6 +4714,9 @@
         "Asuryani",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Corsair Skyreaver",
@@ -5077,6 +5121,9 @@
         "Ynnari",
         "Corsairs and Travelling Players",
         "Corsair Voidreavers",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -5592,6 +5639,9 @@
         "Corsairs and Travelling Players",
         "Psyker",
         "Corsair Voidscarred",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -6367,6 +6417,9 @@
         "Crimson Hunter",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Crimson Hunter",
@@ -6536,6 +6589,9 @@
         "D-Cannon Platform",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "D-Cannon Platform",
@@ -6673,6 +6729,9 @@
         "Ynnari",
         "Aspect Warriors",
         "Dark Reapers",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -7022,6 +7081,9 @@
         "Death Jester",
         "Harlequins"
       ],
+      "factionKeywords": [
+        "Harlequins"
+      ],
       "statlines": [
         {
           "label": "Death Jester",
@@ -7146,6 +7208,9 @@
         "Ynnari",
         "Aspect Warriors",
         "Dire Avengers",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -7487,6 +7552,9 @@
         "Ynnari",
         "Aeldari"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Dragon Knight",
@@ -7734,6 +7802,9 @@
         "Eldrad Ulthran",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Eldrad Ulthran",
@@ -7893,6 +7964,9 @@
         "Ynnari",
         "Frame",
         "Falcon",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -8254,6 +8328,9 @@
         "Farseer",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Farseer",
@@ -8485,6 +8562,9 @@
         "Aeldari",
         "Ynnari",
         "Farseer Skyrunner",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -8743,6 +8823,9 @@
         "Ynnari",
         "Aspect Warriors",
         "Fire Dragons",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -9070,6 +9153,9 @@
         "Fire Prism",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Fire Prism",
@@ -9284,6 +9370,9 @@
         "Firestorm",
         "Aeldari"
       ],
+      "factionKeywords": [
+        "Aeldari"
+      ],
       "statlines": [
         {
           "label": "Firestorm",
@@ -9477,6 +9566,9 @@
         "Fuegan",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Fuegan",
@@ -9628,6 +9720,9 @@
         "Aeldari",
         "Ynnari",
         "Guardian Defenders",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -9949,6 +10044,9 @@
         "Hemlock Wraithfighter",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Hemlock Wraithfighter",
@@ -10053,6 +10151,10 @@
         "Aeldari",
         "Ynnari",
         "Asuryani"
+      ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
       ],
       "statlines": [
         {
@@ -10346,6 +10448,9 @@
         "Aeldari",
         "Aspect Warriors",
         "Howling Banshees",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -10691,6 +10796,9 @@
         "Aeldari",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Illic Nightspear",
@@ -10853,6 +10961,9 @@
         "Jump Pack",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Irillyth",
@@ -10976,6 +11087,9 @@
         "Aeldari",
         "Aspect Warrior",
         "Jain Zar",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -11104,6 +11218,9 @@
         "Karandras",
         "Phoenix Lord",
         "Aeldari",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -11267,6 +11384,9 @@
         "Kharseth",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Kharseth",
@@ -11406,6 +11526,9 @@
         "Asuryani",
         "Ynnari",
         "Aeldari"
+      ],
+      "factionKeywords": [
+        "Asuryani"
       ],
       "statlines": [
         {
@@ -11558,6 +11681,9 @@
         "Aspect Warrior",
         "Phoenix Lord",
         "Lhykhis",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -11718,6 +11844,10 @@
         "Aeldari",
         "Ynnari",
         "Asuryani"
+      ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
       ],
       "statlines": [
         {
@@ -12012,6 +12142,9 @@
         "Maugan Ra",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Maugan Ra",
@@ -12133,6 +12266,9 @@
         "Night Spinner",
         "Asuryani",
         "Ynnari"
+      ],
+      "factionKeywords": [
+        "Asuryani"
       ],
       "statlines": [
         {
@@ -12325,6 +12461,10 @@
         "Asuryani",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Nightwing",
@@ -12469,6 +12609,9 @@
         "Phantom Titan",
         "Asuryani",
         "Ynnari"
+      ],
+      "factionKeywords": [
+        "Asuryani"
       ],
       "statlines": [
         {
@@ -13032,6 +13175,10 @@
         "Ynnari",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Phoenix",
@@ -13196,6 +13343,9 @@
         "Prince Yriel",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Prince Yriel",
@@ -13354,6 +13504,9 @@
         "Rangers",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Rangers",
@@ -13509,6 +13662,9 @@
         "Revenant Titan",
         "Asuryani",
         "Ynnari"
+      ],
+      "factionKeywords": [
+        "Asuryani"
       ],
       "statlines": [
         {
@@ -13779,6 +13935,10 @@
         "Fly",
         "Titanic",
         "Aeldari",
+        "Asuryani",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Asuryani",
         "Ynnari"
       ],
@@ -14074,6 +14234,10 @@
         "Ynnari",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Shadow Spectre Exarch",
@@ -14271,6 +14435,9 @@
         "Shadow Weaver Platform",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Shadow Weaver Platform",
@@ -14409,6 +14576,9 @@
         "Aeldari",
         "Corsairs and Travelling Players",
         "Shadowseer",
+        "Harlequins"
+      ],
+      "factionKeywords": [
         "Harlequins"
       ],
       "statlines": [
@@ -14600,6 +14770,9 @@
         "Ynnari",
         "Aspect Warriors",
         "Shining Spears",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -14967,6 +15140,9 @@
         "Shroud Runners",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Shroud Runner",
@@ -15142,6 +15318,10 @@
         "Walker",
         "Monster",
         "Aeldari",
+        "Asuryani",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Asuryani",
         "Ynnari"
       ],
@@ -15503,6 +15683,9 @@
         "Skyweavers",
         "Harlequins"
       ],
+      "factionKeywords": [
+        "Harlequins"
+      ],
       "statlines": [
         {
           "label": "Skyweaver",
@@ -15727,6 +15910,9 @@
         "Solitaire",
         "Harlequins"
       ],
+      "factionKeywords": [
+        "Harlequins"
+      ],
       "statlines": [
         {
           "label": "Solitaire",
@@ -15841,6 +16027,9 @@
         "Aeldari",
         "Ynnari",
         "Spiritseer",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -15973,6 +16162,9 @@
         "Grenades",
         "Smoke",
         "Starfangs",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -16125,6 +16317,9 @@
         "Starweaver",
         "Harlequins"
       ],
+      "factionKeywords": [
+        "Harlequins"
+      ],
       "statlines": [
         {
           "label": "Starweaver",
@@ -16251,6 +16446,9 @@
         "Asuryani",
         "Ynnari",
         "Aeldari"
+      ],
+      "factionKeywords": [
+        "Asuryani"
       ],
       "statlines": [
         {
@@ -16453,6 +16651,9 @@
         "Aeldari",
         "Ynnari",
         "Storm Guardians",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -16710,6 +16911,9 @@
         "Ynnari",
         "Aspect Warriors",
         "Striking Scorpions",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -17047,6 +17251,9 @@
         "Swooping Hawks",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Swooping Hawk",
@@ -17369,6 +17576,9 @@
         "The Visarch",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "The Visarch",
@@ -17539,6 +17749,9 @@
         "The Yncarne",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "The Yncarne",
@@ -17693,6 +17906,9 @@
         "Aeldari",
         "Corsairs and Travelling Players",
         "Troupe",
+        "Harlequins"
+      ],
+      "factionKeywords": [
         "Harlequins"
       ],
       "statlines": [
@@ -18102,6 +18318,9 @@
         "Troupe Master",
         "Harlequins"
       ],
+      "factionKeywords": [
+        "Harlequins"
+      ],
       "statlines": [
         {
           "label": "Troupe Master",
@@ -18364,6 +18583,10 @@
         "Asuryani",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Vampire Hunter",
@@ -18531,6 +18754,10 @@
         "Asuryani",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Vampire Raider",
@@ -18679,6 +18906,9 @@
         "Vibro Cannon Platform",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Vibro Cannon Platform",
@@ -18810,6 +19040,9 @@
         "Corsairs and Travelling Players",
         "Frame",
         "Voidweaver",
+        "Harlequins"
+      ],
+      "factionKeywords": [
         "Harlequins"
       ],
       "statlines": [
@@ -19026,6 +19259,9 @@
         "Fly",
         "Ynnari",
         "Vypers",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -19299,6 +19535,9 @@
         "Walker",
         "Ynnari",
         "War Walkers",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -19672,6 +19911,9 @@
         "Warlock",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Warlock",
@@ -19900,6 +20142,9 @@
         "Ynnari",
         "Warlocks",
         "Warlock Conclave",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -20134,6 +20379,9 @@
         "Ynnari",
         "Warlocks",
         "Warlock Skyrunners",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -20396,6 +20644,10 @@
         "Ynnari",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Warp Hunter",
@@ -20612,6 +20864,9 @@
         "Ynnari",
         "Aspect Warriors",
         "Warp Spiders",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -20961,6 +21216,10 @@
         "Aeldari",
         "Ynnari",
         "Asuryani"
+      ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
       ],
       "statlines": [
         {
@@ -21471,6 +21730,9 @@
         "Wave Serpent",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Wave Serpent",
@@ -21830,6 +22092,10 @@
         "Ynnari",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Webway Gate",
@@ -21895,6 +22161,9 @@
         "Aeldari",
         "Ynnari",
         "Windriders",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -22088,6 +22357,9 @@
         "Wraithblades",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Wraithblade",
@@ -22209,6 +22481,9 @@
         "Aeldari",
         "Ynnari",
         "Wraithguard",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -22358,6 +22633,9 @@
         "Aeldari",
         "Ynnari",
         "Wraithknight",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -22660,6 +22938,9 @@
         "Wraithknight with Ghostglaive",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani"
+      ],
       "statlines": [
         {
           "label": "Wraithknight",
@@ -22913,6 +23194,9 @@
         "Aeldari",
         "Ynnari",
         "Wraithlord",
+        "Asuryani"
+      ],
+      "factionKeywords": [
         "Asuryani"
       ],
       "statlines": [
@@ -23320,6 +23604,10 @@
         "Ynnari",
         "Asuryani"
       ],
+      "factionKeywords": [
+        "Asuryani",
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Wraithseer",
@@ -23675,6 +23963,9 @@
         "Archon",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Archon",
@@ -23852,6 +24143,9 @@
         "Incubi",
         "Aeldari",
         "Infantry",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Ynnari"
       ],
       "statlines": [
@@ -24044,6 +24338,9 @@
         "Aeldari",
         "Battleline",
         "Infantry",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Ynnari"
       ],
       "statlines": [
@@ -24473,6 +24770,9 @@
         "Frame",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Raider",
@@ -24636,6 +24936,9 @@
         "Aeldari",
         "Fly",
         "Mounted",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Ynnari"
       ],
       "statlines": [
@@ -25026,6 +25329,9 @@
         "Infantry",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Succubus",
@@ -25202,6 +25508,9 @@
         "Transport",
         "Vehicle",
         "Frame",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Ynnari"
       ],
       "statlines": [
@@ -25404,6 +25713,9 @@
         "Grenades",
         "Ynnari"
       ],
+      "factionKeywords": [
+        "Ynnari"
+      ],
       "statlines": [
         {
           "label": "Wyches",
@@ -25600,6 +25912,9 @@
         "Psyker",
         "Aeldari",
         "Yvraine",
+        "Ynnari"
+      ],
+      "factionKeywords": [
         "Ynnari"
       ],
       "statlines": [

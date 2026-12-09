@@ -823,6 +823,9 @@
         "Mounted",
         "Ahriman"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Ahriman",
@@ -978,6 +981,9 @@
         "Horrors",
         "Scintillating Legions"
       ],
+      "factionKeywords": [
+        "Scintillating Legions"
+      ],
       "statlines": [
         {
           "label": "Blue Horror",
@@ -1128,6 +1134,9 @@
         "Cerberus",
         "Chaos",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -1432,6 +1441,9 @@
         "Land Raider",
         "Frame"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Chaos Land Raider",
@@ -1683,6 +1695,9 @@
         "Chaos Lord",
         "Disc of Tzeentch",
         "Chaos Lord on Disc of Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -2253,6 +2268,9 @@
         "Predator Annihilator",
         "Frame"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Chaos Predator Annihilator",
@@ -2538,6 +2556,9 @@
         "Tzeentch",
         "Predator Destructor",
         "Frame"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -2827,6 +2848,9 @@
         "Smoke",
         "Frame"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Chaos Rhino",
@@ -3092,6 +3116,9 @@
         "Mutant",
         "Chaos Spawn"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Chaos Spawn",
@@ -3176,6 +3203,9 @@
         "Chaos",
         "Thunderhawk",
         "Chaos Thunderhawk"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -3436,6 +3466,9 @@
         "Vindicator",
         "Frame"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Chaos Vindicator",
@@ -3658,6 +3691,9 @@
         "Tzeentch",
         "Daemon Prince"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Daemon Prince of Tzeentch",
@@ -3841,6 +3877,9 @@
         "Daemon Prince",
         "Fly"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Daemon Prince of Tzeentch with wings",
@@ -4021,6 +4060,9 @@
         "Daemon",
         "Tzeentch",
         "Defiler"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -4516,6 +4558,9 @@
         "Tzeentch",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -4896,6 +4941,9 @@
         "Tzeentch",
         "Exalted Sorcerer"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Exalted Sorcerer",
@@ -5088,6 +5136,9 @@
         "Grenades",
         "Mounted"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Exalted Sorcerer on Disc of Tzeentch",
@@ -5278,6 +5329,9 @@
         "Falchion",
         "Chaos",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -5670,6 +5724,9 @@
         "Fellblade",
         "Chaos",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -6215,6 +6272,9 @@
         "Chaos",
         "Tzeentch"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -6482,6 +6542,9 @@
         "Flamers",
         "Scintillating Legions"
       ],
+      "factionKeywords": [
+        "Scintillating Legions"
+      ],
       "statlines": [
         {
           "label": "Flamers",
@@ -6637,6 +6700,9 @@
         "Chaos",
         "Tzeentch",
         "Forgefiend"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -6840,6 +6906,9 @@
         "Chaos",
         "Tzeentch",
         "Helbrute"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -7395,6 +7464,9 @@
         "Daemon",
         "Heldrake"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Heldrake",
@@ -7561,6 +7633,9 @@
         "Chaos",
         "Fly"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Hell Blade",
@@ -7714,6 +7789,9 @@
         "Chaos",
         "Hell Talon",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -7895,6 +7973,9 @@
         "Chaos",
         "Tzeentch",
         "Infernal Master"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -8082,6 +8163,9 @@
         "Kairos Fateweaver",
         "Scintillating Legions"
       ],
+      "factionKeywords": [
+        "Scintillating Legions"
+      ],
       "statlines": [
         {
           "label": "Kairos Fateweaver",
@@ -8245,6 +8329,9 @@
         "Kratos",
         "Tzeentch",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -8982,6 +9069,9 @@
         "Chaos",
         "Tzeentch"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Land Raider Achilles",
@@ -9275,6 +9365,9 @@
         "Land Raider Proteus",
         "Tzeentch",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -9622,6 +9715,9 @@
         "Leviathan Dreadnought",
         "Chaos",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -10037,6 +10133,9 @@
         "Lord of Change",
         "Scintillating Legions"
       ],
+      "factionKeywords": [
+        "Scintillating Legions"
+      ],
       "statlines": [
         {
           "label": "Lord of Change",
@@ -10269,6 +10368,9 @@
         "Primarch",
         "Magnus the Red"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Magnus the Red",
@@ -10474,6 +10576,9 @@
         "Mastodon",
         "Chaos",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -10926,6 +11031,9 @@
         "Tzeentch",
         "Maulerfiend"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Maulerfiend",
@@ -11082,6 +11190,9 @@
         "Tzeentch",
         "Mutant",
         "Mutalith Vortex Beast"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -11280,6 +11391,9 @@
         "Tzeentch",
         "Summoned",
         "Horrors",
+        "Scintillating Legions"
+      ],
+      "factionKeywords": [
         "Scintillating Legions"
       ],
       "statlines": [
@@ -11489,6 +11603,9 @@
         "Rapier Carrier",
         "Tzeentch",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -11763,6 +11880,9 @@
         "Relic Contemptor Dreadnought",
         "Tzeentch",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -12565,6 +12685,9 @@
         "Psyker",
         "Rubric Marines"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Rubric Marine",
@@ -12912,6 +13035,9 @@
         "Rubricae",
         "Terminator",
         "Psyker"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -13316,6 +13442,9 @@
         "Screamers",
         "Scintillating Legions"
       ],
+      "factionKeywords": [
+        "Scintillating Legions"
+      ],
       "statlines": [
         {
           "label": "Screamers",
@@ -13411,6 +13540,9 @@
         "Chaos",
         "Tzeentch",
         "Sekhetar Robots"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -13644,6 +13776,9 @@
         "Sicaran Battle Tank",
         "Tzeentch",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -13913,6 +14048,9 @@
         "Chaos",
         "Tzeentch"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Sicaran Punisher",
@@ -14180,6 +14318,9 @@
         "Sicaran Venator",
         "Chaos",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -14452,6 +14593,9 @@
         "Tzeentch",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -14627,6 +14771,9 @@
         "Chaos",
         "Tzeentch",
         "Sorcerer"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -14815,6 +14962,9 @@
         "Tzeentch",
         "Sorcerer",
         "Terminator"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -15023,6 +15173,9 @@
         "Spartan",
         "Chaos",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -15389,6 +15542,9 @@
         "Chaos",
         "Tzeentch"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -15713,6 +15869,9 @@
         "Tzeentch",
         "Chaos"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -15995,6 +16154,9 @@
         "Typhon",
         "Tzeentch",
         "Chaos"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -16298,6 +16460,9 @@
         "Mutant",
         "Tzaangor Enlightened"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Tzaangor Enlightened",
@@ -16521,6 +16686,9 @@
         "Mutant",
         "Tzaangor Enlightened with Fatecaster Greatbows"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Tzaangor Enlightened with Fatecaster greatbows",
@@ -16672,6 +16840,9 @@
         "Mutant",
         "Tzaangor Shaman"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Tzaangor Shaman",
@@ -16799,6 +16970,9 @@
         "Tzeentch",
         "Mutant",
         "Tzaangors"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
@@ -17040,6 +17214,9 @@
         "Chaos",
         "Tzeentch"
       ],
+      "factionKeywords": [
+        "Thousand Sons"
+      ],
       "statlines": [
         {
           "label": "Whirlwind Scorpius",
@@ -17229,6 +17406,9 @@
         "Xiphon Interceptor",
         "Chaos",
         "Tzeentch"
+      ],
+      "factionKeywords": [
+        "Thousand Sons"
       ],
       "statlines": [
         {
