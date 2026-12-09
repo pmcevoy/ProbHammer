@@ -56,6 +56,16 @@ public class SnapshotNormalizerTests
     }
 
     [Fact]
+    public void Normalize_KeepsAWargearOptionsTextAndGrantedAbilities()
+    {
+        var option = CrusaderSquad()["composition"]!["models"]![0]!["weaponGroups"]![0]!["options"]![1]!;
+
+        option["text"]!.GetValue<string>().Should().Be("The equipped model has a 4+ invulnerable save.");
+        option["grantsAbility"]!.AsArray().Select(a => a!.GetValue<string>()).Should().Equal("Storm Shield");
+        option["weapons"]!.AsArray().Should().BeEmpty();
+    }
+
+    [Fact]
     public void Normalize_WritesASingleRetiredOptionNameAsAList()
     {
         var migration = CrusaderSquad()["composition"]!["optionMigrations"]![1]!;

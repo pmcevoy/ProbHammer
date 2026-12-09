@@ -2794,7 +2794,8 @@
                 "options": [
                   {
                     "name": "Chaos icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time a Dark Pact calls for a Leadership test from the unit of the equipped model, you can re-roll that test."
                   }
                 ]
               }
@@ -3018,7 +3019,8 @@
                 "options": [
                   {
                     "name": "Chaos icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time the equipped model's unit takes the Leadership test of a Dark Pact, you can re-roll that test."
                   }
                 ]
               }
@@ -9351,7 +9353,11 @@
                 "options": [
                   {
                     "name": "Thunderhawk cluster bombs",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+                    "grantsAbility": [
+                      "Thunderhawk cluster bombs"
+                    ]
                   },
                   {
                     "name": "hellstrike missile battery",
@@ -9929,7 +9935,8 @@
                 "options": [
                   {
                     "name": "Chaos icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time the equipped model's unit takes the Leadership test of a Dark Pact, you can re-roll that test."
                   }
                 ]
               }
@@ -10103,7 +10110,8 @@
                 "options": [
                   {
                     "name": "Chaos icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time the equipped model's unit takes the Leadership test of a Dark Pact, you can re-roll that test."
                   }
                 ]
               }
@@ -18179,7 +18187,8 @@
                 "options": [
                   {
                     "name": "Icon of Khorne",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "As long as the equipped model's unit includes one or more Icons of Khorne, it earns you 1 Bloodshed point each time it destroys an enemy unit. When you make a Blessings of Khorne roll, add one D6 to it for every Bloodshed point you have, then lose all your Bloodshed points."
                   }
                 ]
               }
@@ -18224,7 +18233,8 @@
                 "options": [
                   {
                     "name": "Icon of Khorne",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While one or more Icons of Khorne are in the equipped model's unit, you gain 1 Bloodshed point each time that unit destroys an enemy unit. Each Blessings of Khorne roll you make then uses one extra D6 per Bloodshed point you hold, and those points are lost afterwards."
                   }
                 ]
               }
@@ -20359,7 +20369,11 @@
                 "options": [
                   {
                     "name": "explorator augury web",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from the equipped model, whose Transport Capacity is halved.",
+                    "grantsAbility": [
+                      "Explorator Augury Web"
+                    ]
                   }
                 ]
               }
@@ -20895,7 +20909,8 @@
                 "options": [
                   {
                     "name": "Chaos icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time a Dark Pact calls for a Leadership test from the unit of the equipped model, you can re-roll that test."
                   }
                 ]
               }
@@ -20978,7 +20993,8 @@
                 "options": [
                   {
                     "name": "Chaos icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time the equipped model's unit takes the Leadership test of a Dark Pact, you can re-roll that test."
                   }
                 ]
               }
@@ -24478,6 +24494,9 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "grantsAbility": [
+                      "Voice eater"
                     ]
                   }
                 ]
@@ -25491,7 +25510,8 @@
                 "options": [
                   {
                     "name": "Icon of despair",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While an enemy unit is within 6\" of the equipped model, worsen the Leadership characteristic of models in that unit by 1."
                   }
                 ]
               }
@@ -25836,7 +25856,8 @@
                 "options": [
                   {
                     "name": "Chaos icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time a Dark Pact calls for a Leadership test from the unit of the equipped model, you can re-roll that test."
                   }
                 ]
               }
@@ -25869,7 +25890,8 @@
                 "options": [
                   {
                     "name": "Chaos icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time the equipped model's unit takes the Leadership test of a Dark Pact, you can re-roll that test."
                   }
                 ]
               }
@@ -29654,7 +29676,11 @@
                 "options": [
                   {
                     "name": "Icon of flame",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons equipped by models in the equipped model's unit (excluding CHARACTERS) have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Icon of Flame"
+                    ]
                   }
                 ]
               }
@@ -31093,7 +31119,11 @@
                 "options": [
                   {
                     "name": "Chaos familiar",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, when an attack is allocated to the equipped model, you can change its Damage characteristic to 0.",
+                    "grantsAbility": [
+                      "Chaos Familiar"
+                    ]
                   }
                 ]
               }

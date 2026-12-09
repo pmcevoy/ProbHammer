@@ -2235,7 +2235,11 @@
                   },
                   {
                     "name": "Null rod",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Against mortal wounds and Psychic Attacks, every model in the equipped model's unit has Feel No Pain 4+.",
+                    "grantsAbility": [
+                      "Null Rod"
+                    ]
                   }
                 ]
               },
@@ -2246,7 +2250,11 @@
                 "options": [
                   {
                     "name": "Rod of office",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Models in the equipped model's unit re-roll a Hit roll of 1 each time they make an attack of any kind.",
+                    "grantsAbility": [
+                      "Rod of Office"
+                    ]
                   }
                 ]
               }
@@ -11114,7 +11122,11 @@
                 "options": [
                   {
                     "name": "sacred banner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit may re-roll its Advance and Charge rolls.",
+                    "grantsAbility": [
+                      "Sacred Banner"
+                    ]
                   }
                 ]
               },

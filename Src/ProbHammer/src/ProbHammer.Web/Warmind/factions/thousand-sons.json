@@ -3435,7 +3435,11 @@
                 "options": [
                   {
                     "name": "Thunderhawk cluster bombs",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+                    "grantsAbility": [
+                      "Thunderhawk cluster bombs"
+                    ]
                   },
                   {
                     "name": "hellstrike missile battery",
@@ -9704,7 +9708,11 @@
                 "options": [
                   {
                     "name": "explorator augury web",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from the equipped model, whose Transport Capacity is halved.",
+                    "grantsAbility": [
+                      "Explorator Augury Web"
+                    ]
                   }
                 ]
               }
@@ -11591,7 +11599,11 @@
                 "options": [
                   {
                     "name": "Instrument of Chaos",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+                    "grantsAbility": [
+                      "Instrument of Chaos"
+                    ]
                   }
                 ]
               },
@@ -11602,7 +11614,11 @@
                 "options": [
                   {
                     "name": "Daemonic icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the equipped model's unit has a Leadership of 6+.",
+                    "grantsAbility": [
+                      "Daemonic Icon"
+                    ]
                   }
                 ]
               }
@@ -13028,7 +13044,11 @@
                 "options": [
                   {
                     "name": "Icon of flame",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons equipped by models in the equipped model's unit (excluding CHARACTERS) have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Icon of Flame"
+                    ]
                   }
                 ]
               }
@@ -17201,7 +17221,11 @@
                 "options": [
                   {
                     "name": "Brayhorn",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit may re-roll its Advance and Charge rolls.",
+                    "grantsAbility": [
+                      "Brayhorn"
+                    ]
                   }
                 ]
               },
@@ -17212,7 +17236,11 @@
                 "options": [
                   {
                     "name": "Herd banner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While in range of an objective marker you control, the equipped model's unit has Leadership 1 better.",
+                    "grantsAbility": [
+                      "Herd banner"
+                    ]
                   }
                 ]
               }

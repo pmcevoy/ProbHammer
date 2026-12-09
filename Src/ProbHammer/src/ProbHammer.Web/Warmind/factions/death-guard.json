@@ -3915,7 +3915,11 @@
                 "options": [
                   {
                     "name": "Thunderhawk cluster bombs",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+                    "grantsAbility": [
+                      "Thunderhawk cluster bombs"
+                    ]
                   },
                   {
                     "name": "hellstrike missile battery",
@@ -5399,7 +5403,11 @@
                 "options": [
                   {
                     "name": "diseased icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Melee weapons in the equipped model's unit have the [LETHAL HITS] ability.",
+                    "grantsAbility": [
+                      "Diseased icon"
+                    ]
                   }
                 ]
               }
@@ -5432,7 +5440,11 @@
                 "options": [
                   {
                     "name": "diseased icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Melee weapons in the equipped model's unit have the [LETHAL HITS] ability.",
+                    "grantsAbility": [
+                      "Diseased icon"
+                    ]
                   }
                 ]
               }
@@ -6050,7 +6062,8 @@
                 "options": [
                   {
                     "name": "icon of despair",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While an enemy unit is within 6\" of the equipped model, worsen the Leadership characteristic of models in that unit by 1."
                   }
                 ]
               }
@@ -11794,7 +11807,11 @@
                 "options": [
                   {
                     "name": "explorator augury web",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from the equipped model, whose Transport Capacity is halved.",
+                    "grantsAbility": [
+                      "Explorator Augury Web"
+                    ]
                   }
                 ]
               }
@@ -14372,7 +14389,8 @@
                 "options": [
                   {
                     "name": "instrument of Chaos",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to Charge rolls made for the equipped model's unit."
                   }
                 ]
               },
@@ -14384,7 +14402,8 @@
                 "options": [
                   {
                     "name": "daemonic icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the equipped model's unit has a Leadership of 6+."
                   }
                 ]
               }
@@ -14852,7 +14871,8 @@
                 "options": [
                   {
                     "name": "Icon of despair",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While an enemy unit is within 6\" of the equipped model, worsen the Leadership characteristic of models in that unit by 1."
                   }
                 ]
               }
@@ -15356,7 +15376,8 @@
                 "options": [
                   {
                     "name": "instrument of Chaos",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to Charge rolls made for the equipped model's unit."
                   }
                 ]
               },
@@ -15368,7 +15389,8 @@
                 "options": [
                   {
                     "name": "daemonic icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the equipped model's unit has a Leadership of 6+."
                   }
                 ]
               }

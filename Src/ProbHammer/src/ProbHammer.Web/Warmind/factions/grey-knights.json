@@ -2126,7 +2126,11 @@
                 "options": [
                   {
                     "name": "Apothecary's narthecium",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "In your Command phase, while the equipped model is alive, 1 destroyed model (excluding CHARACTERS) can be returned to its unit.",
+                    "grantsAbility": [
+                      "Apothecary's narthecium"
+                    ]
                   }
                 ]
               }
@@ -2240,7 +2244,11 @@
                 "options": [
                   {
                     "name": "Ancient's banner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the Objective Control characteristic of models in the equipped model's unit.",
+                    "grantsAbility": [
+                      "Ancient's Banner"
+                    ]
                   }
                 ]
               }
@@ -4332,7 +4340,11 @@
                 "options": [
                   {
                     "name": "Thunderhawk cluster bombs",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+                    "grantsAbility": [
+                      "Thunderhawk cluster bombs"
+                    ]
                   },
                   {
                     "name": "hellstrike missile battery",
@@ -6265,7 +6277,11 @@
                 "options": [
                   {
                     "name": "Apothecary's narthecium",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "In your Command phase, while the equipped model is alive, 1 destroyed model (excluding CHARACTERS) can be returned to its unit.",
+                    "grantsAbility": [
+                      "Apothecary's narthecium"
+                    ]
                   }
                 ]
               }
@@ -6379,7 +6395,11 @@
                 "options": [
                   {
                     "name": "Ancient's banner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the Objective Control characteristic of models in the equipped model's unit.",
+                    "grantsAbility": [
+                      "Ancient's Banner"
+                    ]
                   }
                 ]
               }

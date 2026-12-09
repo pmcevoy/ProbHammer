@@ -1412,7 +1412,8 @@
                           "Blast 1"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Each model in this unit may swap its Flamestorm Gauntlets for 1 Auto Boltstorm Gauntlets plus 1 Fragstorm Grenade Launcher."
                   }
                 ]
               }
@@ -1509,7 +1510,8 @@
                           "Blast 1"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Each model in this unit may swap its Flamestorm Gauntlets for 1 Auto Boltstorm Gauntlets plus 1 Fragstorm Grenade Launcher."
                   }
                 ]
               }
@@ -1744,7 +1746,8 @@
                         "d": "1",
                         "keywords": []
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Bolt Rifle for 1 Power Weapon."
                   }
                 ]
               }
@@ -4199,7 +4202,11 @@
                 "options": [
                   {
                     "name": "Astartes shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Astartes Shield"
+                    ]
                   }
                 ]
               }
@@ -4973,7 +4980,11 @@
                 "options": [
                   {
                     "name": "Astartes shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Astartes Shield"
+                    ]
                   }
                 ]
               }
@@ -8055,7 +8066,8 @@
                           "Twin-linked"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Bolt Rifles and Brutalis Fists for 1 Brutalis Talons."
                   }
                 ]
               },
@@ -8101,7 +8113,8 @@
                           "Twin-linked"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Twin Heavy Bolter for 1 Twin Multi-melta."
                   }
                 ]
               }
@@ -8604,6 +8617,10 @@
                         "d": "2",
                         "keywords": []
                       }
+                    ],
+                    "text": "Swap this model's Master-crafted Bolter for 1 Relic Shield; its Master-crafted Power Weapon then cannot be replaced.",
+                    "grantsAbility": [
+                      "Relic Shield"
                     ]
                   }
                 ]
@@ -10176,6 +10193,10 @@
                           "Devastating Wounds"
                         ]
                       }
+                    ],
+                    "text": "Swap this model's Heavy Bolt Pistol and Chainsword for 1 Thunder Hammer and 1 Relic Shield.",
+                    "grantsAbility": [
+                      "Relic Shield"
                     ]
                   },
                   {
@@ -10194,6 +10215,10 @@
                           "Sustained Hits 1"
                         ]
                       }
+                    ],
+                    "text": "Swap this model's Heavy Bolt Pistol and Chainsword for 1 Chainsword and 1 Relic Shield.",
+                    "grantsAbility": [
+                      "Relic Shield"
                     ]
                   }
                 ]
@@ -10634,7 +10659,11 @@
                   },
                   {
                     "name": "Centurion assault launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the EXPLOSIVES keyword.",
+                    "grantsAbility": [
+                      "Centurion Assault Launcher"
+                    ]
                   }
                 ]
               }
@@ -10731,7 +10760,11 @@
                   },
                   {
                     "name": "Centurion assault launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the EXPLOSIVES keyword.",
+                    "grantsAbility": [
+                      "Centurion Assault Launcher"
+                    ]
                   }
                 ]
               }
@@ -11716,7 +11749,11 @@
                   },
                   {
                     "name": "relic shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Swap this model's Storm Bolter for 1 Relic Shield.",
+                    "grantsAbility": [
+                      "Relic Shield"
+                    ]
                   }
                 ]
               }
@@ -13476,7 +13513,11 @@
                   },
                   {
                     "name": "Astartes shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Astartes Shield"
+                    ]
                   }
                 ]
               },
@@ -13871,7 +13912,11 @@
                   },
                   {
                     "name": "Astartes shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Astartes Shield"
+                    ]
                   }
                 ]
               }
@@ -14998,7 +15043,11 @@
                   },
                   {
                     "name": "storm shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Storm Shield"
+                    ]
                   }
                 ]
               },
@@ -15212,7 +15261,11 @@
                   },
                   {
                     "name": "storm shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Storm Shield"
+                    ]
                   }
                 ]
               }
@@ -15954,6 +16007,10 @@
                           "Devastating Wounds"
                         ]
                       }
+                    ],
+                    "text": "With storm shield.",
+                    "grantsAbility": [
+                      "Storm Shield"
                     ]
                   }
                 ]
@@ -16152,7 +16209,11 @@
                 "options": [
                   {
                     "name": "Watcher in the Dark",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, in any phase, as soon as a mortal wound is allocated to any ADEPTUS ASTARTES model of this unit, this unit can call on a Watcher in the Dark: for the rest of the phase, its models gain Feel No Pain 4+, though only against mortal wounds. (Mark this with a Watcher in the Dark token, and take the token away once it is used.)",
+                    "grantsAbility": [
+                      "Watcher in the Dark"
+                    ]
                   }
                 ]
               }
@@ -16498,7 +16559,11 @@
                   },
                   {
                     "name": "storm shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a Wounds characteristic of 6.",
+                    "grantsAbility": [
+                      "Storm Shield"
+                    ]
                   }
                 ]
               },
@@ -16594,7 +16659,11 @@
                   },
                   {
                     "name": "storm shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a Wounds characteristic of 6.",
+                    "grantsAbility": [
+                      "Storm Shield"
+                    ]
                   }
                 ]
               }
@@ -17152,7 +17221,11 @@
                 "options": [
                   {
                     "name": "Watcher in the Dark",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, in any phase, as soon as a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit, the unit can call on its Watcher in the Dark: for the rest of the phase, its models have Feel No Pain 4+ against mortal wounds. (Mark it with a Watcher in the Dark token and take the token away once the ability is used.)",
+                    "grantsAbility": [
+                      "Watcher in the Dark"
+                    ]
                   }
                 ]
               }
@@ -18221,7 +18294,8 @@
                           "Indirect Fire"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap the Desolation Sergeant's Superfrag Rocket Launcher, or their Superkrak Rocket Launcher, for 1 Vengor Launcher."
                   }
                 ]
               }
@@ -18312,7 +18386,8 @@
                           "Heavy"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Each model in this unit may swap its Superfrag Rocket Launcher for 1 Superkrak Rocket Launcher."
                   }
                 ]
               }
@@ -20078,7 +20153,8 @@
                           "Heavy"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Each Eliminator model in this unit may swap its Bolt Sniper Rifle for 1 Las Fusil."
                   }
                 ]
               }
@@ -22319,7 +22395,8 @@
                           "Twin-linked"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Any model in this unit may swap its Twin Firestrike Las-talon for 1 Twin Firestrike Autocannon."
                   }
                 ]
               }
@@ -23473,7 +23550,8 @@
                           "Hazardous"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap the Hellblaster Sergeant's Bolt Pistol for 1 Plasma Pistol."
                   }
                 ]
               }
@@ -24127,7 +24205,8 @@
                           "Blast 2"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Storm Bolters for 1 Fragstorm Grenade Launchers."
                   }
                 ]
               },
@@ -24176,11 +24255,16 @@
                         "d": "D3+3",
                         "keywords": []
                       }
-                    ]
+                    ],
+                    "text": "Give this model any one of these: 1 Shield Dome, 1 Orbital Comms Array, 1 Bellicatus Missile Array or 1 Ironhail Skytalon Array."
                   },
                   {
                     "name": "orbital comms array",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Give this model any one of these: 1 Shield Dome, 1 Orbital Comms Array, 1 Bellicatus Missile Array or 1 Ironhail Skytalon Array.",
+                    "grantsAbility": [
+                      "Orbital Comms Array"
+                    ]
                   },
                   {
                     "name": "ironhail skytalon array",
@@ -24198,11 +24282,16 @@
                           "Rapid Fire 6"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Give this model any one of these: 1 Shield Dome, 1 Orbital Comms Array, 1 Bellicatus Missile Array or 1 Ironhail Skytalon Array."
                   },
                   {
                     "name": "shield dome",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Give this model any one of these: 1 Shield Dome, 1 Orbital Comms Array, 1 Bellicatus Missile Array or 1 Ironhail Skytalon Array.",
+                    "grantsAbility": [
+                      "Shield Dome"
+                    ]
                   }
                 ]
               },
@@ -24227,7 +24316,8 @@
                           "Rapid Fire 3"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Give this model 1 Ironhail Heavy Stubber."
                   }
                 ]
               }
@@ -24429,7 +24519,8 @@
                           "Twin-linked"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Each model in this unit may swap its Assault Bolters for 1 Plasma Exterminators."
                   }
                 ]
               }
@@ -24514,7 +24605,8 @@
                           "Twin-linked"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Each model in this unit may swap its Assault Bolters for 1 Plasma Exterminators."
                   }
                 ]
               }
@@ -25069,7 +25161,11 @@
                 "options": [
                   {
                     "name": "Helix Gauntlet",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Give 1 Helix Gauntlet to 1 model in this unit.",
+                    "grantsAbility": [
+                      "Helix Gauntlet"
+                    ]
                   }
                 ]
               }
@@ -25128,7 +25224,11 @@
                 "options": [
                   {
                     "name": "Helix Gauntlet",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Give 1 Helix Gauntlet to 1 model in this unit.",
+                    "grantsAbility": [
+                      "Helix Gauntlet"
+                    ]
                   }
                 ]
               }
@@ -26139,7 +26239,8 @@
                           "Melta 3"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Each model in this unit may swap its Onslaught Gatling Cannon for 1 Multi-melta."
                   }
                 ]
               }
@@ -26388,7 +26489,8 @@
                           "Twin-linked"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Incendium Cannon for 1 Twin Ironhail Autocannon."
                   }
                 ]
               }
@@ -26785,7 +26887,11 @@
                 "options": [
                   {
                     "name": "Ironclad assault launchers",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the GRENADES keyword.",
+                    "grantsAbility": [
+                      "Ironclad Assault Launchers"
+                    ]
                   }
                 ]
               }
@@ -29959,7 +30065,11 @@
                 "options": [
                   {
                     "name": "explorator augury web",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from the equipped model, whose Transport Capacity is halved.",
+                    "grantsAbility": [
+                      "Explorator Augury Web"
+                    ]
                   }
                 ]
               }
@@ -30437,7 +30547,8 @@
                           "Torrent"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Onslaught Gatling Cannon for 1 Pyrecannon."
                   }
                 ]
               }
@@ -33818,7 +33929,8 @@
                         "d": "2",
                         "keywords": []
                       }
-                    ]
+                    ],
+                    "text": "Swap the Master-crafted Bolter and Bolt Pistol this model carries for 1 Master-crafted Power Weapon and 1 Neo-volkite Pistol."
                   }
                 ]
               },
@@ -33884,7 +33996,11 @@
                 "options": [
                   {
                     "name": "Storm Shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "A model carrying 1 Neo-volkite Pistol may also be given 1 Storm Shield; its 1 Neo-volkite Pistol then cannot be replaced.",
+                    "grantsAbility": [
+                      "Storm Shield"
+                    ]
                   }
                 ]
               }
@@ -38889,7 +39005,8 @@
                           "Rapid Fire 4"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Fragstorm Grenade Launchers for 1 Storm Bolters."
                   }
                 ]
               },
@@ -38933,7 +39050,8 @@
                           "Devastating Wounds: non-MONSTER/VEHICLE"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Heavy Flamer for 1 Onslaught Gatling Cannon."
                   }
                 ]
               },
@@ -38991,7 +39109,8 @@
                           "Hazardous"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap the Heavy Onslaught Gatling Cannon this model carries for 1 Macro Plasma Incinerator."
                   }
                 ]
               },
@@ -39016,7 +39135,8 @@
                           "Anti-Fly 2+"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Give this model 1 Icarus Rocket Pod."
                   }
                 ]
               }
@@ -39205,7 +39325,11 @@
                 "options": [
                   {
                     "name": "Grav-chutes",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Give this unit 1 Grav-chutes.",
+                    "grantsAbility": [
+                      "Grav-chutes"
+                    ]
                   }
                 ]
               },
@@ -39216,7 +39340,11 @@
                 "options": [
                   {
                     "name": "Grapnel Launchers",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Give this unit 1 Grapnel Launchers.",
+                    "grantsAbility": [
+                      "Grapnel Launchers"
+                    ]
                   }
                 ]
               }
@@ -40806,7 +40934,11 @@
                 "options": [
                   {
                     "name": "grenade harness",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the GRENADES keyword.",
+                    "grantsAbility": [
+                      "Grenade Harness"
+                    ]
                   }
                 ]
               }
@@ -40944,7 +41076,11 @@
                 "options": [
                   {
                     "name": "grenade harness",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the GRENADES keyword.",
+                    "grantsAbility": [
+                      "Grenade Harness"
+                    ]
                   }
                 ]
               }
@@ -40977,7 +41113,11 @@
                 "options": [
                   {
                     "name": "grenade harness",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the GRENADES keyword.",
+                    "grantsAbility": [
+                      "Grenade Harness"
+                    ]
                   }
                 ]
               }
@@ -41222,7 +41362,8 @@
                         "d": "D3+3",
                         "keywords": []
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Heavy Onslaught Gatling Cannon for 1 Las-talon."
                   }
                 ]
               },
@@ -41267,7 +41408,8 @@
                           "Twin-linked"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Twin Heavy Bolter for 1 Twin Lascannon."
                   }
                 ]
               }
@@ -41542,7 +41684,8 @@
                           "Hazardous"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Swap this model's Heavy Laser Destroyer for 1 Macro Plasma Incinerator."
                   }
                 ]
               }
@@ -41702,7 +41845,8 @@
                           "One Shot"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "Give this model 1 Hunter-killer Missile."
                   }
                 ]
               }
@@ -49791,6 +49935,10 @@
                           "Devastating Wounds"
                         ]
                       }
+                    ],
+                    "text": "Any model in this unit may swap its Twin Lightning Claws for 1 Storm Shield plus 1 Thunder Hammer.",
+                    "grantsAbility": [
+                      "Storm Shield"
                     ]
                   }
                 ]
@@ -49843,6 +49991,9 @@
                           "Devastating Wounds"
                         ]
                       }
+                    ],
+                    "grantsAbility": [
+                      "Storm Shield"
                     ]
                   }
                 ]
@@ -51436,7 +51587,11 @@
                 "options": [
                   {
                     "name": "Thunderhawk cluster bombs",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+                    "grantsAbility": [
+                      "Thunderhawk Cluster Bombs"
+                    ]
                   },
                   {
                     "name": "Hellstrike missile battery",
@@ -52211,7 +52366,11 @@
                   },
                   {
                     "name": "storm shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Storm Shield"
+                    ]
                   }
                 ]
               }
@@ -52348,7 +52507,11 @@
                   },
                   {
                     "name": "storm shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Storm Shield"
+                    ]
                   }
                 ]
               }
@@ -52572,7 +52735,11 @@
                   },
                   {
                     "name": "combat shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each model in this unit may swap its Heavy Bolt Pistol for 1 Combat Shield.",
+                    "grantsAbility": [
+                      "Combat Shield"
+                    ]
                   }
                 ]
               },
@@ -52682,7 +52849,11 @@
                   },
                   {
                     "name": "combat shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each model in this unit may swap its Heavy Bolt Pistol for 1 Combat Shield.",
+                    "grantsAbility": [
+                      "Combat Shield"
+                    ]
                   }
                 ]
               }
@@ -54770,7 +54941,11 @@
                 "options": [
                   {
                     "name": "Legionnaire Banner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of your Movement phase, an objective this unit controls becomes secured.",
+                    "grantsAbility": [
+                      "Legionnaire Banner"
+                    ]
                   }
                 ]
               }

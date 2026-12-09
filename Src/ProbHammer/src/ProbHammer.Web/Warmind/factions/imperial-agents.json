@@ -1194,6 +1194,9 @@
                           "Sustained Hits 1"
                         ]
                       }
+                    ],
+                    "grantsAbility": [
+                      "Storm Shield"
                     ]
                   }
                 ]
@@ -3096,6 +3099,9 @@
                           "Rapid Fire 1"
                         ]
                       }
+                    ],
+                    "grantsAbility": [
+                      "Storm Shield"
                     ]
                   },
                   {
@@ -3112,6 +3118,9 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "grantsAbility": [
+                      "Storm Shield"
                     ]
                   },
                   {
@@ -3857,6 +3866,10 @@
                           "Devastating Wounds"
                         ]
                       }
+                    ],
+                    "text": "With storm shield.",
+                    "grantsAbility": [
+                      "Storm shield"
                     ]
                   }
                 ]
@@ -3997,6 +4010,10 @@
                           "Devastating Wounds"
                         ]
                       }
+                    ],
+                    "text": "With storm shield.",
+                    "grantsAbility": [
+                      "Storm shield"
                     ]
                   }
                 ]
@@ -4575,7 +4592,8 @@
                 "options": [
                   {
                     "name": "nuncio aquila",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, at the start of any Command phase, you can pick one objective marker within 6\" of the equipped model: every enemy unit (excluding Monsters and Vehicles) within range of it must take a Battle-shock test. No objective marker can be the target of this ability more than once per turn. (Track with a Nuncio-aquila token, removing it once this ability is used.)"
                   }
                 ]
               }
@@ -4731,11 +4749,19 @@
                 "options": [
                   {
                     "name": "Arbites medi-kit",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the start of your Command phase, while the equipped model's unit is below its Starting Strength, as many as D3 of its destroyed Exaction Vigilants can be returned to it.",
+                    "grantsAbility": [
+                      "Arbites medi-kit"
+                    ]
                   },
                   {
                     "name": "soulguilt scanner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Soulguilt scanner"
+                    ]
                   },
                   {
                     "name": "excruciator maul",
@@ -5694,7 +5720,11 @@
                   },
                   {
                     "name": "narthecium",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "In your Command phase, you can return one destroyed model (excluding CHARACTERS) to the unit of the equipped model.",
+                    "grantsAbility": [
+                      "Narthecium"
+                    ]
                   }
                 ]
               },
@@ -5705,7 +5735,8 @@
                 "options": [
                   {
                     "name": "Ancient's banner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the Objective Control characteristic of models in the equipped model's unit."
                   }
                 ]
               }
@@ -7252,7 +7283,11 @@
                 "options": [
                   {
                     "name": "Blessed wardings",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While this model leads a unit, the models in that unit have a 6+ invulnerable save.",
+                    "grantsAbility": [
+                      "Blessed Wardings"
+                    ]
                   },
                   {
                     "name": "Psychic gifts",
@@ -7272,6 +7307,10 @@
                           "Torrent"
                         ]
                       }
+                    ],
+                    "text": "Carries psychic gifts.",
+                    "grantsAbility": [
+                      "Psychic gifts"
                     ]
                   }
                 ]
@@ -8359,7 +8398,11 @@
                 "options": [
                   {
                     "name": "Blessed wardings",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Models in the unit this model leads have a 6+ invulnerable save.",
+                    "grantsAbility": [
+                      "Blessed Wardings"
+                    ]
                   },
                   {
                     "name": "Psychic gifts & psychic shock wave",
@@ -8379,6 +8422,10 @@
                           "Torrent"
                         ]
                       }
+                    ],
+                    "text": "Replaces blessed wardings: the model receives psychic gifts, which unlock a force weapon and a psycannon, along with a psychic shock wave.",
+                    "grantsAbility": [
+                      "Psychic Gifts"
                     ]
                   }
                 ]
@@ -9195,7 +9242,11 @@
                 "options": [
                   {
                     "name": "Tome-skull",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "For each Tome-skull this unit carries, once per battle as any phase starts, pick either one Battle-shocked friendly AGENTS OF THE IMPERIUM unit within 6\" of this unit, which stops being Battle-shocked, or one enemy unit within 6\" of this unit, which takes a Battle-shock test. (Tome-skull tokens placed as the battle starts track it; remove one per use.)",
+                    "grantsAbility": [
+                      "Tome-skull"
+                    ]
                   }
                 ]
               }
@@ -11622,6 +11673,9 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "grantsAbility": [
+                      "Astartes shield"
                     ]
                   },
                   {
@@ -11638,6 +11692,9 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "grantsAbility": [
+                      "Astartes shield"
                     ]
                   },
                   {
@@ -12112,6 +12169,9 @@
                           "Devastating Wounds"
                         ]
                       }
+                    ],
+                    "grantsAbility": [
+                      "Storm shield"
                     ]
                   }
                 ]
@@ -14380,11 +14440,19 @@
                 "options": [
                   {
                     "name": "Helix gauntlet",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Models in the equipped model's unit have the Feel No Pain 6+ ability.",
+                    "grantsAbility": [
+                      "Helix Gauntlet"
+                    ]
                   },
                   {
                     "name": "Infiltrator comms array",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever a Stratagem targets the equipped model's unit, roll one D6: a 5+ gains you 1CP.",
+                    "grantsAbility": [
+                      "Infiltrator Comms Array"
+                    ]
                   }
                 ]
               }
@@ -14791,7 +14859,8 @@
                 "options": [
                   {
                     "name": "nuncio aquila",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, at the start of any Command phase, you can pick one objective marker within 6\" of the equipped model: every enemy unit (excluding Monsters and Vehicles) within range of it must take a Battle-shock test. No objective marker can be the target of this ability more than once per turn. (Track with a Nuncio-aquila token, removing it once this ability is used.)"
                   }
                 ]
               }
@@ -15243,7 +15312,11 @@
                 "options": [
                   {
                     "name": "Astartes shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Astartes Shield"
+                    ]
                   }
                 ]
               }
@@ -15547,7 +15620,8 @@
                 "options": [
                   {
                     "name": "nuncio aquila",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, at the start of any Command phase, you can pick one objective marker within 6\" of the equipped model: every enemy unit (excluding Monsters and Vehicles) within range of it must take a Battle-shock test. No objective marker can be the target of this ability more than once per turn. (Track with a Nuncio-aquila token, removing it once this ability is used.)"
                   }
                 ]
               }

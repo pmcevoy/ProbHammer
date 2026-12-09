@@ -3112,7 +3112,8 @@
                   },
                   {
                     "name": "kustom force field",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Against ranged attacks, this unit has 4+ InSv."
                   }
                 ]
               }
@@ -3417,7 +3418,11 @@
                   },
                   {
                     "name": "kustom force field",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each model in a unit the equipped model is leading has a 4+ invulnerable save, though only against ranged attacks.",
+                    "grantsAbility": [
+                      "Kustom Force Field"
+                    ]
                   },
                   {
                     "name": "kombi-weapon",
@@ -4026,7 +4031,11 @@
                 "options": [
                   {
                     "name": "grot helper",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, the equipped model may overcharge its kustom force field one more time than usual (mark it with a Grot Helper token, removed when the ability is spent).",
+                    "grantsAbility": [
+                      "Grot Helper"
+                    ]
                   }
                 ]
               }
@@ -7006,7 +7015,11 @@
                 "options": [
                   {
                     "name": "big bomms",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, when the equipped model has ended a Normal move, you may choose one enemy unit it passed over on that move and roll six D6; it suffers 1 mortal wound for every 4+.",
+                    "grantsAbility": [
+                      "Big Bomms"
+                    ]
                   }
                 ]
               },
@@ -9304,7 +9317,11 @@
                   },
                   {
                     "name": "Small bomms",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time the equipped model ends a Normal move, one enemy unit it crossed during that move can be chosen and rolled for with three D6; every 4+ inflicts 1 mortal wound on that unit.",
+                    "grantsAbility": [
+                      "Small Bomms"
+                    ]
                   }
                 ]
               }
@@ -17593,7 +17610,8 @@
                 "options": [
                   {
                     "name": "paired krumpas",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "This model's Kustom Krumpa weapon can re-roll its hit rolls and its wound rolls."
                   }
                 ]
               }
@@ -19916,7 +19934,8 @@
                   },
                   {
                     "name": "pulsa rokkit",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Pulsa Rokkit (Once per battle, per unit): when this unit is selected to shoot in your Shooting phase, you can pick one enemy MONSTER/VEHICLE unit within 24\" of it. This unit's attacks against that unit then have:\n• +1 AP\n• [LETHAL HITS]"
                   }
                 ]
               }
@@ -21879,7 +21898,8 @@
                 "options": [
                   {
                     "name": "blastajet force field",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Models in this unit have 5+ InSv and do not have SMOKE."
                   }
                 ]
               }

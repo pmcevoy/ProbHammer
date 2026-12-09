@@ -1235,15 +1235,27 @@
                 "options": [
                   {
                     "name": "flare launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit has the SMOKE keyword, and the Smokescreen Stratagem costs 0CP when you use it on that unit.",
+                    "grantsAbility": [
+                      "Flare Launcher"
+                    ]
                   },
                   {
                     "name": "spotter",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Ballistic Skill characteristic of the equipped model's ranged weapons is 3+.",
+                    "grantsAbility": [
+                      "Spotter"
+                    ]
                   },
                   {
                     "name": "survey augur",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit has shot, pick one enemy unit that the equipped model hit with at least one attack this phase: until the end of the phase, attacks made by friendly GENESTEALER CULTS models against that unit have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Survey Augur"
+                    ]
                   }
                 ]
               }
@@ -1471,7 +1483,8 @@
                         "d": "1",
                         "keywords": []
                       }
-                    ]
+                    ],
+                    "text": "In your Command phase, up to D3 destroyed models can be returned to the equipped model's unit, or up to 3 instead while that unit is within range of an objective marker you control. Destroyed Character models in Attached units cannot come back this way, and a returned model's [ONE SHOT] weapons that were shot before it was destroyed still count as having been shot."
                   },
                   {
                     "name": "heavy mining tool",
@@ -1717,7 +1730,8 @@
                   },
                   {
                     "name": "cult icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "In your Command phase, up to D3 destroyed models can be returned to the equipped model's unit, or up to 3 instead while that unit is within range of an objective marker you control. Destroyed Character models in Attached units cannot come back this way, and a returned model's [ONE SHOT] weapons that were shot before it was destroyed still count as having been shot."
                   },
                   {
                     "name": "demolition charges",
@@ -3407,7 +3421,8 @@
                   },
                   {
                     "name": "cult icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "In your Command phase, up to D3 destroyed models can be returned to the equipped model's unit, or up to 3 instead while that unit is within range of an objective marker you control. Destroyed Character models in Attached units cannot come back this way, and a returned model's [ONE SHOT] weapons that were shot before it was destroyed still count as having been shot."
                   }
                 ]
               }
@@ -4309,7 +4324,11 @@
                 "options": [
                   {
                     "name": "Cult icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "In your Command phase, up to 3 destroyed models can be returned to the equipped model's unit, or up to D3+3 instead while that unit is within range of an objective marker you control. Destroyed Character models in Attached units cannot come back this way, and a returned model's [ONE SHOT] weapons that were shot before it was destroyed still count as having been shot.",
+                    "grantsAbility": [
+                      "Cult Icon"
+                    ]
                   }
                 ]
               }

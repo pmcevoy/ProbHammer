@@ -2544,7 +2544,11 @@
                 "options": [
                   {
                     "name": "instrument of Chaos",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+                    "grantsAbility": [
+                      "Instrument of Chaos"
+                    ]
                   }
                 ]
               },
@@ -2556,7 +2560,11 @@
                 "options": [
                   {
                     "name": "daemonic icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the equipped model's unit has a Leadership of 6+.",
+                    "grantsAbility": [
+                      "Daemonic Icon"
+                    ]
                   }
                 ]
               }
@@ -3965,7 +3973,11 @@
                 "options": [
                   {
                     "name": "icon of excess",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of your Shooting phase or the Fight phase, if the equipped model's unit destroyed one or more enemy units that phase, it takes a Leadership test, and you gain 1CP if that test is passed.",
+                    "grantsAbility": [
+                      "Icon of Excess"
+                    ]
                   }
                 ]
               }
@@ -4239,7 +4251,11 @@
                   },
                   {
                     "name": "shining aegis",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a Save characteristic of 3+.",
+                    "grantsAbility": [
+                      "Shining aegis"
+                    ]
                   }
                 ]
               }
@@ -5541,7 +5557,11 @@
                 "options": [
                   {
                     "name": "instrument of Chaos",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+                    "grantsAbility": [
+                      "Instrument of Chaos"
+                    ]
                   }
                 ]
               },
@@ -5553,7 +5573,11 @@
                 "options": [
                   {
                     "name": "daemonic icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the equipped model's unit has a Leadership of 6+.",
+                    "grantsAbility": [
+                      "Daemonic Icon"
+                    ]
                   }
                 ]
               }
@@ -6304,7 +6328,11 @@
                 "options": [
                   {
                     "name": "Icon of excess",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of your Shooting phase or the Fight phase, if the equipped model's unit destroyed one or more enemy units that phase, it takes a Leadership test, and you gain 1CP if that test is passed.",
+                    "grantsAbility": [
+                      "Icon of Excess"
+                    ]
                   }
                 ]
               }

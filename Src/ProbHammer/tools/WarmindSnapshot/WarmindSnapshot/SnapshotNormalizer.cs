@@ -114,6 +114,9 @@ public static class SnapshotNormalizer
                 var optionContext = $"{oc} option '{Text(o, "name", oc)}'";
                 var option = Pick(o, optionContext, ["name"], ["count"]);
                 option["weapons"] = Map(o, "weapons", optionContext, Weapon);
+                foreach (var field in new[] { "text", "grantsAbility" })
+                    if (o[field] is { } value)
+                        option[field] = value.DeepClone();
                 return option;
             });
             return group;

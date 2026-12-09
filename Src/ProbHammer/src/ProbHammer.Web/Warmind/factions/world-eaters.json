@@ -1184,7 +1184,8 @@
                 "options": [
                   {
                     "name": "instrument of Chaos",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to Charge rolls made for the equipped model's unit."
                   }
                 ]
               },
@@ -1196,7 +1197,8 @@
                 "options": [
                   {
                     "name": "daemonic icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the equipped model's unit has a Leadership of 6+."
                   }
                 ]
               }
@@ -1305,7 +1307,8 @@
                 "options": [
                   {
                     "name": "instrument of Chaos",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to Charge rolls made for the equipped model's unit."
                   }
                 ]
               },
@@ -1317,7 +1320,8 @@
                 "options": [
                   {
                     "name": "daemonic icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the equipped model's unit has a Leadership of 6+."
                   }
                 ]
               }
@@ -4035,7 +4039,11 @@
                 "options": [
                   {
                     "name": "Thunderhawk cluster bombs",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+                    "grantsAbility": [
+                      "Thunderhawk cluster bombs"
+                    ]
                   },
                   {
                     "name": "hellstrike missile battery",
@@ -8869,7 +8877,8 @@
                 "options": [
                   {
                     "name": "Icon of Khorne",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While one or more Icons of Khorne are in the equipped model's unit, you gain 1 Bloodshed point each time that unit destroys an enemy unit. Each Blessings of Khorne roll you make then uses one extra D6 per Bloodshed point you hold, and those points are lost afterwards."
                   }
                 ]
               }
@@ -9265,7 +9274,8 @@
                 "options": [
                   {
                     "name": "Icon of Khorne",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "As long as the equipped model's unit includes one or more Icons of Khorne, it earns you 1 Bloodshed point each time it destroys an enemy unit. When you make a Blessings of Khorne roll, add one D6 to it for every Bloodshed point you have, then lose all your Bloodshed points."
                   }
                 ]
               }
@@ -9310,7 +9320,8 @@
                 "options": [
                   {
                     "name": "Icon of Khorne",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While one or more Icons of Khorne are in the equipped model's unit, you gain 1 Bloodshed point each time that unit destroys an enemy unit. Each Blessings of Khorne roll you make then uses one extra D6 per Bloodshed point you hold, and those points are lost afterwards."
                   }
                 ]
               }
@@ -11275,7 +11286,11 @@
                 "options": [
                   {
                     "name": "explorator augury web",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from the equipped model, whose Transport Capacity is halved.",
+                    "grantsAbility": [
+                      "Explorator Augury Web"
+                    ]
                   }
                 ]
               }

@@ -1009,7 +1009,11 @@
                   },
                   {
                     "name": "soul trap",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the Attacks and Strength characteristics of the equipped model's melee weapons. The first time a melee attack made by the equipped model destroys an enemy model, once all of its attacks are resolved, add a further 1 to the Attacks and Strength characteristics of its melee weapons for the rest of the battle.",
+                    "grantsAbility": [
+                      "Soul Trap"
+                    ]
                   }
                 ]
               },
@@ -2594,11 +2598,19 @@
                 "options": [
                   {
                     "name": "Kabalite icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Objective Control characteristic while its unit is not Battle-shocked.",
+                    "grantsAbility": [
+                      "Kabalite icon"
+                    ]
                   },
                   {
                     "name": "phantasm grenade launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit has the Smoke keyword.",
+                    "grantsAbility": [
+                      "Phantasm Grenade Launcher"
+                    ]
                   }
                 ]
               }
@@ -2817,7 +2829,11 @@
                 "options": [
                   {
                     "name": "stimm-needler",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per turn, the first time a model of the equipped model's unit fails a saving throw, change the Damage characteristic of that attack to 0.",
+                    "grantsAbility": [
+                      "Stimm-needler"
+                    ]
                   }
                 ]
               }
@@ -3113,7 +3129,11 @@
                 "options": [
                   {
                     "name": "phantasm grenade launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit has the Smoke and Grenades keywords.",
+                    "grantsAbility": [
+                      "Phantasm Grenade Launcher"
+                    ]
                   }
                 ]
               }
@@ -3301,7 +3321,11 @@
                 "options": [
                   {
                     "name": "Incubi Shrine token",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle for each of the unit's Incubi Shrine tokens, you can turn one Hit roll or one Wound roll of a Klaivex or Incubi model in this unit into an unmodified 6, spending one of those tokens each time.",
+                    "grantsAbility": [
+                      "Incubi Shrine Token"
+                    ]
                   }
                 ]
               }
@@ -3612,11 +3636,19 @@
                 "options": [
                   {
                     "name": "Kabalite icon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Objective Control characteristic while its unit is not Battle-shocked.",
+                    "grantsAbility": [
+                      "Kabalite Icon"
+                    ]
                   },
                   {
                     "name": "phantasm grenade launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit has the Smoke and Grenades keywords.",
+                    "grantsAbility": [
+                      "Phantasm Grenade Launcher"
+                    ]
                   }
                 ]
               },
@@ -5457,11 +5489,13 @@
                 "options": [
                   {
                     "name": "Cluster caltrops",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever you roll for this unit's Eviscerating Fly-by ability to inflict wounds, you can re-roll one D6 per model it has that carries cluster caltrops."
                   },
                   {
                     "name": "Grav-talon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's melee weapons have the [LETHAL HITS] ability, and their Armour Penetration characteristic is -2."
                   }
                 ]
               }
@@ -5571,11 +5605,13 @@
                 "options": [
                   {
                     "name": "Cluster caltrops",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever you roll for this unit's Eviscerating Fly-by ability to inflict wounds, you can re-roll one D6 per model it has that carries cluster caltrops."
                   },
                   {
                     "name": "Grav-talon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's melee weapons have the [LETHAL HITS] ability, and their Armour Penetration characteristic is -2."
                   }
                 ]
               }

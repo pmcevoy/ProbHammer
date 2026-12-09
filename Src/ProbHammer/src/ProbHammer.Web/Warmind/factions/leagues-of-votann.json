@@ -2464,11 +2464,16 @@
                 "options": [
                   {
                     "name": "weavefield crest",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Weavefield crest"
+                    ]
                   },
                   {
                     "name": "teleport crest",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the unit the equipped model is leading has the Deep Strike ability."
                   }
                 ]
               }
@@ -2729,11 +2734,16 @@
                 "options": [
                   {
                     "name": "weavefield crest",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Models in the equipped model's unit have a 5+ invulnerable save."
                   },
                   {
                     "name": "teleport crest",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Models in the equipped model's unit have the Deep Strike ability.",
+                    "grantsAbility": [
+                      "Teleport crest"
+                    ]
                   }
                 ]
               }
@@ -3947,7 +3957,8 @@
                 "options": [
                   {
                     "name": "panspectral scanner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time a model in the equipped model's unit makes a ranged attack, re-roll a Hit roll of 1."
                   },
                   {
                     "name": "Hekaton warhead",
@@ -4218,15 +4229,24 @@
                 "options": [
                   {
                     "name": "multiwave comms array",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever a Stratagem targets the equipped model's unit, roll one D6: a 5+ gains you 1CP.",
+                    "grantsAbility": [
+                      "Comms array"
+                    ]
                   },
                   {
                     "name": "panspectral scanner",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each time a model in the equipped model's unit makes a ranged attack, re-roll a Hit roll of 1."
                   },
                   {
                     "name": "rollbar searchlight",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Models in the equipped model's unit may ignore any or all Hit roll modifiers on their ranged attacks.",
+                    "grantsAbility": [
+                      "Rollbar searchlight"
+                    ]
                   }
                 ]
               }
@@ -5185,11 +5205,13 @@
                 "options": [
                   {
                     "name": "rampart crest",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While this model leads a unit, every model in that unit has a 5+ invulnerable save."
                   },
                   {
                     "name": "teleport crest",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every model in the unit the equipped model is leading has the Deep Strike ability."
                   }
                 ]
               }
@@ -5356,7 +5378,11 @@
                 "options": [
                   {
                     "name": "smoke launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the SMOKE keyword.",
+                    "grantsAbility": [
+                      "Smoke Launcher"
+                    ]
                   }
                 ]
               }
@@ -5560,7 +5586,11 @@
                 "options": [
                   {
                     "name": "smoke launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the SMOKE keyword.",
+                    "grantsAbility": [
+                      "Smoke Launcher"
+                    ]
                   }
                 ]
               }

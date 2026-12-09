@@ -1474,7 +1474,11 @@
                 "options": [
                   {
                     "name": "Vexilla",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "• This unit gets +1 OC.\n• It can ignore modifiers to its Ld.",
+                    "grantsAbility": [
+                      "Vexilla"
+                    ]
                   }
                 ]
               }
@@ -3045,7 +3049,11 @@
                 "options": [
                   {
                     "name": "Vexilla",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "• This unit gets +1 OC.\n• It can ignore modifiers to its Ld.",
+                    "grantsAbility": [
+                      "Vexilla"
+                    ]
                   }
                 ]
               }
@@ -3379,7 +3387,11 @@
                 "options": [
                   {
                     "name": "Vexilla",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "• This unit gets +1 OC.\n• It can ignore modifiers to its Ld.",
+                    "grantsAbility": [
+                      "Vexilla"
+                    ]
                   }
                 ]
               }
@@ -4465,6 +4477,9 @@
                           "Cleave 1"
                         ]
                       }
+                    ],
+                    "grantsAbility": [
+                      "Praesidium Shield"
                     ]
                   },
                   {
@@ -4483,6 +4498,9 @@
                           "Precision"
                         ]
                       }
+                    ],
+                    "grantsAbility": [
+                      "Praesidium Shield"
                     ]
                   },
                   {
@@ -6775,7 +6793,11 @@
                 "options": [
                   {
                     "name": "Vexilla",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "• This unit gets +1 OC.\n• It can ignore modifiers to its Ld.",
+                    "grantsAbility": [
+                      "Vexilla"
+                    ]
                   }
                 ]
               }

@@ -115,6 +115,14 @@ Per decoded unit:
    - A `one` group's unassigned models take `options[0]`.
    - A model's weapons are `fixedWeapons` plus its options' weapons.
    - Identical weapon multisets collapse into one `ModelLine(count, statline, weapons)`.
+   - Wargear abilities: a chosen option's `grantsAbility` names become `OptionalGrant` abilities,
+     taking the datasheet ability's text when one has that name and the option's `text` otherwise.
+     An option with no weapons and no `grantsAbility` but with `text` (Rampart Crest, Shield
+     drone) becomes an ability named after the option. Datasheet abilities named by any option's
+     `grantsAbility` are withheld unless chosen, so an unchosen storm shield shows nothing. Options
+     with weapons and text but no `grantsAbility` carry only loadout instructions ("Swap this
+     model's…") and add nothing. Effects of these abilities (a storm shield's 4+) come from the
+     classification layer, like any other ability.
    The in-order pairing across two partially-filled groups is the one place this rule is
    arbitrary. Warmind records `inst` exactly when pairings vary, and wrong pairings are the
    player's to fix in Warmind.

@@ -1648,7 +1648,8 @@
                 "options": [
                   {
                     "name": "Guardian drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever a ranged attack targets the equipped model's unit, subtract 1 from the Wound roll."
                   },
                   {
                     "name": "Gun drone",
@@ -1671,11 +1672,13 @@
                   },
                   {
                     "name": "Marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "Shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -2015,7 +2018,8 @@
                   },
                   {
                     "name": "weapon support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks."
                   }
                 ]
               },
@@ -2046,7 +2050,8 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "missile drone",
@@ -2066,7 +2071,8 @@
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -2199,7 +2205,8 @@
                   },
                   {
                     "name": "weapon support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks."
                   }
                 ]
               },
@@ -2230,7 +2237,8 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "missile drone",
@@ -2250,7 +2258,8 @@
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -2419,11 +2428,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -2841,7 +2852,8 @@
                   },
                   {
                     "name": "battlesuit support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others."
                   },
                   {
                     "name": "burst cannon",
@@ -2940,7 +2952,8 @@
                   },
                   {
                     "name": "shield generator",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   },
                   {
                     "name": "T’au flamer",
@@ -2963,7 +2976,8 @@
                   },
                   {
                     "name": "weapon support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks."
                   }
                 ]
               },
@@ -2994,11 +3008,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -3262,7 +3278,11 @@
                   },
                   {
                     "name": "battlesuit support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+                    "grantsAbility": [
+                      "Battlesuit Support System"
+                    ]
                   },
                   {
                     "name": "cyclic ion blaster",
@@ -3345,7 +3365,8 @@
                   },
                   {
                     "name": "shield generator",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   },
                   {
                     "name": "T’au flamer",
@@ -3368,7 +3389,11 @@
                   },
                   {
                     "name": "weapon support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+                    "grantsAbility": [
+                      "Weapon Support System"
+                    ]
                   }
                 ]
               },
@@ -3399,11 +3424,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -3659,7 +3686,8 @@
                   },
                   {
                     "name": "battlesuit support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others."
                   },
                   {
                     "name": "cyclic ion blaster",
@@ -3742,7 +3770,8 @@
                   },
                   {
                     "name": "shield generator",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   },
                   {
                     "name": "T’au flamer",
@@ -3765,7 +3794,8 @@
                   },
                   {
                     "name": "weapon support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks."
                   }
                 ]
               },
@@ -3796,11 +3826,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -4280,7 +4312,11 @@
                   },
                   {
                     "name": "battlesuit support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+                    "grantsAbility": [
+                      "Battlesuit Support System"
+                    ]
                   },
                   {
                     "name": "cyclic ion blaster",
@@ -4363,7 +4399,8 @@
                   },
                   {
                     "name": "shield generator",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   },
                   {
                     "name": "T’au flamer",
@@ -4386,7 +4423,11 @@
                   },
                   {
                     "name": "weapon support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+                    "grantsAbility": [
+                      "Weapon Support System"
+                    ]
                   }
                 ]
               },
@@ -4417,11 +4458,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -4489,7 +4532,11 @@
                   },
                   {
                     "name": "battlesuit support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+                    "grantsAbility": [
+                      "Battlesuit Support System"
+                    ]
                   },
                   {
                     "name": "cyclic ion blaster",
@@ -4572,7 +4619,8 @@
                   },
                   {
                     "name": "shield generator",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   },
                   {
                     "name": "T’au flamer",
@@ -4595,7 +4643,11 @@
                   },
                   {
                     "name": "weapon support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+                    "grantsAbility": [
+                      "Weapon Support System"
+                    ]
                   }
                 ]
               },
@@ -4626,11 +4678,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -4842,11 +4896,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -4938,11 +4994,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -5156,11 +5214,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -5255,11 +5315,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -5431,11 +5493,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -5500,11 +5564,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -6175,7 +6241,11 @@
                 "options": [
                   {
                     "name": "hover drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model can FLY and has a Move characteristic of 10\".",
+                    "grantsAbility": [
+                      "Hover Drone"
+                    ]
                   }
                 ]
               },
@@ -6206,11 +6276,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -6674,7 +6746,11 @@
                 "options": [
                   {
                     "name": "battlesuit support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model loses the Smoke keyword, and stays eligible to shoot even in a turn when it Fell Back.",
+                    "grantsAbility": [
+                      "Battlesuit Support System"
+                    ]
                   }
                 ]
               }
@@ -6889,7 +6965,8 @@
                   },
                   {
                     "name": "baggage harness",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each friendly KROOT unit within 3\" of the equipped model has [SUSTAINED HITS 1] on its ranged weapons."
                   }
                 ]
               }
@@ -7343,6 +7420,9 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "grantsAbility": [
+                      "Markerlight"
                     ]
                   },
                   {
@@ -8154,7 +8234,11 @@
                 "options": [
                   {
                     "name": "Pech’ra",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit has [IGNORES COVER] on its ranged weapons.",
+                    "grantsAbility": [
+                      "Pech’ra"
+                    ]
                   }
                 ]
               }
@@ -10249,11 +10333,19 @@
                 "options": [
                   {
                     "name": "Grav-inhibitor drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "When an enemy unit declares a charge against the equipped model's unit, its Charge roll has 2 subtracted from it (not cumulative with other reductions to that Charge roll).",
+                    "grantsAbility": [
+                      "Grav-inhibitor Drone"
+                    ]
                   },
                   {
                     "name": "Pulse accelerator drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Pulse carbines carried by models in the equipped model's unit have their Range characteristic increased by 6\".",
+                    "grantsAbility": [
+                      "Pulse Accelerator Drone"
+                    ]
                   },
                   {
                     "name": "Recon drone",
@@ -10269,6 +10361,10 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "text": "The equipped model carries 1 drone burst cannon, and its unit has the Infiltrators ability.",
+                    "grantsAbility": [
+                      "Recon Drone"
                     ]
                   }
                 ]
@@ -10299,11 +10395,13 @@
                   },
                   {
                     "name": "Marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "Shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               },
@@ -12248,7 +12346,8 @@
                 "options": [
                   {
                     "name": "homing beacon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, the Rapid Ingress Stratagem may be used for 0CP, its target set up within 3\" of the equipped model's unit and more than 8\" from every enemy unit. (Tip: a Homing Beacon token beside this unit marks it; remove the token once used.)"
                   }
                 ]
               },
@@ -12350,7 +12449,8 @@
                 "options": [
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   }
                 ]
               },
@@ -13023,7 +13123,8 @@
                 "options": [
                   {
                     "name": "Guardian drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever a ranged attack targets the equipped model's unit, subtract 1 from the Wound roll."
                   },
                   {
                     "name": "Gun drone",
@@ -13046,11 +13147,13 @@
                   },
                   {
                     "name": "Marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "Shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }
@@ -14611,7 +14714,11 @@
                 "options": [
                   {
                     "name": "Tidewall defence platform",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While it carries a Tidewall defence platform, the Wounds characteristic of this FORTIFICATION is 15.",
+                    "grantsAbility": [
+                      "Tidewall Defence Platform"
+                    ]
                   }
                 ]
               }
@@ -15004,7 +15111,11 @@
                 "options": [
                   {
                     "name": "transport bay",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the TRANSPORT keyword, with a transport capacity of 12 TACTICAL DRONES models.",
+                    "grantsAbility": [
+                      "Transport bay"
+                    ]
                   },
                   {
                     "name": "skyspear missile racks",
@@ -15402,7 +15513,11 @@
                 "options": [
                   {
                     "name": "Oversight Drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Can be equipped only if the unit contains 10 models.",
+                    "grantsAbility": [
+                      "Oversight Drone"
+                    ]
                   }
                 ]
               }
@@ -15782,15 +15897,24 @@
                 "options": [
                   {
                     "name": "battlesuit support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+                    "grantsAbility": [
+                      "Battlesuit Support System"
+                    ]
                   },
                   {
                     "name": "shield generator",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   },
                   {
                     "name": "weapon support system",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+                    "grantsAbility": [
+                      "Weapon Support System"
+                    ]
                   }
                 ]
               },
@@ -15821,11 +15945,13 @@
                   },
                   {
                     "name": "marker drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives."
                   },
                   {
                     "name": "shield drone",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the equipped model's Wounds characteristic."
                   }
                 ]
               }

@@ -1062,11 +1062,19 @@
                 "options": [
                   {
                     "name": "command uplink",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+                    "grantsAbility": [
+                      "Command Uplink"
+                    ]
                   },
                   {
                     "name": "chaff launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the SMOKE keyword.",
+                    "grantsAbility": [
+                      "Chaff Launcher"
+                    ]
                   }
                 ]
               }
@@ -1255,11 +1263,19 @@
                 "options": [
                   {
                     "name": "command uplink",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+                    "grantsAbility": [
+                      "Command Uplink"
+                    ]
                   },
                   {
                     "name": "chaff launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the SMOKE keyword.",
+                    "grantsAbility": [
+                      "Chaff Launcher"
+                    ]
                   }
                 ]
               }
@@ -1408,11 +1424,19 @@
                 "options": [
                   {
                     "name": "command uplink",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+                    "grantsAbility": [
+                      "Command Uplink"
+                    ]
                   },
                   {
                     "name": "chaff launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the SMOKE keyword.",
+                    "grantsAbility": [
+                      "Chaff Launcher"
+                    ]
                   }
                 ]
               }
@@ -3680,7 +3704,11 @@
                 "options": [
                   {
                     "name": "broad spectrum data-tether",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model loses the SMOKE keyword; in exchange, each time a Stratagem of yours targets it, roll one D6 and on a 5+ you gain 1CP.",
+                    "grantsAbility": [
+                      "Broad spectrum data-tether"
+                    ]
                   }
                 ]
               }
@@ -4332,11 +4360,19 @@
                 "options": [
                   {
                     "name": "enhanced data-tether",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+                    "grantsAbility": [
+                      "Enhanced data-tether"
+                    ]
                   },
                   {
                     "name": "omnispex",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Omnispex"
+                    ]
                   }
                 ]
               }
@@ -4625,7 +4661,11 @@
                 "options": [
                   {
                     "name": "Enhanced data-tether",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+                    "grantsAbility": [
+                      "Enhanced data-tether"
+                    ]
                   }
                 ]
               },
@@ -4636,7 +4676,11 @@
                 "options": [
                   {
                     "name": "Omnispex",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Omnispex"
+                    ]
                   }
                 ]
               }
@@ -4843,7 +4887,11 @@
                 "options": [
                   {
                     "name": "enhanced data-tether",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+                    "grantsAbility": [
+                      "Enhanced data-tether"
+                    ]
                   }
                 ]
               }
@@ -6489,11 +6537,19 @@
                 "options": [
                   {
                     "name": "enhanced data-tether",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+                    "grantsAbility": [
+                      "Enhanced data-tether"
+                    ]
                   },
                   {
                     "name": "omnispex",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Omnispex"
+                    ]
                   }
                 ]
               }
@@ -6871,11 +6927,19 @@
                 "options": [
                   {
                     "name": "enhanced data-tether",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+                    "grantsAbility": [
+                      "Enhanced data-tether"
+                    ]
                   },
                   {
                     "name": "omnispex",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Omnispex"
+                    ]
                   }
                 ]
               }

@@ -5376,7 +5376,11 @@
                 "options": [
                   {
                     "name": "Mistshield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Mistshield"
+                    ]
                   }
                 ]
               }
@@ -5967,7 +5971,11 @@
                 "options": [
                   {
                     "name": "mistshield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Mistshield"
+                    ]
                   }
                 ]
               }
@@ -6174,7 +6182,11 @@
                 "options": [
                   {
                     "name": "Faolchú",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Faolchú"
+                    ]
                   }
                 ]
               }
@@ -7047,7 +7059,11 @@
                 "options": [
                   {
                     "name": "Aspect Shrine token",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+                    "grantsAbility": [
+                      "Aspect Shrine Token"
+                    ]
                   }
                 ]
               }
@@ -7404,6 +7420,9 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "grantsAbility": [
+                      "Shimmershield"
                     ]
                   },
                   {
@@ -7450,6 +7469,9 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "grantsAbility": [
+                      "Shimmershield"
                     ]
                   }
                 ]
@@ -7519,7 +7541,11 @@
                 "options": [
                   {
                     "name": "Aspect Shrine token",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+                    "grantsAbility": [
+                      "Aspect Shrine Token"
+                    ]
                   }
                 ]
               }
@@ -7767,7 +7793,11 @@
                 "options": [
                   {
                     "name": "Drakolithe",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Should an enemy unit end a move within 8\" of this unit, this ability may be used if this unit is not engaged, or if that enemy unit's move ended with it engaged with this unit: roll one D6, and a 3+ means that enemy unit suffers 1 mortal wound. This unit carries one Drakolithe token for each Drakolithe in its equipment, and loses one per use.",
+                    "grantsAbility": [
+                      "Drakolithe"
+                    ]
                   }
                 ]
               }
@@ -9121,7 +9151,11 @@
                 "options": [
                   {
                     "name": "Aspect Shrine token",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+                    "grantsAbility": [
+                      "Aspect Shrine Token"
+                    ]
                   }
                 ]
               }
@@ -10765,7 +10799,11 @@
                 "options": [
                   {
                     "name": "Aspect Shrine token",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+                    "grantsAbility": [
+                      "Aspect Shrine Token"
+                    ]
                   }
                 ]
               }
@@ -15062,7 +15100,11 @@
                 "options": [
                   {
                     "name": "shimmershield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Shimmershield"
+                    ]
                   }
                 ]
               }
@@ -15607,7 +15649,11 @@
                 "options": [
                   {
                     "name": "scattershield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save.",
+                    "grantsAbility": [
+                      "Scattershield"
+                    ]
                   },
                   {
                     "name": "inferno lance",
@@ -17221,7 +17267,11 @@
                 "options": [
                   {
                     "name": "Aspect Shrine token",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+                    "grantsAbility": [
+                      "Aspect Shrine Token"
+                    ]
                   }
                 ]
               }
@@ -17549,7 +17599,11 @@
                 "options": [
                   {
                     "name": "Aspect Shrine token",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+                    "grantsAbility": [
+                      "Aspect Shrine Token"
+                    ]
                   }
                 ]
               }
@@ -21189,7 +21243,11 @@
                 "options": [
                   {
                     "name": "Aspect Shrine token",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+                    "grantsAbility": [
+                      "Aspect Shrine Token"
+                    ]
                   }
                 ]
               }
@@ -22470,6 +22528,10 @@
                         "d": "2",
                         "keywords": []
                       }
+                    ],
+                    "text": "With forceshield.",
+                    "grantsAbility": [
+                      "Forceshield"
                     ]
                   }
                 ]
@@ -22836,7 +22898,11 @@
                 "options": [
                   {
                     "name": "scattershield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "A 4+ invulnerable save protects the equipped model, and each time an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack.",
+                    "grantsAbility": [
+                      "Scattershield"
+                    ]
                   },
                   {
                     "name": "heavy wraithcannon",
@@ -23106,7 +23172,11 @@
                 "options": [
                   {
                     "name": "scattershield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "A 4+ invulnerable save protects the equipped model, and each time an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack.",
+                    "grantsAbility": [
+                      "Scattershield"
+                    ]
                   },
                   {
                     "name": "heavy wraithcannon",
@@ -24575,7 +24645,11 @@
                 "options": [
                   {
                     "name": "phantasm grenade launcher",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit has the Grenades keyword.",
+                    "grantsAbility": [
+                      "Phantasm Grenade Launcher"
+                    ]
                   }
                 ]
               },
@@ -25176,11 +25250,13 @@
                 "options": [
                   {
                     "name": "Cluster caltrops",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever you roll for this unit's Eviscerating Fly-by ability to inflict wounds, you can re-roll one D6 per model it has that carries cluster caltrops."
                   },
                   {
                     "name": "Grav-talon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's melee weapons have the [LANCE] ability."
                   }
                 ]
               },
@@ -25313,11 +25389,13 @@
                 "options": [
                   {
                     "name": "Cluster caltrops",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever you roll for this unit's Eviscerating Fly-by ability to inflict wounds, you can re-roll one D6 per model it has that carries cluster caltrops."
                   },
                   {
                     "name": "Grav-talon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's melee weapons have the [LANCE] ability."
                   }
                 ]
               }

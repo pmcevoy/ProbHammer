@@ -122,6 +122,25 @@ An unrecognized option name SHALL fail the import.
 - **WHEN** a decoded unit names an option its model type does not have, even after migration
 - **THEN** the import fails naming the unit, model type and option
 
+### Requirement: Wargear-Granted Abilities
+A chosen option that grants abilities SHALL give the unit each granted ability as an optional-grant
+ability: with the text of the datasheet ability of that name when the datasheet has one, otherwise
+with the option's own text. A chosen option with no weapons, no granted abilities and its own text
+SHALL give an ability named after the option, in title case, with that text. A datasheet ability
+that some option of the unit grants SHALL appear only when one of the unit's models has that option.
+
+#### Scenario: An unchosen wargear ability is hidden
+- **WHEN** a Lieutenant takes no storm shield
+- **THEN** the unit has no "Storm Shield" ability, though the datasheet lists one
+
+#### Scenario: A chosen wargear ability uses the datasheet's text
+- **WHEN** a Lieutenant takes the storm shield option, which grants "Storm Shield"
+- **THEN** the unit has a "Storm Shield" ability with the datasheet's Storm Shield text
+
+#### Scenario: Wargear with only its own text becomes an ability
+- **WHEN** a Kâhl records no crest, so takes the first option of its "Crest" group, "rampart crest"
+- **THEN** the unit has a "Rampart Crest" ability with that option's text
+
 ### Requirement: Per-Model Loadouts
 When a decoded unit records individual loadouts for a model type, each listed model SHALL get
 exactly the options listed for it, and identical individual loadouts SHALL share one model line.

@@ -132,6 +132,12 @@ public sealed record WarmindOption
     public required string Name { get; init; }
     public int? Count { get; init; }
     public IReadOnlyList<WarmindWeapon> Weapons { get; init; } = [];
+
+    /// <summary>Wargear rule text, or for an option with weapons only a loadout instruction.</summary>
+    public string? Text { get; init; }
+
+    /// <summary>Names of the abilities this option gives, e.g. <c>Storm Shield</c>.</summary>
+    public IReadOnlyList<string> GrantsAbility { get; init; } = [];
 }
 
 /// <summary>Maps retired option names to current ones; a missing <see cref="Model"/> applies to every model type.</summary>

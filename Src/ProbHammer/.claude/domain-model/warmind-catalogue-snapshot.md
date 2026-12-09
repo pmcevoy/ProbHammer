@@ -21,7 +21,9 @@ never contacts Warmind for catalogue data; only a share link's resolution goes o
     ("Adeptus Astartes", "Black Templars"), kept apart from `keywords` in the bundle; empty on
     the four Chaos Knights Titans, where Warmind has none;
   - `composition.models[]`: `name, statline, min?, max?, fixedWeapons[], weaponGroups[]`, where
-    `statline` is the resolved statline label (see below);
+    `statline` is the resolved statline label (see below). Each option keeps `name, count?,
+    weapons[]` plus optional `text` and `grantsAbility[]`, which carry wargear rules such as a
+    storm shield's;
   - `composition.optionMigrations[]`: `from, to`, optional `model`, `fromModel`.
 - `weapon-keywords.json`: the glossary, `{key: {title, kind, text}}`.
 - `manifest.json`: source bundle name and SHA-256, `refreshedAt`, and each faction's
@@ -33,8 +35,7 @@ line endings and keep source order, so a refresh is a readable git diff and reru
 bundle writes identical bytes.
 
 Deliberately left out: rule timing, effect specs, `modelMigrations`, `legacyIds`,
-`enhancementMigrations`, an option's `grantsAbility`, and the `multi`/`optional` weapon-group
-semantics. Add them to `SnapshotNormalizer` if a consumer needs them.
+`enhancementMigrations`, the `legends` flag, and the `multi`/`optional` weapon-group semantics. Add them to `SnapshotNormalizer` if a consumer needs them.
 
 ## Model type → statline
 

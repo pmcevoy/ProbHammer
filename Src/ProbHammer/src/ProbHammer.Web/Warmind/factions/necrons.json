@@ -2727,7 +2727,8 @@
                 "options": [
                   {
                     "name": "fabricator claw array",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While a friendly Necrons Vehicle unit is within 6\" of the equipped model, that unit has the Feel No Pain 6+ ability."
                   }
                 ]
               },
@@ -2738,7 +2739,8 @@
                 "options": [
                   {
                     "name": "gloom prism",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Each friendly NECRONS unit within 6\" of the equipped model has Feel No Pain 5+ against mortal wounds and Psychic Attacks."
                   }
                 ]
               }
@@ -3577,7 +3579,11 @@
                 "options": [
                   {
                     "name": "resurrection orb",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, at the end of any phase, pick one friendly NECRONS INFANTRY or NECRONS MOUNTED unit within 6\" of the equipped model to resurrect: its Reanimation Protocols activate and reanimate D6 wounds rather than D3. No more than one unit can be resurrected per turn.",
+                    "grantsAbility": [
+                      "Resurrection orb"
+                    ]
                   }
                 ]
               }
@@ -5842,11 +5848,16 @@
                 "options": [
                   {
                     "name": "nanoscarab amulet",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the Feel No Pain 5+ ability.",
+                    "grantsAbility": [
+                      "Nanoscarab amulet"
+                    ]
                   },
                   {
                     "name": "resurrection orb",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn."
                   }
                 ]
               }
@@ -6019,7 +6030,11 @@
                 "options": [
                   {
                     "name": "resurrection orb",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, at the end of any phase, the equipped model may resurrect the unit it leads if that unit is on the battlefield: its Reanimation Protocols activate, reanimating D6 wounds in place of D3. No more than one unit may resurrect per turn.",
+                    "grantsAbility": [
+                      "Resurrection orb"
+                    ]
                   }
                 ]
               }
@@ -6149,6 +6164,10 @@
                         "d": "1",
                         "keywords": []
                       }
+                    ],
+                    "text": "With dispersion shield.",
+                    "grantsAbility": [
+                      "Dispersion Shield"
                     ]
                   }
                 ]
@@ -7246,7 +7265,8 @@
                 "options": [
                   {
                     "name": "Plasmacyte",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "For each Plasmacyte taken, once per battle as this unit is selected to fight, the melee weapons of its models have [DEVASTATING WOUNDS] for the rest of the phase."
                   }
                 ]
               }
@@ -7578,7 +7598,8 @@
                 "options": [
                   {
                     "name": "resurrection orb",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn."
                   }
                 ]
               }
@@ -8508,7 +8529,8 @@
                 "options": [
                   {
                     "name": "Plasmacyte",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "For each Plasmacyte taken, once per battle as this unit is selected to fight, the melee weapons of its models have [DEVASTATING WOUNDS] for the rest of the phase."
                   }
                 ]
               }
@@ -9681,7 +9703,11 @@
                 "options": [
                   {
                     "name": "Shieldvanes",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 3+ Save characteristic and a Move characteristic of 8\".",
+                    "grantsAbility": [
+                      "Shieldvanes"
+                    ]
                   }
                 ]
               },
@@ -9692,11 +9718,19 @@
                 "options": [
                   {
                     "name": "Nebuloscope",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Ranged weapons equipped by the equipped model have the [IGNORES COVER] ability.",
+                    "grantsAbility": [
+                      "Nebuloscope"
+                    ]
                   },
                   {
                     "name": "Shadowloom",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has the Stealth ability.",
+                    "grantsAbility": [
+                      "Shadowloom"
+                    ]
                   }
                 ]
               }

@@ -4966,11 +4966,13 @@
                 "options": [
                   {
                     "name": "Slabshield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a Wounds characteristic of 4."
                   },
                   {
                     "name": "Brute shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   }
                 ]
               }
@@ -5041,11 +5043,13 @@
                 "options": [
                   {
                     "name": "Slabshield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a Wounds characteristic of 4."
                   },
                   {
                     "name": "Brute shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   }
                 ]
               }
@@ -6184,6 +6188,10 @@
                           "Rapid Fire 1"
                         ]
                       }
+                    ],
+                    "text": "Add 1 to the Objective Control characteristic of models in the equipped model's unit.",
+                    "grantsAbility": [
+                      "Regimental Standard"
                     ]
                   },
                   {
@@ -6864,7 +6872,12 @@
                 "options": [
                   {
                     "name": "vox-caster and 1 vox-relay beacon",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the start of the battle, the equipped model sets up a Vox-relay Beacon token (see Vox-relay Beacon). Whenever a Stratagem targets the equipped model's unit, roll one D6 and add 1 while one or more friendly OFFICER models are within 6\"; a 5+ gains you 1CP.",
+                    "grantsAbility": [
+                      "Vox-caster",
+                      "Vox-relay beacon"
+                    ]
                   }
                 ]
               }
@@ -8783,15 +8796,18 @@
                 "options": [
                   {
                     "name": "Master vox",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the OFFICER in the equipped model's unit issues an Order, the eligible unit it goes to can be up to 24\" away."
                   },
                   {
                     "name": "Medi-pack",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "At the start of your Command phase, up to D3 destroyed PLATOON models (excluding CHARACTERS) can be returned to the equipped model's unit while it is below its Starting Strength."
                   },
                   {
                     "name": "Regimental standard",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the Objective Control characteristic of models in the equipped model's unit."
                   }
                 ]
               }
@@ -18273,7 +18289,8 @@
                 "options": [
                   {
                     "name": "Vox-caster",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever a Stratagem targets the equipped model's unit, roll one D6 and add 1 while one or more friendly Officer models are within 6\"; a 5+ gains you 1CP."
                   }
                 ]
               }
@@ -18495,7 +18512,11 @@
                 "options": [
                   {
                     "name": "Melta mine",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, at the start of any phase, you can pick one enemy unit within 3\" of the equipped model and roll one D6 for it: on a 2+ it suffers D3 mortal wounds, while a Vehicle unit suffers 2D3 mortal wounds instead.",
+                    "grantsAbility": [
+                      "Melta mine"
+                    ]
                   }
                 ]
               }
@@ -18998,7 +19019,11 @@
                 "options": [
                   {
                     "name": "Remote mine",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, at the start of your Shooting phase, pick one enemy unit visible to the equipped model and within 9\" of it, then roll one D6: on a 3+ that unit suffers D3 mortal wounds, or 2D3 mortal wounds if it is a MONSTER or VEHICLE.",
+                    "grantsAbility": [
+                      "Remote mine"
+                    ]
                   }
                 ]
               }
@@ -27577,11 +27602,19 @@
                 "options": [
                   {
                     "name": "heavy bombs",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model ends a Normal move, one enemy unit it passed over during that move can be picked; if so, roll nine D6, with 1 added to each result when that unit is a MONSTER or VEHICLE, and every 5+ costs that unit 1 mortal wound.",
+                    "grantsAbility": [
+                      "Heavy Bombs"
+                    ]
                   },
                   {
                     "name": "inferno bombs",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the equipped model ends a Normal move, one enemy unit it passed over during that move can be picked; if so, roll nine D6, with 1 added to each result when that unit is not a MONSTER or VEHICLE, and every 5+ costs that unit 1 mortal wound.",
+                    "grantsAbility": [
+                      "Inferno Bombs"
+                    ]
                   }
                 ]
               }
@@ -28226,7 +28259,8 @@
                   },
                   {
                     "name": "Command rod",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "While the equipped model is leading a unit, two different Orders can affect that unit at once."
                   }
                 ]
               }
@@ -28398,7 +28432,8 @@
                 "options": [
                   {
                     "name": "Regimental standard",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Add 1 to the Objective Control characteristic of models in the equipped model's unit."
                   }
                 ]
               }
@@ -28442,7 +28477,8 @@
                 "options": [
                   {
                     "name": "Master vox",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Whenever the OFFICER in the equipped model's unit issues an Order, the eligible unit it goes to can be up to 24\" away."
                   }
                 ]
               }
@@ -28486,7 +28522,8 @@
                 "options": [
                   {
                     "name": "Medi-pack",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "As your Command phase starts, if the equipped model's unit is below its Starting Strength, up to D3 destroyed Tempestus Scions models may return to it."
                   }
                 ]
               },
@@ -29974,11 +30011,16 @@
                   },
                   {
                     "name": "Brute shield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a 4+ invulnerable save."
                   },
                   {
                     "name": "Slabshield",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model has a Wounds characteristic of 7.",
+                    "grantsAbility": [
+                      "Slabshield"
+                    ]
                   }
                 ]
               }
@@ -31127,11 +31169,19 @@
                 "options": [
                   {
                     "name": "Ratling Battlemutt",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "Once per battle, when this unit is picked to shoot, you can use this ability for it. Until that phase ends, the ranged weapons of models in this unit have the [LETHAL HITS] ability. (Put a Ratling Battlemutt token beside the unit, and take it away once the ability is used.)",
+                    "grantsAbility": [
+                      "Ratling Battlemutt"
+                    ]
                   },
                   {
                     "name": "demolition gear",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "The equipped model's unit has the Grenades keyword.",
+                    "grantsAbility": [
+                      "Demolition Gear"
+                    ]
                   }
                 ]
               }
@@ -32527,7 +32577,11 @@
                   },
                   {
                     "name": "defence searchlight",
-                    "weapons": []
+                    "weapons": [],
+                    "text": "This platform mounts a searchlight instead of a weapon.",
+                    "grantsAbility": [
+                      "Defence Searchlight"
+                    ]
                   },
                   {
                     "name": "twin autocannon",
@@ -38149,7 +38203,8 @@
                           "Pistol"
                         ]
                       }
-                    ]
+                    ],
+                    "text": "With vox-caster: whenever a Stratagem targets the equipped model's unit, roll one D6 and add 1 while one or more friendly Officer models are within 6\"; a 5+ gains you 1CP."
                   }
                 ]
               }
