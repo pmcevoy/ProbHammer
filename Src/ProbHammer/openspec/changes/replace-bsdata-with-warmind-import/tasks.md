@@ -12,7 +12,7 @@
 
 ## 2. One-off BSData cross-check (before anything is deleted)
 
-- [ ] 2.1 Write a throwaway comparison (scratch console or explicit-only test; not kept) that loads both the BSData snapshot and the Warmind snapshot and matches datasheets by name per faction, then reports differences in statlines (M, T, Sv, W, Ld, OC, InSv), Feel No Pain, weapon profiles (A, BS/WS, S, AP, D, keywords), datasheet keywords and points; verify the report runs over every faction both sources have
+- [x] 2.1 Write a throwaway comparison (scratch console or explicit-only test; not kept) that loads both the BSData snapshot and the Warmind snapshot and matches datasheets by name per faction, then reports differences in statlines (M, T, Sv, W, Ld, OC, InSv), Feel No Pain, weapon profiles (A, BS/WS, S, AP, D, keywords), datasheet keywords and points; verify the report runs over every faction both sources have
 - [ ] 2.2 Triage the report: split expected differences (factions Warmind has updated since BSData's 2026-10-26 snapshot, deliberate rephrasing) from suspected errors on either side, and bring a summary to the user before continuing; record the agreed findings in `.claude/warmind-catalogue-schema.md`
 
 ## 3. Core: catalogue model, decoding and mapping
