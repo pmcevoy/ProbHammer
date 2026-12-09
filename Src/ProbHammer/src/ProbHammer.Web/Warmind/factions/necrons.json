@@ -1309,6 +1309,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Anrakyr the Traveller",
@@ -1937,6 +1938,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Canoptek Acanthrites",
@@ -2935,6 +2937,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Canoptek Tomb Sentinel",
@@ -3053,6 +3056,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Canoptek Tomb Stalker",
@@ -4444,6 +4448,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Gauss Pylon",
@@ -5890,6 +5895,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Lord",
@@ -6713,6 +6719,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Nemesor Zahndrekh",
@@ -6963,6 +6970,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Night Shroud",
@@ -8083,6 +8091,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sentry Pylon",
@@ -8820,6 +8829,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tesseract Ark",
@@ -9766,6 +9776,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tomb Citadel Walls",
@@ -10592,6 +10603,7 @@
       "factionKeywords": [
         "Necrons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Vargard Obyron",

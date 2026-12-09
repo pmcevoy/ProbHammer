@@ -4130,6 +4130,7 @@
       "factionKeywords": [
         "Adeptus Mechanicus"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Secutarii Hoplites",
@@ -4406,6 +4407,7 @@
       "factionKeywords": [
         "Adeptus Mechanicus"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Secutarii Peltasts",
@@ -8583,6 +8585,7 @@
       "factionKeywords": [
         "Adeptus Mechanicus"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -9008,6 +9011,7 @@
       "factionKeywords": [
         "Adeptus Mechanicus"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "X-101",

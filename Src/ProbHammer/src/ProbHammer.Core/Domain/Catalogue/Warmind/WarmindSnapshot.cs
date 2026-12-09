@@ -59,6 +59,9 @@ public sealed record WarmindDatasheet
     public string Role { get; init; } = "";
     public IReadOnlyList<string> Keywords { get; init; } = [];
     public IReadOnlyList<string> FactionKeywords { get; init; } = [];
+
+    /// <summary>Warmind's Legends flag; ProbHammer does not import Legends units.</summary>
+    public bool Legends { get; init; }
     public IReadOnlyList<WarmindStatline> Statlines { get; init; } = [];
     public IReadOnlyList<WarmindWeapon> Weapons { get; init; } = [];
     public IReadOnlyList<WarmindRule> Abilities { get; init; } = [];

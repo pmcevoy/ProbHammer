@@ -46,6 +46,17 @@ public class SnapshotNormalizerTests
     }
 
     [Fact]
+    public void Normalize_MarksLegendsUnits_Only()
+    {
+        var snapshot = SnapshotNormalizer.Normalize(BundleTables.Locate(BundleFixture.Source),
+            StatlineResolver.NoOverrides);
+        var units = snapshot.Factions[0]["units"]!.AsArray();
+
+        units.Single(u => u!["id"]!.GetValue<string>() == "scout-squad")!["legends"]!.GetValue<bool>().Should().BeTrue();
+        units.Where(u => u!["id"]!.GetValue<string>() != "scout-squad").Should().OnlyContain(u => u!["legends"] == null);
+    }
+
+    [Fact]
     public void Normalize_KeepsRetiredOptionNames()
     {
         var migration = CrusaderSquad()["composition"]!["optionMigrations"]![0]!;

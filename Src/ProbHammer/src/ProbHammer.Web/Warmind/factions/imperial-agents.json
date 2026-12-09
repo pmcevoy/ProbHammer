@@ -1935,6 +1935,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Daemonhost",
@@ -2069,6 +2070,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Damned Legionnaires",
@@ -3526,6 +3528,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Deathwatch Terminator Sergeant",
@@ -4832,6 +4835,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kill Team Intercessor",
@@ -6522,6 +6526,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kill Team Heavy Intercessor",
@@ -7797,6 +7802,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Inquisitor Eisenhorn",
@@ -8153,6 +8159,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Inquisitor in Terminator Armour",
@@ -8478,6 +8485,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Inquisitor Karamazov",
@@ -8784,6 +8792,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Inquisitor Ostromandeus",
@@ -9754,6 +9763,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Janus Draik",
@@ -9886,6 +9896,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Jokaero Weaponsmith",
@@ -10037,6 +10048,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaplain Cassius",
@@ -11103,6 +11115,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Neyam Shai Murad",
@@ -11233,6 +11246,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kill Team Biker",
@@ -14182,6 +14196,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kill Team Infiltrator",
@@ -14956,6 +14971,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "UR-025",
@@ -15074,6 +15090,7 @@
       "factionKeywords": [
         "Agents of the Imperium"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Veteran Biker Sergeant",

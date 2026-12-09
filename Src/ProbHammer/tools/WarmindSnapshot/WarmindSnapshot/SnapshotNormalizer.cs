@@ -64,6 +64,8 @@ public static class SnapshotNormalizer
         unit["factionKeywords"] = source["cardFactionKeywords"] is JsonArray factionKeywords
             ? factionKeywords.DeepClone()
             : new JsonArray();
+        if (source["legends"] is JsonValue legends && legends.TryGetValue<bool>(out var isLegends) && isLegends)
+            unit["legends"] = true;
         unit["statlines"] = Map(source, "statlines", context,
             (s, c) => Pick(s, c, ["label", "M", "T", "Sv", "W", "Ld", "OC"], ["InvSv"]));
         unit["weapons"] = Map(source, "weapons", context, Weapon);

@@ -1962,6 +1962,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Ancient on Bike [Legends]",
@@ -2666,6 +2667,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Apothecary on Bike [Legends]",
@@ -3543,6 +3545,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Assault Sergeant",
@@ -4317,6 +4320,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Assault Sergeant with Jump Pack",
@@ -5092,6 +5096,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Astartes Servitors",
@@ -5725,6 +5730,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Attack Bike",
@@ -6121,6 +6127,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Attack Bike",
@@ -7695,6 +7702,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Caestus Assault Ram [Legends]",
@@ -9812,6 +9820,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Carab Culln the Risen [Legends]",
@@ -10289,6 +10298,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Assault Centurion",
@@ -10604,6 +10614,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Devastator Centurion",
@@ -10989,6 +11000,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Cerberus",
@@ -11970,6 +11982,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaplain Venerable Dreadnought [Legends]",
@@ -12518,6 +12531,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Command Squad",
@@ -13977,6 +13991,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Company Champion on Bike [Legends]",
@@ -14429,6 +14444,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Veteran Biker Sergeant",
@@ -16054,6 +16070,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Deathstorm Drop Pod",
@@ -16191,6 +16208,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Deimos Predator [Legends]",
@@ -16630,6 +16648,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -17347,6 +17366,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Devastator Marine",
@@ -18234,6 +18254,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Dreadnought",
@@ -18665,6 +18686,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Dreadnought Drop Pod",
@@ -20012,6 +20034,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Falchion",
@@ -20411,6 +20434,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fellblade",
@@ -20964,6 +20988,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Ferren Areios [Legends]",
@@ -21101,6 +21126,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -22097,6 +22123,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hammerfall Bunker",
@@ -23020,6 +23047,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hunter",
@@ -23218,6 +23246,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Imperial Space Marine [Legends]",
@@ -25781,6 +25810,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Ironclad Dreadnought",
@@ -26179,6 +26209,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Javelin Attack Speeder",
@@ -26606,6 +26637,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kratos",
@@ -27614,6 +27646,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Achilles",
@@ -28185,6 +28218,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Excelsior",
@@ -28539,6 +28573,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Helios [Legends]",
@@ -28760,6 +28795,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Prometheus",
@@ -29000,6 +29036,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Proteus",
@@ -29844,6 +29881,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Speeder Storm",
@@ -29988,6 +30026,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Speeder Tempest [Legends]",
@@ -30150,6 +30189,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Speeder Tornado",
@@ -30381,6 +30421,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Speeder Typhoon",
@@ -30590,6 +30631,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Leviathan Dreadnought",
@@ -31650,6 +31692,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Lieutenant in Reiver Armour",
@@ -32211,6 +32254,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mastodon",
@@ -32676,6 +32720,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mortis Dreadnought [Legends]",
@@ -33455,6 +33500,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Predator Annihilator",
@@ -33715,6 +33761,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Predator Destructor",
@@ -33976,6 +34023,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Primaris Company Champion",
@@ -34103,6 +34151,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rapier Carrier",
@@ -34385,6 +34434,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Razorback",
@@ -35330,6 +35380,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Relic Contemptor Dreadnought",
@@ -36138,6 +36189,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Relic Razorback",
@@ -36443,6 +36495,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Relic Terminator Sergeant",
@@ -37783,6 +37836,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rhino Primaris",
@@ -37974,6 +38028,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Scout Biker",
@@ -38785,6 +38840,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Scout Sniper Sergeant",
@@ -39610,6 +39666,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran",
@@ -40047,6 +40104,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -40229,6 +40287,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Spartan",
@@ -40599,6 +40658,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Stalker",
@@ -41302,6 +41362,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -42133,6 +42194,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Stormhawk Interceptor",
@@ -42436,6 +42498,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Stormraven Gunship",
@@ -42861,6 +42924,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Stormtalon Gunship",
@@ -43137,6 +43201,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Suppressor Sergeant",
@@ -43679,6 +43744,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tactical Squad",
@@ -44860,6 +44926,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tarantula Air Defence Battery",
@@ -44973,6 +45040,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tarantula Sentry Battery",
@@ -45288,6 +45356,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Techmarine on Bike [Legends]",
@@ -46600,6 +46669,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Terminus Ultra [Legends]",
@@ -46884,6 +46954,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -47176,6 +47247,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Techmarine Gunner",
@@ -47694,6 +47766,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Thunderhawk Transporter [Legends]",
@@ -47845,6 +47918,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Typhon",
@@ -48152,6 +48226,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Vanguard Veteran",
@@ -49059,6 +49134,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Venerable Dreadnought",
@@ -49636,6 +49712,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Vindicator",
@@ -49828,6 +49905,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Vindicator Laser Destroyer",
@@ -50031,6 +50109,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Whirlwind",
@@ -50225,6 +50304,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Whirlwind Scorpius",
@@ -50421,6 +50501,7 @@
       "factionKeywords": [
         "Adeptus Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Xiphon Interceptor",

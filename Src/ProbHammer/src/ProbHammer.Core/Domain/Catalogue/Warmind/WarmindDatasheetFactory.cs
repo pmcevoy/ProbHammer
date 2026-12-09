@@ -38,7 +38,7 @@ public static partial class WarmindDatasheetFactory
                 weapon.Name,
                 DiceExpression.Parse(weapon.Attacks),
                 CharacteristicText.ParseThreshold(weapon.Skill, CharacteristicPattern.Ws),
-                CharacteristicText.ParseIntOrDice(weapon.Strength),
+                CharacteristicText.ParsePlainInt(weapon.Strength),
                 CharacteristicText.ParsePlainInt(weapon.ArmourPenetration),
                 CharacteristicText.ParseDamage(weapon.Damage))
             : new RangedWeapon(
@@ -46,7 +46,7 @@ public static partial class WarmindDatasheetFactory
                 CharacteristicText.ParseMeasurement(weapon.Range),
                 DiceExpression.Parse(weapon.Attacks),
                 CharacteristicText.ParseThreshold(weapon.Skill, CharacteristicPattern.Bs),
-                CharacteristicText.ParseIntOrDice(weapon.Strength),
+                CharacteristicText.ParsePlainInt(weapon.Strength),
                 CharacteristicText.ParsePlainInt(weapon.ArmourPenetration),
                 CharacteristicText.ParseDamage(weapon.Damage));
 

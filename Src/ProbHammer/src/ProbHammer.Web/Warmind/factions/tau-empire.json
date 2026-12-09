@@ -598,6 +598,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Aun'shi",
@@ -708,6 +709,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Aun'va",
@@ -1109,6 +1111,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Barracuda",
@@ -3052,6 +3055,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Commander in Crisis Battlesuit",
@@ -4081,6 +4085,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Crisis Shas’ui",
@@ -5952,6 +5957,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Drone Sentry Turret [Legends]",
@@ -6780,6 +6786,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Great Knarloc [Legends]",
@@ -7323,6 +7330,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Heavy Gun Drone",
@@ -7470,6 +7478,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Knarloc Riders [Legends]",
@@ -9366,6 +9375,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Longstrike",
@@ -9966,6 +9976,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Orca Dropship",
@@ -10906,6 +10917,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "R'varna Battlesuit",
@@ -11302,6 +11314,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Remora Stealth Drone",
@@ -11442,6 +11455,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Remote Sensor Tower [Legends]",
@@ -11833,6 +11847,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Shas'o R'alai",
@@ -13948,6 +13963,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tetra",
@@ -15164,6 +15180,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "TX42 Piranha",
@@ -15655,6 +15672,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "XV9 Hazard Battlesuits",
@@ -16049,6 +16067,7 @@
       "factionKeywords": [
         "T’au Empire"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Y'vahra Battlesuit",

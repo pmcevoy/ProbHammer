@@ -1056,6 +1056,7 @@
       "factionKeywords": [
         "Grey Knights"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Brother-Captain Stern",
@@ -3307,6 +3308,7 @@
       "factionKeywords": [
         "Grey Knights"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Grey Knights Dreadnought",
@@ -3838,6 +3840,7 @@
       "factionKeywords": [
         "Grey Knights"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Grey Knights Relic Razorback [Legends]",
@@ -4732,6 +4735,7 @@
       "factionKeywords": [
         "Grey Knights"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kaldor Draigo",
@@ -7497,6 +7501,7 @@
       "factionKeywords": [
         "Grey Knights"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Servitors",

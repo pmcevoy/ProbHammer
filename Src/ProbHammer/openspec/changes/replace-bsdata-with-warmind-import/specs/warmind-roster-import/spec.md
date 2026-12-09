@@ -68,7 +68,9 @@ that only standard army lists are supported.
 ### Requirement: Datasheet Resolution
 Each decoded unit SHALL resolve, by its datasheet id, to a datasheet in the snapshot of the unit's
 allied faction when it records one, or of the list's faction otherwise. An id with no match SHALL
-fail the import, naming the id and suggesting that the catalogue snapshot may need a refresh.
+fail the import, naming the id and suggesting that the catalogue snapshot may need a refresh. A unit
+whose datasheet Warmind marks as Legends SHALL fail the import, naming the unit and saying that
+Legends units are not supported.
 
 #### Scenario: An allied unit resolves in its own faction
 - **WHEN** a decoded Black Templars list includes a unit recorded with allied faction
@@ -82,6 +84,11 @@ fail the import, naming the id and suggesting that the catalogue snapshot may ne
 #### Scenario: A unit newer than the snapshot is reported
 - **WHEN** a decoded unit's datasheet id is not in the snapshot
 - **THEN** the import fails naming that id and suggesting a catalogue refresh
+
+#### Scenario: A Legends unit is reported
+- **WHEN** a decoded Orks list includes Big Gunz, which Warmind marks as Legends
+- **THEN** the import fails naming Big Gunz and saying Legends units are not supported, and nothing
+  is saved
 
 ### Requirement: Model Lines From Model-Type Counts
 Each model type with a non-zero count SHALL contribute model lines to its unit, using the statline

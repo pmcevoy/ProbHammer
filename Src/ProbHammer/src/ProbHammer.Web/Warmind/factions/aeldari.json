@@ -1415,6 +1415,7 @@
       "factionKeywords": [
         "Asuryani"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Amallyn Shadowguide",
@@ -2060,6 +2061,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Autarch Skyrunner",
@@ -2975,6 +2977,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Bonesinger",
@@ -3234,6 +3237,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Cobra",
@@ -3533,6 +3537,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Corsair Cloud Dancer",
@@ -4061,6 +4066,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Corsair Reaver Band",
@@ -9409,6 +9415,7 @@
       "factionKeywords": [
         "Aeldari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Firestorm",
@@ -10192,6 +10199,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hornet",
@@ -10839,6 +10847,7 @@
       "factionKeywords": [
         "Asuryani"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Illic Nightspear",
@@ -11004,6 +11013,7 @@
       "factionKeywords": [
         "Asuryani"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Irillyth",
@@ -11263,6 +11273,7 @@
       "factionKeywords": [
         "Asuryani"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Karandras",
@@ -11889,6 +11900,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Lynx",
@@ -12505,6 +12517,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Nightwing",
@@ -13219,6 +13232,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Phoenix",
@@ -13986,6 +14000,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Scorpion",
@@ -14282,6 +14297,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Shadow Spectre Exarch",
@@ -15373,6 +15389,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Skathach Wraithknight",
@@ -18647,6 +18664,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Vampire Hunter",
@@ -18818,6 +18836,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Vampire Raider",
@@ -20708,6 +20727,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Warp Hunter",
@@ -21285,6 +21305,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Wasp Assault Walker",
@@ -22170,6 +22191,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Webway Gate",
@@ -23696,6 +23718,7 @@
         "Asuryani",
         "Ynnari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Wraithseer",

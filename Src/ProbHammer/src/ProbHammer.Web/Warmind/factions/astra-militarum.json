@@ -1025,6 +1025,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "‘Iron Hand’ Straken",
@@ -1280,6 +1281,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Aquila Lander",
@@ -1468,6 +1470,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Arkurian Stormhammer",
@@ -1860,6 +1863,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Armageddon-pattern Medusa [Legends]",
@@ -2813,6 +2817,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Arvus Lighter",
@@ -2903,6 +2908,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Atlas Recovery Vehicle",
@@ -7694,6 +7700,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Carnodon",
@@ -9395,6 +9402,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Centaur Light Carrier",
@@ -10062,6 +10070,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Ciaphas Cain",
@@ -10234,6 +10243,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Colossus",
@@ -11260,6 +11270,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Crassus",
@@ -11512,6 +11523,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Heavy Weapons Team",
@@ -12863,6 +12875,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Death Rider Commissar",
@@ -13474,6 +13487,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Dominus Armoured Siege Bombard",
@@ -14134,6 +14148,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Earthshaker Carriage Battery",
@@ -14241,6 +14256,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Earthshaker Platform",
@@ -14360,6 +14376,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Elysian Drop Sentinel",
@@ -14583,6 +14600,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Elysian Sniper Team",
@@ -15369,6 +15387,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Gorgon Heavy Transport",
@@ -15672,6 +15691,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Griffon Mortar Carrier",
@@ -15923,6 +15943,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hades Breaching Drill",
@@ -16005,6 +16026,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Heavy Mortar Team",
@@ -16117,6 +16139,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Heavy Quad Launcher Team",
@@ -16229,6 +16252,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Minka Lesk",
@@ -17779,6 +17803,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hydra Platform",
@@ -24312,6 +24337,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Macharius",
@@ -24659,6 +24685,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Macharius Omega",
@@ -25013,6 +25040,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Macharius Vanquisher",
@@ -25360,6 +25388,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Macharius Vulcan",
@@ -25705,6 +25734,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Malcador",
@@ -26086,6 +26116,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Malcador Annihilator",
@@ -26432,6 +26463,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Malcador Defender",
@@ -26765,6 +26797,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Malcador Infernus",
@@ -27365,6 +27398,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Manticore Platform",
@@ -27483,6 +27517,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Marauder Bomber",
@@ -27646,6 +27681,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Marauder Destroyer",
@@ -27850,6 +27886,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Medusa Carriage Battery",
@@ -28775,6 +28812,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Minotaur",
@@ -28890,6 +28928,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mukaali Rider",
@@ -29403,6 +29442,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Munitorum Servitor",
@@ -30196,6 +30236,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Praetor",
@@ -30630,6 +30671,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Provisionally Prepared",
@@ -30755,6 +30797,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Quartermaster Revenant",
@@ -30911,6 +30954,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rapier Laser Destroyer Battery",
@@ -31215,6 +31259,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Regimental Attachés",
@@ -31411,6 +31456,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rein",
@@ -32439,6 +32485,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sabre Weapons Battery",
@@ -32672,6 +32719,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Salamander Command Vehicle",
@@ -32918,6 +32966,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Salamander Scout Vehicle",
@@ -33568,6 +33617,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sentinel Powerlifter",
@@ -33651,6 +33701,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sergeant Harker",
@@ -34214,6 +34265,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Storm Chimera",
@@ -34508,6 +34560,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Stormblade",
@@ -35566,6 +35619,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Stygies Destroyer Tank Hunter",
@@ -35785,6 +35839,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tarantula Battery",
@@ -35948,6 +36003,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tauros Assault Vehicle",
@@ -36168,6 +36224,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tauros Venator",
@@ -38240,6 +38297,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Trojan Support Vehicle",
@@ -38561,6 +38619,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Valdor",
@@ -39169,6 +39228,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Valkyrie Sky Talon",
@@ -39359,6 +39419,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Vendetta Gunship",
@@ -39573,6 +39634,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Voss-pattern Lightning",
@@ -39719,6 +39781,7 @@
       "factionKeywords": [
         "Astra Militarum"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Vulture Gunship",

@@ -843,6 +843,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Aetaos'rau'keres",
@@ -1037,6 +1038,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "An'ggrath the Unbound",
@@ -4561,6 +4563,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Furies",
@@ -4661,6 +4664,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Giant Chaos Spawn",
@@ -5262,6 +5266,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Herald of Slaanesh on Steed of Slaanesh",
@@ -7117,6 +7122,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Plague Toads",
@@ -7395,6 +7401,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Pox Riders",
@@ -8017,6 +8024,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Scabeiathrax the Bloated",
@@ -9790,6 +9798,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Spined Chaos Beast",
@@ -10983,6 +10992,7 @@
       "factionKeywords": [
         "Legiones Daemonica"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Zarakynel",

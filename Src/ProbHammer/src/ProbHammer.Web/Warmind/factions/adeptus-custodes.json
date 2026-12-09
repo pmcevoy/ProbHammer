@@ -1161,6 +1161,7 @@
       "factionKeywords": [
         "Adeptus Custodes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Aleya",
@@ -3091,6 +3092,7 @@
       "factionKeywords": [
         "Adeptus Custodes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Custodian Guard Sodality with Adrasite Spears",
@@ -4166,6 +4168,7 @@
       "factionKeywords": [
         "Adeptus Custodes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sagittarum Custodians Sodality",
@@ -5567,6 +5570,7 @@
       "factionKeywords": [
         "Adeptus Custodes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Valerian",
@@ -5854,6 +5858,7 @@
       "factionKeywords": [
         "Adeptus Custodes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Venerable Contemptor Dreadnought",
@@ -6049,6 +6054,7 @@
       "factionKeywords": [
         "Adeptus Custodes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Venerable Land Raider",
@@ -7335,6 +7341,7 @@
       "factionKeywords": [
         "Adeptus Custodes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Custodian Guard Sodality with Pyrithite Spears",

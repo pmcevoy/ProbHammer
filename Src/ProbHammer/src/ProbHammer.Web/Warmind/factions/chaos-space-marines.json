@@ -1979,6 +1979,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Blood Slaughterer",
@@ -2145,6 +2146,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Cerberus",
@@ -3056,6 +3058,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Deimos Predator",
@@ -4290,6 +4293,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Lord on Bike",
@@ -4868,6 +4872,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Lord on Disc of Tzeentch",
@@ -5454,6 +5459,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Lord on Juggernaut",
@@ -6065,6 +6071,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Lord on Palanquin of Nurgle",
@@ -6679,6 +6686,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Lord on Steed of Slaanesh",
@@ -9137,6 +9145,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Thunderhawk",
@@ -10469,6 +10478,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Cultist Mob",
@@ -11548,6 +11558,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Decimator",
@@ -12400,6 +12411,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -12786,6 +12798,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Dreadclaw Drop Pod",
@@ -12879,6 +12892,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Exalted Champion (Crucible)",
@@ -13226,6 +13240,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Falchion",
@@ -13624,6 +13639,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fellblade",
@@ -14531,6 +14547,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -15014,6 +15031,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Gellerpox Mutant",
@@ -15188,6 +15206,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Greater Blight Drone",
@@ -15340,6 +15359,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Greater Brass Scorpion",
@@ -17033,6 +17053,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hell Blade",
@@ -17193,6 +17214,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hell Talon",
@@ -17842,6 +17864,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kharybdis Assault Claw",
@@ -18674,6 +18697,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kratos",
@@ -19607,6 +19631,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kytan Ravager",
@@ -19748,6 +19773,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Achilles",
@@ -20048,6 +20074,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Proteus",
@@ -21375,6 +21402,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Leviathan Dreadnought",
@@ -22798,6 +22826,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mastodon",
@@ -23559,6 +23588,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mutoid Vermin",
@@ -23647,6 +23677,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Negavolt Cultists",
@@ -25925,6 +25956,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rapier Carrier",
@@ -27390,6 +27422,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Relic Contemptor Dreadnought",
@@ -28197,6 +28230,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Renegade Enforcer",
@@ -28492,6 +28526,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Renegade Heavy Weapons Squad",
@@ -28831,6 +28866,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Ogryn Pack Master",
@@ -28955,6 +28991,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Renegade Ogryn Brutes",
@@ -29080,6 +29117,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Renegade Plague Ogryns",
@@ -29174,6 +29212,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rogue Psyker",
@@ -29714,6 +29753,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Battle Tank",
@@ -29988,6 +30028,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Punisher",
@@ -30262,6 +30303,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Venator",
@@ -30539,6 +30581,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -31157,6 +31200,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sorcerer on Bike",
@@ -31572,6 +31616,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sorcerer on Disc of Tzeentch",
@@ -31977,6 +32022,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sorcerer on Palanquin of Nurgle",
@@ -32409,6 +32455,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sorcerer on Steed of Slaanesh",
@@ -32834,6 +32881,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Spartan",
@@ -33205,6 +33253,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -33537,6 +33586,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -34486,6 +34536,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Typhon",
@@ -35418,6 +35469,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Whirlwind Scorpius",
@@ -35614,6 +35666,7 @@
       "factionKeywords": [
         "Heretic Astartes"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Xiphon Interceptor",

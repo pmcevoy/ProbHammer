@@ -1542,6 +1542,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Cerberus",
@@ -2114,6 +2115,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Lord on Palanquin of Nurgle",
@@ -3699,6 +3701,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Thunderhawk",
@@ -4279,6 +4282,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Death Guard Chaos Lord",
@@ -4730,6 +4734,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Death Guard Chaos Lord in Terminator Armour",
@@ -5030,6 +5035,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Death Guard Cultists",
@@ -5330,6 +5336,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Death Guard Possessed",
@@ -5482,6 +5489,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Death Guard Sorcerer in Terminator Armour",
@@ -6684,6 +6692,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -7070,6 +7079,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Falchion",
@@ -7469,6 +7479,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fellblade",
@@ -8020,6 +8031,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -8706,6 +8718,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Gellerpox Mutant",
@@ -9162,6 +9175,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Greater Blight Drone",
@@ -9973,6 +9987,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hell Blade",
@@ -10134,6 +10149,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hell Talon",
@@ -10442,6 +10458,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kratos",
@@ -11185,6 +11202,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Achilles",
@@ -11486,6 +11504,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Proteus",
@@ -11844,6 +11863,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Leviathan Dreadnought",
@@ -12872,6 +12892,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mastodon",
@@ -13661,6 +13682,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mutoid Vermin",
@@ -15784,6 +15806,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rapier Carrier",
@@ -16065,6 +16088,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Relic Contemptor Dreadnought",
@@ -17045,6 +17069,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Battle Tank",
@@ -17320,6 +17345,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Punisher",
@@ -17595,6 +17621,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Venator",
@@ -17873,6 +17900,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -18058,6 +18086,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sorcerer on Palanquin of Nurgle",
@@ -18484,6 +18513,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Spartan",
@@ -18856,6 +18886,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -19334,6 +19365,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -19626,6 +19658,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Typhon",
@@ -20068,6 +20101,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Whirlwind Scorpius",
@@ -20265,6 +20299,7 @@
       "factionKeywords": [
         "Death Guard"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Xiphon Interceptor",

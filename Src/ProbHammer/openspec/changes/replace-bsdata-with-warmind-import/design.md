@@ -30,6 +30,9 @@ this design relies on its findings rather than restating them. Relevant current 
 - Unit nicknames (`nk`), keyword choices (`kc`), character upgrades (`ch`), per-model names (`mn`),
   battle-ready/open-play flags: decoded and ignored. Nicknames can follow later as a display nicety.
 - Validating list legality or points. Warmind does that; ProbHammer reads what was saved.
+- Legends units (880 of 2,237 snapshot datasheets). The snapshot keeps Warmind's `legends` flag and
+  the import rejects them by name. Their profiles are often pre-codex (Big Gunz' Zzap gun has
+  Strength 2D6), and supporting them would mean handling shapes no current datasheet has.
 - Stratagems in `/LivePlay` or in the classification corpus. The snapshot keeps them because they
   are part of a Detachment, but nothing consumes them yet.
 
@@ -97,7 +100,7 @@ unknown discriminator raises and returns `null`, which gives "treated as having 
 
 ### Mapper: `WarmindRosterMapper.Map(WarmindListDto, WarmindCatalogue) → ArmyRoster`
 Per decoded unit:
-1. **Datasheet.** Look up the id in `af ?? f`. Build a `Datasheet` per unit with
+1. **Datasheet.** Look up the id in `af ?? f`; a Legends datasheet fails the import. Build a `Datasheet` per unit with
    `WarmindDatasheetFactory`: keywords; abilities, with "Invulnerable Save" removed and Army Rule
    origin by name against the faction's `armyRules`; statlines; and every weapon profile from
    `weapons`, `fixedWeapons`, options and any granted Enhancement weapon. Characteristic text goes

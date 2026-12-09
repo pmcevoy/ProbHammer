@@ -91,13 +91,13 @@ public class WarmindDatasheetFactoryTests
     }
 
     [Fact]
-    public void EveryDatasheetInTheSnapshot_Builds()
+    public void EveryNonLegendsDatasheetInTheSnapshot_Builds()
     {
         var failures = new List<string>();
         foreach (var factionId in CheckedInSnapshot.Catalogue.FactionIds)
         {
             var faction = CheckedInSnapshot.Catalogue.FindFaction(factionId)!;
-            foreach (var sheet in faction.Units)
+            foreach (var sheet in faction.Units.Where(u => !u.Legends))
             {
                 try
                 {

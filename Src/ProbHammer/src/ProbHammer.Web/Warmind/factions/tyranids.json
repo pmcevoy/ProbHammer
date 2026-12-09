@@ -936,6 +936,7 @@
       "factionKeywords": [
         "Tyranids"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Barbed Hierodule",
@@ -1936,6 +1937,7 @@
       "factionKeywords": [
         "Tyranids"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Dimachaeron",
@@ -4075,6 +4077,7 @@
       "factionKeywords": [
         "Tyranids"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Malanthrope",
@@ -6067,6 +6070,7 @@
       "factionKeywords": [
         "Tyranids"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Scythed Hierodule",
@@ -6181,6 +6185,7 @@
       "factionKeywords": [
         "Tyranids"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sky-slasher Swarms",

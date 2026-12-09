@@ -1106,6 +1106,7 @@
       "factionKeywords": [
         "Drukhari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Beastmaster",
@@ -1364,6 +1365,7 @@
       "factionKeywords": [
         "Drukhari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Court of the Archon",
@@ -1944,6 +1946,7 @@
       "factionKeywords": [
         "Drukhari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Grotesque",
@@ -4641,6 +4644,7 @@
       "factionKeywords": [
         "Drukhari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Raven Strike Fighter",
@@ -5104,6 +5108,7 @@
       "factionKeywords": [
         "Drukhari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Reaper",
@@ -6966,6 +6971,7 @@
       "factionKeywords": [
         "Drukhari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tantalus",
@@ -7107,6 +7113,7 @@
       "factionKeywords": [
         "Drukhari"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Urien Rakarth",

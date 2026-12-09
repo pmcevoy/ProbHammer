@@ -959,6 +959,7 @@
       "factionKeywords": [
         "Adepta Sororitas"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Battle Sanctum",
@@ -3172,6 +3173,7 @@
       "factionKeywords": [
         "Adepta Sororitas"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Celestian Sacresant Aveline",
@@ -3688,6 +3690,7 @@
       "factionKeywords": [
         "Adepta Sororitas"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Crusader",
@@ -3957,6 +3960,7 @@
       "factionKeywords": [
         "Adepta Sororitas"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Death Cult Assassin",
@@ -8104,6 +8108,7 @@
       "factionKeywords": [
         "Adepta Sororitas"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Repressor",

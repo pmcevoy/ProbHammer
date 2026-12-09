@@ -882,6 +882,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Blood Slaughterer",
@@ -1663,6 +1664,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Cerberus",
@@ -3823,6 +3825,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Thunderhawk",
@@ -4912,6 +4915,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -5543,6 +5547,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Falchion",
@@ -5942,6 +5947,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fellblade",
@@ -6493,6 +6499,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -7380,6 +7387,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Greater Brass Scorpion",
@@ -8329,6 +8337,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hell Blade",
@@ -8490,6 +8499,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hell Talon",
@@ -9778,6 +9788,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kratos",
@@ -10522,6 +10533,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kytan Ravager",
@@ -10664,6 +10676,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Achilles",
@@ -10965,6 +10978,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Proteus",
@@ -11323,6 +11337,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Leviathan Dreadnought",
@@ -12207,6 +12222,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mastodon",
@@ -12843,6 +12859,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rapier Carrier",
@@ -13124,6 +13141,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Relic Contemptor Dreadnought",
@@ -13930,6 +13948,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Battle Tank",
@@ -14205,6 +14224,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Punisher",
@@ -14480,6 +14500,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Venator",
@@ -15019,6 +15040,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -15201,6 +15223,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Spartan",
@@ -15573,6 +15596,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -15906,6 +15930,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -16198,6 +16223,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Typhon",
@@ -16506,6 +16532,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Whirlwind Scorpius",
@@ -16703,6 +16730,7 @@
       "factionKeywords": [
         "World Eaters"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Xiphon Interceptor",

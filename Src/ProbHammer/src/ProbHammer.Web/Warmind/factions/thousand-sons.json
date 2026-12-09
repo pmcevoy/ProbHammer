@@ -1138,6 +1138,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Cerberus",
@@ -1699,6 +1700,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Lord on Disc of Tzeentch",
@@ -3223,6 +3225,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Chaos Thunderhawk",
@@ -4581,6 +4584,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Deredeo Dreadnought",
@@ -5353,6 +5357,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Falchion",
@@ -5748,6 +5753,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fellblade",
@@ -6295,6 +6301,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Fire Raptor Gunship",
@@ -7658,6 +7665,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hell Blade",
@@ -7815,6 +7823,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Hell Talon",
@@ -8355,6 +8364,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Kratos",
@@ -9094,6 +9104,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Achilles",
@@ -9391,6 +9402,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Land Raider Proteus",
@@ -9745,6 +9757,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Leviathan Dreadnought",
@@ -10606,6 +10619,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Mastodon",
@@ -11649,6 +11663,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Rapier Carrier",
@@ -11926,6 +11941,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Relic Contemptor Dreadnought",
@@ -13826,6 +13842,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Battle Tank",
@@ -14097,6 +14114,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Punisher",
@@ -14368,6 +14386,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sicaran Venator",
@@ -14642,6 +14661,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Sokar-pattern Stormbird",
@@ -15223,6 +15243,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Spartan",
@@ -15591,6 +15612,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Storm Eagle Gunship",
@@ -15920,6 +15942,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Terrax-pattern Termite",
@@ -16208,6 +16231,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Typhon",
@@ -17275,6 +17299,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Whirlwind Scorpius",
@@ -17468,6 +17493,7 @@
       "factionKeywords": [
         "Thousand Sons"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Xiphon Interceptor",

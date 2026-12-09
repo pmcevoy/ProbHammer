@@ -11,6 +11,7 @@
 - [x] 1.7 Write `.claude/domain-model/warmind-catalogue-snapshot.md` (layout, refresh procedure, overrides, refresh cadence) and link it from `.claude/domain-model-11e.md` and `CLAUDE.md`
 - [x] 1.8 Keep each datasheet's faction keywords (`cardFactionKeywords`) in the snapshot as `factionKeywords`, found missing in the 2.2 triage; verify with a normalizer test and a re-refresh
 - [x] 1.9 Keep each option's `text` and `grantsAbility` in the snapshot, found missing while writing 3.2; verify with a normalizer test and a re-refresh
+- [x] 1.10 Keep Warmind's `legends` flag on datasheets (written only when true), so the import can reject Legends units; verify with a normalizer test and a re-refresh
 
 ## 2. One-off BSData cross-check (before anything is deleted)
 
@@ -25,7 +26,7 @@
 - [x] 3.4 Add `WarmindShareInput.TryRecognize` and `WarmindShareCode.Decode` (512 KiB cap, edition and game-type checks) with `WarmindImportException`; verify with tests for every Share Input Recognition, Share Code Decoding and Only Standard Matched-Play Lists scenario, using `data/warmind-templars-multi-weapons-2026-12.wmr1` (captured from `/l/YV99UC46Y2`) as the real code
 - [x] 3.5 Add `WarmindDatasheetFactory` (keywords plus faction keywords, abilities with Army Rule origin by name and "Invulnerable Save" excluded, statlines, every weapon profile, the invulnerable-save phrasing table); verify with tests for each Invulnerable Save From Statline And Ability scenario and the Combat Doctrines Army Rule scenario
 - [ ] 3.6 Add `WarmindRosterMapper` loadout assembly (fixed weapons, option groups with migrations and `options[0]` default, `inst`, collapsing identical loadouts into model lines, wargear-granted abilities); verify with tests for every Model Lines and Loadouts, Wargear-Granted Abilities and Per-Model Loadouts scenario
-- [ ] 3.7 Add attachments, Enhancements/upgrades (with `grants` and `grantsWeapon`), Detachments, allied-faction resolution and army metadata (battle size, points from tier, wargear, Enhancement and upgrade points); verify with tests for those spec scenarios, including the December Templars list reporting 1550 of 2000 points and three Attached Units
+- [ ] 3.7 Add attachments, Enhancements/upgrades (with `grants` and `grantsWeapon`), Detachments, allied-faction resolution, Legends rejection and army metadata (battle size, points from tier, wargear, Enhancement and upgrade points); verify with tests for those spec scenarios, including a Legends unit being reported and the December Templars list reporting 1550 of 2000 points and three Attached Units
 - [ ] 3.8 Add `WarmindRuleGlossaryBuilder`; verify with tests for the rules-glossary delta's scenarios (Sustained Hits 1, ANTI-VEHICLE 3+, a `[DEEP STRIKE]` reference, Faith-Fuelled Resolve)
 - [ ] 3.9 Re-home the Detachment Rule Keyword Target Resolution tests (from `army-roster-enrichment`) onto a Warmind-built roster with seeded classifications; verify they pass
 - [ ] 3.10 Write `.claude/domain-model/warmind-roster-import.md` (decode format, mapping rules, loadout pairing rule, invulnerable-save phrasing table, ignored fields) and link it from `.claude/domain-model-11e.md`

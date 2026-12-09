@@ -34,8 +34,11 @@ the bundle by eye. Values stay as Warmind's strings (`"-2"`, `"D6+2"`). Files ar
 line endings and keep source order, so a refresh is a readable git diff and rerunning on the same
 bundle writes identical bytes.
 
+Legends datasheets carry `"legends": true` (the key is absent otherwise). ProbHammer does not import
+them; `WarmindDatasheet.Legends` lets the import reject them by name.
+
 Deliberately left out: rule timing, effect specs, `modelMigrations`, `legacyIds`,
-`enhancementMigrations`, the `legends` flag, and the `multi`/`optional` weapon-group semantics. Add them to `SnapshotNormalizer` if a consumer needs them.
+`enhancementMigrations`, and the `multi`/`optional` weapon-group semantics. Add them to `SnapshotNormalizer` if a consumer needs them.
 
 ## Model type → statline
 

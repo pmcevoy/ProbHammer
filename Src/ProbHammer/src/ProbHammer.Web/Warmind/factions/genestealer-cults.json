@@ -5411,6 +5411,7 @@
       "factionKeywords": [
         "Genestealer Cults"
       ],
+      "legends": true,
       "statlines": [
         {
           "label": "Tectonic Fragdrill",
