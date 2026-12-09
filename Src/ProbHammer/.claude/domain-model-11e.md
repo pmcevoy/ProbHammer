@@ -39,6 +39,8 @@ already uses for the archived 10e docs.
 - `.claude/domain-model/characteristic-modification-kind.md` — the `RollThreshold`/
   `ArmourPenetration`/`Plain` sign-and-clamp resolver for applying an `Improve`/`Worsen`/`Set`
   verb to a characteristic.
+- `.claude/domain-model/warmind-catalogue-snapshot.md` — the checked-in Warmind 11e catalogue
+  snapshot: layout, model-type → statline resolution and overrides, refresh procedure.
 - `.claude/domain-model/bsdata-json-ingestion.md` — the BSData catalogue JSON loader: closure
   resolution, `Datasheet` mapping, ability/core-rule/army-rule extraction, `InvulnerableSave`
   resolution, weapon keyword parsing, and the full-corpus scan tests.
