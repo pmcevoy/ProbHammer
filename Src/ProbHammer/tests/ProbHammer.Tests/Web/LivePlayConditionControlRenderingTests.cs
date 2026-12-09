@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using ProbHammer.Core.Domain.Catalogue;
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Tests.Domain.Fixtures;
 using ProbHammer.Web.Pages;

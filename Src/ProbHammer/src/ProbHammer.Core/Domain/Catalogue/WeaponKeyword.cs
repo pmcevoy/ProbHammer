@@ -1,10 +1,11 @@
 using System.Text.RegularExpressions;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 
 namespace ProbHammer.Core.Domain.Catalogue;
 
 /// <summary>A weapon keyword split into a value-blind <see cref="Identity"/> and its trailing
 /// <see cref="Value"/> (number, dice expression or <c>N+</c> threshold). Unlike
-/// value-blind <see cref="Bsdata.RuleGlossary.TryResolve"/> lookup, an Anti keyword keeps its target and a
+/// value-blind <see cref="RuleGlossary.TryResolve"/> lookup, an Anti keyword keeps its target and a
 /// qualifier ("non-MONSTER/VEHICLE") stays part of the identity.</summary>
 public sealed partial record WeaponKeyword(string Identity, string? Value, string Display)
 {

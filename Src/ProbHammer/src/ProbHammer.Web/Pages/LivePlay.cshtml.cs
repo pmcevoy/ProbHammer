@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using ProbHammer.Core.Domain.Catalogue;
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Roster;
 using ProbHammer.Web.Services;
 

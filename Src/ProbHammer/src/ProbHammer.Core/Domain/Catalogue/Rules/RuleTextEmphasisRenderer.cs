@@ -2,7 +2,7 @@ using System.Net;
 using System.Text;
 using System.Text.RegularExpressions;
 
-namespace ProbHammer.Core.Domain.Catalogue.Bsdata;
+namespace ProbHammer.Core.Domain.Catalogue.Rules;
 
 /// <summary>
 /// Renders a piece of ability/rule text to HTML: `*italic*`/`**bold**`/`^^small-caps^^` markup

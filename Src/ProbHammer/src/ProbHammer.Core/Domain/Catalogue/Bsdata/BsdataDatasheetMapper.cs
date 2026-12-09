@@ -1,6 +1,8 @@
 using System.Text.Json;
 using System.Text.RegularExpressions;
+using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Bsdata.Json;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 
 namespace ProbHammer.Core.Domain.Catalogue.Bsdata;
 
@@ -476,12 +478,12 @@ public static partial class BsdataDatasheetMapper
 
     private static Statline MapStatline(BsProfile profile, IReadOnlyList<BsSelectionEntry> ancestry, WalkContext ctx) =>
         new(
-            M: ParseMeasurement(profile.CharacteristicText("M")),
-            T: ParsePlainInt(profile.CharacteristicText("T")),
-            Sv: ParseThreshold(profile.CharacteristicText("Sv"), CharacteristicPattern.Sv),
-            W: ParsePlainInt(profile.CharacteristicText("W")),
-            Ld: ParseThreshold(profile.CharacteristicText("LD"), CharacteristicPattern.Ld),
-            Oc: ParsePlainInt(profile.CharacteristicText("OC")))
+            M: CharacteristicText.ParseMeasurement(profile.CharacteristicText("M")),
+            T: CharacteristicText.ParsePlainInt(profile.CharacteristicText("T")),
+            Sv: CharacteristicText.ParseThreshold(profile.CharacteristicText("Sv"), CharacteristicPattern.Sv),
+            W: CharacteristicText.ParsePlainInt(profile.CharacteristicText("W")),
+            Ld: CharacteristicText.ParseThreshold(profile.CharacteristicText("LD"), CharacteristicPattern.Ld),
+            Oc: CharacteristicText.ParsePlainInt(profile.CharacteristicText("OC")))
         {
             InSv = ResolveInvulnerableSave(profile.CharacteristicText("InSv"), ancestry, ctx)
         };
@@ -503,7 +505,7 @@ public static partial class BsdataDatasheetMapper
     {
         if (string.IsNullOrWhiteSpace(text)) return InvulnerableSaveCharacteristicView.None;
         text = text.Trim();
-        if (IsNotApplicable(text) || IsNA(text)) return InvulnerableSaveCharacteristicView.None;
+        if (CharacteristicText.IsNotApplicable(text) || CharacteristicText.IsNA(text)) return InvulnerableSaveCharacteristicView.None;
 
         var parenMatch = InSvParentheticalRegex().Match(text);
         if (parenMatch.Success)
@@ -609,12 +611,12 @@ public static partial class BsdataDatasheetMapper
     {
         var weapon = new RangedWeapon(
             profile.Name,
-            ParseMeasurement(profile.CharacteristicText("Range")),
+            CharacteristicText.ParseMeasurement(profile.CharacteristicText("Range")),
             DiceExpression.Parse(profile.CharacteristicText("A") ?? "0"),
-            ParseThreshold(profile.CharacteristicText("BS"), CharacteristicPattern.Bs),
-            ParsePlainInt(profile.CharacteristicText("S")),
-            ParsePlainInt(profile.CharacteristicText("AP")),
-            ParseDamage(profile.CharacteristicText("D")));
+            CharacteristicText.ParseThreshold(profile.CharacteristicText("BS"), CharacteristicPattern.Bs),
+            CharacteristicText.ParsePlainInt(profile.CharacteristicText("S")),
+            CharacteristicText.ParsePlainInt(profile.CharacteristicText("AP")),
+            CharacteristicText.ParseDamage(profile.CharacteristicText("D")));
 
         return WeaponKeywordParser.Apply(weapon, profile.CharacteristicText("Keywords") ?? "-");
     }
@@ -624,10 +626,10 @@ public static partial class BsdataDatasheetMapper
         var weapon = new MeleeWeapon(
             profile.Name,
             DiceExpression.Parse(profile.CharacteristicText("A") ?? "0"),
-            ParseThreshold(profile.CharacteristicText("WS"), CharacteristicPattern.Ws),
-            ParsePlainInt(profile.CharacteristicText("S")),
-            ParsePlainInt(profile.CharacteristicText("AP")),
-            ParseDamage(profile.CharacteristicText("D")));
+            CharacteristicText.ParseThreshold(profile.CharacteristicText("WS"), CharacteristicPattern.Ws),
+            CharacteristicText.ParsePlainInt(profile.CharacteristicText("S")),
+            CharacteristicText.ParsePlainInt(profile.CharacteristicText("AP")),
+            CharacteristicText.ParseDamage(profile.CharacteristicText("D")));
 
         return WeaponKeywordParser.Apply(weapon, profile.CharacteristicText("Keywords") ?? "-");
     }
@@ -640,123 +642,4 @@ public static partial class BsdataDatasheetMapper
             Scope = AbilityScope.Unit,
             Origin = origin
         };
-
-    /// <summary>True for BSData's "not applicable" marker - confirmed on M (a Fortification/
-    /// terrain piece that cannot move, e.g. Feculent Gnarlmaw), OC (a piece that can never
-    /// contribute to objective control, e.g. Heldrake), and Sv (an unarmoured terrain piece).
-    /// Parses as 0, the same "0 means absent" convention already used for
-    /// Statline.InSv.</summary>
-    private static bool IsNotApplicable(string text) => text == "-";
-
-    private static bool IsNA(string text) => text.Equals("N/A", StringComparison.OrdinalIgnoreCase);
-
-    /// <summary>Strips a trailing measurement mark and parses the number. Usually a trailing `"`
-    /// (5", 18"), but some flyers print a minimum-move constraint as e.g. `12+` instead of a fixed
-    /// distance (confirmed on Heldrake, Hell Talon, Raven Strike Fighter) - `+` is stripped too,
-    /// losing the "minimum, not exact" nuance rather than failing to parse at all. "N/A" (confirmed
-    /// on the Deathstrike missile's own Range - it targets by a different rule entirely) parses as
-    /// 0, same as "-". A literal "Melee" (confirmed on one "Ranged Weapons"-typeName profile,
-    /// Greater Blight Drone [Legends] - a data-entry classification quirk, not a real ranged
-    /// weapon) also parses as 0, mirroring MeleeWeapon's own fixed Range=0.</summary>
-    private static int ParseMeasurement(string? text)
-    {
-        if (string.IsNullOrWhiteSpace(text)) return 0;
-        text = text.Trim();
-        if (IsNotApplicable(text) || IsNA(text) || text.Equals("Melee", StringComparison.OrdinalIgnoreCase)) return 0;
-        return int.Parse(text.TrimEnd('"', '+'));
-    }
-
-
-    /// <summary>Parses a single-value threshold characteristic (Sv, BS, WS, LD) against the shape
-    /// permitted for that specific characteristic (see <see cref="CharacteristicPattern"/>):
-    /// digits with an optional trailing "+". An empty string, "N/A" (BSData's no-hit-roll-required
-    /// marker on e.g. a Torrent weapon's BS/WS), or "-" (not applicable) parses as 0 regardless of
-    /// characteristic. Anything else throws <see cref="AmbiguousCharacteristicException"/> instead
-    /// of silently keeping one value. InSv is deliberately not one of this method's callers - its
-    /// caveated/multi-value forms need entry-scoped ability resolution, not a single regex; see
-    /// <see cref="ResolveInvulnerableSave"/>.</summary>
-    private static int ParseThreshold(string? text, CharacteristicPattern expectedPattern)
-    {
-        if (string.IsNullOrWhiteSpace(text)) return 0;
-        text = text.Trim();
-        if (IsNotApplicable(text) || IsNA(text)) return 0;
-
-        var match = expectedPattern.Pattern.Match(text);
-        if (!match.Success)
-            throw new AmbiguousCharacteristicException(expectedPattern.Characteristic, text);
-
-        return int.Parse(match.Groups[1].Value);
-    }
-
-    /// <summary>Parses a plain integer characteristic (W, OC, S, AP - AP already carries its own
-    /// negative sign in source data, matching WeaponProfile.Ap's convention). "-" (not applicable,
-    /// confirmed on OC) parses as 0. A trailing "+" (confirmed on a Deathwatch Terminator Squad
-    /// weapon's Strength, "8+") is stripped, same as the measurement/threshold parsers.</summary>
-    private static int ParsePlainInt(string? text)
-    {
-        if (string.IsNullOrWhiteSpace(text)) return 0;
-        text = text.Trim();
-        return IsNotApplicable(text) ? 0 : int.Parse(text.TrimEnd('+'));
-    }
-
-    /// <summary>Parses a weapon's Damage characteristic text into a fully-resolved (uncaveated,
-    /// no contributing abilities) <see cref="ScalarCharacteristicView"/>, mirroring how every
-    /// other <see cref="WeaponProfile"/> characteristic is already constructed at this call
-    /// site.</summary>
-    private static ScalarCharacteristicView ParseDamage(string? text)
-    {
-        var dice = DiceExpression.Parse(text ?? "0");
-        return ScalarCharacteristicView.Resolved(dice, dice, []);
-    }
-}
-
-/// <summary>The exact single-value shape <see cref="BsdataDatasheetMapper"/>'s ParseThreshold
-/// accepts for one named characteristic, plus that name for use in a thrown
-/// <see cref="AmbiguousCharacteristicException"/>'s message and properties. Sv/BS/WS/LD each get
-/// their own instance (identical patterns today) so a future divergence for one characteristic
-/// doesn't silently affect the others. InSv is not one of these - it has its own, richer
-/// resolution in <see cref="BsdataDatasheetMapper.ResolveInvulnerableSave"/>, not a single
-/// regex.</summary>
-public partial class CharacteristicPattern
-{
-    private CharacteristicPattern(string characteristic, Regex pattern)
-    {
-        Characteristic = characteristic;
-        Pattern = pattern;
-    }
-
-    internal static readonly CharacteristicPattern Ws = new("Ws", WsRegex());
-    internal static readonly CharacteristicPattern Bs = new("Bs", BsRegex());
-    internal static readonly CharacteristicPattern Sv = new("Sv", SvRegex());
-    internal static readonly CharacteristicPattern Ld = new("Ld", LdRegex());
-
-    public string Characteristic { get; init; }
-    public Regex Pattern { get; init; }
-
-    [GeneratedRegex(@"^(\d+)[+]?$")]
-    private static partial Regex WsRegex();
-
-    [GeneratedRegex(@"^(\d+)[+]?$")]
-    private static partial Regex BsRegex();
-
-    [GeneratedRegex(@"^(\d+)[+]?$")]
-    private static partial Regex SvRegex();
-
-    [GeneratedRegex(@"^(\d+)[+]?$")]
-    private static partial Regex LdRegex();
-}
-
-/// <summary>Thrown by ParseThreshold when a threshold characteristic's text doesn't match its
-/// allowed single-value shape (see <see cref="CharacteristicPattern"/>), and by
-/// <see cref="BsdataDatasheetMapper.ResolveInvulnerableSave"/> when InSv text matches none of its
-/// recognized shapes, or a footnoted value has no resolvable candidate ability (see
-/// <see cref="BsdataDatasheetMapper.ResolveCaveatAbility"/>). Carries both the characteristic name
-/// and the raw offending text as properties, not just baked into the message, so a catching
-/// corpus-wide test can check a failure against a maintained "known limitation" allowlist without
-/// needing to parse <see cref="Exception.Message"/>.</summary>
-public class AmbiguousCharacteristicException(string characteristic, string text)
-    : Exception($"Unexpected text for characteristic: {characteristic}={text}")
-{
-    public string Text { get; } = text;
-    public string Characteristic { get; } = characteristic;
 }

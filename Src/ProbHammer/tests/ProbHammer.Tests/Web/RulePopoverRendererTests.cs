@@ -1,6 +1,7 @@
 using FluentAssertions;
 using ProbHammer.Core.Domain.Catalogue;
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Web.Pages;
 using ProbHammer.Web.Rendering;
 

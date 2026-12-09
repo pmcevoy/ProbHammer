@@ -1,4 +1,5 @@
 using System.Collections.Concurrent;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 
 namespace ProbHammer.Core.Domain.Catalogue.Bsdata;
 

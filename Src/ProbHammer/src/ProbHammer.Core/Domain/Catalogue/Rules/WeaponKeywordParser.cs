@@ -1,4 +1,4 @@
-namespace ProbHammer.Core.Domain.Catalogue.Bsdata;
+namespace ProbHammer.Core.Domain.Catalogue.Rules;
 
 /// <summary>
 /// Tokenizes a weapon profile's free-text "Keywords" characteristic (e.g.

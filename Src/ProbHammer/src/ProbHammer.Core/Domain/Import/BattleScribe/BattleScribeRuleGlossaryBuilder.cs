@@ -1,4 +1,5 @@
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Import.BattleScribe.Json;
 
 namespace ProbHammer.Core.Domain.Import.BattleScribe;

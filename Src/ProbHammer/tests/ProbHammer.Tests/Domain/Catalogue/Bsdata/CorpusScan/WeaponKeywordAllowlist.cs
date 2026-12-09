@@ -1,9 +1,11 @@
+using ProbHammer.Core.Domain.Catalogue.Rules;
+
 namespace ProbHammer.Tests.Domain.Catalogue.Bsdata.CorpusScan;
 
 /// <summary>
 /// Seed "known limitation" allowlist for <see cref="WeaponKeywordScanTests"/> - distinct
 /// tokens from a real run against the live clone that don't resolve against a closure's own
-/// <see cref="ProbHammer.Core.Domain.Catalogue.Bsdata.RuleGlossary"/>, none of them fixed here:
+/// <see cref="RuleGlossary"/>, none of them fixed here:
 /// adding a glossary entry (or a `sharedRule` alias) for a genuinely unmodeled mechanic is out of
 /// scope here - this only makes each one an expected, tracked finding instead of an unexplained
 /// failure. Since `retire-weapon-keyword-flags` repointed the scan from flag-recognition to

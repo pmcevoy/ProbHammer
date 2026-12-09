@@ -1,7 +1,8 @@
 using System.Text.RegularExpressions;
+using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Bsdata.Json;
 
-namespace ProbHammer.Core.Domain.Catalogue.Bsdata;
+namespace ProbHammer.Core.Domain.Catalogue.Rules;
 
 /// <summary>
 /// A single normalized-key index of every <see cref="RuleDefinition"/> reachable from one

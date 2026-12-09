@@ -1,5 +1,6 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 
 namespace ProbHammer.Core.Domain.Catalogue.Bsdata.Json;
 

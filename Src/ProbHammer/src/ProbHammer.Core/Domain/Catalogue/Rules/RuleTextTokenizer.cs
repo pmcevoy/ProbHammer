@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace ProbHammer.Core.Domain.Catalogue.Bsdata;
+namespace ProbHammer.Core.Domain.Catalogue.Rules;
 
 /// <summary>
 /// Extracts `[BRACKET]`-delimited cross-reference tokens from a piece of ability/rule text - a

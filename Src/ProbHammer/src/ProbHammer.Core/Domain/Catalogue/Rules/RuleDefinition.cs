@@ -1,6 +1,6 @@
 using ProbHammer.Core.Domain.Catalogue.Bsdata.Json;
 
-namespace ProbHammer.Core.Domain.Catalogue.Bsdata;
+namespace ProbHammer.Core.Domain.Catalogue.Rules;
 
 /// <summary>
 /// One BSData rule-text entry - a universal special rule (`sharedRules`, game-system level) or a

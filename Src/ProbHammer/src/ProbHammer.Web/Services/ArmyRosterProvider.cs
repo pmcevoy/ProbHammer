@@ -1,5 +1,6 @@
 using ProbHammer.Core.Domain.Catalogue;
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 using ProbHammer.Core.Domain.Import;
 using ProbHammer.Core.Domain.Import.BattleScribe;
 using ProbHammer.Core.Domain.Roster;

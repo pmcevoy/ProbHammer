@@ -1,5 +1,6 @@
 using ProbHammer.Core.Domain.Catalogue;
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 
 namespace ProbHammer.Tests.Domain.Catalogue.Bsdata.CorpusScan;
 

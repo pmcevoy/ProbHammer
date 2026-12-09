@@ -1,6 +1,7 @@
 using System.Text.RegularExpressions;
 using ProbHammer.Core.Domain.Catalogue.Bsdata;
 using ProbHammer.Core.Domain.Catalogue.Bsdata.Json;
+using ProbHammer.Core.Domain.Catalogue.Rules;
 
 namespace ProbHammer.Core.Domain.Roster;
 
