@@ -3625,21 +3625,27 @@
             "from": [
               "heavy venom cannon"
             ],
-            "to": "heavy venom cannon",
+            "to": [
+              "heavy venom cannon"
+            ],
             "model": "Hive Tyrant"
           },
           {
             "from": [
               "stranglethorn cannon"
             ],
-            "to": "stranglethorn cannon",
+            "to": [
+              "stranglethorn cannon"
+            ],
             "model": "Hive Tyrant"
           },
           {
             "from": [
               "monstrous scything talons"
             ],
-            "to": "monstrous scything talons",
+            "to": [
+              "monstrous scything talons"
+            ],
             "model": "Hive Tyrant"
           }
         ]

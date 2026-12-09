@@ -1304,14 +1304,18 @@
             "from": [
               "Power weapon and Astartes shield"
             ],
-            "to": "Power weapon and storm shield",
+            "to": [
+              "Power weapon and storm shield"
+            ],
             "model": "Deathwatch Veteran w/ Thunder Hammer"
           },
           {
             "from": [
               "Combat knife"
             ],
-            "to": "Deathwatch marksman bolt carbine",
+            "to": [
+              "Deathwatch marksman bolt carbine"
+            ],
             "model": "Deathwatch Veteran w/ Marksman Carbine"
           }
         ]
@@ -3292,91 +3296,117 @@
             "from": [
               "Boltgun & Astartes shield"
             ],
-            "to": "boltgun and storm shield",
+            "to": [
+              "boltgun and storm shield"
+            ],
             "model": "Deathwatch Veteran"
           },
           {
             "from": [
               "Power weapon & Astartes shield"
             ],
-            "to": "power weapon and storm shield",
+            "to": [
+              "power weapon and storm shield"
+            ],
             "model": "Deathwatch Veteran"
           },
           {
             "from": [
               "Deathwatch thunder hammer"
             ],
-            "to": "Heavy thunder hammer",
+            "to": [
+              "Heavy thunder hammer"
+            ],
             "model": "Deathwatch Veteran"
           },
           {
             "from": [
               "Boltgun & Astartes shield"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Combi-weapon & Astartes shield"
             ],
-            "to": "Combi-weapon & power weapon",
+            "to": [
+              "Combi-weapon & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Power weapon & Astartes shield"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Xenophase blade & Astartes shield"
             ],
-            "to": "Boltgun & xenophase blade",
+            "to": [
+              "Boltgun & xenophase blade"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Deathwatch thunder hammer"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Stalker boltgun"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Deathwatch shotgun"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Frag cannon"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Infernus heavy bolter"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Black Shield blades"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
@@ -3384,7 +3414,9 @@
               "Boltgun",
               "Power weapon"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
@@ -3392,7 +3424,9 @@
               "Combi-weapon",
               "Power weapon"
             ],
-            "to": "Combi-weapon & power weapon",
+            "to": [
+              "Combi-weapon & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
@@ -3400,7 +3434,9 @@
               "Boltgun",
               "Xenophase blade"
             ],
-            "to": "Boltgun & xenophase blade",
+            "to": [
+              "Boltgun & xenophase blade"
+            ],
             "model": "Watch Sergeant"
           },
           {
@@ -3408,35 +3444,45 @@
               "Combi-weapon",
               "Xenophase blade"
             ],
-            "to": "Combi-weapon & xenophase blade",
+            "to": [
+              "Combi-weapon & xenophase blade"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Boltgun"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Combi-weapon"
             ],
-            "to": "Combi-weapon & power weapon",
+            "to": [
+              "Combi-weapon & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Power weapon"
             ],
-            "to": "Boltgun & power weapon",
+            "to": [
+              "Boltgun & power weapon"
+            ],
             "model": "Watch Sergeant"
           },
           {
             "from": [
               "Xenophase blade"
             ],
-            "to": "Boltgun & xenophase blade",
+            "to": [
+              "Boltgun & xenophase blade"
+            ],
             "model": "Watch Sergeant"
           }
         ]
@@ -7280,31 +7326,41 @@
             "from": [
               "bolt pistol"
             ],
-            "to": "Bolt pistol"
+            "to": [
+              "Bolt pistol"
+            ]
           },
           {
             "from": [
               "combi-weapon"
             ],
-            "to": "Combi-weapon"
+            "to": [
+              "Combi-weapon"
+            ]
           },
           {
             "from": [
               "force weapon"
             ],
-            "to": "Force weapon"
+            "to": [
+              "Force weapon"
+            ]
           },
           {
             "from": [
               "blessed wardings"
             ],
-            "to": "Blessed wardings"
+            "to": [
+              "Blessed wardings"
+            ]
           },
           {
             "from": [
               "psychic gifts and 1 Psychic Shock Wave"
             ],
-            "to": "Psychic gifts"
+            "to": [
+              "Psychic gifts"
+            ]
           }
         ]
       },
@@ -14800,7 +14856,9 @@
             "from": [
               "nuncio aquila"
             ],
-            "to": "nuncio aquila",
+            "to": [
+              "nuncio aquila"
+            ],
             "model": "Proctor-Subductor",
             "fromModel": "Subductors"
           }

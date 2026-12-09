@@ -2210,28 +2210,36 @@
             "from": [
               "bolt pistol"
             ],
-            "to": "bolt pistol",
+            "to": [
+              "bolt pistol"
+            ],
             "model": "Chaos Lord on Disc of Tzeentch [Legends]"
           },
           {
             "from": [
               "plasma pistol"
             ],
-            "to": "plasma pistol",
+            "to": [
+              "plasma pistol"
+            ],
             "model": "Chaos Lord on Disc of Tzeentch [Legends]"
           },
           {
             "from": [
               "accursed weapon"
             ],
-            "to": "accursed weapon",
+            "to": [
+              "accursed weapon"
+            ],
             "model": "Chaos Lord on Disc of Tzeentch [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Chaos Lord on Disc of Tzeentch [Legends]"
           },
           {
@@ -3075,25 +3083,33 @@
             "from": [
               "Inferno combi-bolter#0"
             ],
-            "to": "Additional inferno combi-bolter"
+            "to": [
+              "Additional inferno combi-bolter"
+            ]
           },
           {
             "from": [
               "Inferno combi-bolter#2"
             ],
-            "to": "Additional inferno combi-bolter"
+            "to": [
+              "Additional inferno combi-bolter"
+            ]
           },
           {
             "from": [
               "Inferno combi-bolter"
             ],
-            "to": "Additional inferno combi-bolter"
+            "to": [
+              "Additional inferno combi-bolter"
+            ]
           },
           {
             "from": [
               "Havoc launcher"
             ],
-            "to": "Havoc launcher#2"
+            "to": [
+              "Havoc launcher#2"
+            ]
           }
         ]
       },
@@ -6516,7 +6532,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -10985,28 +11003,36 @@
             "from": [
               "heavy flamers"
             ],
-            "to": "heavy flamers",
+            "to": [
+              "heavy flamers"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "heavy bolters"
             ],
-            "to": "heavy bolters",
+            "to": [
+              "heavy bolters"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "lascannons"
             ],
-            "to": "lascannons",
+            "to": [
+              "lascannons"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "volkite culverins"
             ],
-            "to": "volkite culverins",
+            "to": [
+              "volkite culverins"
+            ],
             "model": "Mastodon [Legends]"
           }
         ]
@@ -15845,7 +15871,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -16131,7 +16159,9 @@
             "from": [
               "combi-bolters"
             ],
-            "to": "combi-weapons",
+            "to": [
+              "combi-weapons"
+            ],
             "model": "Terrax-pattern Termite"
           }
         ]

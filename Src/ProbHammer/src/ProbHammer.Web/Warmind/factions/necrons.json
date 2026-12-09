@@ -2750,7 +2750,9 @@
             "from": [
               "Particle beamer"
             ],
-            "to": "Particle beamers"
+            "to": [
+              "Particle beamers"
+            ]
           }
         ]
       },

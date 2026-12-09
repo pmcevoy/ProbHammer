@@ -18,7 +18,7 @@
 
 ## 3. Core: catalogue model, decoding and mapping
 
-- [ ] 3.1 Add `Domain/Catalogue/Warmind` snapshot DTOs and a `WarmindCatalogue` that loads a faction file on first use and caches it; verify with a test loading the checked-in Black Templars file
+- [x] 3.1 Add `Domain/Catalogue/Warmind` snapshot DTOs and a `WarmindCatalogue` that loads a faction file on first use and caches it; verify with a test loading the checked-in Black Templars file
 - [ ] 3.2 Add a fast snapshot-invariant test over every checked-in faction: each model type's `statline` names an existing statline, and every option's weapons are present; verify it passes on the committed snapshot
 - [ ] 3.3 Move `RuleGlossary`, `RuleDefinition`, `RuleTextTokenizer`, `RuleTextEmphasisRenderer` and `WeaponKeywordParser` to `Domain/Catalogue/Rules` (Rider move-to-namespace), and extract the characteristic-text parsing helpers from `BsdataDatasheetMapper` into a shared `CharacteristicText`; verify the full test suite still passes unchanged
 - [ ] 3.4 Add `WarmindShareInput.TryRecognize` and `WarmindShareCode.Decode` (512 KiB cap, edition and game-type checks) with `WarmindImportException`; verify with tests for every Share Input Recognition, Share Code Decoding and Only Standard Matched-Play Lists scenario, using `data/warmind-templars-multi-weapons-2026-12.wmr1` (captured from `/l/YV99UC46Y2`) as the real code

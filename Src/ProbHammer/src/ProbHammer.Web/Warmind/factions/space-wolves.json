@@ -4125,13 +4125,17 @@
             "from": [
               "eviscerator"
             ],
-            "to": "bolt pistol and 1 eviscerator"
+            "to": [
+              "bolt pistol and 1 eviscerator"
+            ]
           },
           {
             "from": [
               "Astartes chainsword"
             ],
-            "to": "bolt pistol and Astartes chainsword"
+            "to": [
+              "bolt pistol and Astartes chainsword"
+            ]
           }
         ]
       },
@@ -4895,13 +4899,17 @@
             "from": [
               "eviscerator"
             ],
-            "to": "bolt pistol and 1 eviscerator"
+            "to": [
+              "bolt pistol and 1 eviscerator"
+            ]
           },
           {
             "from": [
               "Astartes chainsword"
             ],
-            "to": "bolt pistol and Astartes chainsword"
+            "to": [
+              "bolt pistol and Astartes chainsword"
+            ]
           }
         ]
       },
@@ -13916,7 +13924,9 @@
             "from": [
               "Astartes shield"
             ],
-            "to": "Astartes shield#1",
+            "to": [
+              "Astartes shield#1"
+            ],
             "model": "Company Veterans"
           }
         ]
@@ -19468,7 +19478,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -33894,28 +33906,36 @@
             "from": [
               "heavy flamers"
             ],
-            "to": "heavy flamers",
+            "to": [
+              "heavy flamers"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "heavy bolters"
             ],
-            "to": "heavy bolters",
+            "to": [
+              "heavy bolters"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "lascannons"
             ],
-            "to": "lascannons",
+            "to": [
+              "lascannons"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "volkite culverins"
             ],
-            "to": "volkite culverins",
+            "to": [
+              "volkite culverins"
+            ],
             "model": "Mastodon"
           }
         ]
@@ -43841,7 +43861,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -49482,28 +49504,36 @@
             "from": [
               "boltgun"
             ],
-            "to": "boltgun and storm shield",
+            "to": [
+              "boltgun and storm shield"
+            ],
             "model": "Thunderwolf Cavalry Pack Leader"
           },
           {
             "from": [
               "storm shield"
             ],
-            "to": "boltgun and storm shield",
+            "to": [
+              "boltgun and storm shield"
+            ],
             "model": "Thunderwolf Cavalry Pack Leader"
           },
           {
             "from": [
               "boltgun"
             ],
-            "to": "boltgun and storm shield",
+            "to": [
+              "boltgun and storm shield"
+            ],
             "model": "Thunderwolf Cavalry"
           },
           {
             "from": [
               "storm shield"
             ],
-            "to": "boltgun and storm shield",
+            "to": [
+              "boltgun and storm shield"
+            ],
             "model": "Thunderwolf Cavalry"
           },
           {
@@ -53162,28 +53192,36 @@
             "from": [
               "power weapon"
             ],
-            "to": "power weapon",
+            "to": [
+              "power weapon"
+            ],
             "model": "Wolf Guard Battle Leader in Terminator Armour [Legends]"
           },
           {
             "from": [
               "chainfist"
             ],
-            "to": "chainfist",
+            "to": [
+              "chainfist"
+            ],
             "model": "Wolf Guard Battle Leader in Terminator Armour [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Wolf Guard Battle Leader in Terminator Armour [Legends]"
           },
           {
             "from": [
               "thunder hammer"
             ],
-            "to": "thunder hammer",
+            "to": [
+              "thunder hammer"
+            ],
             "model": "Wolf Guard Battle Leader in Terminator Armour [Legends]"
           },
           {
@@ -54471,31 +54509,41 @@
             "from": [
               "Astartes chainsword"
             ],
-            "to": "Astartes chainsword"
+            "to": [
+              "Astartes chainsword"
+            ]
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist"
+            "to": [
+              "power fist"
+            ]
           },
           {
             "from": [
               "power weapon"
             ],
-            "to": "power weapon"
+            "to": [
+              "power weapon"
+            ]
           },
           {
             "from": [
               "thunder hammer"
             ],
-            "to": "thunder hammer"
+            "to": [
+              "thunder hammer"
+            ]
           },
           {
             "from": [
               "storm shield"
             ],
-            "to": "storm shield"
+            "to": [
+              "storm shield"
+            ]
           }
         ]
       },
@@ -55087,19 +55135,25 @@
             "from": [
               "chainfist"
             ],
-            "to": "chainfist"
+            "to": [
+              "chainfist"
+            ]
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist"
+            "to": [
+              "power fist"
+            ]
           },
           {
             "from": [
               "thunder hammer"
             ],
-            "to": "thunder hammer"
+            "to": [
+              "thunder hammer"
+            ]
           }
         ]
       },
@@ -55583,31 +55637,41 @@
             "from": [
               "Astartes chainsword"
             ],
-            "to": "Astartes chainsword"
+            "to": [
+              "Astartes chainsword"
+            ]
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist"
+            "to": [
+              "power fist"
+            ]
           },
           {
             "from": [
               "power weapon"
             ],
-            "to": "power weapon"
+            "to": [
+              "power weapon"
+            ]
           },
           {
             "from": [
               "thunder hammer"
             ],
-            "to": "thunder hammer"
+            "to": [
+              "thunder hammer"
+            ]
           },
           {
             "from": [
               "storm shield"
             ],
-            "to": "storm shield"
+            "to": [
+              "storm shield"
+            ]
           }
         ]
       },
@@ -56551,28 +56615,36 @@
             "from": [
               "plasma pistol"
             ],
-            "to": "plasma pistol",
+            "to": [
+              "plasma pistol"
+            ],
             "model": "Wolf Lord on Thunderwolf [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Wolf Lord on Thunderwolf [Legends]"
           },
           {
             "from": [
               "relic weapon"
             ],
-            "to": "relic weapon",
+            "to": [
+              "relic weapon"
+            ],
             "model": "Wolf Lord on Thunderwolf [Legends]"
           },
           {
             "from": [
               "thunder hammer"
             ],
-            "to": "thunder hammer",
+            "to": [
+              "thunder hammer"
+            ],
             "model": "Wolf Lord on Thunderwolf [Legends]"
           },
           {
@@ -57198,7 +57270,9 @@
             "from": [
               "combat blade"
             ],
-            "to": "combat knife",
+            "to": [
+              "combat knife"
+            ],
             "model": "Wolf Scouts"
           }
         ]

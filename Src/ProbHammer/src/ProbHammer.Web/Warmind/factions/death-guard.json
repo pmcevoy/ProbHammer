@@ -2653,28 +2653,36 @@
             "from": [
               "bolt pistol"
             ],
-            "to": "bolt pistol",
+            "to": [
+              "bolt pistol"
+            ],
             "model": "Chaos Lord on Palanquin of Nurgle [Legends]"
           },
           {
             "from": [
               "plasma pistol"
             ],
-            "to": "plasma pistol",
+            "to": [
+              "plasma pistol"
+            ],
             "model": "Chaos Lord on Palanquin of Nurgle [Legends]"
           },
           {
             "from": [
               "accursed weapon"
             ],
-            "to": "accursed weapon",
+            "to": [
+              "accursed weapon"
+            ],
             "model": "Chaos Lord on Palanquin of Nurgle [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Chaos Lord on Palanquin of Nurgle [Legends]"
           },
           {
@@ -3543,25 +3551,33 @@
             "from": [
               "Combi-bolter#0"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Combi-bolter#2"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Combi-bolter"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Havoc launcher"
             ],
-            "to": "Havoc launcher#2"
+            "to": [
+              "Havoc launcher#2"
+            ]
           }
         ]
       },
@@ -4658,14 +4674,18 @@
             "from": [
               "plague fist"
             ],
-            "to": "plague fist",
+            "to": [
+              "plague fist"
+            ],
             "model": "Death Guard Chaos Lord [Legends]"
           },
           {
             "from": [
               "plague-encrusted exalted weapon"
             ],
-            "to": "plague-encrusted exalted weapon",
+            "to": [
+              "plague-encrusted exalted weapon"
+            ],
             "model": "Death Guard Chaos Lord [Legends]"
           },
           {
@@ -5822,7 +5842,9 @@
             "from": [
               "plague-encrusted exalted weapon"
             ],
-            "to": "plague-encrusted exalted weapon",
+            "to": [
+              "plague-encrusted exalted weapon"
+            ],
             "model": "Death Guard Sorcerer in Terminator Armour [Legends]"
           },
           {
@@ -8230,7 +8252,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -9883,25 +9907,33 @@
             "from": [
               "Helbrute fist"
             ],
-            "to": "Helbrute fist#0"
+            "to": [
+              "Helbrute fist#0"
+            ]
           },
           {
             "from": [
               "Missile launcher"
             ],
-            "to": "Missile launcher#0"
+            "to": [
+              "Missile launcher#0"
+            ]
           },
           {
             "from": [
               "Helbrute hammer"
             ],
-            "to": "Helbrute hammer#0"
+            "to": [
+              "Helbrute hammer#0"
+            ]
           },
           {
             "from": [
               "Power scourge"
             ],
-            "to": "Power scourge#0"
+            "to": [
+              "Power scourge#0"
+            ]
           }
         ]
       },
@@ -13232,28 +13264,36 @@
             "from": [
               "heavy flamers"
             ],
-            "to": "heavy flamers",
+            "to": [
+              "heavy flamers"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "heavy bolters"
             ],
-            "to": "heavy bolters",
+            "to": [
+              "heavy bolters"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "lascannons"
             ],
-            "to": "lascannons",
+            "to": [
+              "lascannons"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "volkite culverins"
             ],
-            "to": "volkite culverins",
+            "to": [
+              "volkite culverins"
+            ],
             "model": "Mastodon [Legends]"
           }
         ]
@@ -19098,7 +19138,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -19533,7 +19575,9 @@
             "from": [
               "combi-bolters"
             ],
-            "to": "combi-weapons",
+            "to": [
+              "combi-weapons"
+            ],
             "model": "Terrax-pattern Termite"
           }
         ]

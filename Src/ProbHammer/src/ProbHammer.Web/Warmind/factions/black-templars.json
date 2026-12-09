@@ -4269,13 +4269,17 @@
             "from": [
               "eviscerator"
             ],
-            "to": "bolt pistol and 1 eviscerator"
+            "to": [
+              "bolt pistol and 1 eviscerator"
+            ]
           },
           {
             "from": [
               "Astartes chainsword"
             ],
-            "to": "bolt pistol and Astartes chainsword"
+            "to": [
+              "bolt pistol and Astartes chainsword"
+            ]
           }
         ]
       },
@@ -5039,13 +5043,17 @@
             "from": [
               "eviscerator"
             ],
-            "to": "bolt pistol and 1 eviscerator"
+            "to": [
+              "bolt pistol and 1 eviscerator"
+            ]
           },
           {
             "from": [
               "Astartes chainsword"
             ],
-            "to": "bolt pistol and Astartes chainsword"
+            "to": [
+              "bolt pistol and Astartes chainsword"
+            ]
           }
         ]
       },
@@ -13894,7 +13902,9 @@
             "from": [
               "Astartes shield"
             ],
-            "to": "Astartes shield#1",
+            "to": [
+              "Astartes shield#1"
+            ],
             "model": "Company Veterans"
           }
         ]
@@ -21280,7 +21290,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -32508,28 +32520,36 @@
             "from": [
               "heavy flamers"
             ],
-            "to": "heavy flamers",
+            "to": [
+              "heavy flamers"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "heavy bolters"
             ],
-            "to": "heavy bolters",
+            "to": [
+              "heavy bolters"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "lascannons"
             ],
-            "to": "lascannons",
+            "to": [
+              "lascannons"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "volkite culverins"
             ],
-            "to": "volkite culverins",
+            "to": [
+              "volkite culverins"
+            ],
             "model": "Mastodon"
           }
         ]
@@ -41456,7 +41476,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -44653,28 +44675,36 @@
             "from": [
               "Astartes chainsword"
             ],
-            "to": "Astartes chainsword#1",
+            "to": [
+              "Astartes chainsword#1"
+            ],
             "model": "Tactical Sergeant"
           },
           {
             "from": [
               "Power fist"
             ],
-            "to": "Power fist#1",
+            "to": [
+              "Power fist#1"
+            ],
             "model": "Tactical Sergeant"
           },
           {
             "from": [
               "Power weapon"
             ],
-            "to": "Power weapon#1",
+            "to": [
+              "Power weapon#1"
+            ],
             "model": "Tactical Sergeant"
           },
           {
             "from": [
               "Thunder hammer"
             ],
-            "to": "Thunder hammer#1",
+            "to": [
+              "Thunder hammer#1"
+            ],
             "model": "Tactical Sergeant"
           }
         ]

@@ -2941,28 +2941,36 @@
             "from": [
               "Reaver gatling blaster"
             ],
-            "to": "Reaver gatling blaster",
+            "to": [
+              "Reaver gatling blaster"
+            ],
             "model": "Reaver Titan"
           },
           {
             "from": [
               "Reaver laser blaster"
             ],
-            "to": "Reaver laser blaster",
+            "to": [
+              "Reaver laser blaster"
+            ],
             "model": "Reaver Titan"
           },
           {
             "from": [
               "Reaver melta cannon"
             ],
-            "to": "Reaver melta cannon",
+            "to": [
+              "Reaver melta cannon"
+            ],
             "model": "Reaver Titan"
           },
           {
             "from": [
               "Reaver volcano cannon"
             ],
-            "to": "Reaver volcano cannon",
+            "to": [
+              "Reaver volcano cannon"
+            ],
             "model": "Reaver Titan"
           }
         ]
@@ -3472,28 +3480,36 @@
             "from": [
               "Reaver gatling blaster"
             ],
-            "to": "Reaver gatling blaster",
+            "to": [
+              "Reaver gatling blaster"
+            ],
             "model": "Warbringer Nemesis Titan"
           },
           {
             "from": [
               "Reaver laser blaster"
             ],
-            "to": "Reaver laser blaster",
+            "to": [
+              "Reaver laser blaster"
+            ],
             "model": "Warbringer Nemesis Titan"
           },
           {
             "from": [
               "Reaver melta cannon"
             ],
-            "to": "Reaver melta cannon",
+            "to": [
+              "Reaver melta cannon"
+            ],
             "model": "Warbringer Nemesis Titan"
           },
           {
             "from": [
               "Reaver volcano cannon"
             ],
-            "to": "Reaver volcano cannon",
+            "to": [
+              "Reaver volcano cannon"
+            ],
             "model": "Warbringer Nemesis Titan"
           }
         ]
@@ -3918,28 +3934,36 @@
             "from": [
               "Warhound plasma blastgun"
             ],
-            "to": "Warhound plasma blastgun",
+            "to": [
+              "Warhound plasma blastgun"
+            ],
             "model": "Warhound Titan"
           },
           {
             "from": [
               "Warhound inferno gun"
             ],
-            "to": "Warhound inferno gun",
+            "to": [
+              "Warhound inferno gun"
+            ],
             "model": "Warhound Titan"
           },
           {
             "from": [
               "Warhound turbo-laser destructor"
             ],
-            "to": "Warhound turbo-laser destructor",
+            "to": [
+              "Warhound turbo-laser destructor"
+            ],
             "model": "Warhound Titan"
           },
           {
             "from": [
               "Warhound vulcan mega-bolter"
             ],
-            "to": "Warhound vulcan mega-bolter",
+            "to": [
+              "Warhound vulcan mega-bolter"
+            ],
             "model": "Warhound Titan"
           }
         ]
@@ -4643,35 +4667,45 @@
             "from": [
               "Arioch power claw"
             ],
-            "to": "arioch power claw",
+            "to": [
+              "arioch power claw"
+            ],
             "model": "Warlord Titan"
           },
           {
             "from": [
               "Belicosa volcano cannon"
             ],
-            "to": "belicosa volcano cannon",
+            "to": [
+              "belicosa volcano cannon"
+            ],
             "model": "Warlord Titan"
           },
           {
             "from": [
               "Macro gatling blaster"
             ],
-            "to": "macro gatling blaster",
+            "to": [
+              "macro gatling blaster"
+            ],
             "model": "Warlord Titan"
           },
           {
             "from": [
               "Mori quake cannon"
             ],
-            "to": "mori quake cannon",
+            "to": [
+              "mori quake cannon"
+            ],
             "model": "Warlord Titan"
           },
           {
             "from": [
               "Sunfury plasma annihilator"
             ],
-            "to": "sunfury plasma annihilator",
+            "to": [
+              "sunfury plasma annihilator"
+            ],
             "model": "Warlord Titan"
           }
         ]
@@ -7787,35 +7821,45 @@
             "from": [
               "graviton pulsar"
             ],
-            "to": "graviton pulsar",
+            "to": [
+              "graviton pulsar"
+            ],
             "model": "War Dog Moirax"
           },
           {
             "from": [
               "siege claw and 1 rad cleanser"
             ],
-            "to": "siege claw and 1 rad cleanser",
+            "to": [
+              "siege claw and 1 rad cleanser"
+            ],
             "model": "War Dog Moirax"
           },
           {
             "from": [
               "lightning lock"
             ],
-            "to": "lightning lock",
+            "to": [
+              "lightning lock"
+            ],
             "model": "War Dog Moirax"
           },
           {
             "from": [
               "conversion beam cannon"
             ],
-            "to": "conversion beam cannon",
+            "to": [
+              "conversion beam cannon"
+            ],
             "model": "War Dog Moirax"
           },
           {
             "from": [
               "volkite veuglaire"
             ],
-            "to": "volkite veuglaire",
+            "to": [
+              "volkite veuglaire"
+            ],
             "model": "War Dog Moirax"
           }
         ]

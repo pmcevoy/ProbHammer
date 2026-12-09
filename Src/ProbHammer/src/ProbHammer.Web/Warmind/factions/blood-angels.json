@@ -4253,13 +4253,17 @@
             "from": [
               "eviscerator"
             ],
-            "to": "bolt pistol and 1 eviscerator"
+            "to": [
+              "bolt pistol and 1 eviscerator"
+            ]
           },
           {
             "from": [
               "Astartes chainsword"
             ],
-            "to": "bolt pistol and Astartes chainsword"
+            "to": [
+              "bolt pistol and Astartes chainsword"
+            ]
           }
         ]
       },
@@ -5023,13 +5027,17 @@
             "from": [
               "eviscerator"
             ],
-            "to": "bolt pistol and 1 eviscerator"
+            "to": [
+              "bolt pistol and 1 eviscerator"
+            ]
           },
           {
             "from": [
               "Astartes chainsword"
             ],
-            "to": "bolt pistol and Astartes chainsword"
+            "to": [
+              "bolt pistol and Astartes chainsword"
+            ]
           }
         ]
       },
@@ -14611,7 +14619,9 @@
             "from": [
               "Astartes shield"
             ],
-            "to": "Astartes shield#1",
+            "to": [
+              "Astartes shield#1"
+            ],
             "model": "Company Veterans"
           }
         ]
@@ -17285,7 +17295,9 @@
             "from": [
               "Heavy flamer"
             ],
-            "to": "Heavy flamer",
+            "to": [
+              "Heavy flamer"
+            ],
             "model": "Death Company Dreadnought"
           }
         ]
@@ -19016,102 +19028,132 @@
               "bolt pistol",
               "Astartes chainsword"
             ],
-            "to": "Astartes chainsword and 1 bolt pistol"
+            "to": [
+              "Astartes chainsword and 1 bolt pistol"
+            ]
           },
           {
             "from": [
               "bolt pistol",
               "power fist"
             ],
-            "to": "bolt pistol and 1 power fist"
+            "to": [
+              "bolt pistol and 1 power fist"
+            ]
           },
           {
             "from": [
               "bolt pistol",
               "power weapon"
             ],
-            "to": "bolt pistol and 1 power weapon"
+            "to": [
+              "bolt pistol and 1 power weapon"
+            ]
           },
           {
             "from": [
               "hand flamer",
               "Astartes chainsword"
             ],
-            "to": "hand flamer and 1 Astartes chainsword"
+            "to": [
+              "hand flamer and 1 Astartes chainsword"
+            ]
           },
           {
             "from": [
               "hand flamer",
               "power fist"
             ],
-            "to": "hand flamer and 1 power fist"
+            "to": [
+              "hand flamer and 1 power fist"
+            ]
           },
           {
             "from": [
               "hand flamer",
               "power weapon"
             ],
-            "to": "hand flamer and 1 power weapon"
+            "to": [
+              "hand flamer and 1 power weapon"
+            ]
           },
           {
             "from": [
               "inferno pistol",
               "Astartes chainsword"
             ],
-            "to": "inferno pistol and 1 Astartes chainsword"
+            "to": [
+              "inferno pistol and 1 Astartes chainsword"
+            ]
           },
           {
             "from": [
               "inferno pistol",
               "power fist"
             ],
-            "to": "inferno pistol and 1 power fist"
+            "to": [
+              "inferno pistol and 1 power fist"
+            ]
           },
           {
             "from": [
               "inferno pistol",
               "power weapon"
             ],
-            "to": "inferno pistol and 1 power weapon"
+            "to": [
+              "inferno pistol and 1 power weapon"
+            ]
           },
           {
             "from": [
               "plasma pistol",
               "Astartes chainsword"
             ],
-            "to": "plasma pistol and 1 Astartes chainsword"
+            "to": [
+              "plasma pistol and 1 Astartes chainsword"
+            ]
           },
           {
             "from": [
               "plasma pistol",
               "power fist"
             ],
-            "to": "plasma pistol and 1 power fist"
+            "to": [
+              "plasma pistol and 1 power fist"
+            ]
           },
           {
             "from": [
               "plasma pistol",
               "power weapon"
             ],
-            "to": "plasma pistol and 1 power weapon"
+            "to": [
+              "plasma pistol and 1 power weapon"
+            ]
           },
           {
             "from": [
               "Astartes chainsword"
             ],
-            "to": "Astartes chainsword and 1 bolt pistol"
+            "to": [
+              "Astartes chainsword and 1 bolt pistol"
+            ]
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "bolt pistol and 1 power fist"
+            "to": [
+              "bolt pistol and 1 power fist"
+            ]
           },
           {
             "from": [
               "power weapon"
             ],
-            "to": "bolt pistol and 1 power weapon"
+            "to": [
+              "bolt pistol and 1 power weapon"
+            ]
           }
         ]
       },
@@ -19788,102 +19830,132 @@
               "bolt pistol",
               "Astartes chainsword"
             ],
-            "to": "Astartes chainsword and 1 bolt pistol"
+            "to": [
+              "Astartes chainsword and 1 bolt pistol"
+            ]
           },
           {
             "from": [
               "bolt pistol",
               "power fist"
             ],
-            "to": "bolt pistol and 1 power fist"
+            "to": [
+              "bolt pistol and 1 power fist"
+            ]
           },
           {
             "from": [
               "bolt pistol",
               "power weapon"
             ],
-            "to": "bolt pistol and 1 power weapon"
+            "to": [
+              "bolt pistol and 1 power weapon"
+            ]
           },
           {
             "from": [
               "hand flamer",
               "Astartes chainsword"
             ],
-            "to": "hand flamer and 1 Astartes chainsword"
+            "to": [
+              "hand flamer and 1 Astartes chainsword"
+            ]
           },
           {
             "from": [
               "hand flamer",
               "power fist"
             ],
-            "to": "hand flamer and 1 power fist"
+            "to": [
+              "hand flamer and 1 power fist"
+            ]
           },
           {
             "from": [
               "hand flamer",
               "power weapon"
             ],
-            "to": "hand flamer and 1 power weapon"
+            "to": [
+              "hand flamer and 1 power weapon"
+            ]
           },
           {
             "from": [
               "inferno pistol",
               "Astartes chainsword"
             ],
-            "to": "inferno pistol and 1 Astartes chainsword"
+            "to": [
+              "inferno pistol and 1 Astartes chainsword"
+            ]
           },
           {
             "from": [
               "inferno pistol",
               "power fist"
             ],
-            "to": "inferno pistol and 1 power fist"
+            "to": [
+              "inferno pistol and 1 power fist"
+            ]
           },
           {
             "from": [
               "inferno pistol",
               "power weapon"
             ],
-            "to": "inferno pistol and 1 power weapon"
+            "to": [
+              "inferno pistol and 1 power weapon"
+            ]
           },
           {
             "from": [
               "plasma pistol",
               "Astartes chainsword"
             ],
-            "to": "plasma pistol and 1 Astartes chainsword"
+            "to": [
+              "plasma pistol and 1 Astartes chainsword"
+            ]
           },
           {
             "from": [
               "plasma pistol",
               "power fist"
             ],
-            "to": "plasma pistol and 1 power fist"
+            "to": [
+              "plasma pistol and 1 power fist"
+            ]
           },
           {
             "from": [
               "plasma pistol",
               "power weapon"
             ],
-            "to": "plasma pistol and 1 power weapon"
+            "to": [
+              "plasma pistol and 1 power weapon"
+            ]
           },
           {
             "from": [
               "Astartes chainsword"
             ],
-            "to": "Astartes chainsword and 1 bolt pistol"
+            "to": [
+              "Astartes chainsword and 1 bolt pistol"
+            ]
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "bolt pistol and 1 power fist"
+            "to": [
+              "bolt pistol and 1 power fist"
+            ]
           },
           {
             "from": [
               "power weapon"
             ],
-            "to": "bolt pistol and 1 power weapon"
+            "to": [
+              "bolt pistol and 1 power weapon"
+            ]
           }
         ]
       },
@@ -25282,7 +25354,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -38348,28 +38422,36 @@
             "from": [
               "heavy flamers"
             ],
-            "to": "heavy flamers",
+            "to": [
+              "heavy flamers"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "heavy bolters"
             ],
-            "to": "heavy bolters",
+            "to": [
+              "heavy bolters"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "lascannons"
             ],
-            "to": "lascannons",
+            "to": [
+              "lascannons"
+            ],
             "model": "Mastodon"
           },
           {
             "from": [
               "volkite culverins"
             ],
-            "to": "volkite culverins",
+            "to": [
+              "volkite culverins"
+            ],
             "model": "Mastodon"
           }
         ]
@@ -47666,7 +47748,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -50513,28 +50597,36 @@
             "from": [
               "Astartes chainsword"
             ],
-            "to": "Astartes chainsword#1",
+            "to": [
+              "Astartes chainsword#1"
+            ],
             "model": "Tactical Sergeant"
           },
           {
             "from": [
               "Power fist"
             ],
-            "to": "Power fist#1",
+            "to": [
+              "Power fist#1"
+            ],
             "model": "Tactical Sergeant"
           },
           {
             "from": [
               "Power weapon"
             ],
-            "to": "Power weapon#1",
+            "to": [
+              "Power weapon#1"
+            ],
             "model": "Tactical Sergeant"
           },
           {
             "from": [
               "Thunder hammer"
             ],
-            "to": "Thunder hammer#1",
+            "to": [
+              "Thunder hammer#1"
+            ],
             "model": "Tactical Sergeant"
           }
         ]

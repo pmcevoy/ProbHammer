@@ -56,6 +56,14 @@ public class SnapshotNormalizerTests
     }
 
     [Fact]
+    public void Normalize_WritesASingleRetiredOptionNameAsAList()
+    {
+        var migration = CrusaderSquad()["composition"]!["optionMigrations"]![1]!;
+
+        migration["to"]!.AsArray().Select(t => t!.GetValue<string>()).Should().Equal("shotgun");
+    }
+
+    [Fact]
     public void Normalize_KeepsADetachmentsRulesStratagemsAndEnhancements()
     {
         var snapshot = SnapshotNormalizer.Normalize(BundleTables.Locate(BundleFixture.Source),

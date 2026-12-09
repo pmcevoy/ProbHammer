@@ -86,7 +86,14 @@ public static class SnapshotNormalizer
                 return model;
             }),
             ["optionMigrations"] = MapOptional(composition, "optionMigrations", compositionContext,
-                (m, c) => Pick(m, c, ["from", "to"], ["model", "fromModel"])),
+                (m, c) =>
+                {
+                    var migration = Pick(m, c, ["from", "to"], ["model", "fromModel"]);
+                    foreach (var field in new[] { "from", "to" })
+                        if (migration[field] is JsonValue single)
+                            migration[field] = new JsonArray(single.DeepClone());
+                    return migration;
+                }),
         };
         unit["pricing"] = Map(source, "pricing", context, (p, c) => Pick(p, c, ["models", "points"], ["counts"]));
         unit["attachTo"] = source["attachTo"] is JsonArray attachTo ? attachTo.DeepClone() : new JsonArray();

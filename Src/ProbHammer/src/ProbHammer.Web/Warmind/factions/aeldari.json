@@ -8302,7 +8302,9 @@
             "from": [
               "shuriken cannon"
             ],
-            "to": "shuriken cannon",
+            "to": [
+              "shuriken cannon"
+            ],
             "model": "Falcon"
           }
         ]
@@ -13905,14 +13907,18 @@
             "from": [
               "Revenant pulsar"
             ],
-            "to": "Revenant pulsar",
+            "to": [
+              "Revenant pulsar"
+            ],
             "model": "Revenant Titan"
           },
           {
             "from": [
               "sonic lance"
             ],
-            "to": "sonic lance",
+            "to": [
+              "sonic lance"
+            ],
             "model": "Revenant Titan"
           }
         ]
@@ -21674,35 +21680,45 @@
             "from": [
               "scatter laser"
             ],
-            "to": "scatter laser",
+            "to": [
+              "scatter laser"
+            ],
             "model": "Wasp Assault Walker [Legends]"
           },
           {
             "from": [
               "Aeldari missile launcher"
             ],
-            "to": "Aeldari missile launcher",
+            "to": [
+              "Aeldari missile launcher"
+            ],
             "model": "Wasp Assault Walker [Legends]"
           },
           {
             "from": [
               "bright lance"
             ],
-            "to": "bright lance",
+            "to": [
+              "bright lance"
+            ],
             "model": "Wasp Assault Walker [Legends]"
           },
           {
             "from": [
               "shuriken cannon"
             ],
-            "to": "shuriken cannon",
+            "to": [
+              "shuriken cannon"
+            ],
             "model": "Wasp Assault Walker [Legends]"
           },
           {
             "from": [
               "starcannon"
             ],
-            "to": "starcannon",
+            "to": [
+              "starcannon"
+            ],
             "model": "Wasp Assault Walker [Legends]"
           }
         ]
@@ -22910,7 +22926,9 @@
             "from": [
               "heavy wraithcannon"
             ],
-            "to": "heavy wraithcannon",
+            "to": [
+              "heavy wraithcannon"
+            ],
             "model": "Wraithknight"
           }
         ]
@@ -24313,7 +24331,9 @@
             "from": [
               "demilklaives"
             ],
-            "to": "demiklaives"
+            "to": [
+              "demiklaives"
+            ]
           }
         ]
       },

@@ -13807,14 +13807,18 @@
             "from": [
               "Tri-axis ion cannon"
             ],
-            "to": "Tri-axis ion cannon",
+            "to": [
+              "Tri-axis ion cannon"
+            ],
             "model": "Ta’unar Supremacy Armour"
           },
           {
             "from": [
               "Fusion eradicator"
             ],
-            "to": "Fusion eradicator",
+            "to": [
+              "Fusion eradicator"
+            ],
             "model": "Ta’unar Supremacy Armour"
           }
         ]
@@ -15866,21 +15870,27 @@
             "from": [
               "fusion cascade"
             ],
-            "to": "fusion cascade",
+            "to": [
+              "fusion cascade"
+            ],
             "model": "XV9 Hazard Battlesuits [Legends]"
           },
           {
             "from": [
               "phased ion gun"
             ],
-            "to": "phased ion gun",
+            "to": [
+              "phased ion gun"
+            ],
             "model": "XV9 Hazard Battlesuits [Legends]"
           },
           {
             "from": [
               "twin hazard burst cannon"
             ],
-            "to": "twin hazard burst cannon",
+            "to": [
+              "twin hazard burst cannon"
+            ],
             "model": "XV9 Hazard Battlesuits [Legends]"
           }
         ]

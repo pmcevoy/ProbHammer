@@ -7113,7 +7113,9 @@
             "from": [
               "Vox-caster"
             ],
-            "to": "vox-caster and 1 vox-relay beacon"
+            "to": [
+              "vox-caster and 1 vox-relay beacon"
+            ]
           }
         ]
       },
@@ -7613,21 +7615,27 @@
             "from": [
               "Bolt pistol"
             ],
-            "to": "Bolt pistol and chainsword",
+            "to": [
+              "Bolt pistol and chainsword"
+            ],
             "model": "Shock Trooper Sergeant"
           },
           {
             "from": [
               "Sergeant's autogun"
             ],
-            "to": "Sergeant's autogun and close combat weapon",
+            "to": [
+              "Sergeant's autogun and close combat weapon"
+            ],
             "model": "Shock Trooper Sergeant"
           },
           {
             "from": [
               "Laspistol"
             ],
-            "to": "Laspistol and chainsword",
+            "to": [
+              "Laspistol and chainsword"
+            ],
             "model": "Shock Trooper Sergeant"
           },
           {
@@ -9998,14 +10006,18 @@
             "from": [
               "Heavy bolter"
             ],
-            "to": "Heavy bolter",
+            "to": [
+              "Heavy bolter"
+            ],
             "model": "Chimera"
           },
           {
             "from": [
               "Heavy flamer"
             ],
-            "to": "Heavy flamer",
+            "to": [
+              "Heavy flamer"
+            ],
             "model": "Chimera"
           }
         ]
@@ -12705,7 +12717,9 @@
               "Boltgun",
               "Close combat weapon"
             ],
-            "to": "Boltgun and close combat weapon",
+            "to": [
+              "Boltgun and close combat weapon"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
@@ -12713,7 +12727,9 @@
               "Laspistol",
               "Chainsword"
             ],
-            "to": "Laspistol and chainsword",
+            "to": [
+              "Laspistol and chainsword"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
@@ -12721,7 +12737,9 @@
               "Bolt pistol",
               "Chainsword"
             ],
-            "to": "Bolt pistol and chainsword",
+            "to": [
+              "Bolt pistol and chainsword"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
@@ -12729,7 +12747,9 @@
               "Plasma pistol",
               "Chainsword"
             ],
-            "to": "Plasma pistol and chainsword",
+            "to": [
+              "Plasma pistol and chainsword"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
@@ -12737,7 +12757,9 @@
               "Laspistol",
               "Power weapon"
             ],
-            "to": "Laspistol and power weapon",
+            "to": [
+              "Laspistol and power weapon"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
@@ -12745,7 +12767,9 @@
               "Bolt pistol",
               "Power weapon"
             ],
-            "to": "Bolt pistol and power weapon",
+            "to": [
+              "Bolt pistol and power weapon"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
@@ -12753,35 +12777,45 @@
               "Plasma pistol",
               "Power weapon"
             ],
-            "to": "Plasma pistol and power weapon",
+            "to": [
+              "Plasma pistol and power weapon"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
             "from": [
               "Bolt pistol"
             ],
-            "to": "Bolt pistol and chainsword",
+            "to": [
+              "Bolt pistol and chainsword"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
             "from": [
               "Plasma pistol"
             ],
-            "to": "Plasma pistol and chainsword",
+            "to": [
+              "Plasma pistol and chainsword"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
             "from": [
               "Power weapon"
             ],
-            "to": "Laspistol and power weapon",
+            "to": [
+              "Laspistol and power weapon"
+            ],
             "model": "Death Korps Watchmaster"
           },
           {
             "from": [
               "Boltgun"
             ],
-            "to": "Boltgun and close combat weapon",
+            "to": [
+              "Boltgun and close combat weapon"
+            ],
             "model": "Death Korps Watchmaster"
           }
         ]
@@ -34816,13 +34850,17 @@
             "from": [
               "lascannons and 2 twin heavy bolters"
             ],
-            "to": "2 lascannons and 2 twin heavy bolters"
+            "to": [
+              "2 lascannons and 2 twin heavy bolters"
+            ]
           },
           {
             "from": [
               "lascannons and 2 twin heavy flamers"
             ],
-            "to": "2 lascannons and 2 twin heavy flamers"
+            "to": [
+              "2 lascannons and 2 twin heavy flamers"
+            ]
           }
         ]
       },

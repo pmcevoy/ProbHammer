@@ -3983,7 +3983,9 @@
             "from": [
               "Astartes chainblade"
             ],
-            "to": "Astartes chainsword"
+            "to": [
+              "Astartes chainsword"
+            ]
           }
         ]
       },
@@ -4792,28 +4794,36 @@
             "from": [
               "bolt pistol"
             ],
-            "to": "bolt pistol",
+            "to": [
+              "bolt pistol"
+            ],
             "model": "Chaos Lord on Bike [Legends]"
           },
           {
             "from": [
               "plasma pistol"
             ],
-            "to": "plasma pistol",
+            "to": [
+              "plasma pistol"
+            ],
             "model": "Chaos Lord on Bike [Legends]"
           },
           {
             "from": [
               "accursed weapon"
             ],
-            "to": "accursed weapon",
+            "to": [
+              "accursed weapon"
+            ],
             "model": "Chaos Lord on Bike [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Chaos Lord on Bike [Legends]"
           },
           {
@@ -5367,28 +5377,36 @@
             "from": [
               "bolt pistol"
             ],
-            "to": "bolt pistol",
+            "to": [
+              "bolt pistol"
+            ],
             "model": "Chaos Lord on Disc of Tzeentch [Legends]"
           },
           {
             "from": [
               "plasma pistol"
             ],
-            "to": "plasma pistol",
+            "to": [
+              "plasma pistol"
+            ],
             "model": "Chaos Lord on Disc of Tzeentch [Legends]"
           },
           {
             "from": [
               "accursed weapon"
             ],
-            "to": "accursed weapon",
+            "to": [
+              "accursed weapon"
+            ],
             "model": "Chaos Lord on Disc of Tzeentch [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Chaos Lord on Disc of Tzeentch [Legends]"
           },
           {
@@ -5973,28 +5991,36 @@
             "from": [
               "bolt pistol"
             ],
-            "to": "bolt pistol",
+            "to": [
+              "bolt pistol"
+            ],
             "model": "Chaos Lord on Juggernaut [Legends]"
           },
           {
             "from": [
               "plasma pistol"
             ],
-            "to": "plasma pistol",
+            "to": [
+              "plasma pistol"
+            ],
             "model": "Chaos Lord on Juggernaut [Legends]"
           },
           {
             "from": [
               "accursed weapon"
             ],
-            "to": "accursed weapon",
+            "to": [
+              "accursed weapon"
+            ],
             "model": "Chaos Lord on Juggernaut [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Chaos Lord on Juggernaut [Legends]"
           },
           {
@@ -6576,28 +6602,36 @@
             "from": [
               "bolt pistol"
             ],
-            "to": "bolt pistol",
+            "to": [
+              "bolt pistol"
+            ],
             "model": "Chaos Lord on Palanquin of Nurgle [Legends]"
           },
           {
             "from": [
               "plasma pistol"
             ],
-            "to": "plasma pistol",
+            "to": [
+              "plasma pistol"
+            ],
             "model": "Chaos Lord on Palanquin of Nurgle [Legends]"
           },
           {
             "from": [
               "accursed weapon"
             ],
-            "to": "accursed weapon",
+            "to": [
+              "accursed weapon"
+            ],
             "model": "Chaos Lord on Palanquin of Nurgle [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Chaos Lord on Palanquin of Nurgle [Legends]"
           },
           {
@@ -7182,28 +7216,36 @@
             "from": [
               "bolt pistol"
             ],
-            "to": "bolt pistol",
+            "to": [
+              "bolt pistol"
+            ],
             "model": "Chaos Lord on Steed of Slaanesh [Legends]"
           },
           {
             "from": [
               "plasma pistol"
             ],
-            "to": "plasma pistol",
+            "to": [
+              "plasma pistol"
+            ],
             "model": "Chaos Lord on Steed of Slaanesh [Legends]"
           },
           {
             "from": [
               "accursed weapon"
             ],
-            "to": "accursed weapon",
+            "to": [
+              "accursed weapon"
+            ],
             "model": "Chaos Lord on Steed of Slaanesh [Legends]"
           },
           {
             "from": [
               "power fist"
             ],
-            "to": "power fist",
+            "to": [
+              "power fist"
+            ],
             "model": "Chaos Lord on Steed of Slaanesh [Legends]"
           },
           {
@@ -8326,25 +8368,33 @@
             "from": [
               "Combi-bolter#0"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Combi-bolter#2"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Combi-bolter"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Havoc launcher"
             ],
-            "to": "Havoc launcher#2"
+            "to": [
+              "Havoc launcher#2"
+            ]
           }
         ]
       },
@@ -11814,7 +11864,9 @@
             "from": [
               "Decimator butcher cannons"
             ],
-            "to": "Decimator butcher cannon"
+            "to": [
+              "Decimator butcher cannon"
+            ]
           }
         ]
       },
@@ -14716,7 +14768,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -23137,28 +23191,36 @@
             "from": [
               "heavy flamers"
             ],
-            "to": "heavy flamers",
+            "to": [
+              "heavy flamers"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "heavy bolters"
             ],
-            "to": "heavy bolters",
+            "to": [
+              "heavy bolters"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "lascannons"
             ],
-            "to": "lascannons",
+            "to": [
+              "lascannons"
+            ],
             "model": "Mastodon [Legends]"
           },
           {
             "from": [
               "volkite culverins"
             ],
-            "to": "volkite culverins",
+            "to": [
+              "volkite culverins"
+            ],
             "model": "Mastodon [Legends]"
           }
         ]
@@ -33417,7 +33479,9 @@
             "from": [
               "twin hellstrike missile launchers"
             ],
-            "to": "twin hellstrike launchers"
+            "to": [
+              "twin hellstrike launchers"
+            ]
           }
         ]
       },
@@ -33706,7 +33770,9 @@
             "from": [
               "combi-bolters"
             ],
-            "to": "combi-weapons",
+            "to": [
+              "combi-weapons"
+            ],
             "model": "Terrax-pattern Termite"
           }
         ]

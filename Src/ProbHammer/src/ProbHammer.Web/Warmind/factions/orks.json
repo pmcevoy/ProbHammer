@@ -3846,42 +3846,54 @@
             "from": [
               "kombi-weapon"
             ],
-            "to": "kombi-weapon",
+            "to": [
+              "kombi-weapon"
+            ],
             "model": "Big Mek on Warbike [Legends]"
           },
           {
             "from": [
               "kustom mega-blasta"
             ],
-            "to": "kustom mega-blasta",
+            "to": [
+              "kustom mega-blasta"
+            ],
             "model": "Big Mek on Warbike [Legends]"
           },
           {
             "from": [
               "kustom mega-slugga"
             ],
-            "to": "kustom mega-slugga",
+            "to": [
+              "kustom mega-slugga"
+            ],
             "model": "Big Mek on Warbike [Legends]"
           },
           {
             "from": [
               "rokkit launcha"
             ],
-            "to": "rokkit launcha",
+            "to": [
+              "rokkit launcha"
+            ],
             "model": "Big Mek on Warbike [Legends]"
           },
           {
             "from": [
               "big choppa"
             ],
-            "to": "big choppa",
+            "to": [
+              "big choppa"
+            ],
             "model": "Big Mek on Warbike [Legends]"
           },
           {
             "from": [
               "power klaw"
             ],
-            "to": "power klaw",
+            "to": [
+              "power klaw"
+            ],
             "model": "Big Mek on Warbike [Legends]"
           }
         ]
@@ -8327,7 +8339,9 @@
             "from": [
               "zzap gun"
             ],
-            "to": "zzap gun#2"
+            "to": [
+              "zzap gun#2"
+            ]
           }
         ]
       },
@@ -9093,7 +9107,9 @@
             "from": [
               "kopta rockets"
             ],
-            "to": "kopta rokkits"
+            "to": [
+              "kopta rokkits"
+            ]
           }
         ]
       },
@@ -10961,91 +10977,121 @@
             "from": [
               "twin big shoota#0"
             ],
-            "to": "dual big shoota#0"
+            "to": [
+              "dual big shoota#0"
+            ]
           },
           {
             "from": [
               "twin big shoota#1"
             ],
-            "to": "dual big shoota#1"
+            "to": [
+              "dual big shoota#1"
+            ]
           },
           {
             "from": [
               "twin grotzooka#0"
             ],
-            "to": "dual grotzooka#0"
+            "to": [
+              "dual grotzooka#0"
+            ]
           },
           {
             "from": [
               "twin grotzooka#1"
             ],
-            "to": "dual grotzooka#1"
+            "to": [
+              "dual grotzooka#1"
+            ]
           },
           {
             "from": [
               "twin kustom mega-blasta#0"
             ],
-            "to": "dual kustom mega-blasta#0"
+            "to": [
+              "dual kustom mega-blasta#0"
+            ]
           },
           {
             "from": [
               "twin kustom mega-blasta#1"
             ],
-            "to": "dual kustom mega-blasta#1"
+            "to": [
+              "dual kustom mega-blasta#1"
+            ]
           },
           {
             "from": [
               "twin rokkit launcha#0"
             ],
-            "to": "dual rokkit launcha#0"
+            "to": [
+              "dual rokkit launcha#0"
+            ]
           },
           {
             "from": [
               "twin rokkit launcha#1"
             ],
-            "to": "dual rokkit launcha#1"
+            "to": [
+              "dual rokkit launcha#1"
+            ]
           },
           {
             "from": [
               "twin skorcha#0"
             ],
-            "to": "dual skorcha#0"
+            "to": [
+              "dual skorcha#0"
+            ]
           },
           {
             "from": [
               "twin skorcha#1"
             ],
-            "to": "dual skorcha#1"
+            "to": [
+              "dual skorcha#1"
+            ]
           },
           {
             "from": [
               "twin big shoota"
             ],
-            "to": "dual big shoota"
+            "to": [
+              "dual big shoota"
+            ]
           },
           {
             "from": [
               "twin grotzooka"
             ],
-            "to": "dual grotzooka"
+            "to": [
+              "dual grotzooka"
+            ]
           },
           {
             "from": [
               "twin kustom mega-blasta"
             ],
-            "to": "dual kustom mega-blasta"
+            "to": [
+              "dual kustom mega-blasta"
+            ]
           },
           {
             "from": [
               "twin rokkit launcha"
             ],
-            "to": "dual rokkit launcha"
+            "to": [
+              "dual rokkit launcha"
+            ]
           },
           {
             "from": [
               "twin skorcha"
             ],
-            "to": "dual skorcha"
+            "to": [
+              "dual skorcha"
+            ]
           }
         ]
       },
@@ -11437,31 +11483,41 @@
             "from": [
               "Grot tank shoota"
             ],
-            "to": "grot tank shoota#0"
+            "to": [
+              "grot tank shoota#0"
+            ]
           },
           {
             "from": [
               "Grotzooka"
             ],
-            "to": "grotzooka"
+            "to": [
+              "grotzooka"
+            ]
           },
           {
             "from": [
               "Kustom mega-blasta"
             ],
-            "to": "kustom mega-blasta"
+            "to": [
+              "kustom mega-blasta"
+            ]
           },
           {
             "from": [
               "Rokkit launcha"
             ],
-            "to": "rokkit launcha"
+            "to": [
+              "rokkit launcha"
+            ]
           },
           {
             "from": [
               "Skorcha"
             ],
-            "to": "skorcha"
+            "to": [
+              "skorcha"
+            ]
           }
         ]
       },
@@ -12421,21 +12477,27 @@
             "from": [
               "twin big shoota"
             ],
-            "to": "twin big shoota",
+            "to": [
+              "twin big shoota"
+            ],
             "model": "Kill Krusha [Legends]"
           },
           {
             "from": [
               "rokkit launchas"
             ],
-            "to": "rokkit launchas",
+            "to": [
+              "rokkit launchas"
+            ],
             "model": "Kill Krusha [Legends]"
           },
           {
             "from": [
               "skorcha"
             ],
-            "to": "skorcha",
+            "to": [
+              "skorcha"
+            ],
             "model": "Kill Krusha [Legends]"
           }
         ]
@@ -13740,25 +13802,33 @@
             "from": [
               "big shoota"
             ],
-            "to": "1 extra big shoota"
+            "to": [
+              "1 extra big shoota"
+            ]
           },
           {
             "from": [
               "2x big shoota"
             ],
-            "to": "2 extra big shootas"
+            "to": [
+              "2 extra big shootas"
+            ]
           },
           {
             "from": [
               "3x big shoota"
             ],
-            "to": "3 extra big shootas"
+            "to": [
+              "3 extra big shootas"
+            ]
           },
           {
             "from": [
               "4x big shoota"
             ],
-            "to": "4 extra big shootas"
+            "to": [
+              "4 extra big shootas"
+            ]
           },
           {
             "from": [
@@ -14830,19 +14900,25 @@
             "from": [
               "big shoota and 1 rokkit launcha"
             ],
-            "to": "big shoota and rokkit launcha"
+            "to": [
+              "big shoota and rokkit launcha"
+            ]
           },
           {
             "from": [
               "wreckin’ ball"
             ],
-            "to": "wreckin' ball"
+            "to": [
+              "wreckin' ball"
+            ]
           },
           {
             "from": [
               "grabbin’ klaw"
             ],
-            "to": "grabbin' klaw"
+            "to": [
+              "grabbin' klaw"
+            ]
           },
           {
             "from": [
@@ -15568,21 +15644,27 @@
             "from": [
               "killkannon"
             ],
-            "to": "killkannon",
+            "to": [
+              "killkannon"
+            ],
             "model": "Mega Dread [Legends]"
           },
           {
             "from": [
               "dread killsaw"
             ],
-            "to": "dread killsaw",
+            "to": [
+              "dread killsaw"
+            ],
             "model": "Mega Dread [Legends]"
           },
           {
             "from": [
               "dread rippa klaw"
             ],
-            "to": "dread rippa klaw",
+            "to": [
+              "dread rippa klaw"
+            ],
             "model": "Mega Dread [Legends]"
           }
         ]
@@ -16609,21 +16691,27 @@
             "from": [
               "killkannon"
             ],
-            "to": "killkannon",
+            "to": [
+              "killkannon"
+            ],
             "model": "Meka-Dread [Legends]"
           },
           {
             "from": [
               "dread killsaw"
             ],
-            "to": "dread killsaw",
+            "to": [
+              "dread killsaw"
+            ],
             "model": "Meka-Dread [Legends]"
           },
           {
             "from": [
               "dread rippa klaw"
             ],
-            "to": "dread rippa klaw",
+            "to": [
+              "dread rippa klaw"
+            ],
             "model": "Meka-Dread [Legends]"
           }
         ]
@@ -17841,7 +17929,9 @@
             "from": [
               "slugga"
             ],
-            "to": "slugga#0"
+            "to": [
+              "slugga#0"
+            ]
           }
         ]
       },

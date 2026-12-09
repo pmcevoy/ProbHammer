@@ -3163,7 +3163,9 @@
             "from": [
               "Hellglaive"
             ],
-            "to": "Hellglaive#0",
+            "to": [
+              "Hellglaive#0"
+            ],
             "model": "Helliarch"
           }
         ]

@@ -1394,25 +1394,33 @@
             "from": [
               "Combi-bolter#0"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Combi-bolter#2"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Combi-bolter"
             ],
-            "to": "Additional combi-bolter"
+            "to": [
+              "Additional combi-bolter"
+            ]
           },
           {
             "from": [
               "Havoc launcher"
             ],
-            "to": "Havoc launcher#2"
+            "to": [
+              "Havoc launcher#2"
+            ]
           }
         ]
       },
