@@ -63,6 +63,12 @@ public static class CharacteristicText
         return IsNotApplicable(text) ? 0 : int.Parse(text.TrimEnd('+'));
     }
 
+    /// <summary>A plain integer, or dice when the text is a roll (the Zzap gun's Strength is 2D6).</summary>
+    public static ScalarCharacteristicView ParseIntOrDice(string? text) =>
+        text is not null && text.Trim() is var trimmed && trimmed.Contains('D', StringComparison.OrdinalIgnoreCase)
+            ? ParseDamage(trimmed)
+            : ParsePlainInt(text);
+
     /// <summary>Parses a weapon's Damage characteristic text into a fully-resolved (uncaveated,
     /// no contributing abilities) <see cref="ScalarCharacteristicView"/>, mirroring how every
     /// other <see cref="WeaponProfile"/> characteristic is already constructed at this call
