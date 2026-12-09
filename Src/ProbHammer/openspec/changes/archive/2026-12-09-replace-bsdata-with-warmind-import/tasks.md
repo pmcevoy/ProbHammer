@@ -71,4 +71,4 @@
 ## 7. Integration and archive preparation
 
 - [x] 7.1 Run the whole test suite and `openspec validate replace-bsdata-with-warmind-import --strict`; verify both are clean
-- [ ] 7.2 At archive: move the six removed-capability delta dirs aside, run `openspec archive`, delete those six main spec dirs by hand, move the deltas back into the archived change; update the `army-list-import` and `rules-glossary` main specs' Purpose text to stop naming BSData; grep `openspec/specs` and `.claude/` for the retired capability names and fix stale references
+- [x] 7.2 At archive: move the six removed-capability delta dirs aside, run `openspec archive`, delete those six main spec dirs by hand, move the deltas back into the archived change; update the `army-list-import` and `rules-glossary` main specs' Purpose text to stop naming BSData; grep `openspec/specs` and `.claude/` for the retired capability names and fix stale references
