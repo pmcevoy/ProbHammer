@@ -16,6 +16,7 @@ or unauthorized access, and says nothing explicit about scraping.
 - Resolved by one call: `POST https://icbosqpjxqwlphurlwde.supabase.co/rest/v1/rpc/list_link`,
   body `{"p_code":"<CODE>"}`. The call sends the app's public anon key as both `apikey` and
   `Bearer`, and needs no user login.
+- An unknown code returns `null` with HTTP 200.
 - The response is a JSON string: `"WMR1"` + base64 of raw-deflate (`zlib` wbits `-15`) JSON.
 - The QR code on the list page and the "share code" both carry the same `WMR1` payload (or the
   short link). Warmind's importer accepts a `WMR1…` code, an `/l/<CODE>` link, or
@@ -26,7 +27,8 @@ or unauthorized access, and says nothing explicit about scraping.
 
 | Field | Meaning |
 |---|---|
-| `n`, `f`, `e`, `l` | list name, faction id, edition (`"11e"`), points limit |
+| `n`, `f`, `e`, `l` | list name, faction id, edition (`"11e"`; Warmind treats a missing `e` as 11e), points limit |
+| `g`, `p` | game type: absent for a standard list, `cp` (Combat Patrol, with patrol id `p`) or `kotc` |
 | `d`, `di` | Detachment names, mission/objective choice |
 | `u[]` | units, in list order |
 | `u.i` | datasheet id (matches the catalogue's `units[].id`) |
@@ -35,8 +37,11 @@ or unauthorized access, and says nothing explicit about scraping.
 | `u.c.inst` | per model type, a list of per-model `{optionName: 1}` loadouts (used where a model has several independent groups) |
 | `u.at` | index in `u[]` of the unit this one is attached to |
 | `u.wl` | warlord |
-| `u.ug`, `u.up` | Enhancement/upgrade name and its points |
-| `u.t`, `u.w` | unknown (`t:1` on one Crusader Squad, `w:10` on vehicles) |
+| `u.en`, `u.ep`, `u.ed` | Enhancement name, its points, and the Detachment it comes from |
+| `u.ug`, `u.up` | upgrade name and its points |
+| `u.af` | allied faction id, when the unit comes from another faction |
+| `u.t`, `u.w` | index into the datasheet's `pricing` tiers; wargear points |
+| `u.wg`, `u.kc`, `u.ch`, `u.nk`, `u.mn`, `u.sp`, `br`, `op` | wargear list, keyword choice, character upgrade, nickname, model names, split flag, battle-ready and open-play flags (not read by ProbHammer) |
 
 Round-trip check: `data/gw-templars-multi-weapons-2026-12.txt` imported into Warmind
 (`/l/YV99UC46Y2`). All 11 units, all attachments, the warlord and the Enhancement came back
