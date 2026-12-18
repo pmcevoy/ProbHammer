@@ -144,13 +144,13 @@ public class LivePlayHalfStrengthAndBattleShockRenderingTests : IClassFixture<We
 
         var html = await RenderAsync(unit);
 
-        html.Should().Contain("class=\"stat-tile provenance-tile\"")
+        html.Should().Contain("class=\"stat-cell provenance-tile\"")
             .And.Contain(">OC<")
             .And.Contain("oc-battleshock-icon")
             .And.Contain("<td>Battle-shocked</td><td>→ 0</td>")
             .And.Contain("<th>Total</th><td><span data-prov-total>0</span></td>");
         // The numeric Oc value (1) is replaced, not shown alongside the glyph.
-        html.Should().NotContain("<span class=\"stat-label\">OC</span><span class=\"stat-value\">1</span>");
+        html.Should().NotMatchRegex("class=\"stat-cell provenance-tile\" data-sheet-target=\"[^\"]+\"><span class=\"stat-label\">OC</span><span class=\"stat-value\">1</span>");
     }
 
     [Fact]

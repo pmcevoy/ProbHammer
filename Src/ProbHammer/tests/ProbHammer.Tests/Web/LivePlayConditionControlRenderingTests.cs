@@ -109,7 +109,8 @@ public class LivePlayConditionControlRenderingTests(WebApplicationFactory<Progra
     }
 
     private static string AbilityPanel(string html, string name) =>
-        PanelOf(html, $"class=\"ability-name-line\" popovertarget=\"(p-[^\"]+)\">{Regex.Escape(name)}</button>");
+        PanelOf(html,
+            $"class=\"ability-row[^\"]*\" data-sheet-target=\"(p-[^\"]+)\"><span class=\"ability-tag\">[^<]*</span><span class=\"ability-row-main\"><span class=\"ability-row-name\">{Regex.Escape(name)}</span>");
 
     [Fact]
     public async Task ChanceForGlory_ShowsOneSwitchLabelledWithItsUsageLimit_OffByDefault()
@@ -178,9 +179,9 @@ public class LivePlayConditionControlRenderingTests(WebApplicationFactory<Progra
     {
         var html = await RenderAsync(null, DarkPacts);
 
-        var chipPanel = PanelOf(html, "class=\"weapon-tag weapon-tag-cond\" popovertarget=\"(p-[^\"]+)\"");
+        var chipPanel = PanelOf(html, "class=\"weapon-tag weapon-tag-cond\" data-sheet-target=\"(p-[^\"]+)\"");
         var nested = PanelById(html,
-            Regex.Match(chipPanel, "class=\"ability-name-line\" popovertarget=\"(p-[^\"]+)\"").Groups[1].Value);
+            Regex.Match(chipPanel, "class=\"ability-name-line\" data-sheet-target=\"(p-[^\"]+)\"").Groups[1].Value);
         nested.Should().Contain("data-depth=\"1\"").And.Contain("class=\"apply-section\"");
 
         var names = Regex.Matches(html, "type=\"radio\" name=\"([^\"]+)\"").Select(m => m.Groups[1].Value)
@@ -195,7 +196,7 @@ public class LivePlayConditionControlRenderingTests(WebApplicationFactory<Progra
     {
         var html = await RenderAsync(ActivationFixtures.Condition("Chance for Glory"), Glory);
 
-        var panel = PanelOf(html, "class=\"provenance-tile\" popovertarget=\"(p-[^\"]+)\">9<");
+        var panel = PanelOf(html, "class=\"provenance-tile\" data-sheet-target=\"(p-[^\"]+)\">9<");
         panel.Should().MatchRegex("<span data-prov-original>8</span>")
             .And.MatchRegex(">Chance for Glory</button></td><td>\\+1</td>")
             .And.Contain("<tr class=\"provenance-note\"><td colspan=\"2\">activated</td></tr>")
@@ -209,7 +210,7 @@ public class LivePlayConditionControlRenderingTests(WebApplicationFactory<Progra
         var html = await RenderAsync(ActivationFixtures.Choice("Dark Pacts", 0, 0), DarkPacts);
 
         html.Should().NotContain("weapon-tag-cond");
-        PanelOf(html, "class=\"weapon-tag weapon-tag-granted\" popovertarget=\"(p-[^\"]+)\">Lethal Hits<")
+        PanelOf(html, "class=\"weapon-tag weapon-tag-granted\" data-sheet-target=\"(p-[^\"]+)\">Lethal Hits<")
             .Should().Contain("<td colspan=\"2\">activated</td>");
     }
 

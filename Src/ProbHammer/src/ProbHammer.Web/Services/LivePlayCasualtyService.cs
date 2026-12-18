@@ -48,7 +48,8 @@ public class LivePlayCasualtyService(
         // Saved before building/rendering below, so the rest of this request (and every later
         // request in the same session) reads the just-updated selection.
         if (request.PhaseTurnAdjustment is { } adjustment)
-            phaseTurnStore.Save(ctx.Session, new PhaseTurnSelection(adjustment.Turn, adjustment.Phase));
+            phaseTurnStore.Save(ctx.Session,
+                LivePlayModel.Normalize(new PhaseTurnSelection(adjustment.Turn, adjustment.Phase)));
 
         var result = rosterProvider.Build(import);
 
@@ -58,7 +59,7 @@ public class LivePlayCasualtyService(
             ? Enumerable.Range(0, result.Roster.Units.Count).ToList()
             : partialUnitIndexes;
 
-        var selection = phaseTurnStore.Load(ctx.Session) ?? PhaseTurnSelection.Default;
+        var selection = LivePlayModel.Normalize(phaseTurnStore.Load(ctx.Session));
         var expandedSections = LivePlayModel.ExpandedSections(selection);
         var forcedSections = request.PhaseTurnAdjustment is not null
             ? LivePlayModel.ForcedSections(selection).Select(LivePlayModel.SectionName).ToList()

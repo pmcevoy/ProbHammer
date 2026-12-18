@@ -5,20 +5,11 @@
     var header = Model.Header;
     var glossary = Model.Glossary;
 
-    // "hdr" scopes this instance's own popover ids - distinct from every _UnitBlock.cshtml
-    // instance's own "u{i}" scope (see RulePopoverRenderer's own doc comment).
+    // "hdr" scopes this instance's rule sheet panel ids, distinct from each unit block's "u{i}".
     var popovers = new RulePopoverRenderer(glossary, "hdr");
 }
-@* The whole header is a <details>, its name bar the
-   <summary> - the exact same whole-block-collapse pattern _UnitBlock.cshtml's own outer <details>
-   already uses, so a player can collapse the header entirely to get straight to the unit list
-   below. The phase/turn tracker is rendered by LivePlay.cshtml directly, between this partial and
-   the unit-block loop, so it stays visible regardless of this collapse state - no in-partial
-   wrapper needed to protect it. Defaults open. *@
-<details class="army-header" open>
-    <summary>
-        <h1 class="army-header-name">@header.Name</h1>
-    </summary>
+<div class="army-header">
+    <h1 class="army-header-name">@header.Name</h1>
     <div class="army-header-meta">
         <span class="army-header-meta-item">@string.Join(" - ", header.Faction)</span>
         <span class="army-header-meta-item">@header.BattleSize</span>
@@ -93,16 +84,4 @@
         </details>
     }
 
-    @* All Keywords section - deliberately empty placeholder
-       markup: no render-model field backs it, live-play.js scans every unit's own Keywords
-       section chips client-side and populates/hides this on every page load and casualty sync,
-       so a server-side aggregation here would be a
-       second, redundant definition of "currently active keywords". Closed by default (no `open`
-       attribute), matching every other lp-section's own default except Rules above. *@
-    <details class="lp-section" data-section="army-keywords">
-        <summary>
-            <span class="section-title">All Keywords</span>
-        </summary>
-        <div class="army-keyword-chips"></div>
-    </details>
-</details>
+</div>

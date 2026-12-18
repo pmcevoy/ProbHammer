@@ -46,7 +46,7 @@ public class LivePlayKeywordChipRenderingTests(WebApplicationFactory<Program> fa
 
     private static string PanelFor(string html, string triggerClass)
     {
-        var target = Regex.Match(html, $"class=\"{triggerClass}\" popovertarget=\"(p-[^\"]+)\"").Groups[1].Value;
+        var target = Regex.Match(html, $"class=\"{triggerClass}\" data-sheet-target=\"(p-[^\"]+)\"").Groups[1].Value;
         target.Should().NotBeEmpty();
         var start = html.IndexOf($"<div id=\"{target}\"", StringComparison.Ordinal);
         var next = html.IndexOf("<div id=\"p-", start + 1, StringComparison.Ordinal);
@@ -92,7 +92,7 @@ public class LivePlayKeywordChipRenderingTests(WebApplicationFactory<Program> fa
         var html = await RenderAsync(["Assault"], notAdded:
             [new NotAppliedKeywordGrant(DetachmentRule, "Lance", new EffectCondition(null, null, null, false))]);
 
-        html.Should().MatchRegex("<button type=\"button\" id=\"[^\"]+\" class=\"weapon-tag weapon-tag-cond\" popovertarget=");
+        html.Should().MatchRegex("<button type=\"button\" id=\"[^\"]+\" class=\"weapon-tag weapon-tag-cond\" data-sheet-target=");
         html.Should().Contain("<span class=\"weapon-tag weapon-tag-unresolved\">Assault</span>");
     }
 

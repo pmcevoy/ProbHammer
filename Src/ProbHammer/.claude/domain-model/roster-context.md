@@ -155,8 +155,9 @@ AggregateAbilityEntry(ComponentName: string?, StatlineName: string?, Ability: Ab
   every one reaches `RemainingCount == 0` (reports `RemainingCount: 0` against the unchanged
   `InitialCount` rather than disappearing). Omitted only when the name was never referenced to
   begin with. This "persist at zero" behavior exists so `/LivePlay`'s casualty control always has a
-  row to revert from — see `openspec/specs/live-play-view/spec.md`'s "Statline Section Rendering"
-  for the paired UI collapse behavior.
+  row to revert from — see `live-play-view`'s "Stats Hide For Deselected Or Dead Runs" for the
+  paired UI behavior. A squad leader resolved at Warmind import has its own statline name (see
+  warmind-roster-import.md), so it gets its own entry here.
 - `Weapons` — grouped by `WeaponProfile.EqualityKey()` (excludes Name/Range/Attacks; keywords
   compare by `WeaponKeyword` identity plus value, so Sustained Hits 1 and 2, or Anti-Infantry and
   Anti-Vehicle, never merge) across only
@@ -234,8 +235,8 @@ AggregateAbilityEntry(ComponentName: string?, StatlineName: string?, Ability: Ab
   `BuildStatlines` naturally does. A `ModelLine`-sourced entry disappears once that line's
   `RemainingCount` reaches 0. `/LivePlay` renders an Enhancement-classified entry
   (`Ability.Origin == Enhancement`) with a leading `✦ ` wherever an ability name renders (including
-  a popover's title bar) — see `_UnitBlock.cshtml`'s `AbilityDisplayName` helper. Renders in the
-  merged abilities column (`live-play-landscape-only`) since `Ability.Scope` is always `Unit` for
+  the rule sheet's title bar) — see `_UnitBlock.cshtml`'s `AbilityDisplayName` helper. Renders as a
+  row in the Abilities section (`live-play-portrait-redesign`); `Ability.Scope` is always `Unit` for
   every imported ability; a genuine per-Enhancement Model/Unit scope is deferred
   (`.claude/vnext-ideas.md`). Since `apply-detachment-rule-keyword-targets`, `BuildAbilities` also
   appends one entry per `combatUnit.InboundAbilities` (`ComponentName: null, StatlineName: null` —

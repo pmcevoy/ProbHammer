@@ -38,6 +38,14 @@ Every failure is a `WarmindImportException` whose message is shown to the player
   (Mortifier "heavy bolter", count 2). Models of one type with the same weapons and wargear
   abilities share a `ModelLine`, whose `DisplayName` is the model type and `StatlineName` the
   snapshot's resolved statline.
+- **Squad leaders.** Warmind's model types are the picks you make (Champion, basic marines, each
+  weapon swap), usually all on one profile. A squad leader is the one type fixed at exactly one
+  (min 1, max 1) on a profile shared with other types, unless its name is the profile plus " with "
+  or " w/ " (a one-off weapon swap). The unit's `Datasheet` gets a copy of the profile named after
+  it, just before the original, and its model lines use that name, so it lists apart from the
+  models it leads ("Plague Champion" vs "Plague Marine"). Two or more fixed-at-one types on a
+  profile (Deathwatch Veterans) mean no leader. About 130 types qualify across the snapshot; Gun
+  Servitors is not a leader but is a distinct model, so its own line is still right.
 - **Option names** match case-insensitively. A `#N` suffix (`chainsword#1`) picks group N when
   several groups offer the name. A name that is not a current option goes through
   `optionMigrations`:

@@ -74,46 +74,59 @@ public class LivePlayAbilityRenderingTests : IClassFixture<WebApplicationFactory
         html.Should().Contain("Righteous Zeal").And.NotContain("✦");
     }
 
+    private static List<string> RowTags(string html) =>
+        System.Text.RegularExpressions.Regex.Matches(html, "<span class=\"ability-tag\">([^<]*)</span>")
+            .Select(m => m.Groups[1].Value).ToList();
+
     [Fact]
-    public async Task AComponentLessAbility_RendersOnceInItsOwnRowAboveEveryComponent()
+    public async Task AnAbilityRow_ShowsItsTag_ItsName_AndAPlainTextPreviewOfItsFirstLine()
     {
-        // gate-and-dedupe-core-rule-abilities: a deduplicated Core Rule ability (ComponentName
-        // null) renders as its own grid row (row 1), not aligned to or spanning any component's
-        // own rows.
+        var exemplar = new Ability
+        {
+            Name = "Inspirational Exemplar",
+            Text = "While this model is leading a unit, add 1 to [^^Objective Control^^] of **models** in that unit.\nSecond line.",
+            Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic
+        };
+        var html = await RenderAsync([new AggregateAbilityEntry("Test Unit", StatlineName: null, exemplar)]);
+
+        html.Should().Contain("<span class=\"ability-tag\">Test Unit</span>")
+            .And.Contain("<span class=\"ability-row-name\">Inspirational Exemplar</span>")
+            .And.Contain("<span class=\"ability-preview\">While this model is leading a unit, add 1 to Objective Control of models in that unit.</span>");
+    }
+
+    [Fact]
+    public async Task AnAbilityRow_IsASheetTrigger_NotAnInlineExpansion()
+    {
+        var zeal = new Ability
+            { Name = "Righteous Zeal", Text = "Zeal text.", Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic };
+        var html = await RenderAsync([new AggregateAbilityEntry("Test Unit", StatlineName: null, zeal)]);
+
+        html.Should().MatchRegex("<button type=\"button\" id=\"t-u0-\\d+\" class=\"ability-row\" data-sheet-target=\"p-u0-\\d+\">")
+            .And.MatchRegex("<div id=\"p-u0-\\d+\" class=\"rule-popover\" hidden data-depth=\"0\"><div class=\"rule-popover-title\">Righteous Zeal</div>")
+            .And.NotContain("<details class=\"ability");
+    }
+
+    [Fact]
+    public async Task AComponentLessAbility_IsTaggedAll_AndListedFirst()
+    {
         var vow = new Ability
-            { Name = "Templar Vows", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.CoreRule };
+            { Name = "Templar Vows", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.ArmyRule };
+        var zeal = new Ability
+            { Name = "Righteous Zeal", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic };
         var html = await RenderAsync([
+            new AggregateAbilityEntry("Test Unit", StatlineName: null, zeal),
             new AggregateAbilityEntry(
                 ComponentName: null, StatlineName: null, Ability: vow, ContributingComponentNames: ["Test Unit"])
         ]);
 
-        html.Should().Contain("spans-whole-unit");
-        html.Should().Contain("Templar Vows");
-        html.Should().Contain("grid-row: 1;");
+        RowTags(html).Should().Equal("All", "Test Unit");
+        html.IndexOf("Templar Vows", StringComparison.Ordinal)
+            .Should().BeLessThan(html.IndexOf("Righteous Zeal", StringComparison.Ordinal));
     }
 
     [Fact]
-    public async Task AComponentLessAbility_ShiftsEveryOtherRowDownByOne()
+    public async Task ARowBoundAbility_IsTaggedWithItsEntry()
     {
-        var vow = new Ability
-            { Name = "Templar Vows", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.CoreRule };
-        var html = await RenderAsync([
-            new AggregateAbilityEntry(
-                ComponentName: null, StatlineName: null, Ability: vow, ContributingComponentNames: ["Test Unit"])
-        ]);
-
-        // The single statline row would normally render at grid-row: 1 with no whole-unit span
-        // present; with one present, it must shift to grid-row: 2 to make room for it.
-        html.Should().Contain("grid-row: 2;");
-    }
-
-    [Fact]
-    public async Task ARowBoundAbility_AbsorbsIntoASingleRowComponentWideSpan_InsteadOfColliding()
-    {
-        // Real-corpus regression: Impulsor's row-bound "Shield Dome" (its only statline row) was
-        // invisible behind its own component-wide "Transport"/"Assault Vehicle" cell - both cells
-        // occupied the identical grid coordinates, the later one in DOM order painting over the
-        // first. Both must now render, and neither cell should render twice.
         var shieldDome = new Ability
             { Name = "Shield Dome", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.OptionalGrant };
         var transport = new Ability
@@ -124,23 +137,15 @@ public class LivePlayAbilityRenderingTests : IClassFixture<WebApplicationFactory
             new AggregateAbilityEntry("Test Unit", StatlineName: null, transport)
         ]);
 
-        html.Should().Contain("Shield Dome");
-        html.Should().Contain("Transport");
-        // Both abilities end up in the one merged span cell, not a separate row-bound cell too.
-        var abilityCellCount = System.Text.RegularExpressions.Regex.Matches(html, "col-abilities").Count;
-        abilityCellCount.Should().Be(1);
+        html.Should().Contain("Shield Dome").And.Contain("Transport");
+        System.Text.RegularExpressions.Regex.Matches(html, "class=\"ability-row\"").Count.Should().Be(2);
     }
 
     [Fact]
-    public async Task TwoSimultaneousComponentLessAbilities_StackInOneCell()
+    public async Task TwoSimultaneousComponentLessAbilities_EachGetTheirOwnRowTaggedAll()
     {
-        // Real-corpus case (apply-detachment-rule-keyword-targets): an Army Rule promotion
-        // ("Templar Vows") and an InboundAbilities entry ("Faith-Fuelled Resolve") are both
-        // ComponentName-null "belongs to no single component" entries, and a unit can now carry
-        // both at once - the first real case this project has seen with more than one such entry
-        // on the same unit. They must stack together in ONE cell (the same "one cell holding a
-        // list of ability lines" shape a single component's own Datasheet-abilities cell already
-        // uses), not render as two separate cells each claiming their own grid row.
+        // Regression (implementation-notes.md, "WholeUnitAbilitySpans"): two ComponentName-null
+        // entries on one unit must both render, once each.
         var vow = new Ability
             { Name = "Templar Vows", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.CoreRule };
         var inboundAbility = new Ability
@@ -156,29 +161,16 @@ public class LivePlayAbilityRenderingTests : IClassFixture<WebApplicationFactory
                 ContributingComponentNames: ["Test Unit"])
         ]);
 
-        html.Should().Contain("Templar Vows");
-        html.Should().Contain("Faith-Fuelled Resolve");
-        // Only one whole-unit cell, both abilities inside it, both at grid-row 1.
-        var wholeUnitCellCount = System.Text.RegularExpressions.Regex.Matches(html, "spans-whole-unit").Count;
-        wholeUnitCellCount.Should().Be(1);
-        html.Should().Contain("grid-row: 1;");
-        // The lone statline row shifts down by exactly 1 (one merged cell, not one per ability),
-        // landing on row 2.
-        html.Should().Contain("grid-row: 2;").And.NotContain("grid-row: 3;");
+        RowTags(html).Should().Equal("All", "All");
+        System.Text.RegularExpressions.Regex.Matches(html, ">Templar Vows</span>").Count.Should().Be(1);
+        System.Text.RegularExpressions.Regex.Matches(html, ">Faith-Fuelled Resolve</span>").Count.Should().Be(1);
     }
 
     [Fact]
-    public async Task AComponentLessAbility_WithContributingComponentNamesSetToEveryComponent_IsNotDataDead()
+    public async Task AComponentLessAbility_WithContributingComponentNamesSetToEveryComponent_IsNotDimmed()
     {
-        // Regression: apply-detachment-rule-keyword-targets' InboundAbilities entry is
-        // ComponentName-null with no per-component "who actually contributed" tracking of its own,
-        // unlike an Army Rule promotion - it must still list every one of the combat unit's own
-        // component names in ContributingComponentNames (not []), since
-        // LivePlayModel.BuildWholeUnitAbilitySpans derives IsFullyDead by filtering statline blocks
-        // down to that list and calling .All() on the result - an empty list makes the filter match
-        // nothing, and .All() on an empty sequence is vacuously true, wrongly marking a fully-alive
-        // entry data-dead/run-collapsed (invisible) despite the unit's own statline showing
-        // RemainingCount: 1.
+        // Regression: an empty ContributingComponentNames made an .All() liveness check vacuously
+        // true, hiding a fully alive unit's ability.
         var inboundAbility = new Ability
         {
             Name = "Faith-Fuelled Resolve", Text = "...", Scope = AbilityScope.Unit,
@@ -190,19 +182,39 @@ public class LivePlayAbilityRenderingTests : IClassFixture<WebApplicationFactory
                 ContributingComponentNames: ["Test Unit"])
         ]);
 
-        html.Should().Contain("Faith-Fuelled Resolve");
-        html.Should().NotContain("run-collapsed");
-        html.Should().Contain("data-dead=\"false\"");
+        html.Should().Contain("Faith-Fuelled Resolve").And.Contain("class=\"ability-row\"").And.NotContain("is-dead");
     }
 
     [Fact]
-    public async Task WithNoComponentLessAbility_RowsAreNotShifted()
+    public async Task ADeadSourcesAbilityRow_RendersDimmed()
     {
-        var intrinsic = new Ability
+        using var scope = _factory.Services.CreateScope();
+        var httpContext = new DefaultHttpContext { RequestServices = scope.ServiceProvider };
+        var renderer = scope.ServiceProvider.GetRequiredService<IRazorPartialRenderer>();
+        var exemplar = new Ability
+            { Name = "Inspirational Exemplar", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic };
+        var zeal = new Ability
             { Name = "Righteous Zeal", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic };
-        var html = await RenderAsync([new AggregateAbilityEntry("Test Unit", StatlineName: null, intrinsic)]);
+        var view = new AttachedUnitAggregateView(
+            Name: "Crusader Squad with Marshal",
+            IsAttachedUnit: true,
+            Statlines:
+            [
+                new AggregateStatlineEntry("Marshal", "Marshal", new Statline(6, 4, 3, 5, 6, 1), 0, 1, []),
+                new AggregateStatlineEntry("Crusader Squad", "Initiate", new Statline(6, 4, 3, 1, 7, 2), 5, 5, [])
+            ],
+            Weapons: [],
+            Abilities:
+            [
+                new AggregateAbilityEntry("Marshal", null, exemplar),
+                new AggregateAbilityEntry("Crusader Squad", null, zeal)
+            ],
+            Keywords: new HashSet<string>());
 
-        html.Should().NotContain("spans-whole-unit");
-        html.Should().Contain("grid-row: 1;").And.NotContain("grid-row: 2;");
+        var html = await renderer.RenderAsync(httpContext, "/Pages/Shared/_UnitBlock.cshtml",
+            new UnitBlockRenderModel(0, LivePlayModel.BuildUnitBlock(view), RuleGlossary.BuildFrom([])));
+
+        html.Should().MatchRegex("class=\"ability-row is-dead\"[^>]*><span class=\"ability-tag\">Marshal</span>")
+            .And.MatchRegex("class=\"ability-row\"[^>]*><span class=\"ability-tag\">Crusader Squad</span>");
     }
 }

@@ -27,7 +27,14 @@ record, not this file).
   round boundary) would let them light up only in the right turn.
 - **Phase/turn ability highlighting.** Every catalogue record carries `Phases`/`TurnOwnership`
   (even unclassifiable ones), so an ability button could change colour in the phases it matters in,
-  the tracker's original purpose for those fields.
+  the tracker's original purpose for those fields. The portrait redesign canvas sketches this as a
+  "Fight · now" badge on the ability row; left out of `live-play-portrait-redesign` to keep its
+  scope down.
+- **Roll-modifier callouts.** Short reminders under the Models and Ranged/Melee headers for effects
+  that don't change a characteristic ("+1 to hit", "−1 damage", "Marshal: +1 to charge"), built
+  from `RollModifierEffect` (classified, no consumer yet). `live-play-portrait-redesign` adds the
+  Models callout area with Feel No Pain only; the agreed placement and scoping rules are in its
+  design.md. Styling unsettled; waits on reclassifying the Warmind ability texts.
 - **Unit-fact conditions (riled up first).** A classified effect gains a structured `requires`
   condition (e.g. `["RILED UP"]`), applied when every required fact holds for the unit. Facts are
   the unit's `EffectiveKeywords` plus player-set states (Riled Up, Battle-shocked, Below
@@ -55,6 +62,12 @@ record, not this file).
   dice or a pool in Acts of Faith, Power from Pain, Battle Focus, Blessings of Khorne, Cabal of
   Sorcerers, Prioritised Efficiency and Cult Ambush (keyword scan only, rules not read). Parked
   until someone plays one of those armies.
+- **Base values on the weapon-name tap.** Tapping a weapon name unfolds its contribution lines
+  (the A total's math). The same tap could also switch the row's values to the datasheet's raw
+  ones (base A per model, unmodified BS/WS/S/AP/D), answering "what's the base A for that?" when
+  the opponent asks. The calculated values stay the default, since "how many dice do I pick up"
+  is the in-play question. The raw values are already on hand: each value's provenance popover
+  holds its original, and each contribution line carries its per-model A.
 - **"Used" marker for usage-limited abilities.** Mark a once-per-battle ability as spent so it
   renders less prominently; separate from its condition toggle.
 - **Link a condition to another ability's activation.** Empyric Wellspring's +1 S applies "if that
@@ -86,10 +99,6 @@ record, not this file).
 - **Consume the remaining data-only effect kinds.** `NamedAbilityGrant` (an inbound ability; needs
   `RuleGlossary.Normalize` to strip a trailing `9"`-style value so `Scouts 9"` resolves),
   `NamedAbilityRemoval` (hide or strike the removed ability).
-
-- **Portrait layout for `/LivePlay`.** The landscape-only gate was removed 2026-12-09 so the user could
-  try portrait on a newer phone; it loads and is "good enough for now". Next: tune the statline grid,
-  ability column and weapon tables for a narrow portrait width.
 
 ## `WeaponProfile`-targeting rule effects — deferred coverage
 

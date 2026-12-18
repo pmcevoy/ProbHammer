@@ -55,28 +55,87 @@ public class LivePlayFeelNoPainRenderingTests : IClassFixture<WebApplicationFact
     {
         var html = await RenderAsync(Entry("Poxwalker", Fnp(5, OwnFivePlus)));
 
-        html.Should().Contain("class=\"stat-tile fnp-tile provenance-tile\"")
-            .And.Contain("<span class=\"stat-label\">FNP</span><span class=\"stat-value\">5+</span>")
-            .And.Contain(">Feel No Pain 5+<")
+        html.Should().Contain("<div class=\"callout-area\">")
+            .And.Contain("class=\"fnp-callout provenance-tile\" data-sheet-target=")
+            .And.Contain(">Feel No Pain 5+</button>")
             .And.Contain("<span data-prov-original>–</span>")
             .And.Contain("<span data-prov-total>5+</span>")
             .And.NotContain("provenance-cond");
     }
 
     [Fact]
-    public async Task NoFeelNoPainAndNothingReachingIt_RendersNoTile()
+    public async Task NoFeelNoPainAndNothingReachingIt_RendersNoCalloutArea()
     {
         var html = await RenderAsync(Entry("Poxwalker"));
 
-        html.Should().NotContain("fnp-tile");
+        html.Should().NotContain("callout-area").And.NotContain("fnp-callout");
     }
 
     [Fact]
-    public async Task RunsDifferingOnlyInFeelNoPain_RenderSeparateStatTiles()
+    public async Task RunsDifferingOnlyInFeelNoPain_RenderSeparateRuns_AndAnEntryPrefixedCallout()
     {
         var html = await RenderAsync(Entry("Champion", Fnp(4, Ability("Feel No Pain 4+"))), Entry("Trooper"));
 
-        html.Split("class=\"statline-tiles\"").Length.Should().Be(3);
+        System.Text.RegularExpressions.Regex.Matches(html, "class=\"models-run ").Count.Should().Be(2);
+        html.Should().Contain(">Champion: Feel No Pain 4+</button>");
+    }
+
+    [Fact]
+    public async Task RunsSharingAFeelNoPainAndProvenance_ShareOneCallout()
+    {
+        var html = await RenderAsync(
+            Entry("Champion", Fnp(5, OwnFivePlus)) with { Statline = new Statline(6, 4, 3, 5, 7, 1) { Fnp = Fnp(5, OwnFivePlus) } },
+            Entry("Trooper", Fnp(5, OwnFivePlus)));
+
+        System.Text.RegularExpressions.Regex.Matches(html, "class=\"models-run ").Count.Should().Be(2);
+        System.Text.RegularExpressions.Regex.Matches(html, "class=\"fnp-callout ").Count.Should().Be(1);
+        html.Should().Contain(">Feel No Pain 5+</button>");
+    }
+
+    private async Task<string> RenderAttachedAsync(params AggregateStatlineEntry[] entries)
+    {
+        using var scope = _factory.Services.CreateScope();
+        var httpContext = new DefaultHttpContext { RequestServices = scope.ServiceProvider };
+        var renderer = scope.ServiceProvider.GetRequiredService<IRazorPartialRenderer>();
+        var view = new AttachedUnitAggregateView("Test Unit", true, entries, [], [], new HashSet<string>());
+        return await renderer.RenderAsync(httpContext, "/Pages/Shared/_UnitBlock.cshtml",
+            new UnitBlockRenderModel(0, LivePlayModel.BuildUnitBlock(view), RuleGlossary.BuildFrom([])));
+    }
+
+    private static AggregateStatlineEntry ComponentEntry(string component, string name, int remaining,
+        ScalarCharacteristicView? fnp = null) =>
+        new(component, name, new Statline(6, 4, 3, 4, 7, 1) { Fnp = fnp ?? Statline.NoFeelNoPain }, remaining, 1, []);
+
+    [Fact]
+    public async Task ALeaderOnlyFeelNoPain_IsPrefixedWithTheLeader()
+    {
+        var html = await RenderAttachedAsync(
+            ComponentEntry("Chaplain", "Chaplain", 1, Fnp(4, Ability("Feel No Pain 4+"))),
+            ComponentEntry("Crusader Squad", "Initiate", 1));
+
+        html.Should().Contain(">Chaplain: Feel No Pain 4+</button>");
+    }
+
+    [Fact]
+    public async Task AFeelNoPainOnPartOfAComponent_IsPrefixedWithTheEntry()
+    {
+        var wargear = Ability("Feel No Pain 4+");
+        var html = await RenderAttachedAsync(
+            ComponentEntry("Chaplain", "Chaplain", 1),
+            ComponentEntry("Custodian Guard", "Shield-Captain", 1, Fnp(4, wargear)),
+            new AggregateStatlineEntry("Custodian Guard", "Custodian", new Statline(6, 4, 2, 3, 6, 2), 4, 4, []));
+
+        html.Should().Contain(">Shield-Captain: Feel No Pain 4+</button>");
+    }
+
+    [Fact]
+    public async Task ACalloutDims_OnceEveryModelLineItReachesIsGone()
+    {
+        var html = await RenderAttachedAsync(
+            ComponentEntry("Chaplain", "Chaplain", 0, Fnp(4, Ability("Feel No Pain 4+"))),
+            ComponentEntry("Crusader Squad", "Initiate", 1));
+
+        html.Should().Contain("class=\"fnp-callout is-dead provenance-tile\"");
     }
 
     [Fact]
@@ -85,8 +144,8 @@ public class LivePlayFeelNoPainRenderingTests : IClassFixture<WebApplicationFact
         var starred = Ability("Feel No Pain 3+*");
         var html = await RenderAsync(Entry("Warden", ScalarCharacteristicView.Caveated(3, starred)));
 
-        html.Should().Contain("class=\"stat-tile fnp-tile provenance-tile\"")
-            .And.Contain("<span class=\"stat-label\">FNP</span><span class=\"stat-value\">3+</span>")
+        html.Should().Contain("class=\"fnp-callout provenance-tile\"")
+            .And.Contain(">Feel No Pain 3+</button>")
             .And.Contain("<th>Datasheet</th>")
             .And.Contain("May modify this value; check its text.")
             .And.NotContain("provenance-result");
@@ -98,8 +157,8 @@ public class LivePlayFeelNoPainRenderingTests : IClassFixture<WebApplicationFact
         var html = await RenderAsync(Entry("Warden", null,
             new NotAppliedStatlineEffect(Ability("Living Fortress"), new FeelNoPainEffect(4), OncePerBattle)));
 
-        html.Should().Contain("class=\"stat-tile fnp-tile provenance-tile provenance-cond\"")
-            .And.Contain("<span class=\"stat-label\">FNP</span><span class=\"stat-value\">–</span>")
+        html.Should().Contain("class=\"fnp-callout provenance-tile provenance-cond\"")
+            .And.Contain(">Feel No Pain –</button>")
             .And.Contain(">Living Fortress<")
             .And.Contain("<td>4+</td>")
             .And.Contain("Once per battle; not added");
@@ -112,8 +171,8 @@ public class LivePlayFeelNoPainRenderingTests : IClassFixture<WebApplicationFact
             new NotAppliedStatlineEffect(Ability("Warding"), new FeelNoPainEffect(5, "mortal wounds"),
                 new EffectCondition(null, null, null, false), IsInForce: true)));
 
-        html.Should().Contain("class=\"stat-tile fnp-tile provenance-tile\"")
-            .And.Contain("<span class=\"stat-label\">FNP</span><span class=\"stat-value\">6+</span>")
+        html.Should().Contain("class=\"fnp-callout provenance-tile\"")
+            .And.Contain(">Feel No Pain 6+</button>")
             .And.Contain(">Warding<")
             .And.Contain("<td colspan=\"2\">mortal wounds</td>")
             .And.Contain("Not included in the value.")
@@ -127,8 +186,8 @@ public class LivePlayFeelNoPainRenderingTests : IClassFixture<WebApplicationFact
             new NotAppliedStatlineEffect(Ability("Iron Will"), new FeelNoPainEffect(4, "CHARACTER models only"),
                 new EffectCondition(null, null, null, false), IsInForce: true)));
 
-        html.Should().Contain("class=\"stat-tile fnp-tile provenance-tile\"")
-            .And.Contain("<span class=\"stat-label\">FNP</span><span class=\"stat-value\">–</span>")
+        html.Should().Contain("class=\"fnp-callout provenance-tile\"")
+            .And.Contain(">Feel No Pain –</button>")
             .And.Contain("CHARACTER models only")
             .And.NotContain("provenance-cond");
     }
@@ -149,33 +208,33 @@ public class LivePlayFeelNoPainRenderingTests : IClassFixture<WebApplicationFact
     private static readonly Ability ValuelessFeelNoPain = Ability("Feel No Pain");
 
     [Fact]
-    public async Task AValuelessFeelNoPainEntry_IsHiddenBesideAnFnpTile()
+    public async Task AValuelessFeelNoPainEntry_IsHiddenBesideAnFnpCallout()
     {
         var fortress = Ability("Living Fortress");
         var html = await RenderAsync(
             [Entry("Warden", null, new NotAppliedStatlineEffect(fortress, new FeelNoPainEffect(4), OncePerBattle))],
             [ValuelessFeelNoPain, fortress]);
 
-        html.Should().Contain("fnp-tile")
+        html.Should().Contain("fnp-callout")
             .And.Contain(">Living Fortress<")
             .And.NotContain(">Feel No Pain<");
     }
 
     [Fact]
-    public async Task AValuelessFeelNoPainEntry_WithNoFnpTile_StaysListed()
+    public async Task AValuelessFeelNoPainEntry_WithNoFnpCallout_StaysListed()
     {
         var html = await RenderAsync([Entry("Warden")], [ValuelessFeelNoPain]);
 
-        html.Should().NotContain("fnp-tile").And.Contain(">Feel No Pain<");
+        html.Should().NotContain("fnp-callout").And.Contain(">Feel No Pain<");
     }
 
     [Fact]
-    public async Task AValuedFeelNoPainEntry_StaysListedBesideItsTile()
+    public async Task AValuedFeelNoPainEntry_StaysListedBesideItsCallout()
     {
         var html = await RenderAsync([Entry("Poxwalker", Fnp(5, OwnFivePlus))], [OwnFivePlus]);
 
-        var abilityCell = html[html.IndexOf("spans-component", StringComparison.Ordinal)..];
-        html.Should().Contain("fnp-tile");
-        abilityCell.Should().Contain(">Feel No Pain 5+<");
+        var abilityList = html[html.IndexOf("ability-list", StringComparison.Ordinal)..];
+        html.Should().Contain("fnp-callout");
+        abilityList.Should().Contain("<span class=\"ability-row-name\">Feel No Pain 5+</span>");
     }
 }

@@ -271,8 +271,8 @@ public class ImportFlowTests : IClassFixture<WebApplicationFactory<Program>>
             TestContext.Current.CancellationToken)).EnsureSuccessStatusCode();
 
     private static bool TheirChargeIsSelected(string liveHtml) =>
-        System.Text.RegularExpressions.Regex.IsMatch(liveHtml,
-            "class=\"phase-turn-cell is-active\"\\s+data-turn=\"theirs\" data-phase=\"charge\"");
+        liveHtml.Contains("class=\"phase-turn-toggle\" data-turn=\"theirs\"")
+        && liveHtml.Contains("class=\"phase-turn-cell is-active\" data-phase=\"charge\"");
 
     [Fact]
     public async Task ASuccessfulImport_ResetsPhaseTurnToDefault()

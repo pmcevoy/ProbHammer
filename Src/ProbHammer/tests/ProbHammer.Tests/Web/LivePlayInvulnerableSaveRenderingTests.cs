@@ -54,11 +54,11 @@ public class LivePlayInvulnerableSaveRenderingTests : IClassFixture<WebApplicati
     }
 
     [Fact]
-    public async Task Absent_RendersNoInvulnerableSaveTile()
+    public async Task Absent_RendersAPlainDash()
     {
         var html = await RenderAsync(InvulnerableSaveCharacteristicView.None);
 
-        html.Should().NotContain("insv-tile");
+        html.Should().Contain("<span class=\"stat-cell insv-cell\"><span class=\"stat-label\">InSv</span><span class=\"stat-value\">–</span></span>");
     }
 
     [Fact]
@@ -111,8 +111,7 @@ public class LivePlayInvulnerableSaveRenderingTests : IClassFixture<WebApplicati
         var html = await RenderAsync(
             InvulnerableSaveCharacteristicView.Caveated(new InvulnerableSave(5, 5), ability));
 
-        html.Should().Contain("class=\"stat-tile insv-tile provenance-tile\"")
-            .And.Contain("<span class=\"stat-label\">InSv</span><span class=\"stat-value\">5+</span>")
+        html.Should().MatchRegex("class=\"stat-cell insv-cell provenance-tile\" data-sheet-target=\"[^\"]+\"><span class=\"stat-label\">InSv</span><span class=\"stat-value\">5\\+</span>")
             .And.Contain("<th>Datasheet</th>")
             .And.Contain(">Test Ability<")
             .And.NotContain("provenance-result")

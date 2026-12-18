@@ -49,55 +49,53 @@ public class LivePlayModel(
         Units = BuildUnitBlocks(result.Roster, abilityClassifications);
         Header = BuildArmyHeader(result.Roster);
         Glossary = result.Glossary;
-        PhaseTurn = phaseTurnStore.Load(HttpContext.Session) ?? PhaseTurnSelection.Default;
+        PhaseTurn = Normalize(phaseTurnStore.Load(HttpContext.Session));
         ImportId = sessionStore.GetOrAssignImportId(HttpContext.Session);
         return Page();
     }
 
-    // The Section Relevance By Turn And Phase table - the sections that
-    // render OPEN for a given selection. A row-label selection (Phase null) expands nothing. Phase
-    // == Fight expands Melee (alongside Statline) regardless of Turn, since My Turn/Fight and Their
-    // Turn/Fight both name the identical Expanded set in the table; My Turn/Shooting is the one
-    // Turn-sensitive case (Their Turn/Shooting does not expand Ranged). Every other phase expands
-    // Statline alone.
-    internal static IReadOnlySet<UnitBlockSection> ExpandedSections(PhaseTurnSelection selection) =>
-        selection.Phase switch
-        {
-            null => new HashSet<UnitBlockSection>(),
-            GamePhase.Shooting when selection.Turn == GameTurn.Mine =>
-                new HashSet<UnitBlockSection> { UnitBlockSection.Statline, UnitBlockSection.Ranged },
-            GamePhase.Fight =>
-                new HashSet<UnitBlockSection> { UnitBlockSection.Statline, UnitBlockSection.Melee },
-            _ => new HashSet<UnitBlockSection> { UnitBlockSection.Statline }
-        };
+    // A stored turn with no phase (a row-label selection from before the unit bar) reads as that
+    // turn's Command phase.
+    internal static PhaseTurnSelection Normalize(PhaseTurnSelection? selection) =>
+        selection is null ? PhaseTurnSelection.Default
+        : selection.Phase is null ? selection with { Phase = GamePhase.Command }
+        : selection;
 
-    // The Section Relevance By Turn And Phase table - the sections a given
-    // selection actually DICTATES the state of (a superset of ExpandedSections; a Forced-but-not-
-    // Expanded section is dictated closed). A row label or any Their Turn phase forces all four
-    // sections; My Turn/Shooting and My Turn/Fight force Statline+Ranged+Melee (Keywords untouched
-    // either way); every other My Turn phase forces Statline alone.
-    internal static IReadOnlySet<UnitBlockSection> ForcedSections(PhaseTurnSelection selection)
+    // The sections a selection renders open: Models always, plus Ranged in My Turn / Shooting and
+    // Melee in either turn's Fight phase.
+    internal static IReadOnlySet<UnitBlockSection> ExpandedSections(PhaseTurnSelection selection)
     {
-        if (selection.Phase is null || selection.Turn == GameTurn.Theirs)
-            return AllUnitBlockSections;
-
-        if (selection.Phase is GamePhase.Shooting or GamePhase.Fight)
-            return new HashSet<UnitBlockSection>
-                { UnitBlockSection.Statline, UnitBlockSection.Ranged, UnitBlockSection.Melee };
-
-        return new HashSet<UnitBlockSection> { UnitBlockSection.Statline };
+        var normalized = Normalize(selection);
+        return normalized.Phase switch
+        {
+            GamePhase.Shooting when normalized.Turn == GameTurn.Mine =>
+                new HashSet<UnitBlockSection> { UnitBlockSection.Models, UnitBlockSection.Ranged },
+            GamePhase.Fight => new HashSet<UnitBlockSection> { UnitBlockSection.Models, UnitBlockSection.Melee },
+            _ => new HashSet<UnitBlockSection> { UnitBlockSection.Models }
+        };
     }
 
-    internal static readonly IReadOnlySet<UnitBlockSection> AllUnitBlockSections = new HashSet<UnitBlockSection>
+    // The sections a selection dictates the state of (a superset of ExpandedSections); Abilities is
+    // never among them.
+    internal static IReadOnlySet<UnitBlockSection> ForcedSections(PhaseTurnSelection selection)
     {
-        UnitBlockSection.Statline, UnitBlockSection.Ranged, UnitBlockSection.Melee, UnitBlockSection.Keywords
-    };
+        var normalized = Normalize(selection);
+        if (normalized.Turn == GameTurn.Theirs)
+            return new HashSet<UnitBlockSection>
+                { UnitBlockSection.Models, UnitBlockSection.Ranged, UnitBlockSection.Melee, UnitBlockSection.Keywords };
 
-    // The lowercase token each section renders as in _UnitBlock.cshtml's own data-section attribute
-    // and live-play.js's forcedSections handling - the one place this mapping is defined.
+        if (normalized.Phase is GamePhase.Shooting or GamePhase.Fight)
+            return new HashSet<UnitBlockSection>
+                { UnitBlockSection.Models, UnitBlockSection.Ranged, UnitBlockSection.Melee };
+
+        return new HashSet<UnitBlockSection> { UnitBlockSection.Models };
+    }
+
+    // The data-section token each section renders as in _UnitBlock.cshtml and live-play.js.
     internal static string SectionName(UnitBlockSection section) => section switch
     {
-        UnitBlockSection.Statline => "statline",
+        UnitBlockSection.Models => "models",
+        UnitBlockSection.Abilities => "abilities",
         UnitBlockSection.Ranged => "ranged",
         UnitBlockSection.Melee => "melee",
         UnitBlockSection.Keywords => "keywords",
@@ -284,13 +282,12 @@ public class LivePlayModel(
         var totalModelLines = view.Statlines.Sum(s => Math.Max(s.Loadouts.Count, 1));
         var hasMultipleModelLines = totalModelLines > 1;
 
-        var loadoutLabels = BuildLoadoutLabelLookup(view.Statlines);
         var activated = ActivatedAbilityNames(view.ActivatableConditions);
         var provenance = new ValueProvenanceBuilder(classifications, activated);
 
         var orderedWeapons = view.Weapons
             .OrderByDescending(w => w.TotalAttacks.ExpectedValue())
-            .Select(w => new WeaponRowViewModel(w, BuildContributionBreakdown(w, loadoutLabels), hasMultipleModelLines,
+            .Select(w => new WeaponRowViewModel(w, BuildContributionBreakdown(w), hasMultipleModelLines,
                 Provenance: provenance.ForWeapon(w),
                 GroupWideAttacksLines: BuildGroupWideAttacksLines(w),
                 Chips: BuildKeywordChips(w, activated)))
@@ -299,23 +296,119 @@ public class LivePlayModel(
         var meleeWeaponRows = orderedWeapons.Where(w => w.Entry.Profile.Type == WeaponType.Melee).ToList();
 
         var abilities = WithoutValuelessFeelNoPain(view.Abilities, view.Statlines);
-        var statlineBlocks = GroupStatlines(view.Statlines, abilities, isBattleShocked, provenance);
-        var wholeUnitAbilitySpans = BuildWholeUnitAbilitySpans(statlineBlocks, abilities);
-        var (adjustedStatlineBlocks, componentAbilitySpans) =
-            BuildComponentAbilitySpans(statlineBlocks, abilities);
+        var statlineBlocks = GroupStatlines(view.Statlines, isBattleShocked, provenance);
 
         return new(
             Name: view.Name,
-            Statlines: adjustedStatlineBlocks,
+            Statlines: statlineBlocks,
             RangedWeapons: rangedWeaponRows,
             MeleeWeapons: meleeWeaponRows,
-            ComponentAbilitySpans: componentAbilitySpans,
-            WholeUnitAbilitySpans: wholeUnitAbilitySpans,
+            Abilities: BuildAbilityRows(statlineBlocks, abilities),
+            FeelNoPainCallouts: BuildFeelNoPainCallouts(statlineBlocks),
             Keywords: view.Keywords.OrderBy(k => k, StringComparer.OrdinalIgnoreCase).ToList(),
             IsSingleModelUnit: isSingleModelUnit,
             IsAtOrBelowHalfStrength: isAtOrBelowHalfStrength,
             IsBattleShocked: isBattleShocked,
             ActivatableConditions: view.ActivatableConditions);
+    }
+
+    // Component-less abilities first, tagged "All"; then each component's in Models order, Model-
+    // scoped before Unit-scoped, tagged with the component, or the entry for a row-bound one. A row
+    // is dead once every model-line it belongs to has none left.
+    internal static IReadOnlyList<AbilityRowViewModel> BuildAbilityRows(
+        IReadOnlyList<StatlineBlockViewModel> blocks, IReadOnlyList<AggregateAbilityEntry> abilities)
+    {
+        var entries = blocks.SelectMany(b => b.Entries).ToList();
+
+        bool AllDead(IEnumerable<AggregateStatlineEntry> source)
+        {
+            var list = source.ToList();
+            return list.Count > 0 && list.All(e => e.RemainingCount == 0);
+        }
+
+        bool ComponentDead(string component) => AllDead(entries.Where(e => e.ComponentName == component));
+
+        static int ScopeOrder(AggregateAbilityEntry a) => a.Ability.Scope == AbilityScope.Model ? 0 : 1;
+
+        var rows = abilities
+            .Where(a => a.ComponentName == null)
+            .GroupBy(a => a.Ability.Name, StringComparer.OrdinalIgnoreCase)
+            .Select(g => g.First())
+            .OrderBy(ScopeOrder)
+            .Select(a => new AbilityRowViewModel("All", a.Ability,
+                a.ContributingComponentNames.Count > 0 && a.ContributingComponentNames.All(ComponentDead)))
+            .ToList();
+
+        var componentOrder = entries.Select(e => e.ComponentName)
+            .Concat(abilities.Select(a => a.ComponentName).OfType<string>())
+            .Distinct()
+            .ToList();
+        foreach (var component in componentOrder)
+        {
+            rows.AddRange(abilities
+                .Where(a => a.ComponentName == component)
+                .OrderBy(ScopeOrder)
+                .Select(a => new AbilityRowViewModel(a.StatlineName ?? component, a.Ability,
+                    a.StatlineName is { } statline
+                        ? AllDead(entries.Where(e => e.ComponentName == component && e.StatlineName == statline))
+                        : ComponentDead(component))));
+        }
+
+        return rows;
+    }
+
+    // Runs sharing a Feel No Pain value and provenance share one callout, prefixed with the
+    // components it reaches whole, or the entries it reaches within a component, unless it reaches
+    // every run.
+    internal static IReadOnlyList<FeelNoPainCalloutViewModel> BuildFeelNoPainCallouts(
+        IReadOnlyList<StatlineBlockViewModel> blocks)
+    {
+        var reached = blocks
+            .Where(b => b.ProvenanceFor("FNP") is not null || FeelNoPainEffectResolver.Threshold(b.Statline.Fnp) is not null)
+            .ToList();
+
+        return reached
+            .GroupBy(b => (FeelNoPainText(b), ProvenanceKey(b.ProvenanceFor("FNP"))))
+            .Select(group =>
+            {
+                var groupBlocks = group.ToList();
+                var provenance = groupBlocks[0].ProvenanceFor("FNP");
+                var subjects = string.Join(", ", groupBlocks.SelectMany(b => b.Entries).Select(e => e.StatlineName).Distinct());
+                return new FeelNoPainCalloutViewModel(
+                    Prefix: groupBlocks.Count == blocks.Count ? null : CalloutPrefix(blocks, groupBlocks),
+                    ValueText: group.Key.Item1,
+                    Provenance: provenance is null ? null : provenance with { Title = $"FNP · {subjects}" },
+                    IsDead: groupBlocks.All(b => b.IsFullyDead));
+            })
+            .ToList();
+    }
+
+    private static string FeelNoPainText(StatlineBlockViewModel block) =>
+        block.Statline.Fnp.Value is NumericCharacteristicValue ? $"{block.Statline.Fnp.Value}+" : "–";
+
+    private static string ProvenanceKey(ValueProvenance? provenance) =>
+        provenance is null
+            ? ""
+            : string.Join("|", provenance.Lines.Select(l => $"{l.Label}~{l.ChangeText}~{l.Kind}~{string.Join(",", l.Notes)}"))
+              + $"|{provenance.OriginalText}|{provenance.ResultLabel}|{provenance.ResultText}";
+
+    private static string CalloutPrefix(IReadOnlyList<StatlineBlockViewModel> blocks,
+        IReadOnlyList<StatlineBlockViewModel> reached)
+    {
+        var parts = new List<string>();
+        foreach (var component in blocks.Select(b => b.Entries[0].ComponentName).Distinct())
+        {
+            var componentBlocks = blocks.Where(b => b.Entries[0].ComponentName == component).ToList();
+            var reachedBlocks = componentBlocks.Where(reached.Contains).ToList();
+            if (reachedBlocks.Count == 0)
+                continue;
+            if (reachedBlocks.Count == componentBlocks.Count)
+                parts.Add(component);
+            else
+                parts.AddRange(reachedBlocks.SelectMany(b => b.Entries).Select(e => e.StatlineName).Distinct());
+        }
+
+        return string.Join(", ", parts);
     }
 
     // A bare "Feel No Pain" entry only points at the abilities that give the value, which the FNP tile
@@ -342,66 +435,12 @@ public class LivePlayModel(
     internal static string SelectKey(string componentName, string statlineName, int loadoutIndex) =>
         loadoutIndex < 0 ? $"{componentName}::{statlineName}" : $"{componentName}::{statlineName}::{loadoutIndex}";
 
-    // One label per (ComponentName, StatlineName, LoadoutIndex) across the whole unit, used by
-    // weapon-breakdown raw rows. For a single-loadout statline (LoadoutIndex -1) the label is just
-    // the StatlineName itself, matching the existing (unmodified) single-contributor breakdown-row
-    // convention (e.g. "Neophyte", "Crusade Ancient"). For a loadout under a multi-loadout statline
-    // whose weapons/abilities genuinely distinguish it from its siblings, the label is
-    // "{StatlineName} w/ {distinguishing label}" (e.g. "Initiate w/ Astartes chainsword") - in the
-    // Statline section the distinguishing label alone reads fine because it's visually nested under
-    // its statline's own header line, but a weapon breakdown row has no such nesting (it's a flat
-    // list under the weapon's name), so the label alone there would read as if the weapon itself
-    // were the contributor rather than a specific squad member. A loadout with nothing distinguishing
-    // it in weapons/abilities instead uses its own DisplayName directly, with no "{StatlineName} w/"
-    // wrapping - DisplayName is already a complete, self-sufficient identity (e.g. "Plague Champion"
-    // or, when a pipeline has nothing extra to offer, the bare StatlineName itself), not an attribute
-    // of one, so wrapping it would read as the redundant "Plague Marine w/ Plague Champion" rather
-    // than the plain "Plague Champion" NewRecruit itself shows. This lookup is only consumed by
-    // BuildContributionBreakdown - GroupStatlines computes the Statline section's own (unprefixed)
-    // loadout labels separately via CompressLoadoutLabels directly, sharing DistinguishingLabels.
-    internal static Dictionary<(string ComponentName, string StatlineName, int LoadoutIndex), string>
-        BuildLoadoutLabelLookup(
-            IReadOnlyList<AggregateStatlineEntry> statlines)
-    {
-        var lookup = new Dictionary<(string, string, int), string>();
-        foreach (var entry in statlines)
-        {
-            if (entry.Loadouts.Count <= 1)
-            {
-                lookup[(entry.ComponentName, entry.StatlineName, -1)] = entry.StatlineName;
-                continue;
-            }
-
-            var distinguishing = DistinguishingLabels(entry.Loadouts);
-            for (var i = 0; i < entry.Loadouts.Count; i++)
-                lookup[(entry.ComponentName, entry.StatlineName, i)] = distinguishing[i].Length > 0
-                    ? $"{entry.StatlineName} w/ {distinguishing[i]}"
-                    : entry.Loadouts[i].DisplayName;
-        }
-
-        return lookup;
-    }
-
-    // Rendering-only grouping over data AttachedUnitAggregator already computed correctly (mirrors
-    // GroupStatlines/StatlineBlockViewModel's precedent - the domain retains ungrouped, per-
-    // ModelLine provenance; only the display grouping is page-layer work). Groups Contributions by
-    // (ComponentName, StatlineName) in first-seen order. Every contribution always gets its own raw
-    // row (SelectKey set, GroupKey shared with its siblings) - client-side filtering needs this
-    // granularity regardless of whether the group visually merges. When a group's contributions all
-    // share the same PerModelAttacks and there's more than one of them, an additional merged row
-    // (SelectKey null) is emitted alongside the raw rows: the merged row is what renders by default
-    // (matching the pre-selection-filtering shipped behavior exactly), and only gives way to its raw
-    // siblings once the client detects the group's selection state has diverged - see live-play.js.
-    // A group of exactly one contribution never gets a merged row (nothing to merge - its lone raw
-    // row already is the single rendered row, matching the pre-existing "single contribution still
-    // renders as one row" behavior). Label is StatlineName for a merged row (matches the validated
-    // UI shape, and accepts the same known limitation as ICombatUnit.Name's duplicate-leader case:
-    // two components sharing a statline name would render identically-labeled rows); a raw row's
-    // Label is looked up per its own (ComponentName, StatlineName, LoadoutIndex) so a split-out row
-    // shows its distinguishing-weapons loadout label rather than the bare statline name.
+    // Groups contributions by (ComponentName, StatlineName). Every contribution gets a raw line for
+    // selection filtering; a group of several that agree on Attacks also gets a merged line, which
+    // the page shows instead, its count following the selection. Every line is labelled with its
+    // Models line name.
     internal static IReadOnlyList<WeaponContributionRow> BuildContributionBreakdown(
-        AggregateWeaponEntry entry,
-        IReadOnlyDictionary<(string ComponentName, string StatlineName, int LoadoutIndex), string> loadoutLabels)
+        AggregateWeaponEntry entry)
     {
         var groupWidePairs = ResolveGroupWideAttacksPairs(entry.Contributions);
 
@@ -443,10 +482,8 @@ public class LivePlayModel(
 
             foreach (var c in group)
             {
-                var label = loadoutLabels.GetValueOrDefault((c.ComponentName, c.StatlineName, c.LoadoutIndex),
-                    c.StatlineName);
                 rows.Add(new WeaponContributionRow(
-                    Label: label,
+                    Label: c.StatlineName,
                     Count: c.Count,
                     PerModelAttacks: c.PerModelAttacks,
                     Subtotal: c.PerModelAttacks.Scale(c.Count),
@@ -557,14 +594,9 @@ public class LivePlayModel(
     }
 
     // Single forward scan: a new run starts whenever ComponentName or Statline differs from the
-    // running group's first entry (equivalently, from the immediately preceding entry, since a
-    // group's entries always already match each other) - never a global by-value regroup, only
-    // adjacency in the already-established component/declared-order sequence from BuildStatlines.
-    // Row-bound (StatlineName != null) abilities attach to whichever run contains a matching
-    // (ComponentName, StatlineName) entry, split into ModelAbilities/UnitAbilities by Scope.
+    // preceding entry - never a global by-value regroup.
     private static IReadOnlyList<StatlineBlockViewModel> GroupStatlines(
-        IReadOnlyList<AggregateStatlineEntry> statlines, IReadOnlyList<AggregateAbilityEntry> abilities,
-        bool isBattleShocked, ValueProvenanceBuilder provenance)
+        IReadOnlyList<AggregateStatlineEntry> statlines, bool isBattleShocked, ValueProvenanceBuilder provenance)
     {
         var groups = new List<List<AggregateStatlineEntry>>();
 
@@ -586,8 +618,6 @@ public class LivePlayModel(
         return groups.Select(g => new StatlineBlockViewModel(
                 Entries: g,
                 LoadoutLabels: g.Select(entry => CompressLoadoutLabels(entry.Loadouts)).ToList(),
-                ModelAbilities: RowBoundAbilities(g, abilities, AbilityScope.Model),
-                UnitAbilities: RowBoundAbilities(g, abilities, AbilityScope.Unit),
                 Provenance: provenance.ForStatlineRun(g, isBattleShocked)))
             .ToList();
     }
@@ -633,10 +663,7 @@ public class LivePlayModel(
     // weapon must keep that one extra copy visible. Weapons and ability names are reduced as two
     // independent multisets (never merged into one pool - a weapon and an ability could
     // coincidentally share a name) and their distinguishing results joined into one label, weapons
-    // first. This is the raw signal before any DisplayName/StatlineName fallback is applied - shared
-    // by CompressLoadoutLabels (which applies the fallback) and BuildLoadoutLabelLookup (which needs
-    // to tell a genuine weapon/ability attribute apart from a fallback identity name to decide its
-    // own "{StatlineName} w/ ..." wrapping).
+    // first. CompressLoadoutLabels applies the DisplayName fallback on top.
     private static IReadOnlyList<string> DistinguishingLabels(IReadOnlyList<ModelLineLoadout> loadouts)
     {
         var sharedWeapons = SharedCounts(loadouts.Select(l => l.Weapons));
@@ -710,124 +737,6 @@ public class LivePlayModel(
                 yield return item;
         }
     }
-
-    private static IReadOnlyList<Ability> RowBoundAbilities(
-        List<AggregateStatlineEntry> runEntries, IReadOnlyList<AggregateAbilityEntry> abilities, AbilityScope scope) =>
-        abilities
-            .Where(a => a.Ability.Scope == scope && a.StatlineName != null)
-            .Where(a => runEntries.Any(e => e.ComponentName == a.ComponentName && e.StatlineName == a.StatlineName))
-            .Select(a => a.Ability)
-            .ToList();
-
-    // Component-wide (Datasheet-sourced, StatlineName == null, ComponentName set) abilities span
-    // every run belonging to their component - from the index of that component's first rendered
-    // run through its last. A ComponentName-null entry (deduplicated Core Rule ability, see
-    // BuildWholeUnitAbilitySpans) is excluded here - it belongs to no single component, so it has
-    // no per-component run range to compute.
-    //
-    // When a component's span covers exactly one run (FirstRunIndex == LastRunIndex), that run's
-    // own row-bound abilities (StatlineBlockViewModel.ModelAbilities/UnitAbilities) would
-    // otherwise render at the identical grid coordinates as this span - two independently
-    // positioned cells occupying the same area, one painting over the other. Without the fix below,
-    // the Impulsor's row-bound "Shield Dome" (its only statline row) would be invisible behind its
-    // own component-wide "Transport"/"Assault Vehicle"/etc cell. Fixed by
-    // absorbing that single run's row-bound abilities into this span instead of rendering them
-    // separately - returned alongside an adjusted copy of statlineBlocks with that run's own
-    // ability lists cleared, so the caller's final Statlines never render the now-redundant
-    // row-bound cell. A multi-row span is left alone - its grid-row range strictly contains, but
-    // is never identical to, any one row-bound cell's range, so the two nest visually rather than
-    // colliding.
-    private static (IReadOnlyList<StatlineBlockViewModel> AdjustedBlocks, IReadOnlyList<ComponentAbilitySpanViewModel>
-        Spans) BuildComponentAbilitySpans(
-            IReadOnlyList<StatlineBlockViewModel> statlineBlocks, IReadOnlyList<AggregateAbilityEntry> abilities)
-    {
-        var spans = abilities
-            .Where(a => a.StatlineName == null && a.ComponentName != null)
-            .GroupBy(a => a.ComponentName)
-            .Select(group =>
-            {
-                var runIndices = statlineBlocks
-                    .Select((block, index) => (block, index))
-                    .Where(x => x.block.Entries[0].ComponentName == group.Key)
-                    .Select(x => x.index)
-                    .ToList();
-
-                var firstRun = runIndices.Min();
-                var lastRun = runIndices.Max();
-                var absorbsRowBound = firstRun == lastRun;
-                var rowBoundModel = absorbsRowBound ? statlineBlocks[firstRun].ModelAbilities : [];
-                var rowBoundUnit = absorbsRowBound ? statlineBlocks[firstRun].UnitAbilities : [];
-
-                return new ComponentAbilitySpanViewModel(
-                    FirstRunIndex: firstRun,
-                    LastRunIndex: lastRun,
-                    ModelAbilities:
-                    [
-                        .. rowBoundModel,
-                        .. group.Where(a => a.Ability.Scope == AbilityScope.Model).Select(a => a.Ability)
-                    ],
-                    UnitAbilities:
-                    [.. rowBoundUnit, .. group.Where(a => a.Ability.Scope == AbilityScope.Unit).Select(a => a.Ability)],
-                    IsFullyDead: runIndices.All(i => statlineBlocks[i].IsFullyDead));
-            })
-            .ToList();
-
-        var absorbedRunIndices = spans.Where(s => s.FirstRunIndex == s.LastRunIndex).Select(s => s.FirstRunIndex)
-            .ToHashSet();
-        var adjustedBlocks = statlineBlocks
-            .Select((block, index) => absorbedRunIndices.Contains(index)
-                ? block with { ModelAbilities = [], UnitAbilities = [] }
-                : block)
-            .ToList();
-
-        return (adjustedBlocks, spans);
-    }
-
-    // Every ComponentName-null entry (an Army Rule promotion - AttachedUnitAggregator.
-    // PromoteArmyRuleAbilities - or, since apply-detachment-rule-keyword-targets, an
-    // InboundAbilities-sourced entry) belongs to no single component, so - unlike
-    // BuildComponentAbilitySpans, which genuinely has one span per component - there is no
-    // meaningful key to split multiple such abilities across separate cells by: they all render
-    // stacked in ONE cell, the same "one cell holding a list of ability lines" shape a single
-    // component's own Datasheet-abilities cell already uses. Deduped by Ability.Name first (keeps
-    // the pre-existing safety net against two raw entries somehow sharing an identical name -
-    // PromoteArmyRuleAbilities already guarantees this for its own Army Rule source, but a second,
-    // independent source isn't deduped against it) before flattening into the one merged list -
-    // returns an empty list, not a one-element list of an empty span, when there is nothing to
-    // show, so callers never need to distinguish those two states. IsFullyDead is true only once
-    // every component named by ANY contained entry's own ContributingComponentNames (the union
-    // across all of them) is itself fully dead - the cell stays visible as long as at least one of
-    // its contained abilities is still relevant.
-    private static IReadOnlyList<WholeUnitAbilitySpanViewModel> BuildWholeUnitAbilitySpans(
-        IReadOnlyList<StatlineBlockViewModel> statlineBlocks, IReadOnlyList<AggregateAbilityEntry> abilities)
-    {
-        var wholeUnitEntries = abilities
-            .Where(a => a.ComponentName == null)
-            .GroupBy(a => a.Ability.Name, StringComparer.OrdinalIgnoreCase)
-            .Select(group => group.First())
-            .ToList();
-
-        if (wholeUnitEntries.Count == 0)
-            return [];
-
-        var contributingComponents = wholeUnitEntries
-            .SelectMany(a => a.ContributingComponentNames)
-            .ToHashSet(StringComparer.OrdinalIgnoreCase);
-
-        var isFullyDead = statlineBlocks
-            .Where(block => contributingComponents.Contains(block.Entries[0].ComponentName))
-            .All(block => block.IsFullyDead);
-
-        return
-        [
-            new WholeUnitAbilitySpanViewModel(
-                ModelAbilities: wholeUnitEntries.Where(a => a.Ability.Scope == AbilityScope.Model)
-                    .Select(a => a.Ability).ToList(),
-                UnitAbilities: wholeUnitEntries.Where(a => a.Ability.Scope == AbilityScope.Unit)
-                    .Select(a => a.Ability).ToList(),
-                IsFullyDead: isFullyDead)
-        ];
-    }
 }
 
 /// <summary>Identifies one model-line - or one specific loadout within a multi-loadout statline
@@ -852,9 +761,8 @@ public sealed record CasualtyAdjustment(CasualtyCoordinate Coordinate, int Remai
 /// loadout.</summary>
 public sealed record UnitStatusAdjustment(int UnitIndex, bool IsHalfStrength, bool IsBattleShocked);
 
-/// <summary>One entry in a phase/turn-sync request: the new current selection.
-/// <see cref="Phase"/> null represents a row-label
-/// selection (see <see cref="ProbHammer.Core.Domain.Roster.PhaseTurnSelection"/>).</summary>
+/// <summary>One entry in a phase/turn-sync request: the new current selection. A null
+/// <see cref="Phase"/> is read as Command (see <see cref="LivePlayModel.Normalize"/>).</summary>
 public sealed record PhaseTurnAdjustment(GameTurn Turn, GamePhase? Phase);
 
 /// <summary>One unit's player-set activation of one ability's conditions: the activated condition texts
@@ -878,13 +786,12 @@ public sealed record LivePlaySyncRequest(
     PhaseTurnAdjustment? PhaseTurnAdjustment = null,
     List<ActivationAdjustment>? ActivationAdjustments = null);
 
-/// <summary>Which of a unit block's four independently-collapsible sections
-/// (<c>_UnitBlock.cshtml</c>'s own <c>data-section</c> values - see
-/// <see cref="LivePlayModel.SectionName"/>) the phase/turn relevance table governs. Never
-/// the Army Header's own Rules/All Keywords sections, which this capability does not touch.</summary>
+/// <summary>A unit block's independently collapsible sections (<c>data-section</c> values, see
+/// <see cref="LivePlayModel.SectionName"/>).</summary>
 public enum UnitBlockSection
 {
-    Statline,
+    Models,
+    Abilities,
     Ranged,
     Melee,
     Keywords
@@ -902,15 +809,11 @@ public sealed record LivePlaySyncResponse(Dictionary<int, string> Fragments, Lis
 /// rendered stat-tile. <see cref="Entries"/> is never empty - every group is seeded with at least
 /// one entry at creation. <see cref="LoadoutLabels"/> is parallel to <see cref="Entries"/> - each
 /// element is that entry's own <c>Loadouts</c> compressed to their distinguishing weapons via
-/// <see cref="LivePlayModel.CompressLoadoutLabels"/>, in the same order. <see cref="ModelAbilities"/>/
-/// <see cref="UnitAbilities"/> are the row-bound (ModelLine-sourced) abilities matching this
-/// specific run. <see cref="Provenance"/> holds each highlighted tile's popover content, keyed by
+/// <see cref="LivePlayModel.CompressLoadoutLabels"/>, in the same order. <see cref="Provenance"/> holds each highlighted tile's popover content, keyed by
 /// <see cref="LivePlayModel.ScalarStatlineFieldOrder"/>'s field names plus "InSv" and "FNP".</summary>
 public sealed record StatlineBlockViewModel(
     IReadOnlyList<AggregateStatlineEntry> Entries,
     IReadOnlyList<IReadOnlyList<string>> LoadoutLabels,
-    IReadOnlyList<Ability> ModelAbilities,
-    IReadOnlyList<Ability> UnitAbilities,
     IReadOnlyDictionary<string, ValueProvenance>? Provenance = null)
 {
     public Statline Statline => Entries[0].Statline;
@@ -924,35 +827,18 @@ public sealed record StatlineBlockViewModel(
     public ValueProvenance? ProvenanceFor(string field) => Provenance?.GetValueOrDefault(field);
 }
 
-/// <summary>A Datasheet-sourced (component-wide) ability group, rendered once beside the first of
-/// its component's rendered runs and visually spanning through the last. <see cref="IsFullyDead"/>
-/// is true only once every run within [<see cref="FirstRunIndex"/>, <see cref="LastRunIndex"/>] is
-/// itself fully dead - computed once in <see cref="LivePlayModel.BuildComponentAbilitySpans"/>
-/// (which already has the full statline-block list in scope) rather than as a self-computed
-/// property, since this record has no direct reference to the runs it spans.</summary>
-public sealed record ComponentAbilitySpanViewModel(
-    int FirstRunIndex,
-    int LastRunIndex,
-    IReadOnlyList<Ability> ModelAbilities,
-    IReadOnlyList<Ability> UnitAbilities,
-    bool IsFullyDead);
+/// <summary>One Abilities section row: its source tag ("All", a component or an entry), the ability,
+/// and whether every model-line it belongs to is gone.</summary>
+public sealed record AbilityRowViewModel(string Tag, Ability Ability, bool IsDead);
 
-/// <summary>Every ComponentName-null ability (see AggregateAbilityEntry.ComponentName == null - a
-/// deduplicated Army Rule promotion and/or, since apply-detachment-rule-keyword-targets, an
-/// InboundAbilities-sourced entry) on one AttachedUnit, merged into a single cell - belongs to no
-/// single component, rendered in its own dedicated grid row above every component's statline rows
-/// (never spanning through them, unlike ComponentAbilitySpanViewModel). Unlike
-/// ComponentAbilitySpanViewModel (one instance per component), at most one instance of this record
-/// is ever built for a given unit (see <see cref="LivePlayModel.BuildWholeUnitAbilitySpans"/>) -
-/// <see cref="ModelAbilities"/>/<see cref="UnitAbilities"/> stack every contained ability's own line
-/// within that one cell, the same shape a single component's own Datasheet-abilities cell already
-/// uses. <see cref="IsFullyDead"/> is true only once every component named by any contained
-/// ability's own ContributingComponentNames (the union across all of them) has no present statline
-/// block left.</summary>
-public sealed record WholeUnitAbilitySpanViewModel(
-    IReadOnlyList<Ability> ModelAbilities,
-    IReadOnlyList<Ability> UnitAbilities,
-    bool IsFullyDead);
+/// <summary>One Feel No Pain callout in the Models section. <see cref="Prefix"/> names the part of the
+/// unit it reaches, null when it reaches every run; <see cref="Provenance"/> is null when no ability
+/// has anything to say about it.</summary>
+public sealed record FeelNoPainCalloutViewModel(
+    string? Prefix,
+    string ValueText,
+    ValueProvenance? Provenance,
+    bool IsDead);
 
 /// <summary>One rendered Attacks ability-contribution line (resolve-weapon-attacks-effects) -
 /// either nested under a specific <see cref="WeaponContributionRow"/> (row-bound/partial reach,
@@ -970,7 +856,7 @@ public sealed record AttacksContributionLine(Ability SourceAbility, int Amount, 
 /// always <c>PerModelAttacks.Scale(Count)</c> - safe to render standalone since every row's own
 /// Count/PerModelAttacks are shown right beside it. Raw rows always exist (used by live-play.js for
 /// selection-driven filtering/recompute regardless of whether a visible expand trigger exists for
-/// this weapon - see <see cref="WeaponRowViewModel.ShowsBreakdownTrigger"/>). <see cref="AttacksLines"/>
+/// this weapon - see <see cref="WeaponRowViewModel.ShowsContributionLines"/>). <see cref="AttacksLines"/>
 /// lists every Attacks ability-contribution line nested under this specific row (excluding any
 /// promoted to a group-wide line instead - <see cref="LivePlayModel.BuildContributionBreakdown"/>),
 /// empty when none reach it.</summary>
@@ -995,7 +881,7 @@ public sealed record WeaponContributionRow(
 
 /// <summary>A weapon entry plus its contribution breakdown (always at least one row - see
 /// <see cref="LivePlayModel.BuildContributionBreakdown"/>). <see cref="Breakdown"/> is always
-/// populated regardless of <see cref="ShowsBreakdownTrigger"/>, since live-play.js needs its rows'
+/// populated regardless of <see cref="ShowsContributionLines"/>, since live-play.js needs its rows'
 /// selection keys to filter/recompute this entry even when no user-facing trigger exists for it.
 /// <see cref="Provenance"/> holds each highlighted value's popover content, keyed "A", "Skill", "S", "AP", "D".
 /// <see cref="GroupWideAttacksLines"/>
@@ -1017,9 +903,8 @@ public sealed record WeaponRowViewModel(
         Chips ?? [.. Entry.Profile.KeywordsText.Select(t => new KeywordChip(t, ChipKind.Native, []))];
 
     /// <summary>True when the unit has more than one ModelLine in total, or this entry carries a
-    /// recorded Attacks Effect amount, whose ability lines only the breakdown lists per row. A
-    /// changed S/AP/D value is its own popover trigger, so it no longer needs the breakdown.</summary>
-    public bool ShowsBreakdownTrigger =>
+    /// recorded Attacks Effect amount, whose ability lines only the contribution lines list.</summary>
+    public bool ShowsContributionLines =>
         HasMultipleModelLines || Entry.Contributions.Any(c => c.AttacksContributions.Count > 0);
 
     public IReadOnlyList<AttacksContributionLine> GroupWideAttacksLines { get; init; } = GroupWideAttacksLines ?? [];
@@ -1047,8 +932,8 @@ public sealed record UnitBlockViewModel(
     IReadOnlyList<StatlineBlockViewModel> Statlines,
     IReadOnlyList<WeaponRowViewModel> RangedWeapons,
     IReadOnlyList<WeaponRowViewModel> MeleeWeapons,
-    IReadOnlyList<ComponentAbilitySpanViewModel> ComponentAbilitySpans,
-    IReadOnlyList<WholeUnitAbilitySpanViewModel> WholeUnitAbilitySpans,
+    IReadOnlyList<AbilityRowViewModel> Abilities,
+    IReadOnlyList<FeelNoPainCalloutViewModel> FeelNoPainCallouts,
     IReadOnlyList<string> Keywords,
     bool IsSingleModelUnit,
     bool IsAtOrBelowHalfStrength,
@@ -1063,6 +948,10 @@ public sealed record UnitBlockViewModel(
     /// A entry's RemainingCount is already summed across its own loadouts, so checking entries
     /// alone is sufficient - no need to drill into individual Loadouts.</summary>
     public bool HasCasualties => Statlines.Any(block => block.Entries.Any(e => e.RemainingCount != e.InitialCount));
+
+    public int AliveCount => Statlines.Sum(block => block.Entries.Sum(e => e.RemainingCount));
+
+    public int InitialCount => Statlines.Sum(block => block.Entries.Sum(e => e.InitialCount));
 }
 
 /// <summary>Wraps a <see cref="UnitBlockViewModel"/> with its position in
@@ -1073,11 +962,9 @@ public sealed record UnitBlockViewModel(
 /// <see cref="LivePlayModel"/> directly) so the casualty-sync endpoint's own fragment re-render
 /// (<see cref="ProbHammer.Web.Services.LivePlayCasualtyService"/>, which renders
 /// <c>_UnitBlock.cshtml</c> directly rather than through a full page request) can supply it too.
-/// <see cref="ExpandedSections"/> is the current phase/turn selection's
-/// own Expanded set (<see cref="LivePlayModel.ExpandedSections"/>), used to bake each of the four
-/// <c>data-section</c> elements' initial <c>open</c> state - null defaults to "nothing expanded"
-/// (today's unconditional-collapsed behavior), so a pre-existing call site that predates this
-/// feature keeps compiling and rendering unchanged.
+/// <see cref="ExpandedSections"/> is the current phase/turn selection's Expanded set
+/// (<see cref="LivePlayModel.ExpandedSections"/>), baked into each phase-governed section's initial
+/// <c>open</c> state; null expands none of them. Abilities always renders open.
 /// </summary>
 public sealed record UnitBlockRenderModel(
     int UnitIndex,
@@ -1102,11 +989,13 @@ public sealed record ArmyHeaderViewModel(
     IReadOnlyList<ResolvedDetachment> Detachments);
 
 /// <summary>Wraps <see cref="ArmyHeaderViewModel"/> with the <see cref="RuleGlossary"/> the
-/// <c>_ArmyHeader</c> partial needs to build its own popover triggers - mirrors
-/// <see cref="UnitBlockRenderModel"/>'s own "view model + glossary" pairing exactly. Carries no
-/// <c>PhaseTurn</c> field - the phase/turn tracker is rendered directly by <c>LivePlay.cshtml</c>
-/// from <see cref="LivePlayModel.PhaseTurn"/> so it stays visible regardless of the army header's
-/// own (whole-header) collapse state.</summary>
+/// <c>_ArmyHeader</c> partial needs to build its own rule sheet triggers.</summary>
 public sealed record ArmyHeaderRenderModel(
     ArmyHeaderViewModel Header,
     RuleGlossary Glossary);
+
+/// <summary>The Army Sheet's model: the header and one row per unit, in paging order.</summary>
+public sealed record ArmySheetRenderModel(
+    ArmyHeaderViewModel Header,
+    RuleGlossary Glossary,
+    IReadOnlyList<UnitBlockViewModel> Units);

@@ -40,15 +40,16 @@ public class LivePlayWarmindListRenderingTests(WebApplicationFactory<Program> fa
     {
         var html = await LivePlayHtml(factory.WithClassifications(ShieldDome), ImpulsorList(withShieldDome: true));
 
-        html.Should().Contain("<span class=\"stat-label\">InSv</span><span class=\"stat-value\">5+</span>")
+        html.Should().MatchRegex("class=\"stat-cell insv-cell provenance-tile\" data-sheet-target=\"[^\"]+\"><span class=\"stat-label\">InSv</span><span class=\"stat-value\">5\\+</span>")
             .And.Contain(">Shield Dome<");
     }
 
     [Fact]
-    public async Task AnUnchosenShieldDome_GivesNoInSv()
+    public async Task AnUnchosenShieldDome_GivesNoInSv_ShownAsADash()
     {
         var html = await LivePlayHtml(factory.WithClassifications(ShieldDome), ImpulsorList(withShieldDome: false));
 
-        html.Should().NotContain("<span class=\"stat-label\">InSv</span>").And.NotContain(">Shield Dome<");
+        html.Should().Contain("<span class=\"stat-cell insv-cell\"><span class=\"stat-label\">InSv</span><span class=\"stat-value\">–</span></span>")
+            .And.NotContain(">Shield Dome<");
     }
 }

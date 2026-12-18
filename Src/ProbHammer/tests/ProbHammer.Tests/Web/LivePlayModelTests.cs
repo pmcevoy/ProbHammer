@@ -66,16 +66,12 @@ public class LivePlayModelTests
     }
 
     [Fact]
-    public void BuildUnitBlock_RowBindsModelLineAbilities_AndSpansComponentWideAbilitiesAcrossTheirRuns()
+    public void BuildUnitBlock_ListsAbilities_AllFirst_ThenComponentsInModelsOrder_ModelBeforeUnit()
     {
         var statlineA = new Statline(6, 4, 3, 2, 6, 2);
-        var statlineB = new Statline(6, 4, 4, 2, 6, 2); // differs from A by Sv, so Neophyte gets its own run
-        var rowBoundModelAbility = new Ability
-            { Name = "Iron Halo", Text = "...", Scope = AbilityScope.Model, Origin = AbilityOrigin.Intrinsic };
-        var componentWideUnitAbilityA = new Ability
-            { Name = "Righteous Zeal", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic };
-        var componentWideModelAbilityB = new Ability
-            { Name = "SUPPORT", Text = "...", Scope = AbilityScope.Model, Origin = AbilityOrigin.Intrinsic };
+        var statlineB = new Statline(6, 4, 4, 2, 6, 2);
+        Ability Make(string name, AbilityScope scope) =>
+            new() { Name = name, Text = "...", Scope = scope, Origin = AbilityOrigin.Intrinsic };
 
         var view = new AttachedUnitAggregateView(
             Name: "Test Unit",
@@ -84,35 +80,59 @@ public class LivePlayModelTests
             [
                 new AggregateStatlineEntry("Squad A", "Sword Brother", statlineA, 1, 1, []),
                 new AggregateStatlineEntry("Squad A", "Initiate", statlineA, 5, 5, []),
-                new AggregateStatlineEntry("Squad A", "Neophyte", statlineB, 4, 4, []),
                 new AggregateStatlineEntry("Squad B", "Guardian", statlineB, 1, 1, [])
             ],
             Weapons: [],
             Abilities:
             [
-                new AggregateAbilityEntry("Squad A", "Initiate", rowBoundModelAbility),
-                new AggregateAbilityEntry("Squad A", null, componentWideUnitAbilityA),
-                new AggregateAbilityEntry("Squad B", null, componentWideModelAbilityB)
+                new AggregateAbilityEntry("Squad B", null, Make("SUPPORT", AbilityScope.Model)),
+                new AggregateAbilityEntry("Squad A", null, Make("Righteous Zeal", AbilityScope.Unit)),
+                new AggregateAbilityEntry("Squad A", "Initiate", Make("Iron Halo", AbilityScope.Model)),
+                new AggregateAbilityEntry(null, null, Make("Templar Vows", AbilityScope.Unit),
+                    ContributingComponentNames: ["Squad A", "Squad B"])
             ],
             Keywords: new HashSet<string>());
 
         var block = LivePlayModel.BuildUnitBlock(view);
 
-        // Row-bound: "Iron Halo" is tied to "Initiate", which merged into run 0 (Sword
-        // Brother/Initiate) - it appears on that run only, never on run 1 or 2.
-        block.Statlines[0].ModelAbilities.Should().ContainSingle(a => a.Name == "Iron Halo");
-        block.Statlines[1].ModelAbilities.Should().BeEmpty();
-        block.Statlines[2].ModelAbilities.Should().BeEmpty();
+        block.Abilities.Select(a => (a.Tag, a.Ability.Name)).Should().Equal(
+            ("All", "Templar Vows"),
+            ("Initiate", "Iron Halo"),
+            ("Squad A", "Righteous Zeal"),
+            ("Squad B", "SUPPORT"));
+        block.Abilities.Should().OnlyContain(a => !a.IsDead);
+    }
 
-        // Component-wide: Squad A occupies runs 0-1 (Sword Brother/Initiate, then Neophyte) -
-        // "Righteous Zeal" spans that whole range, not just run 0.
-        block.ComponentAbilitySpans.Should().ContainSingle(s =>
-            s.FirstRunIndex == 0 && s.LastRunIndex == 1 && s.UnitAbilities.Single().Name == "Righteous Zeal");
+    [Fact]
+    public void BuildUnitBlock_AnAbilityRowIsDead_OnlyOnceEveryModelLineItBelongsToIsGone()
+    {
+        var statline = new Statline(6, 4, 3, 2, 6, 2);
+        Ability Make(string name) =>
+            new() { Name = name, Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic };
 
-        // Squad B occupies only run 2 (Guardian) - "SUPPORT" spans just that single run, routed
-        // into ModelAbilities per its Scope.
-        block.ComponentAbilitySpans.Should().ContainSingle(s =>
-            s.FirstRunIndex == 2 && s.LastRunIndex == 2 && s.ModelAbilities.Single().Name == "SUPPORT");
+        var view = new AttachedUnitAggregateView(
+            Name: "Test Unit",
+            IsAttachedUnit: true,
+            Statlines:
+            [
+                new AggregateStatlineEntry("Marshal", "Marshal", statline, 0, 1, []),
+                new AggregateStatlineEntry("Crusader Squad", "Initiate", new Statline(6, 4, 3, 1, 7, 2), 3, 5, [])
+            ],
+            Weapons: [],
+            Abilities:
+            [
+                new AggregateAbilityEntry("Marshal", null, Make("Inspirational Exemplar")),
+                new AggregateAbilityEntry("Crusader Squad", null, Make("Righteous Zeal")),
+                new AggregateAbilityEntry(null, null, Make("Templar Vows"),
+                    ContributingComponentNames: ["Marshal", "Crusader Squad"])
+            ],
+            Keywords: new HashSet<string>());
+
+        var rows = LivePlayModel.BuildUnitBlock(view).Abilities.ToDictionary(a => a.Ability.Name, a => a.IsDead);
+
+        rows["Inspirational Exemplar"].Should().BeTrue();
+        rows["Righteous Zeal"].Should().BeFalse();
+        rows["Templar Vows"].Should().BeFalse();
     }
 
     private static Ability TestAbility(string name) =>
@@ -456,7 +476,7 @@ public class LivePlayModelTests
     }
 
     [Fact]
-    public void BuildUnitBlock_SingleModelLineUnit_OnlyAnAttacksContributionShowsABreakdownTrigger()
+    public void BuildUnitBlock_SingleModelLineUnit_OnlyAnAttacksContributionShowsContributionLines()
     {
         var source = TestAbility("Source");
         var strengthOnly = new MeleeWeapon("Power sword", A: 3, Ws: 3,
@@ -470,8 +490,8 @@ public class LivePlayModelTests
 
         var block = LivePlayModel.BuildUnitBlock(TestView(null, WeaponEntry(strengthOnly), attacksEntry));
 
-        block.MeleeWeapons.Single(w => w.Entry.Profile.Name == "Power sword").ShowsBreakdownTrigger.Should().BeFalse();
-        block.MeleeWeapons.Single(w => w.Entry.Profile.Name == "Combat knife").ShowsBreakdownTrigger.Should().BeTrue();
+        block.MeleeWeapons.Single(w => w.Entry.Profile.Name == "Power sword").ShowsContributionLines.Should().BeFalse();
+        block.MeleeWeapons.Single(w => w.Entry.Profile.Name == "Combat knife").ShowsContributionLines.Should().BeTrue();
     }
 
     [Fact]
@@ -483,16 +503,14 @@ public class LivePlayModelTests
         // "Bolt Pistol" (x1), which is structurally EqualityKey-equal (same Skill/S/Ap/D/Pistol)
         // and so merges into the same AggregateWeaponEntry from a different component. The
         // uniform Initiate group now always emits its merged row (SelectKey null) *and* its two raw
-        // per-loadout rows (SelectKey set, Label the compressed distinguishing weapon) - the raw
+        // per-loadout rows (SelectKey set, Label the model's own name) - the raw
         // rows exist for live-play.js's selection filtering even though they stay hidden by default
         // whenever the group's loadouts currently agree (see live-play.js recomputeWeaponRow).
         var view = AttachedUnitAggregator.Build(Units.CrusaderSquad_Helbrecht_Ancient(),
             AbilityClassificationCatalogue.Empty);
         var boltPistol = view.Weapons.Single(w =>
             w.Profile.Name.Equals("Bolt pistol", StringComparison.OrdinalIgnoreCase));
-        var loadoutLabels = LivePlayModel.BuildLoadoutLabelLookup(view.Statlines);
-
-        var breakdown = LivePlayModel.BuildContributionBreakdown(boltPistol, loadoutLabels);
+        var breakdown = LivePlayModel.BuildContributionBreakdown(boltPistol);
 
         breakdown.Should().BeEquivalentTo(
         [
@@ -500,9 +518,9 @@ public class LivePlayModelTests
                 "Crusader Squad::Neophyte", "Crusader Squad::Neophyte"),
             new WeaponContributionRow("Initiate", 5, DiceExpression.Fixed(1), DiceExpression.Fixed(5),
                 "Crusader Squad::Initiate", null),
-            new WeaponContributionRow("Initiate w/ Power fist", 2, DiceExpression.Fixed(1), DiceExpression.Fixed(2),
+            new WeaponContributionRow("Initiate", 2, DiceExpression.Fixed(1), DiceExpression.Fixed(2),
                 "Crusader Squad::Initiate", "Crusader Squad::Initiate::0"),
-            new WeaponContributionRow("Initiate w/ Astartes chainsword", 3, DiceExpression.Fixed(1),
+            new WeaponContributionRow("Initiate", 3, DiceExpression.Fixed(1),
                 DiceExpression.Fixed(3),
                 "Crusader Squad::Initiate", "Crusader Squad::Initiate::1"),
             new WeaponContributionRow("Crusade Ancient", 1, DiceExpression.Fixed(1), DiceExpression.Fixed(1),
@@ -528,7 +546,7 @@ public class LivePlayModelTests
                 new WeaponContribution("Squad A", "Initiate", 1, DiceExpression.Fixed(5), "Test Weapon")
             ]);
 
-        var breakdown = LivePlayModel.BuildContributionBreakdown(entry, EmptyLoadoutLabels);
+        var breakdown = LivePlayModel.BuildContributionBreakdown(entry);
 
         breakdown.Should().BeEquivalentTo(
         [
@@ -553,7 +571,7 @@ public class LivePlayModelTests
             Contributions:
             [new WeaponContribution("Squad A", "Sword Brother", 3, DiceExpression.Fixed(1), "Test Weapon")]);
 
-        var breakdown = LivePlayModel.BuildContributionBreakdown(entry, EmptyLoadoutLabels);
+        var breakdown = LivePlayModel.BuildContributionBreakdown(entry);
 
         breakdown.Should().BeEquivalentTo(
         [
@@ -581,7 +599,7 @@ public class LivePlayModelTests
                 new WeaponContribution("Squad A", "Gunner", 1, DiceExpression.Fixed(3), "Test Weapon")
             ]);
 
-        var breakdown = LivePlayModel.BuildContributionBreakdown(entry, EmptyLoadoutLabels);
+        var breakdown = LivePlayModel.BuildContributionBreakdown(entry);
 
         var trooperRow = breakdown.Single(r => r.Label == "Trooper");
         trooperRow.AttacksLines.Should().ContainSingle(l =>
@@ -612,7 +630,7 @@ public class LivePlayModelTests
         groupWideLines.Should().ContainSingle(l =>
             l.SourceAbility.Name == "Aura Buff" && l.Amount == 1 && l.Count == 4);
 
-        var breakdown = LivePlayModel.BuildContributionBreakdown(entry, EmptyLoadoutLabels);
+        var breakdown = LivePlayModel.BuildContributionBreakdown(entry);
         breakdown.Should().OnlyContain(r => r.AttacksLines.Count == 0);
     }
 
@@ -638,7 +656,7 @@ public class LivePlayModelTests
         // Not group-wide: it reaches 2 of 3 contributions, so no group-wide line is rendered.
         LivePlayModel.BuildGroupWideAttacksLines(entry).Should().BeEmpty();
 
-        var breakdown = LivePlayModel.BuildContributionBreakdown(entry, EmptyLoadoutLabels);
+        var breakdown = LivePlayModel.BuildContributionBreakdown(entry);
         breakdown.Single(r => r.Label == "Trooper").AttacksLines.Should().ContainSingle(l => l.Amount == 1);
         breakdown.Single(r => r.Label == "Gunner").AttacksLines.Should().ContainSingle(l => l.Amount == 1);
         breakdown.Single(r => r.Label == "Sarge").AttacksLines.Should().BeEmpty();
@@ -662,7 +680,7 @@ public class LivePlayModelTests
                 new WeaponContribution("Squad A", "Initiate", 1, DiceExpression.Fixed(1), "Test Weapon")
             ]);
 
-        var breakdown = LivePlayModel.BuildContributionBreakdown(entry, EmptyLoadoutLabels);
+        var breakdown = LivePlayModel.BuildContributionBreakdown(entry);
 
         // No merged row: both share PerModelAttacks but disagree on AttacksContributions.
         breakdown.Should().HaveCount(2);
@@ -696,8 +714,8 @@ public class LivePlayModelTests
 
         var block = LivePlayModel.BuildUnitBlock(view);
 
-        block.MeleeWeapons.Single(w => w.Entry.Profile.Name == "Power sword").ShowsBreakdownTrigger.Should().BeTrue();
-        block.MeleeWeapons.Single(w => w.Entry.Profile.Name == "Combat knife").ShowsBreakdownTrigger.Should().BeFalse();
+        block.MeleeWeapons.Single(w => w.Entry.Profile.Name == "Power sword").ShowsContributionLines.Should().BeTrue();
+        block.MeleeWeapons.Single(w => w.Entry.Profile.Name == "Combat knife").ShowsContributionLines.Should().BeFalse();
     }
 
     [Fact]
@@ -715,9 +733,9 @@ public class LivePlayModelTests
                 "Crusader Squad::Neophyte", "Crusader Squad::Neophyte"),
             new WeaponContributionRow("Initiate", 5, DiceExpression.Fixed(1), DiceExpression.Fixed(5),
                 "Crusader Squad::Initiate", null),
-            new WeaponContributionRow("Initiate w/ Power fist", 2, DiceExpression.Fixed(1), DiceExpression.Fixed(2),
+            new WeaponContributionRow("Initiate", 2, DiceExpression.Fixed(1), DiceExpression.Fixed(2),
                 "Crusader Squad::Initiate", "Crusader Squad::Initiate::0"),
-            new WeaponContributionRow("Initiate w/ Astartes chainsword", 3, DiceExpression.Fixed(1),
+            new WeaponContributionRow("Initiate", 3, DiceExpression.Fixed(1),
                 DiceExpression.Fixed(3),
                 "Crusader Squad::Initiate", "Crusader Squad::Initiate::1"),
             new WeaponContributionRow("Crusade Ancient", 1, DiceExpression.Fixed(1), DiceExpression.Fixed(1),
@@ -744,19 +762,17 @@ public class LivePlayModelTests
     }
 
     [Fact]
-    public void OnGet_HidesBreakdownTrigger_ForAnyWeapon_WhenUnitHasOnlyOneModelLineTotal()
+    public void OnGet_HidesContributionLines_ForAnyWeapon_WhenUnitHasOnlyOneModelLineTotal()
     {
         // Impulsor is a single-model, single-ModelLine Unit - there's no second source any of its
-        // weapons could be distinguished from, so no weapon on it should ever show a clickable
-        // expand trigger. Breakdown itself still has one raw row per weapon (its own SelectKey) -
-        // that data isn't gated by ShowsBreakdownTrigger, since selection-scoped filtering still
-        // needs it even for a unit with only one addressable statline.
+        // weapons could be distinguished from, so no weapon shows contribution lines. Breakdown
+        // still has one raw row per weapon, since selection filtering needs its SelectKey.
         var units = LivePlayModel.BuildUnitBlocks(View.Roster(), AbilityClassificationCatalogue.Empty);
 
         var unit = units.Single(u => u.Name == "Impulsor");
 
-        unit.RangedWeapons.Should().OnlyContain(w => !w.ShowsBreakdownTrigger && w.Breakdown.Count == 1);
-        unit.MeleeWeapons.Should().OnlyContain(w => !w.ShowsBreakdownTrigger && w.Breakdown.Count == 1);
+        unit.RangedWeapons.Should().OnlyContain(w => !w.ShowsContributionLines && w.Breakdown.Count == 1);
+        unit.MeleeWeapons.Should().OnlyContain(w => !w.ShowsContributionLines && w.Breakdown.Count == 1);
     }
 
     [Fact]
@@ -870,42 +886,6 @@ public class LivePlayModelTests
         var labels = LivePlayModel.CompressLoadoutLabels(loadouts);
 
         labels.Should().Equal("Plague Champion", "Plague Marine w/ boltgun");
-    }
-
-    [Fact]
-    public void BuildLoadoutLabelLookup_UsesTheBareDisplayName_ForAFallbackLoadout_NotARedundantWSuffix()
-    {
-        var statline = new Statline(6, 6, 2, 3, 6, 4);
-        var entry = new AggregateStatlineEntry("Custodian Wardens", "Custodian Warden", statline, 5, 5,
-        [
-            new ModelLineLoadout("", ["Guardian Spear", "Guardian Spear"], 4, 4, [], "Custodian Warden"),
-            new ModelLineLoadout("", ["Guardian Spear", "Guardian Spear"], 1, 1, ["Vexilla"], "Custodian Warden")
-        ]);
-
-        var lookup = LivePlayModel.BuildLoadoutLabelLookup([entry]);
-
-        lookup[("Custodian Wardens", "Custodian Warden", 0)].Should().Be("Custodian Warden");
-        lookup[("Custodian Wardens", "Custodian Warden", 1)].Should().Be("Custodian Warden w/ Vexilla");
-    }
-
-    [Fact]
-    public void BuildLoadoutLabelLookup_UsesEachLoadoutsOwnDisplayNameStandalone_WhenNothingDistinguishesEither()
-    {
-        // Reproduces the real Death Guard bug at the weapon-breakdown-row layer: neither loadout's
-        // weapons/abilities distinguish it, so each row must read its own DisplayName plainly - never
-        // "Plague Marine w/ Plague Champion", since DisplayName is already a complete identity, not
-        // an attribute of the bare statline name.
-        var statline = new Statline(5, 6, 3, 2, 6, 2);
-        var entry = new AggregateStatlineEntry("Plague Marines", "Plague Marine", statline, 5, 5,
-        [
-            new ModelLineLoadout("", ["Boltgun", "Plague knives"], 1, 1, [], "Plague Champion"),
-            new ModelLineLoadout("", ["Boltgun", "Plague knives"], 4, 4, [], "Plague Marine w/ boltgun")
-        ]);
-
-        var lookup = LivePlayModel.BuildLoadoutLabelLookup([entry]);
-
-        lookup[("Plague Marines", "Plague Marine", 0)].Should().Be("Plague Champion");
-        lookup[("Plague Marines", "Plague Marine", 1)].Should().Be("Plague Marine w/ boltgun");
     }
 
     [Fact]
@@ -1066,11 +1046,4 @@ public class LivePlayModelTests
         rebuilt[0].View.Statlines.Single(s => s.StatlineName == "Neophyte").RemainingCount.Should().Be(2);
         rebuilt[0].Unit.IsBattleShocked.Should().BeTrue();
     }
-
-    // Synthetic BuildContributionBreakdown tests construct WeaponContribution directly, with no
-    // backing AggregateStatlineEntry/Loadouts data to look a compressed label up from - an empty
-    // lookup falls back to each contribution's own StatlineName (GetValueOrDefault), matching what
-    // these tests already expect for their Label assertions.
-    private static readonly IReadOnlyDictionary<(string ComponentName, string StatlineName, int LoadoutIndex), string>
-        EmptyLoadoutLabels = new Dictionary<(string, string, int), string>();
 }

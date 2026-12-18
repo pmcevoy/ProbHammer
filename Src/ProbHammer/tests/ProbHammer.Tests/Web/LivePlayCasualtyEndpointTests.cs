@@ -44,7 +44,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         var body = await response.Content.ReadFromJsonAsync<LivePlaySyncResponse>(TestContext.Current
             .CancellationToken);
         body!.Fragments.Should().ContainKey(0);
-        body.Fragments[0].Should().Contain("Neophytes").And.Contain("(2/8)");
+        body.Fragments[0].Should().Contain("Neophytes").And.Contain(">2/8</button>");
         body.ForcedSections.Should().BeEmpty(); // no PhaseTurnAdjustment in this request
     }
 
@@ -136,7 +136,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
 
         var body = await response.Content.ReadFromJsonAsync<LivePlaySyncResponse>(TestContext.Current
             .CancellationToken);
-        body!.Fragments[0].Should().Contain("(2/8)").And.Contain("status-glyph-battleshock is-active");
+        body!.Fragments[0].Should().Contain(">2/8</button>").And.Contain("status-glyph-battleshock is-active");
     }
 
     [Fact]
@@ -155,16 +155,15 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
         var body = await response.Content.ReadFromJsonAsync<LivePlaySyncResponse>(TestContext.Current
             .CancellationToken);
         body!.Fragments.Should().NotBeEmpty(); // every unit in the roster, not just an adjusted one
-        body.ForcedSections.Should().BeEquivalentTo(["statline", "ranged", "melee", "keywords"]);
+        body.ForcedSections.Should().BeEquivalentTo(["models", "ranged", "melee", "keywords"]);
 
         // The selection persists across a subsequent request with no adjustment of its own -
-        // reflected in the just-rendered fragment's own baked-in disclosure state (Their Turn/Fight
-        // expands Statline and Melee).
+        // the reloaded page's tracker shows it.
         var reloadResponse = await client.GetAsync("/LivePlay", TestContext.Current.CancellationToken);
         reloadResponse.EnsureSuccessStatusCode();
         var html = await reloadResponse.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
-        Regex.IsMatch(html, "class=\"phase-turn-cell is-active\"\\s+data-turn=\"theirs\"\\s+data-phase=\"fight\"")
-            .Should().BeTrue();
+        html.Should().Contain("class=\"phase-turn-toggle\" data-turn=\"theirs\"")
+            .And.Contain("class=\"phase-turn-cell is-active\" data-phase=\"fight\"");
     }
 
     private async Task<LivePlaySyncResponse> SyncAsync(HttpClient client, LivePlaySyncRequest request)
@@ -215,7 +214,7 @@ public class LivePlayCasualtyEndpointTests : IClassFixture<WebApplicationFactory
             new PhaseTurnAdjustment(GameTurn.Mine, GamePhase.Shooting)));
 
         body.Fragments.Count.Should().BeGreaterThan(1);
-        body.Fragments[0].Should().Contain("(2/8)").And.Contain("status-glyph-battleshock is-active");
+        body.Fragments[0].Should().Contain(">2/8</button>").And.Contain("status-glyph-battleshock is-active");
     }
 
     [Fact]

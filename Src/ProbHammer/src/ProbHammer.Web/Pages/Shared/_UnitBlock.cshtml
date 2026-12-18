@@ -6,25 +6,12 @@
     var unit = Model.Unit;
     var i = Model.UnitIndex;
     var glossary = Model.Glossary;
-
-    // The current phase/turn selection's own Expanded set - see LivePlayModel.ExpandedSections.
-    // Null (a pre-existing call site that predates this feature) defaults to "nothing expanded",
-    // matching this page's original unconditional-collapsed markup.
     var expandedSections = Model.ExpandedSections ?? new HashSet<UnitBlockSection>();
 
-    // Popover trigger/panel building (ability names, resolvable weapon-keyword chips, and nested
-    // [BRACKET] references reached from either one's own text) is extracted into RulePopoverRenderer
-    // so the header partial can produce the
-    // identical markup with no unit page index to scope popover ids against - "u{i}" here matches
-    // this unit block's own page index, "hdr" scopes the header's own instance.
+    // "u{i}" scopes this unit block's rule sheet panel ids; "hdr" is the Army Sheet's.
     var popovers = new RulePopoverRenderer(glossary, $"u{i}",
         (ability, popoverId) => ApplySectionRenderer.Render(unit.ActivatableConditions, i, ability, popoverId));
 
-    (string Trigger, string Trailer) BuildRulePopover(string triggerHtml, string triggerClass, string ruleText, IReadOnlySet<string> shownRuleNames, Ability? ability = null) =>
-        popovers.BuildRulePopover(triggerHtml, triggerClass, ruleText, shownRuleNames, ability: ability);
-
-    // An Attacks contribution line's ability is never re-cited elsewhere in its own text, so it
-    // passes an empty shownRuleNames set.
     var noShownRuleNames = new HashSet<string>();
 
     // Melee reads fine as the plain Unicode glyph; Ranged is a small inline SVG crosshair, since every
@@ -41,58 +28,46 @@
     string ProvenanceTileClass(ValueProvenance provenance) =>
         provenance.IsConditionalOnly ? "provenance-tile provenance-cond" : "provenance-tile";
 
-    // A stat tile is a plain <div>, or, when an ability has something to say about its value, the
-    // provenance popover's trigger button itself, so the whole tile is the tap target.
-    string RenderTile(string cssClass, string innerHtml, ValueProvenance? provenance)
+    // A stat box stacks its label over its value: a plain <span>, or the provenance trigger itself
+    // when an ability has something to say about its value.
+    string RenderStatCell(string cssClass, string label, string valueHtml, ValueProvenance? provenance)
     {
+        var innerHtml = $"<span class=\"stat-label\">{label}</span>{valueHtml}";
         if (provenance is null)
-            return $"<div class=\"{cssClass}\">{innerHtml}</div>";
+            return $"<span class=\"{cssClass}\">{innerHtml}</span>";
 
         var (trigger, trailer) = popovers.BuildProvenancePopover(innerHtml, $"{cssClass} {ProvenanceTileClass(provenance)}", provenance);
         return trigger + trailer;
     }
 
-    // M/T/Sv/W/Ld/OC: fieldKey is the LivePlayModel.GetScalarField name, suffix the printed trailing
-    // text (`"`/`+`/none).
-    string RenderScalarTile(string label, string fieldKey, StatlineBlockViewModel block, string suffix)
+    // fieldKey is the LivePlayModel.GetScalarField name, suffix the printed trailing text.
+    string RenderScalarCell(string fieldKey, string label, StatlineBlockViewModel block, string suffix)
     {
         var view = LivePlayModel.GetScalarField(block.Statline, fieldKey);
-        var inner = $"<span class=\"stat-label\">{WebUtility.HtmlEncode(label)}</span>" +
-                    $"<span class=\"stat-value\">{WebUtility.HtmlEncode(view.Value.ToString())}{suffix}</span>";
-        return RenderTile("stat-tile", inner, block.ProvenanceFor(fieldKey));
+        var inner = $"<span class=\"stat-value\">{WebUtility.HtmlEncode(view.Value.ToString())}{suffix}</span>";
+        return RenderStatCell("stat-cell", label, inner, block.ProvenanceFor(fieldKey));
     }
 
-    // A Battle-shocked unit's OC shows the toolbar's bolt glyph in the ordinary value color; its
-    // provenance popover always exists and explains the 0.
-    string RenderObjectiveControlTile(StatlineBlockViewModel block)
+    // A Battle-shocked unit's OC shows the toolbar's bolt glyph; its provenance always explains the 0.
+    string RenderObjectiveControlCell(StatlineBlockViewModel block)
     {
         if (!unit.IsBattleShocked)
-            return RenderScalarTile("OC", "OC", block, "");
+            return RenderScalarCell("OC", "OC", block, "");
 
-        var inner = "<span class=\"stat-label\">OC</span>" +
-                    $"<span class=\"stat-value\">{BoltSvgIcon("oc-battleshock-icon")}</span>";
-        return RenderTile("stat-tile", inner, block.ProvenanceFor("OC"));
+        var inner = $"<span class=\"stat-value\">{BoltSvgIcon("oc-battleshock-icon")}</span>";
+        return RenderStatCell("stat-cell", "OC", inner, block.ProvenanceFor("OC"));
     }
 
-    // InSv shapes: uniform, melee-only, ranged-only, or split (ranged above melee). A highlighted run
-    // with no save (only a not-added conditional save reaches it) renders "–"; an unhighlighted one
-    // renders no tile at all.
-    string RenderInvulnerableSaveTile(StatlineBlockViewModel block)
+    // InSv shapes: uniform, melee-only, ranged-only, split (ranged above melee), or "–" when absent.
+    string RenderInvulnerableSaveCell(StatlineBlockViewModel block)
     {
         var inv = block.Statline.InSv;
         var save = inv.Value;
-        var provenance = block.ProvenanceFor("InSv");
         string valueHtml;
-        if (inv.IsCaveated)
+        if (inv.IsCaveated || save.MeleeInSv == save.RangedInSv && save.MeleeInSv != 0)
             valueHtml = $"<span class=\"stat-value\">{save.MeleeInSv}+</span>";
         else if (save.MeleeInSv == 0 && save.RangedInSv == 0)
-        {
-            if (provenance is null)
-                return "";
             valueHtml = "<span class=\"stat-value\">–</span>";
-        }
-        else if (save.MeleeInSv == save.RangedInSv)
-            valueHtml = $"<span class=\"stat-value\">{save.MeleeInSv}+</span>";
         else if (save.RangedInSv == 0)
             valueHtml = $"<span class=\"stat-value\">⚔ {save.MeleeInSv}+</span>";
         else if (save.MeleeInSv == 0)
@@ -101,25 +76,53 @@
             valueHtml = "<span class=\"stat-value stat-value-compact\">" +
                         $"<span>{rangedIcon} {save.RangedInSv}+</span><span>⚔ {save.MeleeInSv}+</span></span>";
 
-        return RenderTile("stat-tile insv-tile", "<span class=\"stat-label\">InSv</span>" + valueHtml, provenance);
+        return RenderStatCell("stat-cell insv-cell", "InSv", valueHtml, block.ProvenanceFor("InSv"));
     }
 
-    // Absent and highlighted renders "–"; absent and untouched renders no tile.
-    string RenderFeelNoPainTile(StatlineBlockViewModel block)
+    string RenderStatCells(StatlineBlockViewModel block) =>
+        RenderScalarCell("M", "M", block, "\"") + RenderScalarCell("T", "T", block, "") + RenderScalarCell("Sv", "Sv", block, "+") +
+        RenderScalarCell("W", "W", block, "") + RenderScalarCell("LD", "Ld", block, "+") + RenderObjectiveControlCell(block) +
+        RenderInvulnerableSaveCell(block);
+
+    string RenderFeelNoPainCallout(FeelNoPainCalloutViewModel callout)
     {
-        var provenance = block.ProvenanceFor("FNP");
-        if (provenance is null && FeelNoPainEffectResolver.Threshold(block.Statline.Fnp) is null)
-            return "";
+        var text = (callout.Prefix is null ? "" : $"{callout.Prefix}: ") + $"Feel No Pain {callout.ValueText}";
+        var cssClass = "fnp-callout" + (callout.IsDead ? " is-dead" : "");
+        var textHtml = WebUtility.HtmlEncode(text);
+        if (callout.Provenance is not { } provenance)
+            return $"<div class=\"{cssClass}\">{textHtml}</div>";
 
-        var value = WebUtility.HtmlEncode(block.Statline.Fnp.Value.ToString());
-        var inner = "<span class=\"stat-label\">FNP</span>" +
-                    $"<span class=\"stat-value\">{value}{(block.Statline.Fnp.Value is NumericCharacteristicValue ? "+" : "")}</span>";
-        return RenderTile("stat-tile fnp-tile", inner, provenance);
+        var (trigger, trailer) = popovers.BuildProvenancePopover(textHtml, $"{cssClass} {ProvenanceTileClass(provenance)}", provenance);
+        return trigger + trailer;
     }
 
-    // A highlighted weapon value keeps the row's own <td> background; the inner button carries the
-    // highlight, and its panel trails it inside the cell.
-    string RenderWeaponValueCell(WeaponRowViewModel row, string field)
+    string RenderAbilityRow(AbilityRowViewModel row)
+    {
+        var nameHtml = WebUtility.HtmlEncode(AbilityDisplayName(row.Ability));
+        var content = $"<span class=\"ability-tag\">{WebUtility.HtmlEncode(row.Tag)}</span>" +
+                      $"<span class=\"ability-row-main\"><span class=\"ability-row-name\">{nameHtml}</span>" +
+                      $"<span class=\"ability-preview\">{WebUtility.HtmlEncode(AbilityPreview.FirstLine(row.Ability.Text))}</span></span>";
+        var (trigger, trailer) = popovers.BuildRulePopover(nameHtml, "ability-row" + (row.IsDead ? " is-dead" : ""),
+            row.Ability.Text, noShownRuleNames, ability: row.Ability, triggerContentHtml: content);
+        return trigger + trailer;
+    }
+
+    string RenderCountButton(string casualtyKey, int remaining, int initial) =>
+        $"<button type=\"button\" class=\"count-btn\" data-stepper=\"{WebUtility.HtmlEncode(casualtyKey)}\" aria-expanded=\"false\" aria-label=\"Mark casualties\">{remaining}/{initial}</button>";
+
+    // Hidden until its count button opens it; the −/+ buttons carry the casualty handler's data.
+    string RenderStepper(string casualtyKey, int remaining, int initial)
+    {
+        var key = WebUtility.HtmlEncode(casualtyKey);
+        var data = $"data-casualty-key=\"{key}\" data-remaining=\"{remaining}\" data-initial=\"{initial}\"";
+        return $"<div class=\"casualty-stepper\" data-stepper-for=\"{key}\" hidden>" +
+               $"<span class=\"stepper-count\">{remaining} of {initial} alive</span>" +
+               $"<button type=\"button\" class=\"casualty-btn casualty-dec\" {data} aria-label=\"Mark casualty\"{(remaining == 0 ? " disabled" : "")}>&minus;</button>" +
+               $"<button type=\"button\" class=\"casualty-btn casualty-inc\" {data} aria-label=\"Restore model\"{(remaining == initial ? " disabled" : "")}>+</button>" +
+               "<button type=\"button\" class=\"stepper-done\">Done</button></div>";
+    }
+
+    string RenderValueCell(WeaponRowViewModel row, string field)
     {
         var valueHtml = WebUtility.HtmlEncode(LivePlayModel.GetWeaponScalarField(row.Entry.Profile, field).Value.ToString());
         if (field == "Skill")
@@ -131,8 +134,7 @@
         return $"<td>{trigger}{trailer}</td>";
     }
 
-    // live-play.js rewrites .weapon-attacks-number on selection changes, never the cell itself, so
-    // a provenance trigger inside the cell survives the recompute.
+    // live-play.js rewrites .weapon-attacks-number on selection changes, never the cell itself.
     string RenderAttacksCell(WeaponRowViewModel row)
     {
         var numberHtml = $"<span class=\"weapon-attacks-number\">{WebUtility.HtmlEncode(row.Entry.TotalAttacks.ToString())}</span>";
@@ -143,63 +145,156 @@
         return $"<td class=\"weapon-attacks-value\">{trigger}{trailer}</td>";
     }
 
-    // Renders one Attacks ability-contribution line's inner content (resolve-weapon-attacks-effects):
-    // the source ability as a popover trigger plus the same (Count×Amount) notation the breakdown's
-    // own base rows use. Shared by both a row-bound/partial line and a group-wide line. Wrapped in
-    // .attacks-contribution-line, a flex row, because .ability-name-line is display:flex and a bare
-    // text sibling after it would drop to its own line.
-    string RenderAttacksContributionLine(AttacksContributionLine line)
+    // "+ Ability count×amount", the ability a rule sheet trigger when it has text.
+    string RenderAbilityLineName(AttacksContributionLine line)
     {
-        var abilityNameHtml = WebUtility.HtmlEncode(AbilityDisplayName(line.SourceAbility));
-        string nameHtml;
+        var nameHtml = WebUtility.HtmlEncode(AbilityDisplayName(line.SourceAbility));
         if (string.IsNullOrWhiteSpace(line.SourceAbility.Text))
+            return $"<span class=\"contribution-ability-name\">{nameHtml}</span>";
+
+        var (trigger, trailer) = popovers.BuildRulePopover(nameHtml, "contribution-ability-name", line.SourceAbility.Text,
+            noShownRuleNames, ability: line.SourceAbility);
+        return trigger + trailer;
+    }
+
+    string RenderChips(WeaponRowViewModel row)
+    {
+        if (row.Chips.Count == 0)
+            return "";
+
+        var html = new System.Text.StringBuilder("<div class=\"weapon-tags\">");
+        foreach (var chip in row.Chips)
         {
-            nameHtml = $"<span class=\"ability-name-line\">{abilityNameHtml}</span>";
-        }
-        else
-        {
-            var popover = BuildRulePopover(abilityNameHtml, "ability-name-line", line.SourceAbility.Text, noShownRuleNames, line.SourceAbility);
-            nameHtml = popover.Trigger + popover.Trailer;
+            var rule = glossary.TryResolve(chip.Text);
+            if (chip.Kind != ChipKind.Native)
+            {
+                var (trigger, trailer) = popovers.BuildKeywordChipPopover(chip,
+                    chip.Kind == ChipKind.Granted ? "weapon-tag weapon-tag-granted" : "weapon-tag weapon-tag-cond", rule);
+                html.Append(trigger).Append(trailer);
+            }
+            else if (rule != null)
+            {
+                var (trigger, trailer) = popovers.BuildRulePopover(WebUtility.HtmlEncode(chip.Text), "weapon-tag weapon-tag-resolved",
+                    rule.Text, new HashSet<string> { rule.Name });
+                html.Append(trigger).Append(trailer);
+            }
+            else
+            {
+                html.Append($"<span class=\"weapon-tag weapon-tag-unresolved\">{WebUtility.HtmlEncode(chip.Text)}</span>");
+            }
         }
 
-        return $"<div class=\"attacks-contribution-line\">{nameHtml}<span class=\"weapon-attacks-contribution-amount\">({line.Count}&times;{line.Amount})</span></div>";
+        return html.Append("</div>").ToString();
+    }
+
+    void WeaponSection(string sectionName, string title, IReadOnlyList<WeaponRowViewModel> rows, bool ranged)
+    {
+        <details class="lp-section" data-section="@sectionName"
+                 open="@(expandedSections.Contains(sectionName == "ranged" ? UnitBlockSection.Ranged : UnitBlockSection.Melee))">
+            <summary>
+                <span class="section-title">@title</span>
+                <span class="filter-flag filtered-badge" hidden aria-label="Filtered" title="Filtered">
+                    <svg class="filter-flag-icon" viewBox="0 0 16 16" aria-hidden="true"><path
+                            d="M1 2 L15 2 L10 8 L10 13 L6 15 L6 8 Z"/></svg>
+                </span>
+            </summary>
+            <table class="weapon-table @(ranged ? "weapon-table-ranged" : "weapon-table-melee")">
+                <thead>
+                <tr>
+                    <th>Weapon</th>
+                    @if (ranged)
+                    {
+                        <th>Rng</th>
+                    }
+                    <th>A</th>
+                    <th>@(ranged ? "BS" : "WS")</th>
+                    <th>S</th>
+                    <th>AP</th>
+                    <th>D</th>
+                </tr>
+                </thead>
+                @* One <tbody> per weapon: its name beside the values, then a full-width line for
+                   its chips and contribution lines, which run under the value columns. *@
+                @for (var w = 0; w < rows.Count; w++)
+                {
+                    var row = rows[w];
+                    var mergedGroups = row.Breakdown.Where(b => b.SelectKey == null).Select(b => b.GroupKey).ToHashSet();
+                    var chipsHtml = RenderChips(row);
+                    <tbody class="weapon-group @(w % 2 == 1 ? "weapon-row-alt" : "")" data-weapon-id="w-@i-@(ranged ? "r" : "m")-@w">
+                    <tr class="weapon-main">
+                        <td class="weapon-name">
+                            @if (row.ShowsContributionLines)
+                            {
+                                <button type="button" class="weapon-name-toggle" aria-expanded="false"><span class="weapon-name-text">@row.Entry.Name</span></button>
+                            }
+                            else
+                            {
+                                <span class="weapon-name-text">@row.Entry.Name</span>
+                            }
+                        </td>
+                        @if (ranged)
+                        {
+                            <td>@(row.Entry.Profile.Range)"</td>
+                        }
+                        @Html.Raw(RenderAttacksCell(row))
+                        @Html.Raw(RenderValueCell(row, "Skill"))
+                        @Html.Raw(RenderValueCell(row, "S"))
+                        @Html.Raw(RenderValueCell(row, "AP"))
+                        @Html.Raw(RenderValueCell(row, "D"))
+                    </tr>
+                    @if (chipsHtml.Length > 0)
+                    {
+                        <tr class="weapon-detail">
+                            <td colspan="@(ranged ? 7 : 6)">@Html.Raw(chipsHtml)</td>
+                        </tr>
+                    }
+                    @* Contribution lines, folded until the weapon name is tapped: each names its models
+                       and count×A, with its share of the total under the A column. *@
+                    @for (var l = 0; l < row.Breakdown.Count; l++)
+                    {
+                        var line = row.Breakdown[l];
+                        var lineId = $"w-{i}-{(ranged ? "r" : "m")}-{w}-{l}";
+                        var preExcluded = line.SelectKey != null && mergedGroups.Contains(line.GroupKey);
+                        <tr class="contribution @(preExcluded ? "selection-excluded" : "")" hidden="@(!row.ShowsContributionLines)"
+                            data-line-id="@lineId" data-group-key="@line.GroupKey"
+                            data-merged="@(line.SelectKey == null ? "true" : "false")"
+                            data-select-key="@line.SelectKey" data-subtotal-value="@line.SubtotalValue"
+                            data-count="@line.Count" data-per-model="@line.PerModelAttacks">
+                            <td class="contribution-name" colspan="@(ranged ? 2 : 1)"><span class="contribution-label">@line.Label (<span class="contribution-count">@line.Count</span>&times;@(line.PerModelAttacks))</span></td>
+                            <td class="contribution-subtotal">@line.Subtotal</td>
+                            <td colspan="4"></td>
+                        </tr>
+                        @foreach (var abilityLine in line.AttacksLines)
+                        {
+                            <tr class="contribution-ability row-bound @(preExcluded ? "selection-excluded" : "")" hidden="@(!row.ShowsContributionLines)"
+                                data-parent-line="@lineId" data-amount="@abilityLine.Amount"
+                                data-amount-total="@(abilityLine.Count * abilityLine.Amount)">
+                                <td class="contribution-name" colspan="@(ranged ? 2 : 1)">+ @Html.Raw(RenderAbilityLineName(abilityLine)) (<span class="contribution-count">@(abilityLine.Count)</span>&times;@(abilityLine.Amount))</td>
+                                <td class="contribution-subtotal">@(abilityLine.Count * abilityLine.Amount)</td>
+                                <td colspan="4"></td>
+                            </tr>
+                        }
+                    }
+                    @foreach (var abilityLine in row.GroupWideAttacksLines)
+                    {
+                        <tr class="contribution-ability group-wide" hidden="@(!row.ShowsContributionLines)"
+                            data-amount="@abilityLine.Amount" data-amount-total="@(abilityLine.Count * abilityLine.Amount)">
+                            <td class="contribution-name" colspan="@(ranged ? 2 : 1)">+ @Html.Raw(RenderAbilityLineName(abilityLine)) (<span class="contribution-count">@(abilityLine.Count)</span>&times;@(abilityLine.Amount))</td>
+                            <td class="contribution-subtotal">@(abilityLine.Count * abilityLine.Amount)</td>
+                            <td colspan="4"></td>
+                        </tr>
+                    }
+                    </tbody>
+                }
+            </table>
+        </details>
     }
 }
-@* Whole-unit-block collapse: the block itself is a <details>, and
-   its name bar is the <summary> - the same full-bar-is-the-trigger affordance every .lp-section
-   summary already uses, reused here rather than a small dedicated icon-button (icon-buttons on
-   this page are reserved for binary per-unit facts - Half Strength, Battle-shock - not broad
-   disclosure, per the unit-toolbar's own convention). Independent of, and nests around, the four
-   inner .lp-section <details> below - nested <details> is valid HTML with independent `open`
-   state per level, so collapsing this one hides the toolbar and every section without touching
-   their own state. Defaults `open` (expanded) on every initial render - see live-play.js's
-   swapUnitBlock for how a casualty/status/phase-turn re-render carries a player's own collapse
-   choice forward instead of resetting to this default. *@
-<details class="unit-block" data-unit-index="@i" open>
-    <summary class="unit-name">
-        <span class="unit-name-text">@unit.Name</span>
-    </summary>
-
-    @* Unit status toolbar: its own row between the unit-name header and
-       the Statline section, immune to the header wrapping onto multiple lines for a long unit name.
-       All three controls always render - no more hide-when-irrelevant per control. Each is a small
-       square icon-button (.unit-toolbar-icon-btn,
-       sized like .casualty-btn's existing inc/dec controls) - the ONLY clickable
-       area - with its plain-text caption (.unit-toolbar-label, styled like .stat-label) sitting
-       beside it, outside the button, never part of the click target. Two independent states,
-       purely via color: "actionable" (--bg3 background, clickable) vs. "inert" (--text-dim
-       background, `disabled`) - see .unit-toolbar-icon-btn in site.css - and "active" (amber icon)
-       vs. "inactive" (white icon), via .is-active. The caption's own color never changes with
-       either state - it's a static label, not a status indicator. Each icon+label pair is grouped
-       in its own .unit-toolbar-item, separated from its neighbor by a left border rather than a
-       literal "|" character - a bordered cell, not a punctuation mark. *@
+<section class="unit-block" data-unit-index="@i" data-unit-name="@unit.Name"
+         data-alive="@unit.AliveCount" data-initial="@unit.InitialCount">
+    @* Unit status toolbar: its own row below the unit bar. Each control's whole item (glyph and
+       caption) is its button; actionable vs inert is opacity, active vs inactive is glyph colour. *@
     <div class="unit-toolbar">
-        @* Half-strength: a single-model unit (no computed determination is possible - see
-           HalfStrengthResolution/domain-model-11e.md) is always actionable, toggling the
-           player-set override; a multi-model unit is always inert (the computed determination is
-           read-only) but its icon color still reflects that computed value - collapsed from the
-           previous button-vs-span split into "always a button, permanently disabled" in this case,
-           matching every other toolbar control's shape. *@
         @if (unit.IsSingleModelUnit)
         {
             <div class="unit-toolbar-item">
@@ -224,9 +319,6 @@
                 </button>
             </div>
         }
-        @* Battle-shock: always present, always actionable - the app never simulates the
-           2D6-vs-Leadership test itself, only records the player's own reported result. Icon color
-           alone carries active/inactive (see .unit-toolbar-icon-btn.is-active in site.css). *@
         <div class="unit-toolbar-item">
             <button type="button"
                     class="unit-toolbar-icon-btn status-glyph-battleshock @(unit.IsBattleShocked ? "is-active" : "")"
@@ -236,9 +328,6 @@
                 <span class="unit-toolbar-label">Battle-shock</span>
             </button>
         </div>
-        @* Reset Casualties: actionable only once there's something to reset - unlike the other two,
-           it has no independent "active" fact, so its icon is amber exactly when actionable (see
-           .is-active applied alongside `disabled` below, driven by the same HasCasualties check). *@
         <div class="unit-toolbar-item">
             <button type="button"
                     class="unit-toolbar-icon-btn casualty-reset-btn @(unit.HasCasualties ? "is-active" : "")"
@@ -254,10 +343,9 @@
 
     @if (unit.Statlines.Any())
     {
-        <details class="lp-section" data-section="statline"
-                 open="@(expandedSections.Contains(UnitBlockSection.Statline))">
+        <details class="lp-section" data-section="models" open="@(expandedSections.Contains(UnitBlockSection.Models))">
             <summary>
-                <span class="section-title">Statline</span>
+                <span class="section-title">Models</span>
                 <span class="statline-flags">
                     <button type="button" class="filter-flag clear-filter-btn" hidden
                             aria-label="Filtered - click to clear" title="Filtered - click to clear">
@@ -266,157 +354,110 @@
                     </button>
                 </span>
             </summary>
-            @{
-                // Every ComponentName-null ability (an Army Rule promotion, e.g. "Templar Vows",
-                // and/or - since apply-detachment-rule-keyword-targets - an inbound Detachment-rule
-                // ability, e.g. "Faith-Fuelled Resolve") belongs to no single component, and all of
-                // them stack together in ONE dedicated grid row above every component's own rows
-                // (never spanning through them, unlike a component-wide ability) - the same
-                // "one cell holding a list of ability lines" shape a single component's own
-                // Datasheet-abilities cell already uses, not one cell per ability.
-                // LivePlayModel.BuildWholeUnitAbilitySpans guarantees at most one entry in
-                // unit.WholeUnitAbilitySpans, so rowOffset only ever needs to reserve 0 or 1 rows.
-                var rowOffset = unit.WholeUnitAbilitySpans.Any() ? 1 : 0;
-            }
-            <div class="statline-grid">
-                @foreach (var wholeUnitSpan in unit.WholeUnitAbilitySpans)
+            <div class="models-body">
+                @if (unit.FeelNoPainCallouts.Any())
                 {
-                    var wholeUnitCollapsedClass = wholeUnitSpan.IsFullyDead ? "run-collapsed" : "";
-                    var wholeUnitDeadAttr = wholeUnitSpan.IsFullyDead ? "true" : "false";
-                    @if (wholeUnitSpan.ModelAbilities.Any() || wholeUnitSpan.UnitAbilities.Any())
-                    {
-                        <div class="statline-cell col-abilities spans-whole-unit @wholeUnitCollapsedClass"
-                             data-dead="@wholeUnitDeadAttr" style="grid-row: 1; grid-column: 2;">
-                            @foreach (var ability in wholeUnitSpan.ModelAbilities.Concat(wholeUnitSpan.UnitAbilities))
-                            {
-                                var (abilityTrigger, abilityTrailer) = BuildRulePopover(WebUtility.HtmlEncode(AbilityDisplayName(ability)), "ability-name-line", ability.Text, new HashSet<string>(), ability);
-                                @Html.Raw(abilityTrigger)
-                                @Html.Raw(abilityTrailer)
-                            }
-                        </div>
-                    }
+                    <div class="callout-area">
+                        @foreach (var callout in unit.FeelNoPainCallouts)
+                        {
+                            @Html.Raw(RenderFeelNoPainCallout(callout))
+                        }
+                    </div>
                 }
                 @for (var runIndex = 0; runIndex < unit.Statlines.Count; runIndex++)
                 {
                     var block = unit.Statlines[runIndex];
-                    var runCollapsedClass = block.IsFullyDead ? "run-collapsed" : "";
-                    var runDeadAttr = block.IsFullyDead ? "true" : "false";
-                    <div class="statline-cell col-statline @runCollapsedClass" data-run-index="@runIndex"
-                         data-dead="@runDeadAttr" style="grid-row: @(runIndex + 1 + rowOffset); grid-column: 1;">
+                    var component = block.Entries[0].ComponentName;
+                    var sharedStats = block.Entries.Count > 1;
+                    if (runIndex == 0 || unit.Statlines[runIndex - 1].Entries[0].ComponentName != component)
+                    {
+                        <div class="models-band">@component</div>
+                    }
+
+                    <div class="models-run @(block.IsFullyDead ? "run-collapsed" : "")" data-run-index="@runIndex"
+                         data-dead="@(block.IsFullyDead ? "true" : "false")">
                         @for (var entryIndex = 0; entryIndex < block.Entries.Count; entryIndex++)
                         {
                             var entry = block.Entries[entryIndex];
                             var multiLoadout = entry.Loadouts.Count > 1;
+                            var entryDeadClass = entry.RemainingCount == 0 ? "entry-dead" : "";
                             <div class="statline-entry">
                                 @if (multiLoadout)
                                 {
-                                    var entryDeadClass = entry.RemainingCount == 0 ? "entry-dead" : "";
-                                    <div class="statline-header statline-toggle-group @entryDeadClass">
-                                        <span class="select-indicator" aria-hidden="true"></span>
-                                        <span class="statline-name">@entry.StatlineName</span>
-                                        <span
-                                            class="statline-count">(@(entry.RemainingCount)/@(entry.InitialCount))</span>
+                                    <div class="model-row statline-header statline-toggle-group @entryDeadClass">
+                                        <span class="model-name"><span class="select-indicator"
+                                                                       aria-hidden="true"></span><span
+                                                class="statline-name">@entry.StatlineName</span></span>
+                                        @if (!sharedStats)
+                                        {
+                                            @Html.Raw(RenderStatCells(block))
+                                        }
+                                        <span class="model-count"><span
+                                                class="statline-count">@(entry.RemainingCount)/@(entry.InitialCount)</span></span>
                                     </div>
                                     var loadoutLabels = block.LoadoutLabels[entryIndex];
-                                    <ul class="loadout-breakdown">
+                                    <div class="loadout-breakdown">
                                         @for (var loadoutIndex = 0; loadoutIndex < entry.Loadouts.Count; loadoutIndex++)
                                         {
                                             var loadout = entry.Loadouts[loadoutIndex];
-                                            var loadoutCasualtyKey = LivePlayModel.CasualtyKey(i, entry.ComponentName, entry.StatlineName, loadoutIndex);
-                                            var loadoutDeadClass = loadout.RemainingCount == 0 ? "loadout-dead" : "";
-                                            <li class="loadout-toggle @loadoutDeadClass"
-                                                data-select-key="@LivePlayModel.SelectKey(entry.ComponentName, entry.StatlineName, loadoutIndex)">
-                                                <span class="select-indicator" aria-hidden="true"></span>
-                                                <span class="loadout-label">@loadoutLabels[loadoutIndex]</span>
-                                                (@(loadout.RemainingCount)/@(loadout.InitialCount))
-                                                <span class="casualty-controls">
-                                                    <button type="button" class="casualty-btn casualty-dec"
-                                                            data-casualty-key="@loadoutCasualtyKey"
-                                                            data-remaining="@loadout.RemainingCount"
-                                                            data-initial="@loadout.InitialCount"
-                                                            aria-label="Mark casualty"
-                                                            disabled="@(loadout.RemainingCount == 0)">&minus;</button>
-                                                    <button type="button" class="casualty-btn casualty-inc"
-                                                            data-casualty-key="@loadoutCasualtyKey"
-                                                            data-remaining="@loadout.RemainingCount"
-                                                            data-initial="@loadout.InitialCount"
-                                                            aria-label="Restore model"
-                                                            disabled="@(loadout.RemainingCount == loadout.InitialCount)">+</button>
-                                                </span>
-                                            </li>
+                                            var loadoutKey = LivePlayModel.CasualtyKey(i, entry.ComponentName, entry.StatlineName, loadoutIndex);
+                                            <div class="loadout-line">
+                                                <div
+                                                    class="model-row loadout-toggle @(loadout.RemainingCount == 0 ? "loadout-dead" : "")"
+                                                    data-select-key="@LivePlayModel.SelectKey(entry.ComponentName, entry.StatlineName, loadoutIndex)">
+                                                    <span class="model-name"><span class="select-indicator"
+                                                                                   aria-hidden="true"></span><span
+                                                            class="loadout-label">@loadoutLabels[loadoutIndex]</span></span>
+                                                    <span
+                                                        class="model-count">@Html.Raw(RenderCountButton(loadoutKey, loadout.RemainingCount, loadout.InitialCount))</span>
+                                                </div>
+                                                @Html.Raw(RenderStepper(loadoutKey, loadout.RemainingCount, loadout.InitialCount))
+                                            </div>
                                         }
-                                    </ul>
+                                    </div>
                                 }
                                 else
                                 {
-                                    var entryCasualtyKey = LivePlayModel.CasualtyKey(i, entry.ComponentName, entry.StatlineName, -1);
-                                    var entryDeadClass = entry.RemainingCount == 0 ? "entry-dead" : "";
-                                    <div class="statline-header statline-toggle @entryDeadClass"
+                                    var entryKey = LivePlayModel.CasualtyKey(i, entry.ComponentName, entry.StatlineName, -1);
+                                    <div class="model-row statline-header statline-toggle @entryDeadClass"
                                          data-select-key="@LivePlayModel.SelectKey(entry.ComponentName, entry.StatlineName, -1)">
-                                        <span class="select-indicator" aria-hidden="true"></span>
-                                        <span class="statline-name">@entry.StatlineName</span>
+                                        <span class="model-name"><span class="select-indicator"
+                                                                       aria-hidden="true"></span><span
+                                                class="statline-name">@entry.StatlineName</span></span>
+                                        @if (!sharedStats)
+                                        {
+                                            @Html.Raw(RenderStatCells(block))
+                                        }
                                         <span
-                                            class="statline-count">(@(entry.RemainingCount)/@(entry.InitialCount))</span>
-                                        <span class="casualty-controls">
-                                            <button type="button" class="casualty-btn casualty-dec"
-                                                    data-casualty-key="@entryCasualtyKey"
-                                                    data-remaining="@entry.RemainingCount"
-                                                    data-initial="@entry.InitialCount" aria-label="Mark casualty"
-                                                    disabled="@(entry.RemainingCount == 0)">&minus;</button>
-                                            <button type="button" class="casualty-btn casualty-inc"
-                                                    data-casualty-key="@entryCasualtyKey"
-                                                    data-remaining="@entry.RemainingCount"
-                                                    data-initial="@entry.InitialCount" aria-label="Restore model"
-                                                    disabled="@(entry.RemainingCount == entry.InitialCount)">+</button>
-                                        </span>
+                                            class="model-count">@Html.Raw(RenderCountButton(entryKey, entry.RemainingCount, entry.InitialCount))</span>
                                     </div>
+                                    @Html.Raw(RenderStepper(entryKey, entry.RemainingCount, entry.InitialCount))
                                 }
                             </div>
                         }
-                        <div class="statline-tiles">
-                            @Html.Raw(RenderScalarTile("M", "M", block, "\""))
-                            @Html.Raw(RenderScalarTile("T", "T", block, ""))
-                            @Html.Raw(RenderScalarTile("Sv", "Sv", block, "+"))
-                            @Html.Raw(RenderScalarTile("W", "W", block, ""))
-                            @Html.Raw(RenderScalarTile("Ld", "LD", block, "+"))
-                            @Html.Raw(RenderObjectiveControlTile(block))
-                            @Html.Raw(RenderInvulnerableSaveTile(block))
-                            @Html.Raw(RenderFeelNoPainTile(block))
-                        </div>
+                        @if (sharedStats)
+                        {
+                            <div class="model-row model-stats-row">
+                                <span class="model-name"></span>
+                                @Html.Raw(RenderStatCells(block))
+                            </div>
+                        }
                     </div>
-
-                    @if (block.ModelAbilities.Any() || block.UnitAbilities.Any())
-                    {
-                        <div class="statline-cell col-abilities @runCollapsedClass" data-run-index="@runIndex"
-                             data-dead="@runDeadAttr" style="grid-row: @(runIndex + 1 + rowOffset); grid-column: 2;">
-                            @foreach (var ability in block.ModelAbilities.Concat(block.UnitAbilities))
-                            {
-                                var (abilityTrigger, abilityTrailer) = BuildRulePopover(WebUtility.HtmlEncode(AbilityDisplayName(ability)), "ability-name-line", ability.Text, new HashSet<string>(), ability);
-                                @Html.Raw(abilityTrigger)
-                                @Html.Raw(abilityTrailer)
-                            }
-                        </div>
-                    }
                 }
+            </div>
+        </details>
+    }
 
-                @foreach (var span in unit.ComponentAbilitySpans)
+    @if (unit.Abilities.Any())
+    {
+        <details class="lp-section" data-section="abilities" open>
+            <summary>
+                <span class="section-title">Abilities</span>
+            </summary>
+            <div class="ability-list">
+                @foreach (var row in unit.Abilities)
                 {
-                    var spanCollapsedClass = span.IsFullyDead ? "run-collapsed" : "";
-                    var spanDeadAttr = span.IsFullyDead ? "true" : "false";
-                    @if (span.ModelAbilities.Any() || span.UnitAbilities.Any())
-                    {
-                        <div class="statline-cell col-abilities spans-component @spanCollapsedClass"
-                             data-first-run-index="@(span.FirstRunIndex)" data-last-run-index="@(span.LastRunIndex)"
-                             data-dead="@spanDeadAttr"
-                             style="grid-row: @(span.FirstRunIndex + 1 + rowOffset) / @(span.LastRunIndex + 2 + rowOffset); grid-column: 2;">
-                            @foreach (var ability in span.ModelAbilities.Concat(span.UnitAbilities))
-                            {
-                                var (abilityTrigger, abilityTrailer) = BuildRulePopover(WebUtility.HtmlEncode(AbilityDisplayName(ability)), "ability-name-line", ability.Text, new HashSet<string>(), ability);
-                                @Html.Raw(abilityTrigger)
-                                @Html.Raw(abilityTrailer)
-                            }
-                        </div>
-                    }
+                    @Html.Raw(RenderAbilityRow(row))
                 }
             </div>
         </details>
@@ -424,274 +465,12 @@
 
     @if (unit.RangedWeapons.Any())
     {
-        <details class="lp-section" data-section="ranged" open="@(expandedSections.Contains(UnitBlockSection.Ranged))">
-            <summary>
-                <span class="section-title">Ranged Weapons</span>
-                <span class="filter-flag filtered-badge" hidden aria-label="Filtered" title="Filtered">
-                    <svg class="filter-flag-icon" viewBox="0 0 16 16" aria-hidden="true"><path
-                            d="M1 2 L15 2 L10 8 L10 13 L6 15 L6 8 Z"/></svg>
-                </span>
-            </summary>
-            <table class="weapon-table">
-                <colgroup>
-                    <col class="col-weapon"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                </colgroup>
-                <thead>
-                <tr>
-                    <th>Weapon</th>
-                    <th>Rng</th>
-                    <th>A</th>
-                    <th>BS</th>
-                    <th>S</th>
-                    <th>AP</th>
-                    <th>D</th>
-                </tr>
-                </thead>
-                <tbody>
-                @for (var w = 0; w < unit.RangedWeapons.Count; w++)
-                {
-                    var row = unit.RangedWeapons[w];
-                    var weapon = row.Entry.Profile;
-                    var weaponId = $"w-{i}-r-{w}";
-                    var nameLabel = row.Entry.Name;
-                    <tr class="@(w % 2 == 1 ? "weapon-row-alt" : "")" data-weapon-id="@weaponId">
-                        <td class="weapon-name">
-                            @if (row.ShowsBreakdownTrigger)
-                            {
-                                <button type="button" class="weapon-name-toggle" data-weapon-id="@weaponId"
-                                        aria-expanded="false">
-                                    @nameLabel
-                                </button>
-                            }
-                            else
-                            {
-                                @nameLabel
-                            }
-                            @if (row.Chips.Count > 0)
-                            {
-                                <div class="weapon-tags">
-                                    @foreach (var chip in row.Chips)
-                                    {
-                                        var tag = chip.Text;
-                                        var rule = glossary.TryResolve(tag);
-                                        if (chip.Kind != ChipKind.Native)
-                                        {
-                                            var (chipTrigger, chipTrailer) = popovers.BuildKeywordChipPopover(chip,
-                                                chip.Kind == ChipKind.Granted ? "weapon-tag weapon-tag-granted" : "weapon-tag weapon-tag-cond", rule);
-                                            @Html.Raw(chipTrigger)
-                                            @Html.Raw(chipTrailer)
-                                        }
-                                        else if (rule != null)
-                                        {
-                                            var (tagTrigger, tagTrailer) = BuildRulePopover(WebUtility.HtmlEncode(tag), "weapon-tag weapon-tag-resolved", rule.Text, new HashSet<string> { rule.Name });
-                                            @Html.Raw(tagTrigger)
-                                            @Html.Raw(tagTrailer)
-                                        }
-                                        else
-                                        {
-                                            <span class="weapon-tag weapon-tag-unresolved">@tag</span>
-                                        }
-                                    }
-                                </div>
-                            }
-                        </td>
-                        <td>@(weapon.Range)"</td>
-                        @Html.Raw(RenderAttacksCell(row))
-                        @Html.Raw(RenderWeaponValueCell(row, "Skill"))
-                        @Html.Raw(RenderWeaponValueCell(row, "S"))
-                        @Html.Raw(RenderWeaponValueCell(row, "AP"))
-                        @Html.Raw(RenderWeaponValueCell(row, "D"))
-                    </tr>
-                    @foreach (var breakdown in row.Breakdown)
-                    {
-                        <tr class="weapon-contribution-row @(breakdown.SelectKey == null ? "contribution-merged" : "") @(w % 2 == 1 ? "weapon-row-alt" : "")"
-                            data-weapon-id="@weaponId" data-group-key="@breakdown.GroupKey"
-                            data-merged="@(breakdown.SelectKey == null ? "true" : "false")"
-                            data-select-key="@breakdown.SelectKey" data-subtotal-value="@breakdown.SubtotalValue"
-                            hidden>
-                            <td class="weapon-contribution-label">@breakdown.Label (@(breakdown.Count)&times;@(breakdown.PerModelAttacks))</td>
-                            <td></td>
-                            <td>@breakdown.Subtotal</td>
-                            <td></td>
-                            <td></td>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                        @foreach (var line in breakdown.AttacksLines)
-                        {
-                            <tr class="weapon-attacks-contribution-row row-bound @(w % 2 == 1 ? "weapon-row-alt" : "")"
-                                data-weapon-id="@weaponId" data-amount-total="@(line.Count * line.Amount)" hidden>
-                                <td class="weapon-contribution-label weapon-attacks-contribution-label">
-                                    @Html.Raw(RenderAttacksContributionLine(line))
-                                </td>
-                                <td></td>
-                                <td>@(line.Count * line.Amount)</td>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                        }
-                    }
-
-                    @foreach (var line in row.GroupWideAttacksLines)
-                    {
-                        <tr class="weapon-attacks-contribution-row group-wide @(w % 2 == 1 ? "weapon-row-alt" : "")"
-                            data-weapon-id="@weaponId" data-amount-total="@(line.Count * line.Amount)" hidden>
-                            <td class="weapon-contribution-label weapon-attacks-contribution-label">
-                                @Html.Raw(RenderAttacksContributionLine(line))
-                            </td>
-                            <td></td>
-                            <td>@(line.Count * line.Amount)</td>
-                            <td></td>
-                            <td></td>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                    }
-                }
-                </tbody>
-            </table>
-        </details>
+        WeaponSection("ranged", "Ranged Weapons", unit.RangedWeapons, ranged: true);
     }
 
     @if (unit.MeleeWeapons.Any())
     {
-        <details class="lp-section" data-section="melee" open="@(expandedSections.Contains(UnitBlockSection.Melee))">
-            <summary>
-                <span class="section-title">Melee Weapons</span>
-                <span class="filter-flag filtered-badge" hidden aria-label="Filtered" title="Filtered">
-                    <svg class="filter-flag-icon" viewBox="0 0 16 16" aria-hidden="true"><path
-                            d="M1 2 L15 2 L10 8 L10 13 L6 15 L6 8 Z"/></svg>
-                </span>
-            </summary>
-            <table class="weapon-table">
-                <colgroup>
-                    <col class="col-weapon-melee"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                    <col class="col-slot"/>
-                </colgroup>
-                <thead>
-                <tr>
-                    <th>Weapon</th>
-                    <th>A</th>
-                    <th>WS</th>
-                    <th>S</th>
-                    <th>AP</th>
-                    <th>D</th>
-                </tr>
-                </thead>
-                <tbody>
-                @for (var w = 0; w < unit.MeleeWeapons.Count; w++)
-                {
-                    var row = unit.MeleeWeapons[w];
-                    var weapon = row.Entry.Profile;
-                    var weaponId = $"w-{i}-m-{w}";
-                    var nameLabel = row.Entry.Name;
-                    <tr class="@(w % 2 == 1 ? "weapon-row-alt" : "")" data-weapon-id="@weaponId">
-                        <td class="weapon-name">
-                            @if (row.ShowsBreakdownTrigger)
-                            {
-                                <button type="button" class="weapon-name-toggle" data-weapon-id="@weaponId"
-                                        aria-expanded="false">
-                                    @nameLabel
-                                </button>
-                            }
-                            else
-                            {
-                                @nameLabel
-                            }
-                            @if (row.Chips.Count > 0)
-                            {
-                                <div class="weapon-tags">
-                                    @foreach (var chip in row.Chips)
-                                    {
-                                        var tag = chip.Text;
-                                        var rule = glossary.TryResolve(tag);
-                                        if (chip.Kind != ChipKind.Native)
-                                        {
-                                            var (chipTrigger, chipTrailer) = popovers.BuildKeywordChipPopover(chip,
-                                                chip.Kind == ChipKind.Granted ? "weapon-tag weapon-tag-granted" : "weapon-tag weapon-tag-cond", rule);
-                                            @Html.Raw(chipTrigger)
-                                            @Html.Raw(chipTrailer)
-                                        }
-                                        else if (rule != null)
-                                        {
-                                            var (tagTrigger, tagTrailer) = BuildRulePopover(WebUtility.HtmlEncode(tag), "weapon-tag weapon-tag-resolved", rule.Text, new HashSet<string> { rule.Name });
-                                            @Html.Raw(tagTrigger)
-                                            @Html.Raw(tagTrailer)
-                                        }
-                                        else
-                                        {
-                                            <span class="weapon-tag weapon-tag-unresolved">@tag</span>
-                                        }
-                                    }
-                                </div>
-                            }
-                        </td>
-                        @Html.Raw(RenderAttacksCell(row))
-                        @Html.Raw(RenderWeaponValueCell(row, "Skill"))
-                        @Html.Raw(RenderWeaponValueCell(row, "S"))
-                        @Html.Raw(RenderWeaponValueCell(row, "AP"))
-                        @Html.Raw(RenderWeaponValueCell(row, "D"))
-                    </tr>
-                    @foreach (var breakdown in row.Breakdown)
-                    {
-                        <tr class="weapon-contribution-row @(breakdown.SelectKey == null ? "contribution-merged" : "") @(w % 2 == 1 ? "weapon-row-alt" : "")"
-                            data-weapon-id="@weaponId" data-group-key="@breakdown.GroupKey"
-                            data-merged="@(breakdown.SelectKey == null ? "true" : "false")"
-                            data-select-key="@breakdown.SelectKey" data-subtotal-value="@breakdown.SubtotalValue"
-                            hidden>
-                            <td class="weapon-contribution-label">@breakdown.Label (@(breakdown.Count)&times;@(breakdown.PerModelAttacks))</td>
-                            <td>@breakdown.Subtotal</td>
-                            <td></td>
-                            <td></td>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                        @foreach (var line in breakdown.AttacksLines)
-                        {
-                            <tr class="weapon-attacks-contribution-row row-bound @(w % 2 == 1 ? "weapon-row-alt" : "")"
-                                data-weapon-id="@weaponId" data-amount-total="@(line.Count * line.Amount)" hidden>
-                                <td class="weapon-contribution-label weapon-attacks-contribution-label">
-                                    @Html.Raw(RenderAttacksContributionLine(line))
-                                </td>
-                                <td>@(line.Count * line.Amount)</td>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                        }
-                    }
-
-                    @foreach (var line in row.GroupWideAttacksLines)
-                    {
-                        <tr class="weapon-attacks-contribution-row group-wide @(w % 2 == 1 ? "weapon-row-alt" : "")"
-                            data-weapon-id="@weaponId" data-amount-total="@(line.Count * line.Amount)" hidden>
-                            <td class="weapon-contribution-label weapon-attacks-contribution-label">
-                                @Html.Raw(RenderAttacksContributionLine(line))
-                            </td>
-                            <td>@(line.Count * line.Amount)</td>
-                            <td></td>
-                            <td></td>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                    }
-                }
-                </tbody>
-            </table>
-        </details>
+        WeaponSection("melee", "Melee Weapons", unit.MeleeWeapons, ranged: false);
     }
 
     @if (unit.Keywords.Any())
@@ -701,7 +480,7 @@
             <summary>
                 <span class="section-title">Keywords</span>
             </summary>
-            <div class="weapon-tags">
+            <div class="weapon-tags unit-keywords">
                 @foreach (var keyword in unit.Keywords)
                 {
                     <span class="weapon-tag">@keyword</span>
@@ -709,29 +488,20 @@
             </div>
         </details>
     }
-</details>
+</section>
 
 @functions {
 
     static string AbilityDisplayName(Ability ability) =>
         ability.Origin == AbilityOrigin.Enhancement ? $"✦ {ability.Name}" : ability.Name;
 
-    // Shared lightning-bolt shape for both the Battle-shock toolbar control and a Battle-shocked
-    // unit's OC tile - the same glyph, not
-    // two independently-drawn bolts that only coincidentally look similar. Inline SVG rather than a
-    // Unicode/emoji character, matching .filter-flag-icon's own precedent - fill resolves from
-    // currentColor, so the same markup paints white/--amber (toolbar) or the tile's own
-    // .stat-value color (OC tile) purely via CSS, with no markup variation needed.
+    // One bolt shape for the Battle-shock control and a Battle-shocked unit's OC cell; inline SVG so
+    // its fill follows currentColor.
     static string BoltSvgIcon(string cssClass) =>
         $"<svg class=\"{cssClass}\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M9 1 L3 9 L7 9 L6 15 L13 6 L9 6 Z\" /></svg>";
 
-    // Reset Casualties' skull, inline SVG rather than the U+1F480 emoji character: most platforms
-    // render an emoji as a fixed, full-color glyph that ignores `color`/`currentColor` entirely,
-    // which would keep the icon from ever turning amber when active - the same class of problem
-    // BoltSvgIcon above was already built to avoid. fill-rule="evenodd" carves the eye sockets and
-    // nasal cavity as true holes (through to whatever's behind the icon - the button's own current
-    // background) out of one filled silhouette, rather than layering same-colored shapes that would
-    // just blend into a solid blob.
+    // Reset Casualties' skull, inline SVG rather than an emoji (which ignores currentColor);
+    // evenodd carves the eye sockets and nose as holes.
     static string SkullSvgIcon(string cssClass) =>
         $"<svg class=\"{cssClass}\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M8,1 C4.7,1 2,3.6 2,6.8 C2,8.7 3,10.3 4.5,11.3 L4.5,13 C4.5,13.6 5,14 5.5,14 L10.5,14 C11,14 11.5,13.6 11.5,13 L11.5,11.3 C13,10.3 14,8.7 14,6.8 C14,3.6 11.3,1 8,1 Z M7,6.7 A1.3,1.3 0 1,0 4.4,6.7 A1.3,1.3 0 1,0 7,6.7 Z M11.6,6.7 A1.3,1.3 0 1,0 9,6.7 A1.3,1.3 0 1,0 11.6,6.7 Z M7.4,7.6 L8.6,7.6 L8,9 Z\" /></svg>";
 

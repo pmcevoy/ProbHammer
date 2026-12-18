@@ -1,0 +1,42 @@
+@model ProbHammer.Web.Pages.ArmySheetRenderModel
+@* Opened from the unit bar's name. Unit rows carry their combined keywords, shown only while a
+   keyword filter is active; live-play.js refreshes a row's count and keywords after its unit
+   re-renders. *@
+<dialog class="army-sheet" aria-label="Army">
+    <div class="army-sheet-inner">
+        <div class="army-sheet-top">
+            <a href="/Import">Import a new list</a>
+            <button type="button" class="army-sheet-close">Back to unit</button>
+        </div>
+
+        <partial name="_ArmyHeader" model="new ArmyHeaderRenderModel(Model.Header, Model.Glossary)"/>
+
+        @* Populated by live-play.js from the unit blocks' Keywords sections, so the set always
+           matches what each unit currently shows. *@
+        <details class="lp-section" data-section="army-keywords">
+            <summary>
+                <span class="section-title">All Keywords</span>
+            </summary>
+            <div class="army-keyword-chips"></div>
+        </details>
+
+        <ol class="army-unit-list">
+            @for (var i = 0; i < Model.Units.Count; i++)
+            {
+                var unit = Model.Units[i];
+                <li>
+                    <button type="button" class="army-unit-row" data-unit-index="@i">
+                        <span class="army-unit-name">@unit.Name</span>
+                        <span class="army-unit-count">@(unit.AliveCount)/@(unit.InitialCount)</span>
+                        <span class="weapon-tags army-unit-keywords" hidden>
+                            @foreach (var keyword in unit.Keywords)
+                            {
+                                <span class="weapon-tag">@keyword</span>
+                            }
+                        </span>
+                    </button>
+                </li>
+            }
+        </ol>
+    </div>
+</dialog>

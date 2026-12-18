@@ -2,27 +2,44 @@
 @model LivePlayModel
 @{
     ViewData["Title"] = "Live Play";
+    var expandedSections = LivePlayModel.ExpandedSections(Model.PhaseTurn);
+    var unitCount = Model.Units.Count;
 }
 
 <main class="live-play-page" data-import-id="@Model.ImportId">
-    <div class="live-play-content">
-        <nav class="page-nav"><a href="/Import">Import a new list</a></nav>
-
-        <partial name="_ArmyHeader" model="new ArmyHeaderRenderModel(Model.Header, Model.Glossary)"/>
-
-        @* Rendered here, outside _ArmyHeader.cshtml entirely, so it stays visible regardless of the
-           army header's own (whole-header) collapse state - see that partial's own comment. *@
+    <header class="unit-bar">
+        <div class="unit-bar-row">
+            <button type="button" class="unit-bar-step unit-bar-prev" aria-label="Previous unit" disabled>&lsaquo;</button>
+            <button type="button" class="unit-bar-title" aria-haspopup="dialog" title="Army sheet">
+                <span class="unit-bar-name">@(unitCount > 0 ? Model.Units[0].Name : "")</span>
+                <span class="unit-bar-position">@(unitCount > 0 ? 1 : 0) of @unitCount</span>
+            </button>
+            <button type="button" class="unit-bar-step unit-bar-next" aria-label="Next unit" disabled="@(unitCount <= 1)">&rsaquo;</button>
+        </div>
         <partial name="_PhaseTurnTracker" model="Model.PhaseTurn"/>
+    </header>
 
-        @{
-            var expandedSections = LivePlayModel.ExpandedSections(Model.PhaseTurn);
-        }
-        @for (var i = 0; i < Model.Units.Count; i++)
+    @* Every unit block is rendered; live-play.js shows the one named by the URL fragment. *@
+    <div class="unit-pages">
+        @for (var i = 0; i < unitCount; i++)
         {
             <partial name="_UnitBlock"
                      model="new UnitBlockRenderModel(i, Model.Units[i], Model.Glossary, expandedSections)"/>
         }
     </div>
+
+    <partial name="_ArmySheet" model="new ArmySheetRenderModel(Model.Header, Model.Glossary, Model.Units)"/>
+
+    <dialog class="rule-sheet" aria-label="Rule">
+        <div class="rule-sheet-inner">
+            <div class="rule-sheet-title">
+                <button type="button" class="rule-sheet-back" aria-label="Back" hidden>&lsaquo;</button>
+                <span class="rule-sheet-heading"></span>
+                <button type="button" class="rule-sheet-close" aria-label="Close">&times;</button>
+            </div>
+            <div class="rule-sheet-body"></div>
+        </div>
+    </dialog>
 </main>
 
 @section Scripts {

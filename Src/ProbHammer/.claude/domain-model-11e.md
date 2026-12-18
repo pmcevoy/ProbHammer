@@ -35,9 +35,10 @@ already uses for the archived 10e docs.
 - `.claude/domain-model/warmind-catalogue-snapshot.md` — the checked-in Warmind 11e catalogue
   snapshot: layout, model-type → statline resolution and overrides, refresh procedure.
 - `.claude/domain-model/warmind-roster-import.md` — the Warmind share link/code import: decoding,
-  loadout and option-migration rules, attachments, Enhancements, invulnerable-save phrasings, glossary.
+  loadout and option-migration rules, squad leaders, attachments, Enhancements, invulnerable-save
+  phrasings, glossary.
 - `.claude/domain-model/rules-glossary-and-popovers.md` — `RuleGlossary`, `[BRACKET]` token
-  resolution, `/LivePlay`'s popover wiring, and the Army Header.
+  resolution, `/LivePlay`'s rule sheet, and the Army Header and Army Sheet.
 - `.claude/domain-model/army-list-import-pipeline.md` — the import flow end to end: share input,
   link resolution, Detachment rule targets, session-backed storage.
 - `.claude/domain-model/roster-context.md` — `Unit`/`AttachedUnit`/`ModelLine`/`ICombatUnit`,

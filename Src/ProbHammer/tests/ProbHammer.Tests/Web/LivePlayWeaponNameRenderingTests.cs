@@ -12,8 +12,7 @@ namespace ProbHammer.Tests.Web;
 
 /// <summary>Exercises `_UnitBlock.cshtml`'s weapon-name rendering directly against a hand-built
 /// `AttachedUnitAggregateView` input, confirming a merged entry's composite `Name` (see
-/// `name-weapon-group-contributions`) renders in the weapon-name cell and as the
-/// breakdown-toggle trigger text, rather than an arbitrary single contributor's own
+/// `name-weapon-group-contributions`) renders in the weapon-name cell, rather than an arbitrary single contributor's own
 /// `Profile.Name`. Renders through the real `IRazorPartialRenderer`/`_UnitBlock.cshtml` path, the
 /// same one `/LivePlay` and the casualty endpoint both use.</summary>
 public class LivePlayWeaponNameRenderingTests : IClassFixture<WebApplicationFactory<Program>>
@@ -72,7 +71,7 @@ public class LivePlayWeaponNameRenderingTests : IClassFixture<WebApplicationFact
     }
 
     [Fact]
-    public async Task MergedEntry_RendersItsCompositeNameAsTheBreakdownToggleTrigger()
+    public async Task MergedEntry_RendersItsCompositeName_AsAToggleOverItsFoldedContributionLines()
     {
         var profile = new RangedWeapon("Bolt rifle", 24, 1, 3, 4, -1, 1);
         var entry = new AggregateWeaponEntry(
@@ -85,11 +84,25 @@ public class LivePlayWeaponNameRenderingTests : IClassFixture<WebApplicationFact
                 new WeaponContribution("Test Unit", "Model 1", 1, DiceExpression.Fixed(1), "Combat rifle")
             ]);
 
-        // Two statlines (two ModelLines total) means every weapon entry renders its name as an
-        // interactive breakdown-toggle trigger - see live-play-view's "Weapon Section Rendering".
         var html = await RenderAsync(entry, statlineCount: 2);
 
-        html.Should().Contain("weapon-name-toggle").And.Contain("Bolt rifle and Combat rifle");
+        html.Should().Contain("<button type=\"button\" class=\"weapon-name-toggle\" aria-expanded=\"false\"><span class=\"weapon-name-text\">Bolt rifle and Combat rifle</span></button>")
+            .And.MatchRegex("<tbody class=\"weapon-group \"")
+            .And.MatchRegex("<tr class=\"contribution \"(?! hidden)");
+    }
+
+    [Fact]
+    public async Task AWeaponWithNoContributionLines_HasAPlainName_NotAToggle()
+    {
+        var entry = new AggregateWeaponEntry(
+            Profile: new RangedWeapon("Bolt rifle", 24, 1, 3, 4, -1, 1),
+            TotalAttacks: DiceExpression.Fixed(1),
+            Name: "Bolt rifle",
+            Contributions: [new WeaponContribution("Test Unit", "Model 0", 1, DiceExpression.Fixed(1), "Bolt rifle")]);
+
+        var html = await RenderAsync(entry, statlineCount: 1);
+
+        html.Should().Contain("<td class=\"weapon-name\">").And.NotContain("weapon-name-toggle");
     }
 
     [Fact]
@@ -111,7 +124,7 @@ public class LivePlayWeaponNameRenderingTests : IClassFixture<WebApplicationFact
 
         var html = await RenderAsync(entry, statlineCount: 1);
 
-        html.Should().Contain("class=\"provenance-tile provenance-cond\" popovertarget=")
+        html.Should().Contain("class=\"provenance-tile provenance-cond\" data-sheet-target=")
             .And.Contain(">Chance for Glory</button>")
             .And.Contain("<td colspan=\"2\">Once per battle; not added</td>")
             .And.NotContain("Daemon hammer*")
@@ -137,7 +150,7 @@ public class LivePlayWeaponNameRenderingTests : IClassFixture<WebApplicationFact
 
         var html = await RenderAsync(entry, statlineCount: 1);
 
-        html.Should().Contain("class=\"provenance-tile\" popovertarget=").And.NotContain("provenance-cond");
+        html.Should().Contain("class=\"provenance-tile\" data-sheet-target=").And.NotContain("provenance-cond");
     }
 
     private static AggregateWeaponEntry SingleContributionEntry(WeaponProfile weapon,
@@ -159,7 +172,7 @@ public class LivePlayWeaponNameRenderingTests : IClassFixture<WebApplicationFact
 
         var html = await RenderAsync(SingleContributionEntry(weapon), statlineCount: 1);
 
-        html.Should().Contain("class=\"provenance-tile\" popovertarget=")
+        html.Should().Contain("class=\"provenance-tile\" data-sheet-target=")
             .And.Contain("2+</button>")
             .And.Contain(">Knight Diabolus</button>");
     }
@@ -175,7 +188,7 @@ public class LivePlayWeaponNameRenderingTests : IClassFixture<WebApplicationFact
                 new EffectCondition(null, null, "Within 6\" of this model", false))
         ]), statlineCount: 1);
 
-        html.Should().Contain("class=\"provenance-tile provenance-cond\" popovertarget=")
+        html.Should().Contain("class=\"provenance-tile provenance-cond\" data-sheet-target=")
             .And.Contain("4+</button>");
     }
 

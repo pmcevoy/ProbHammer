@@ -68,14 +68,11 @@ selector, same mechanism as before, just no longer the default case.
   string this app renders is English.
 - **Scale:** compact — section headers `0.82rem` bold uppercase, stat labels `0.65rem` uppercase,
   stat values `0.95rem` bold, most secondary text in the `0.6–0.78rem` range. No more than a
-  handful of distinct sizes on any one screen. The invulnerable-save box (below the main M/T/Sv/W/
-  Ld/Oc row, aligned under Sv specifically — a distinct box + side label, not a value stacked
-  inside a tile) reuses these same sizes: its value at `0.95rem` bold like a stat value, its label
-  at `0.65rem` like a stat label. A caveated save's box is a `.provenance-tile` like any other
-  value an ability has something to say about (see "Value Provenance Highlight" below), so its
-  linked ability is reachable only on demand through that tile's popover, the same as every other
-  ability on the page. The Feel No Pain tile (`.fnp-tile`, `feel-no-pain-stat-box`) is the same
-  family on the same row, under W (the characteristic it protects; Sv is taken by InSv). A
+  handful of distinct sizes on any one screen. Since `live-play-portrait-redesign`, every Models stat is a box (`.stat-cell`) with its
+  label (`0.6rem` uppercase, dim) stacked over its value (`0.82rem` bold); InSv is a seventh box in
+  the same row. A caveated save's box is a `.provenance-tile` like any other value an ability has
+  something to say about (see "Value Provenance Highlight" below). Feel No Pain is a callout under
+  the Models header instead of a tile (see "Models Section" below). A
   popover's own body (`.rule-popover-text`, `rules-glossary-popovers`) renders at `0.8rem`, with
   `white-space: pre-line` so a real line break in the source text (e.g. "Lethal Hits"' own
   Designer's Note, a separate paragraph from its main description) renders as one. A popover's
@@ -91,13 +88,8 @@ selector, same mechanism as before, just no longer the default case.
 - Spacing is tight — this is a game tool, not a marketing page.
 - Border radius: `4px` on unit-block cards, `3px` on section/chip/control surfaces, `2px` on the
   smallest inline controls. Since `rules-glossary-popovers`: a weapon-keyword chip (`.weapon-tag`)
-  follows the `3px` chip scale; a popover panel (`.rule-popover`) follows the `4px` card scale, on
-  the reasoning that a popover is a self-contained floating surface closer in weight to a
-  unit-block card than to an inline control — both are existing scale steps applied to new
-  surfaces, not new radius values.
-- All borders use `--border`. No drop shadows — a popover panel follows this too (no `box-shadow`),
-  relying on its `--border` outline and the browser's own top-layer paint order to read as
-  "floating" above the page.
+  follows the `3px` chip scale; the rule sheet follows the `4px` card scale on its top corners.
+- All borders use `--border`. No drop shadows; the rule sheet reads as floating from its backdrop.
 
 ---
 
@@ -105,32 +97,26 @@ selector, same mechanism as before, just no longer the default case.
 
 - **Hover** (toggles, disclosure controls): opacity fades to `0.8`
 - **Disabled** (e.g. a casualty control at its bound): opacity `0.4`–`0.55`, cursor `default`
-- **Zebra striping** (weapon tables): alternate rows tinted `var(--bg)` against the card's `--bg2`
-  base — driven by each row's own list index server-side, not DOM child-position, so hidden
-  breakdown rows can't shift the parity of rows after them
-- **Weapon contribution breakdown order and indent** (`reorder-attacks-contribution-breakdown`): an
-  expanded weapon row lists its base contributor rows first, each followed by any row-bound Attacks
-  line nested one `1rem` step deeper; a group-wide Attacks line (e.g. Crusade of Wrath) comes last,
-  level with the base rows, so the breakdown reads as addends then bonus. Base rows sit at the
-  weapon table's own `0.3rem` td padding — the reference indent everything else is measured from.
-  A changed S/AP/D value adds no breakdown row; the value itself is its provenance trigger.
-- **Zebra striping** (Model/Unit ability lists, `.ability-name-line`): every ability button's own
-  unstriped background is `var(--bg)` (see "Ability button vs. container" below); an even-indexed
-  button overrides that to a visibly darker `color-mix(in srgb, var(--border) 70%, var(--bg2))`, via
-  `:nth-of-type(even)` — originally plain `:nth-child(even)`, since no JS ever hides an individual
-  ability line (only the whole ability cell collapses as a unit) so there was no hidden-row/parity
-  hazard at the time. `rules-glossary-popovers` changed `.ability-name-line` from a `<div>` to a
-  `<button popovertarget>` with its own paired `.rule-popover` `<div>` rendered as an interleaved
-  *sibling* (never nested inside the button — a `<button>` can't validly contain flow content),
-  which shifts `:nth-child` parity exactly the way the weapon table's own breakdown rows already
-  taught this codebase to avoid (see below) — `:nth-of-type` sidesteps it by counting only same-tag
-  (`<button>`) siblings, ignoring the interleaved `<div>` popovers entirely. Can't reuse the weapon
-  table's literal `var(--bg)` fill for the stripe itself, since that's already the *unstriped*
-  button's own color — see `openspec/changes/restyle-ability-list-rows/design.md` for the original
-  comparison trail (a flat `var(--border)` was visible but read too dark; this mix lands between the
-  two, distinct from both the container's `--bg2` and an unstriped button's `--bg`).
+- **Zebra striping** (weapon tables): each weapon is its own `<tbody>` (name and values, a chips
+  row, its contribution rows), and alternate weapons tint the whole group `var(--bg)` against the
+  card's `--bg2`, from the weapon's list index server-side (`weapon-row-alt`), so hidden rows never
+  shift the parity. A `--border` rule sits under each group
+- **Weapon contribution lines** (`live-play-portrait-redesign`): folded until the weapon's name
+  (a `.weapon-name-toggle` button, with a dim ▸/▾ after it) is tapped. Each line is a table row,
+  "Name (count×A)" at `0.68rem` dim, indented `1rem`, with its share of the total centered under
+  the A column so the lines add up visibly. A row-bound Attacks line ("+ Ability (n×a)") indents
+  to `2rem` under its contributor; a group-wide line (e.g. Crusade of Wrath) comes last at `1rem`.
+  The value cells (Rng/A/BS-WS/S/AP/D) are fixed narrow centered columns, so the name column takes
+  the rest, and the values sit level with the weapon name. A changed S/AP/D value adds no line; the
+  value itself is its provenance trigger.
+- **Zebra striping** (ability buttons in the Army Header's rules, `.ability-name-line`; the
+  Abilities section's `.ability-row`): an unstriped button is `var(--bg)`; an even one is the darker
+  `color-mix(in srgb, var(--border) 70%, var(--bg2))`, via `:nth-of-type(even)`, which counts only
+  same-tag siblings, so the hidden rule-sheet panel `<div>`s interleaved between the buttons never
+  shift the parity. See `openspec/changes/restyle-ability-list-rows/design.md` for how the mix was
+  chosen.
 - **Weapon-keyword chip, resolved vs. unresolved** (`rules-glossary-popovers`): a chip with a
-  matching glossary entry (`.weapon-tag-resolved`, itself a popover-trigger `<button>`) renders at
+  matching glossary entry (`.weapon-tag-resolved`, itself a rule-sheet trigger `<button>`) renders at
   full opacity with the existing Hover convention above as its only "this is tappable" cue; a chip
   with no match (`.weapon-tag-unresolved`, a plain non-interactive `<span>`) is dimmed via the
   existing Disabled convention (`opacity: 0.55`) rather than a distinct color, so it reads as "not
@@ -189,162 +175,122 @@ selector, same mechanism as before, just no longer the default case.
   tile still reuses the same bolt glyph but renders it in the tile's ordinary `.stat-value` color,
   letting `.provenance-tile`'s background (`--amber-tint`) carry that signal instead.
 
-No dedicated responsive breakpoint today — the page is a single centered column, `max-width: 900px`.
+The page is a single centered column, `max-width: 900px`, portrait-first. One breakpoint,
+`@media (orientation: landscape) and (max-height: 500px)`, puts the phase tracker beside the unit
+name so the sticky unit bar stays one line on a phone held sideways; everything else is the same
+layout in both orientations.
 
 ---
 
 ## Army Header (`display-army-header-and-detachment-rules`)
 
-Deliberately introduces no new visual pattern — every piece is an existing convention applied to a
-new section, not a new design decision:
+Deliberately introduces no new visual pattern. Since `live-play-portrait-redesign` it lives inside
+the Army Sheet (below) and no longer collapses: a plain `div.army-header` card with its `--bg3`
+`h1.army-header-name` bar, the meta line, and the Rules table.
 
-- `.army-header`/`.army-header-name` reuse `.unit-block`/`.unit-block .unit-name`'s own card shape
-  and `--bg3` name bar exactly — the header reads as a peer of the unit blocks below it, not a
-  distinct page-chrome element. Since `live-play-touch-target-improvements`, `.army-header` is
-  itself a `<details>` and `.army-header-name` sits inside its `<summary>`, so the whole header
-  collapses to its name bar in one action — the exact same whole-block-collapse mechanism
-  `.unit-block` already uses, not a new one. The `<summary>` itself is given `display: contents` so
-  it contributes no box (its native click-to-toggle behavior is unaffected — confirmed live,
-  including the accessibility tree reporting a proper disclosure-triangle role), letting
-  `.army-header-name` — a real `<h1>`, preserving its own heading semantics — be the thing that
-  actually renders the bar and its disclosure arrow, mirroring `.unit-block .unit-name`'s own arrow
-  treatment exactly. An earlier draft instead nested a second, inner `<details>` around just the
-  meta line and Rules section, keeping the header itself always-expanded; reverted after direct
-  user review found the two stacked "▼ Details" / "▼ Rules" bars read as redundant chrome rather
-  than solving the actual want (collapsing the whole thing to get to the unit list). The phase/turn
-  tracker (below) is no longer rendered inside this partial at all, specifically so it can never be
-  hidden by this collapse.
+- `.army-header`/`.army-header-name` reuse the unit card's shape and `--bg3` name bar.
 - `.army-header-meta`'s bordered-cell dividers (`border-left` between adjacent items, no literal
-  "|" character) reuse `.unit-toolbar-item`'s own convention.
-- `.army-rules-title` duplicates `.lp-section summary`'s own section-title bar styling directly
-  (background/color/weight/size/case/letter-spacing) rather than sharing one selector — the same
-  trade-off `.rule-popover-title` already made, for the same reason (a plain `<div>`, not a
-  toggling `<summary>`, can't share a selector with one).
+  "|" character) reuse `.unit-toolbar-item`'s convention.
+- `.army-rules-title` duplicates `.lp-section summary`'s section-title bar styling directly (a
+  plain `<div>` can't share a selector with a toggling `<summary>`).
 - `.army-rules-table`'s `<thead><th>` column labels (Army/Detachment) reuse the weapon-table
-  convention already established for Statline/Ranged/Melee — a label bar, not a new grid/column
-  scheme. Only one of the two `<th>`/`<td>` pair renders when its own column has nothing to show
-  (no `ArmyRule` ability present), rather than rendering an empty column.
-- Every rule trigger (Army column, and each Detachment's own chip beneath its name) is
-  `.ability-name-line` — the exact same popover-trigger button every ability name on the page
-  already uses, built by the same `RulePopoverRenderer` `_UnitBlock.cshtml` uses (see
-  `.claude/domain-model-11e.md`'s "Army header" note) — no new trigger style. A Detachment's own
-  name (`.detachment-name`) is deliberately plain, non-interactive text, never a trigger itself.
+  label-bar convention. A column with nothing to show doesn't render.
+- Every rule trigger is `.ability-name-line`, the same rule-sheet trigger button used elsewhere,
+  built by `RulePopoverRenderer`. A Detachment's own name (`.detachment-name`) is plain text.
 
 ---
 
 ## Page Nav (`import-flow-reliability`)
 
-`.page-nav` is a slim, right-aligned link bar above a page's content: "Import a new list" on
-`/LivePlay` (above the Army Header, inside `.live-play-content`), "Back to current list" on
-`/Import` (only when the session has a list). Existing tokens only: `--accent` link text at `600`
-weight (the same ink `.rule-reference` links use), a `--border` bottom rule, `0.78rem`, and the
-Hover fade. Deliberately quieter than a section bar, so it doesn't compete with the Army Header.
+`.page-nav` is a slim, right-aligned link bar above a page's content: "Back to current list" on
+`/Import` (only when the session has a list), and the error page's links. Existing tokens only:
+`--accent` link text at `600` weight, a `--border` bottom rule, `0.78rem`, and the Hover fade.
+`/LivePlay` has no page nav since `live-play-portrait-redesign`: its "Import a new list" link sits
+at the top of the Army Sheet (`.army-sheet-top`), styled the same way.
 
 ---
 
-## Phase/Turn Tracker (`live-play-phase-turn-tracker`)
+## Unit Bar And Phase/Turn Tracker (`live-play-portrait-redesign`)
 
-`.phase-turn-tracker` sat between `.army-header-meta` and the Rules section, inside `.army-header`,
-until `live-play-touch-target-improvements` moved it out to be its own element between the Army
-Header and the first unit block — structurally outside the header entirely, so it's never affected
-by the header becoming collapsible (see "Army Header" above). Now that it's a peer of `.army-header`
-rather than nested inside it, it carries its own card treatment (`background: var(--bg2)`, `border`,
-`border-radius` — matching `.army-header`/`.unit-block` exactly) instead of relying on the header's
-own surface for the "row vs. cell background" logic below to read as "part of a card." See
-`.claude/domain-model-11e.md`'s "Phase/Turn Tracker" for the domain-model/wiring picture; this
-covers only the visual decisions.
+`/LivePlay` shows one unit at a time under a sticky `header.unit-bar` (`--bg3`, white text),
+bleeding to the page edges. See `.claude/domain-model/phase-turn-tracker.md` for the wiring.
 
-- **Selection, not a toggle**: each of the twelve `.phase-turn-cell` buttons reuses
-  `.army-keyword-chip.is-active`'s own filled `--bg3`/white "this is the current one" look
-  (a control gets active-state ink directly), not the `--amber`(-bright) icon convention the unit
-  toolbar uses — that one signals "toggled on" for a binary per-unit fact, a different kind of
-  control from a mutually-exclusive twelve-cell selection where exactly one cell is always active.
-- **Cell spacing and boundary** (revised post-ship via a live-editing session against a real running
-  page, `firefox-devtools-mcp`): cells carry no gap and no individual pill border/radius — they
-  touch, separated only by a `--border`-coloured `border-left` divider, the exact convention
-  `.unit-toolbar-item + .unit-toolbar-item` already uses. Each row's cell cluster is centered
-  (`justify-content: center` on `.phase-turn-row`, cells sized `flex: 0 0 auto` rather than
-  `flex: 1`) instead of stretched edge-to-edge, matching `.unit-toolbar`'s own "centered cluster of
-  controls within a full-width bar" look. `.phase-turn-row-label` stays fixed-width (`5.5rem`) so
-  the five phase columns still align between the two rows despite "My Turn"/"Their Turn"'s
-  different text lengths, and is right-aligned with its own `padding-right` (not the inherited
-  centered text-align, and not flush-right with none) so the label reads close to the phase columns
-  beside it without touching the divider line.
-- **Row vs. cell background — the split matters**: `.phase-turn-row` itself is always `--bg2`, the
-  same surface colour as `.army-header` — a deliberately "nothing in particular" colour so the empty
-  margin either side of a row's centered cell cluster reads as part of the card, not as a third,
-  distinct band. Each row's own zebra-style identity lives entirely on its CELLS instead: the "My
-  Turn" row's cells are plain `--bg` (the page's own background, distinct from the row/card's own
-  `--bg2`); the "Their Turn" row's cells reuse `.ability-name-line:nth-of-type(even)`'s exact zebra-
-  stripe mix (`color-mix(in srgb, var(--border) 70%, var(--bg2))`) — the same "plain colour vs. its
-  own named alternate" pairing that pattern already establishes elsewhere on this page, applied here
-  by row position instead of by list index. An early draft set these two colours on the ROW instead
-  of the cell, which painted the empty centering margin the same tint as the cell cluster, reading
-  as an odd full-width band; moving the colour to the cell fixed it.
-- **Inter-row divider**: a `1px solid var(--border)` line between the two rows, applied as a
-  `border-top` on every cell of the "Their Turn" row (not on `.phase-turn-row` itself) specifically
-  so the line's own width matches the centered cell cluster exactly, not the row's full-bleed width
-  out to the card's edges — an earlier attempt using `--bg` for this line was reverted for reading
-  too subtly against the row colours either side of it; `--border` is the same divider colour every
-  other separator on this control already uses.
-- **No popovers**: unlike every other button on this page, a `.phase-turn-cell` is not a
-  `popovertarget` trigger — it asserts player-set state, it doesn't explain a rule, so it has no
-  rule text to show.
+- **Name row**: `‹` / `›` step buttons either side (≥44px, the Disabled fade at `0.3` at the ends),
+  and a centred title button holding the unit name (`0.88rem` bold uppercase, one line with an
+  ellipsis, a `▾` after it) over "n of N" (`0.65rem`, `--bg3-tint`). The title opens the Army
+  Sheet, with the Hover fade.
+- **Tracker**: under the name row. A turn toggle (`.phase-turn-toggle`, `0.65rem` bold uppercase):
+  My Turn is a light pill (`--bg2` fill, `--bg3` text), Their Turn a `--bg3-tint` pill with white
+  text, so the two turns read differently at a glance. Then five phase cells in one outlined strip
+  (`--bg3-tint` border and dividers, no gaps, `0.62rem`); the current phase is filled `--bg2` with
+  `--bg3` text. Cells are `2.25rem` tall. Plain buttons, not rule-sheet triggers.
+- **Landscape** (short viewport): the tracker moves beside the name row, keeping the bar one line.
+- **Unit toolbar** (Half Strength / Battle-shock / Reset Casualties) is the first thing in the unit
+  card below the bar, unchanged.
 
 ---
 
-## Popovers (`rules-glossary-popovers`)
+## Rule Sheet (`live-play-portrait-redesign`, replacing `rules-glossary-popovers`' popovers)
 
-Every ability name and resolvable weapon-keyword chip is a native `popover="auto"` trigger — see
-`.claude/domain-model-11e.md`'s "Rules Glossary & Popovers" for the full domain-model/wiring
-picture; this section covers only the visual/positioning decisions.
+Every ability row, keyword chip, provenance value and FNP callout is a `data-sheet-target` trigger
+for one shared bottom sheet, `dialog.rule-sheet`, instead of a native popover. See
+`.claude/domain-model/rules-glossary-and-popovers.md` for the wiring.
 
-- **Placement**: anchored locally to its own trigger (never centered), via a per-instance
-  `anchor-name`/`position-anchor` CSS custom-property pair (`--a{id}`, unique per trigger/popover
-  pair), wrapped in `@supports (anchor-name: --a)`. Real device testing (the actual target
-  browser, not just `CSS.supports()`) found this genuinely necessary to check, not just a
-  theoretical fallback: that browser reports the relevant anchor-positioning properties as
-  supported and the authored rule is confirmed matched in the CSSOM, yet the resulting position
-  still doesn't resolve near the trigger — a real but immature implementation, not an absent one.
-  No polyfill pursued; a popover still opens/shows/dismisses correctly either way (native
-  `popover="auto"` light-dismiss, not something positioning affects), so only placement quality
-  degrades on a browser like this one, never functionality.
-- **Provenance popover** (`value-provenance-popovers`): `.provenance-popover` reuses the rule
-  popover's panel, title bar and close button, with a `.provenance-body` table instead of rule text:
-  the original value (labelled "Datasheet" for a caveated value), one row per ability line with its
-  change right-aligned (a not-added line's change dimmed) and its notes beneath in the dim caption
-  size, then a "Total"/"Shown" result row above a `--border` rule (none for a caveated value). Each
-  ability line is an `.ability-name-line` trigger for a nested ability popover at depth 1, whose
-  panel is emitted after the provenance panel.
-- **Nesting**: a resolved `[BRACKET]` reference inside an open popover's own text becomes a further
-  nested trigger/popover pair, using the exact same mechanism recursively — no separate visual
-  treatment for a nested vs. top-level popover panel, since the Popover API's own ancestor-aware
-  light-dismiss stacking (established via `popovertarget`, independent of the positioning
-  properties above) is what makes "parent stays open, tap-between closes only the child, tap-
-  outside-both closes both" work with no hand-rolled JS.
-- **Title bar** (`restyle-rule-popover-titlebar`): every popover panel (ability, weapon-keyword
-  chip, and nested `[BRACKET]` reference alike) opens with a title bar naming its subject —
-  `.rule-popover-title`, reusing the exact same trigger content (`triggerHtml`) the panel's own
-  trigger button already renders, so an Enhancement's `✦`-prefixed name (see
-  `display-resolved-enhancements`) shows in the title too, with no separate plumbing. Styled
-  identically to an `.lp-section` summary's own section-title bar (`--bg3-tint` background, white
-  text, `600` weight, `0.82rem`, uppercase, `0.02em` letter-spacing) — reused as its own selector
-  rather than shared with `.lp-section summary`, since the two sit on structurally different
-  elements (an interactive, toggling `<summary>` vs. a plain `<div>`). `position: sticky; top: 0`
-  within `.rule-popover`'s own scroll container, so the title stays visible while a long popover's
-  body scrolls — matching how the page's own section headers are always visible. Padding that used
-  to sit on `.rule-popover` itself moved onto `.rule-popover-text` alone, so the title bar can span
-  flush to the panel's own top edge and corners.
-
-- **Apply section** (`condition-toggles`): an ability popover inside a unit block ends with
-  `.apply-section` under its rule text - an `.apply-title` bar copying `.rule-popover-title`'s look
-  (not sticky), then one full-width `.apply-row` `<label>` per control (`min-height: 2.25rem`, a
+- **Sheet**: pinned to the bottom, full width up to `900px`, at most `75vh` tall with its body
+  scrolling (`overscroll-behavior: contain`), `--bg2`, `--border` outline, `4px` top corners. The
+  page behind is dimmed by a `--text` 45% backdrop; tapping it closes the sheet.
+- **Title bar**: `--bg3-tint` with white `0.82rem` 600 uppercase text, the same look as an
+  `.lp-section` summary, holding a `‹` back button (hidden at the first level), the subject's name
+  (an Enhancement keeps its `✦`), and a `✕` close button. Both buttons are ≥44px; the focus ring
+  shows for keyboard focus only.
+- **Back stack**: a `[BRACKET]` reference or a provenance popover's ability line opens its target
+  in the same sheet, with `‹` returning to the previous one. No nested panels.
+- **Provenance content** (`value-provenance-popovers`): a `.provenance-body` table: the original
+  value (labelled "Datasheet" for a caveated value), one row per ability line with its change
+  right-aligned (a not-added line's change dimmed) and its notes beneath in the dim caption size,
+  then a "Total"/"Shown" result row above a `--border` rule (none for a caveated value).
+- **Apply section** (`condition-toggles`): an ability inside a unit block ends with
+  `.apply-section` under its rule text - an `.apply-title` bar copying the title bar's look (not
+  sticky), then one full-width `.apply-row` `<label>` per control (`min-height: 2.25rem`, a
   `--border` rule between rows, the Hover fade). A switch is a native checkbox with `role="switch"`;
   a choice group is radios (first option "None") or capped checkboxes in an `.apply-choice`. An on
-  or selected row fills `--bg3` with white text, the same "current one" fill `.phase-turn-cell.is-
-  active` uses; its control takes `accent-color: var(--bg2)` so it stays visible on that fill. A
-  capped-out option uses the Disabled opacity. Labels wrap (`overflow-wrap: anywhere`); a usage
-  limit beside condition text is a dim `.apply-caption`. No new tokens.
+  or selected row fills `--bg3` with white text; its control takes `accent-color: var(--bg2)`. A
+  capped-out option uses the Disabled opacity. Changes apply when the sheet closes.
+
+---
+
+## Models Section (`live-play-portrait-redesign`)
+
+- **Rows**: each entry's name and count share one line; its stats sit under it (a run of one) or on
+  one shared stats row after the run's entries (a run of several identical statlines). A component
+  band (`0.65rem` bold uppercase dim, `--border` rule above) names each component of an Attached
+  Unit; runs are separated by a dashed `--border` rule. Loadout lines indent `0.9rem`, `0.72rem`
+  dim.
+- **Stat boxes**: `.stat-cell`, `--bg` fill, `--border` outline, `3px` radius, `2.3rem` tall, label
+  over value. Seven columns: six `2.6rem` (M T Sv W Ld OC) and InSv at `3.2rem`. A dead or
+  fully deselected run hides its boxes (`visibility: hidden`) but keeps its rows.
+- **Count button**: `.count-btn`, a small bordered `--bg` pill showing "remaining/initial", filled
+  `--bg3` while its stepper is open. Opens a `.casualty-stepper` strip under the row: "n of m alive",
+  `2.75rem` square −/+ buttons and Done. One strip is open at a time.
+- **Callout area**: under the Models header. Feel No Pain renders as `.fnp-callout` chips
+  ("Prefix: Feel No Pain 5+"), provenance-highlighted like any value; a callout whose models are all
+  dead dims to `0.45`.
+
+## Abilities Section (`live-play-portrait-redesign`)
+
+One `.ability-row` button per ability: a source tag column (`5.5rem`, dim, centred), then the name
+(`0.8rem` bold, `✦` for an Enhancement) over a one-line plain-text preview with an ellipsis.
+Rows zebra-stripe with the `.ability-name-line` mix; a row whose source models are all dead dims to
+`0.45`.
+
+## Army Sheet (`live-play-portrait-redesign`)
+
+A full-screen `dialog.army-sheet` (`--bg`, up to `900px`), opened from the unit bar's title. Top
+row: the "Import a new list" link and a "Back to unit" button. Then the Army Header, the All
+Keywords section, and one `.army-unit-row` per unit (`--bg2` card, `--border`, `4px`, ≥44px tall):
+name (`0.85rem` bold) and "alive/initial" (`0.78rem` dim). The current unit's row has a `2px`
+`--bg3` border. While a keyword filter is active each row also shows its keywords as chips, the
+matching ones highlighted; otherwise they're hidden.
 
 ---
 
@@ -363,8 +309,8 @@ only the visual decisions.
   `--amber` border, 3px radius) plus a 5px `--amber` corner triangle bottom-right (`::after`). No new
   colour tokens. Chosen from four mocks at 667×315: border plus tick reads as "there's a note about
   this" and as tappable on a six-column weapon table.
-- **Trigger shape**: on a Statline tile the `<button>` is the whole `.stat-tile`, so the whole tile is
-  the tap target. In a weapon table the `<td>` keeps the row's zebra colour and an inner
+- **Trigger shape**: on a Models stat box the `<button>` is the whole `.stat-cell`, so the whole
+  box is the tap target. In a weapon table the `<td>` keeps the row's zebra colour and an inner
   `<button class="provenance-tile">` carries the amber, so a column of highlighted values is framed
   by the row colours instead of reading as a column tint (the old full-cell `.weapon-value-flagged`
   did). The A cell's number sits in `.weapon-attacks-number` inside the trigger, the span
@@ -380,12 +326,12 @@ only the visual decisions.
   "possibly modified" style is needed (user decision 2026-10-03).
 - **Battle-shocked OC** keeps the bolt glyph in the ordinary value colour (controls get amber ink,
   values never do); the tile is a provenance trigger whose popover ends "Battle-shocked → 0".
-- **Absent InSv**: a run with no save renders no InSv tile, unless a not-added conditional save
-  reaches it (Waaagh!), in which case it renders a highlighted "–" tile (conditional colour).
+- **Absent InSv**: a run with no save shows "–" in its InSv box, highlighted in the conditional
+  colour when a not-added conditional save reaches it (Waaagh!).
 - **FNP is always highlighted**: Feel No Pain is always ability-granted, so even a datasheet's own
-  "Feel No Pain 5+" is an amber tile whose popover names that ability; amber on FNP does not mean
-  "changed from the datasheet" (user decision). A run with no FNP renders a "–" tile only when an
-  ability reaches it: conditional colour for a not-added grant (Living Fortress), amber for a
+  "Feel No Pain 5+" is an amber callout whose sheet names that ability; amber on FNP does not mean
+  "changed from the datasheet" (user decision). A component with no FNP shows a "–" callout only
+  when an ability reaches it: conditional colour for a not-added grant (Living Fortress), amber for a
   qualified one (e.g. against mortal wounds), which is a caveat line, never part of the value.
 - **Granted keyword chips** (`granted-weapon-keyword-chips`): a keyword an applied grant added or
   replaced is a `.weapon-tag-granted` chip (`--amber-tint` fill, `--amber` border); a not-added
@@ -395,37 +341,13 @@ only the visual decisions.
 
 ### Ability button vs. container: the general rule (`resolve-known-ability-effects`)
 
-Every ability/rule name on the page — a Statline `.ability-name-line` button (row-bound or
-spanning), a provenance-popover line, an Army Rules entry, a Detachment rule — is a `popovertarget`
-`<button>` feeding the same rule/ability popover. This section states the final, settled styling
-rule for that button and the container it sits in, after several rounds of direct user correction
-converged on it:
+Every ability/rule name in the Army Header's rules and in a provenance sheet is an
+`.ability-name-line` button opening the rule sheet; the Abilities section uses `.ability-row`
+(see "Abilities Section"). The settled rule, after several rounds of user correction:
 
-- **The BUTTON always carries the fill.** `.ability-name-line`'s own `background` is `var(--bg)`
-  by default; `.ability-name-line:nth-of-type(even)` overrides it to a visibly darker
-  `color-mix(in srgb, var(--border) 70%, var(--bg2))` when more than one button stacks in the same
-  container (zebra striping, so adjacent rows stay distinguishable) — there is no dedicated token
-  for that darker shade, just the `color-mix` inline. Button *height* is always its own content
-  height (default `flex: 0 1 auto`) — never grown to fill extra space (`flex: 1 1 auto` was tried
-  and rejected; every button on the page measures the same ~28px, confirmed via
-  `getBoundingClientRect()`). Button *width* fills its container (`width: 100%`).
-- **The CONTAINER never carries the fill.** `.statline-cell.col-abilities`,
-  `.army-rules-cell`, and `.detachment-entry-rules`
-  all use `background: var(--bg2)` (the plain card background) unconditionally — spanning or not,
-  one button or several. A container can still be taller than its own button content: a plain,
-  row-bound cell is always exactly content-height (`align-self: start` opts it out of
-  `.statline-grid`'s default `align-items: stretch`), but a `.spans-component`/`.spans-whole-unit`
-  cell still stretches to match the full row-track height of every statline row it covers, so its
-  dashed border keeps visually marking that span — any leftover space below a short button list
-  inside it is now just neutral `--bg2`, not a second fill layer.
-
-  This is the inverse of an earlier, incorrect version of this same rule (container filled with
-  `--bg`, button transparent) — that version happened to look right only for a container that was
-  already exactly content-height, and visibly wrong (one solid grey blob, no distinction between
-  "button" and "empty space") for any taller spanning container. Confirmed via `evaluate_script`
-  across the real Templars corpus (Impulsor's 5-ability spanning cell, Army Rules/Detachment
-  boxes) and the synthetic verification roster: every container reads `rgb(251,250,247)` (`--bg2`),
-  every unstriped button `rgb(238,236,230)` (`--bg`), every striped button the darker mix.
-  True vertical striping across separate stacked containers (so three single-button containers in a
-  row don't all render the same unstriped `--bg`) is not attempted — each container is its own
-  independent `:nth-of-type` counting context, and collapsing that isn't worth pursuing for now.
+- **The button carries the fill**: `var(--bg)`, or the darker
+  `color-mix(in srgb, var(--border) 70%, var(--bg2))` on even rows when several stack (no token,
+  just the inline mix). Height is its own content; width fills the container.
+- **The container never carries a fill**: `.army-rules-cell` and `.detachment-entry-rules` stay
+  `--bg2` whether they hold one button or several. Filling the container instead was tried and
+  read as one grey blob once a container was taller than its buttons.

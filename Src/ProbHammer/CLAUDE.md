@@ -13,7 +13,8 @@ two army list exports (attacker and defender), enrich them against catalogue dat
 resulting page to select weapons and run instant Monte Carlo simulations for expected damage and
 kills. Today's app implements the first half of this — paste a Warmind share link or code at
 `/Import`, have it decoded and built against a checked-in Warmind catalogue snapshot, and view the
-result at `/LivePlay`: a read-only reference view with live casualty tracking, per user session. No attacker
+result at `/LivePlay`: a portrait-first reference view, one unit per screen, with live casualty
+tracking, per user session. No attacker
 + defender two-roster flow or simulation wired up yet.
 
 ---
@@ -46,7 +47,8 @@ for rule text), `Domain/Roster` (Unit, AttachedUnit, per-model-line remaining-co
 `Domain/Import/Warmind` (share link/code decoding and `WarmindRosterMapper`), `Domain/Examples` (hand-authored fixture army, no longer
 wired into `Web`, kept for future domain-model exploration). `ProbHammer.Web` serves two pages:
 `/Import` (paste a share link or code, built and stored in ASP.NET Core Session) and `/LivePlay` (a
-read-only reference view over the current session's imported army, with live casualty tracking —
+reference view over the current session's imported army, one unit per screen with an Army Sheet
+overlay and one rule sheet for every rule and value explanation, with live casualty tracking —
 browser `localStorage` plus a full-map POST that rebuilds and re-renders server-side from the
 session's stored share code, no server-held roster state between requests). No simulation wiring
 exists yet.
@@ -68,9 +70,10 @@ auto-load limit. Each topic file is loaded on demand, by path, not by `@`-includ
 - `.claude/domain-model/warmind-catalogue-snapshot.md` — the checked-in Warmind 11e catalogue
   snapshot: layout, model-type → statline resolution and overrides, refresh procedure.
 - `.claude/domain-model/warmind-roster-import.md` — the Warmind share link/code import: decoding,
-  loadout and option-migration rules, attachments, Enhancements, invulnerable-save phrasings, glossary.
+  loadout and option-migration rules, squad leaders, attachments, Enhancements, invulnerable-save
+  phrasings, glossary.
 - `.claude/domain-model/rules-glossary-and-popovers.md` — `RuleGlossary`, `[BRACKET]` token
-  resolution, `/LivePlay`'s popover wiring, the Army Header.
+  resolution, `/LivePlay`'s rule sheet, the Army Header and Army Sheet.
 - `.claude/domain-model/army-list-import-pipeline.md` — the import flow end to end: share input,
   link resolution, Detachment rule targets, session-backed storage.
 - `.claude/domain-model/roster-context.md` — `Unit`/`AttachedUnit`/`ModelLine`/`ICombatUnit`,

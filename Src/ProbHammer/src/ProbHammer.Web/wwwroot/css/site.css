@@ -70,12 +70,14 @@ body {
 h1 { color: var(--accent); margin-bottom: 0.75rem; }
 h2 { color: var(--accent); font-size: 1rem; margin-bottom: 0.5rem; }
 
+/* hidden must win over any display rule (.weapon-tags, .casualty-stepper and others are flex). */
+[hidden] { display: none !important; }
+
 /* ── Live Play page ──
-   Layout only - the eight design tokens themselves live on :root (shared with /Import), documented
-   at .claude/design-tokens.md. */
+   Portrait first: one unit at a time under a sticky unit bar (design-tokens.md, "Unit Bar"). */
 
 .live-play-page {
-    padding: 1rem;
+    padding: 0 0.5rem 1rem;
     max-width: 900px;
     margin: 0 auto;
     background: var(--bg);
@@ -85,41 +87,186 @@ h2 { color: var(--accent); font-size: 1rem; margin-bottom: 0.5rem; }
 
 .live-play-page h1 { color: var(--text); }
 
-/* ── Army header ──
-   Same card shape as .unit-block (bg2 surface, --border outline, 4px radius) - the header reads as
-   a peer of the unit blocks below it, not a page-chrome element. .army-header is itself a
-   <details> - the whole card can collapse to just its name bar, the exact same whole-block-collapse
-   pattern .unit-block already uses, so a player can get straight to the unit list below without the
-   header's own meta/Rules detail in the way. */
+/* ── Unit bar: unit name, position, paging and the phase tracker ── */
+.unit-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    margin: 0 -0.5rem;
+    padding: 0.15rem 0.5rem 0;
+    background: var(--bg3);
+    color: #fff;
+}
+.unit-bar-row { display: flex; align-items: center; }
+.unit-bar-step {
+    flex: 0 0 auto;
+    width: 2.75rem;
+    height: 2.75rem;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.7rem;
+    line-height: 1;
+    cursor: pointer;
+}
+.unit-bar-step:hover:not(:disabled) { opacity: 0.8; }
+.unit-bar-step:disabled { opacity: 0.3; cursor: default; }
+.unit-bar-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.2rem 0.25rem;
+    background: none;
+    border: none;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+.unit-bar-title:hover { opacity: 0.8; }
+.unit-bar-name {
+    max-width: 100%;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.unit-bar-name::after { content: ' ▾'; font-size: 0.7rem; }
+.unit-bar-position { font-size: 0.65rem; color: var(--bg3-tint); }
+
+/* Turn toggle plus five phases; the current phase takes the card's own fill. */
+.phase-turn-tracker { display: flex; gap: 0.25rem; padding: 0.15rem 0 0.4rem; }
+.phase-turn-toggle {
+    flex: 0 0 auto;
+    min-height: 2.25rem;
+    padding: 0 0.4rem;
+    background: var(--bg2);
+    border: 1px solid var(--bg2);
+    border-radius: 3px;
+    color: var(--bg3);
+    font: inherit;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.phase-turn-toggle[data-turn="theirs"] { background: var(--bg3-tint); border-color: var(--bg3-tint); color: #fff; }
+.phase-turn-toggle:hover { opacity: 0.8; }
+.phase-turn-phases {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    border: 1px solid var(--bg3-tint);
+    border-radius: 3px;
+    overflow: hidden;
+}
+.phase-turn-cell {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 2.25rem;
+    padding: 0 0.1rem;
+    background: none;
+    border: none;
+    color: #fff;
+    font: inherit;
+    font-size: 0.62rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+.phase-turn-cell + .phase-turn-cell { border-left: 1px solid var(--bg3-tint); }
+.phase-turn-cell:hover:not(.is-active) { opacity: 0.8; }
+.phase-turn-cell.is-active { background: var(--bg2); color: var(--bg3); }
+
+/* A short landscape viewport puts the tracker beside the unit name, keeping the sticky bar to one line. */
+@media (orientation: landscape) and (max-height: 500px) {
+    .unit-bar { display: flex; align-items: center; gap: 0.5rem; }
+    .unit-bar-row { flex: 1 1 45%; min-width: 0; }
+    .unit-bar .phase-turn-tracker { flex: 1 1 55%; padding: 0.2rem 0; }
+}
+
+/* Before live-play.js runs only the first unit shows; afterwards only the current one. */
+.unit-pages:not(.paging-ready) > .unit-block + .unit-block,
+.unit-pages.paging-ready > .unit-block:not(.is-current) { display: none; }
+
+/* ── Army Sheet: full-screen overlay opened from the unit name ── */
+dialog.army-sheet {
+    width: 100%;
+    max-width: 900px;
+    height: 100%;
+    max-height: 100%;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+    background: var(--bg);
+    color: var(--text);
+}
+.army-sheet-inner { padding: 0.5rem 0.5rem 1rem; }
+.army-sheet-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.6rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.78rem;
+}
+.army-sheet-top a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.army-sheet-top a:hover { opacity: 0.8; }
+.army-sheet-close {
+    min-height: 2.25rem;
+    padding: 0 0.75rem;
+    background: var(--bg3);
+    border: none;
+    border-radius: 3px;
+    color: #fff;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.army-sheet-close:hover { opacity: 0.8; }
+.army-sheet [data-section="army-keywords"] { margin: 0.6rem 0; }
+
+.army-unit-list { list-style: none; display: flex; flex-direction: column; gap: 0.3rem; margin-top: 0.6rem; }
+.army-unit-row {
+    width: 100%;
+    min-height: 2.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.5rem;
+    padding: 0.45rem 0.6rem;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+.army-unit-row:hover { opacity: 0.8; }
+.army-unit-row.is-current { border: 2px solid var(--bg3); }
+.army-unit-name { flex: 1 1 auto; min-width: 0; font-size: 0.85rem; font-weight: 700; }
+.army-unit-count { font-size: 0.78rem; color: var(--text-dim); }
+.army-unit-keywords { flex-basis: 100%; }
+
+/* ── Army header (inside the Army Sheet) ── */
 .army-header {
-    margin-bottom: 1.25rem;
+    margin-bottom: 0.6rem;
     background: var(--bg2);
     border: 1px solid var(--border);
     border-radius: 4px;
     overflow: hidden;
 }
-
-/* .army-header's own <summary> wrapper: display: contents so it contributes no box of its own
-   (its native click-to-toggle behavior survives regardless - the toggle is bound to the <summary>
-   element itself, not to whatever box it renders), letting .army-header-name (the h1 inside)
-   become the effective, directly-flexed bar child - same visual result as .unit-block .unit-name
-   being the <summary> itself, but keeping the army name as a real <h1> for its own heading
-   semantics, which a bare <summary> element can't itself carry. */
-.army-header > summary {
-    display: contents;
-    cursor: pointer;
-    user-select: none;
-    list-style: none;
-}
-.army-header > summary::-webkit-details-marker { display: none; }
-
-/* Same bg3 name-bar treatment as .unit-block .unit-name, plus that same summary's own disclosure
-   arrow (identical '▶' glyph, rotate-on-[open] transition) now rendered directly on this element
-   since its <summary> parent contributes no box of its own (see above). Selector deliberately two
-   classes deep (matching .live-play-page .weapon-table's own precedent) so its specificity (0,2,0)
-   beats the page-wide ".live-play-page h1 { color: var(--text) }" rule (0,1,1) - a plain
-   ".army-header-name" alone (0,1,0) loses that fight, rendering the name in --text (near-black)
-   instead of white against the --bg3 fill. */
 .live-play-page .army-header-name {
     margin: 0;
     padding: 0.6rem 0.85rem;
@@ -129,19 +276,7 @@ h2 { color: var(--accent); font-size: 1rem; margin-bottom: 0.5rem; }
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.02em;
-    display: flex;
-    align-items: center;
-    cursor: pointer;
-    user-select: none;
 }
-.army-header-name::before {
-    content: '▶';
-    display: inline-block;
-    font-size: 0.6rem;
-    margin-right: 0.4rem;
-    transition: transform 0.15s;
-}
-.army-header[open] > summary .army-header-name::before { transform: rotate(90deg); }
 
 /* Faction / Battle Size / Points / Force Disposition, one line, bordered-cell dividers rather than
    a literal separator character - same convention as .unit-toolbar-item's own left-border split. */
@@ -161,96 +296,6 @@ h2 { color: var(--accent); font-size: 1rem; margin-bottom: 0.5rem; }
    .unit-block > .lp-section's own margin only applies inside .unit-block, so it's redeclared here
    for .army-header's own child. */
 .army-header > .lp-section { margin: 0.6rem 0.85rem; }
-
-/* Phase/turn selector - one page-wide 2-row x 5-phase-column grid, plus each row's own selectable
-   label. Rendered directly by LivePlay.cshtml, between the Army Header and the first unit block,
-   so it stays visible regardless of the header's own collapse state - its own peer card, matching
-   .army-header/.unit-block's own bg2/border/radius shape. Selection semantics, not a momentary
-   toggle - reuses .army-keyword-chip.is-active's own filled --bg3/white "this is the current one"
-   look (design-tokens.md: a control gets active-state ink directly) rather than the
-   --amber(-bright) icon convention, which signals "toggled on" for a binary per-unit fact - a
-   different kind of control from a mutually-exclusive twelve-cell selection.
-
-   Cells touch with no gap between them, matching .unit-toolbar's own convention - separated by a
-   border-left divider rather than each cell carrying its own pill-shaped border/radius - and each
-   row's cell cluster is centered rather than stretched edge-to-edge. */
-.phase-turn-tracker {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    margin-bottom: 1.25rem;
-    background: var(--bg2);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    overflow: hidden;
-}
-
-/* background: var(--bg2) is the row's own "nothing in particular" colour - the same surface colour
-   as .army-header itself, so the empty margin either side of a row's centered cell cluster (from
-   justify-content: center) reads as part of the card, not as a third, distinct band. The two rows'
-   own visual distinction lives entirely on their CELLS (below), not here. */
-.phase-turn-row {
-    display: flex;
-    gap: 0;
-    justify-content: center;
-    background: var(--bg2);
-}
-
-.phase-turn-cell {
-    flex: 0 0 auto;
-    width: 6.5rem;
-    padding: 0.35rem 0.3rem;
-    color: var(--text);
-    border: none;
-    border-radius: 0;
-    font: inherit;
-    font-size: 0.7rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.02em;
-    text-align: center;
-    cursor: pointer;
-}
-.phase-turn-cell:hover:not(.is-active) { opacity: 0.8; }
-.phase-turn-cell.is-active {
-    background: var(--bg3);
-    color: #fff;
-}
-
-/* Adjacent cells touch (no gap - see .phase-turn-row above); this is their only visible boundary,
-   the same --border-coloured divider convention .unit-toolbar-item + .unit-toolbar-item already
-   uses, rather than every cell carrying its own all-round border. */
-.phase-turn-cell + .phase-turn-cell { border-left: 1px solid var(--border); }
-
-/* Each row's own zebra-style identity lives on its CELLS, not the row itself (see .phase-turn-row
-   above): the "My Turn" row's cells are var(--bg) - the page's own background, distinct from the
-   row/card's own --bg2 - and the "Their Turn" row's cells reuse .ability-name-line:nth-of-type(even)'s
-   exact zebra-stripe mix, the same "plain colour vs. its own named alternate" pairing that pattern
-   already establishes elsewhere on this page. :not(.is-active) so the selected cell's own --bg3 fill
-   (above) is never overridden by either. */
-.phase-turn-tracker > .phase-turn-row:first-child .phase-turn-cell:not(.is-active) {
-    background: var(--bg);
-}
-.phase-turn-tracker > .phase-turn-row:last-child .phase-turn-cell:not(.is-active) {
-    background: color-mix(in srgb, var(--border) 70%, var(--bg2));
-}
-
-/* The divider between the two rows, applied per-CELL (not on .phase-turn-row itself, which spans
-   the row's own full centered-flex width) so the line's own width matches exactly the centered
-   cell cluster's width, not the row's full-bleed width out to the card's own edges. */
-.phase-turn-row:last-child .phase-turn-cell { border-top: 1px solid var(--border); }
-
-/* Fixed width (rather than the generic .phase-turn-cell's own flex: 0 0 auto content-sizing) so the
-   five phase columns stay aligned between the My Turn / Their Turn rows regardless of the two row
-   labels' different text lengths. Right-aligned with its own trailing padding (rather than the
-   inherited centered text-align) so "My Turn"/"Their Turn" reads close to the phase columns that
-   follow it, not centered in a wide, mostly-empty cell, and not glued to the divider line beside
-   it the way flush-right with no padding would read. */
-.phase-turn-row-label {
-    width: 5.5rem;
-    text-align: right;
-    padding-right: 0.75rem;
-}
 
 /* Two columns (Army rules / Detachment rules) via the same <thead><th> convention the weapon
    tables already use, rather than a new visual pattern - the Army column's own <th>/<td> are
@@ -283,7 +328,7 @@ h2 { color: var(--accent); font-size: 1rem; margin-bottom: 0.5rem; }
    by side as columns. The <td> stays a plain, unstyled table cell; only its own content wrapper is
    a flex column.
    .army-rules-cell (no per-entry name label to keep separate from) is itself the one border box,
-   mirroring .statline-cell.col-abilities' own dashed 3px-radius container directly.
+   a dashed 3px-radius container.
    .detachment-rules-cell is a plain, unstyled list of .detachment-entry blocks instead - see
    .detachment-entry-rules below, where that same border/striping lives on the Detachment side,
    scoped per Detachment rather than to the whole column, so the Detachment name label itself never
@@ -319,8 +364,7 @@ h2 { color: var(--accent); font-size: 1rem; margin-bottom: 0.5rem; }
     color: var(--text);
 }
 
-/* One box per Detachment's own resolved rules - mirrors .statline-cell.col-abilities' border
-   exactly (same reasoning as .army-rules-cell above), but scoped to
+/* One box per Detachment's own resolved rules - the same border as .army-rules-cell above, but scoped to
    THIS Detachment's own <button> children only: each .detachment-entry is its own sibling-counting
    context, so .ability-name-line:nth-of-type(even) naturally resets at every Detachment instead of
    alternating continuously through the whole column - "zebra striping only matters within one
@@ -374,41 +418,12 @@ h2 { color: var(--accent); font-size: 1rem; margin-bottom: 0.5rem; }
 }
 
 .unit-block {
-    margin-bottom: 1.25rem;
+    margin-top: 0.5rem;
     background: var(--bg2);
     border: 1px solid var(--border);
     border-radius: 4px;
     overflow: hidden;
 }
-
-/* .unit-name is .unit-block's own <summary> element - the whole-block collapse trigger.
-   list-style/::-webkit-details-marker/::before mirror .lp-section summary's own disclosure-arrow
-   treatment exactly (same '▶' glyph, same rotate-on-[open] transition), so this reads as the same
-   kind of collapsible bar as every section beneath it. */
-.unit-block .unit-name {
-    margin: 0;
-    padding: 0.6rem 0.85rem;
-    background: var(--bg3);
-    color: #fff;
-    font-size: 0.88rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.02em;
-    display: flex;
-    align-items: center;
-    cursor: pointer;
-    user-select: none;
-    list-style: none;
-}
-.unit-block .unit-name::-webkit-details-marker { display: none; }
-.unit-block .unit-name::before {
-    content: '▶';
-    display: inline-block;
-    font-size: 0.6rem;
-    margin-right: 0.4rem;
-    transition: transform 0.15s;
-}
-.unit-block[open] > .unit-name::before { transform: rotate(90deg); }
 
 /* Unit status toolbar: its own row between the unit-name header and the Statline section - not
    squeezed into the header itself, so a long unit name wrapping onto multiple lines can never push
@@ -556,9 +571,9 @@ button.filter-flag:hover { opacity: 0.8; }
 .statline-flags .filter-flag { margin-left: 0; }
 
 .unit-block > .lp-section {
-    margin: 0.6rem 0.85rem;
+    margin: 0.4rem 0.4rem;
 }
-.unit-block > .lp-section:last-of-type { margin-bottom: 0.85rem; }
+.unit-block > .lp-section:last-of-type { margin-bottom: 0.5rem; }
 
 /* ── Section disclosure ── */
 
@@ -587,95 +602,152 @@ button.filter-flag:hover { opacity: 0.8; }
 
 .lp-section > *:not(summary) { padding-top: 0.5rem; }
 
-/* ── Statline grid (statlines + one merged abilities column) ──
-   CSS Grid, not flexbox: a component-wide ability cell needs to span several statline rows
-   (grid-row: start / end) alongside its sibling statline column - flexbox columns flow
-   independently and can't be told to occupy a specific vertical range shared with another
-   column's actual rendered heights. Every cell (statline and ability alike) gets an explicit
-   grid-row/grid-column via inline style computed server-side; row tracks are `auto`-sized by
-   default, so a spanning ability cell taller than its statline counterpart simply grows the
-   shared row track(s).
-
-   Model and Unit Abilities render in one stacked column (.col-abilities), not two side-by-side
-   ones - the domain-level distinction, still present on Ability.Scope and still split into
-   ModelAbilities/UnitAbilities on the view models below, doesn't earn a separate visual column; a
-   future per-ability scope marker, mirroring the Enhancement "✦" prefix, is the planned way to
-   surface it again if wanted. This also fully absorbs the fixed-3-column template's own dead-space
-   problem (a unit with no Model Abilities anywhere left its middle column's width reserved with
-   nothing in it) - with only one abilities column, that case is now structurally impossible rather
-   than something to detect and work around. */
-
-.statline-grid {
+/* ── Models section ──
+   One grid for every row: seven stat boxes (M T Sv W Ld OC InSv) and a count column. An entry's
+   name and count take the first line and its stat boxes the line under it, so a long name never
+   squeezes the stats. */
+.models-body { font-size: 0.78rem; }
+.model-row {
     display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    gap: 0.5rem;
+    grid-template-columns: repeat(6, minmax(0, 2.6rem)) minmax(0, 3.2rem) 1fr 2.7rem;
+    gap: 0.2rem;
+    align-items: center;
+    padding: 0.1rem 0.25rem;
 }
-
-.statline-cell.col-statline {
-    border: 1px solid var(--border);
-    border-radius: 3px;
-    padding: 0.4rem 0.6rem;
+.model-row > .model-name { grid-column: 1 / 9; grid-row: 1; min-width: 0; min-height: 1.9rem; display: flex; align-items: center; }
+.model-row > .model-count { grid-column: 9; grid-row: 1; display: flex; justify-content: flex-end; }
+.model-stats-row > .model-name { display: none; }
+.models-band {
+    margin-top: 0.3rem;
+    padding: 0.2rem 0.25rem 0.1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--text-dim);
+    text-transform: uppercase;
 }
+.models-run + .models-run { border-top: 1px dashed var(--border); }
+.statline-name, .loadout-label { overflow-wrap: break-word; min-width: 0; }
+.loadout-toggle > .model-name { padding-left: 0.9rem; }
+.loadout-label { font-size: 0.72rem; color: var(--text-dim); }
 
-.statline-header {
-    display: flex;
-    justify-content: flex-start;
-    align-items: baseline;
-    gap: 0.35rem;
-    margin-bottom: 0.35rem;
-}
-
-.statline-name { font-weight: 700; }
-.statline-count { font-size: 0.8rem; color: var(--text-dim); }
-
-/* Grid, not flex-wrap: the invulnerable save box (row 2) needs to sit directly under the Sv tile
-   (column 3 of the six M/T/Sv/W/Ld/Oc tiles in row 1), matching the real GW/Wahapedia card layout
-   - a flex row can't pin a second-row element under a specific first-row sibling's column.
-   grid-template-columns uses `auto` (shrink-to-fit), not `1fr`, so the six tiles keep their
-   existing compact, left-packed sizing rather than stretching to fill the row's full width. */
-.statline-tiles {
-    display: grid;
-    grid-template-columns: repeat(6, auto);
-    gap: 0.4rem;
-    max-height: 12rem;
-    overflow: hidden;
-    opacity: 1;
-    transition: max-height 0.15s, opacity 0.15s, margin-top 0.15s;
-}
-
-/* A run collapses to header-only (name/count lines stay, per .statline-header/.loadout-breakdown
-   above) once every entry sharing it is fully deselected - see live-play.js updateRunCollapse().
-   Only the shared stat-tile hides; it never removes the .statline-cell from the grid or touches
-   its grid-row, so spans-component ability cells keep the row indices they rely on. */
-.statline-cell.col-statline.run-collapsed .statline-tiles {
-    max-height: 0;
-    opacity: 0;
-    margin-top: 0;
-}
-
-.stat-tile {
+.stat-cell {
     display: flex;
     flex-direction: column;
     align-items: center;
-    min-width: 1.8rem;
-    padding: 0.05rem 0.2rem;
+    justify-content: center;
+    min-height: 2.3rem;
+    padding: 0.05rem 0;
     border: 1px solid var(--border);
     border-radius: 3px;
     background: var(--bg);
+    text-align: center;
+}
+.stat-label { font-size: 0.6rem; line-height: 1.1; color: var(--text-dim); text-transform: uppercase; }
+.stat-value { font-size: 0.82rem; font-weight: 700; }
+/* A run's stats hide when it is fully dead or fully deselected; the rows keep their place. */
+.models-run.run-collapsed .stat-cell { visibility: hidden; }
+
+/* The count is the stepper's trigger: a small bordered pill, filled while its stepper is open. */
+.count-btn {
+    min-width: 2.6rem;
+    min-height: 1.8rem;
+    padding: 0 0.3rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--text);
+    font: inherit;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.count-btn:hover { opacity: 0.8; }
+.count-btn[aria-expanded="true"] { background: var(--bg3); border-color: var(--bg3); color: #fff; }
+
+.casualty-stepper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.1rem 0.25rem 0.3rem;
+    padding: 0.3rem 0.4rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+}
+.stepper-count { flex: 1 1 auto; font-size: 0.78rem; font-weight: 600; }
+.casualty-stepper .casualty-btn { width: 2.75rem; height: 2.75rem; font-size: 1.3rem; }
+.stepper-done {
+    min-height: 2.75rem;
+    padding: 0 0.8rem;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--text);
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.stepper-done:hover { opacity: 0.8; }
+
+/* Feel No Pain callouts, under the Models header. */
+.callout-area { display: flex; flex-wrap: wrap; gap: 0.3rem; padding: 0 0.25rem 0.3rem; }
+.fnp-callout {
+    padding: 0.25rem 0.55rem;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    font: inherit;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: left;
+}
+.fnp-callout.is-dead { opacity: 0.45; }
+
+/* ── Abilities section: one row per ability, tag, name and a one-line preview ── */
+.ability-list { display: flex; flex-direction: column; }
+.ability-row {
+    width: 100%;
+    min-height: 2.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.4rem;
+    background: var(--bg);
+    border: none;
+    border-bottom: 1px solid var(--border);
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+.ability-row:nth-of-type(even) { background: color-mix(in srgb, var(--border) 70%, var(--bg2)); }
+.ability-row:hover { opacity: 0.8; }
+.ability-row.is-dead { opacity: 0.45; }
+.ability-tag {
+    flex: 0 0 5.5rem;
+    text-align: center;
+    padding: 0.05rem 0.3rem;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    background: var(--bg2);
+    font-size: 0.6rem;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.ability-row-main { min-width: 0; display: flex; flex-direction: column; }
+.ability-row-name { font-size: 0.8rem; font-weight: 700; }
+.ability-preview {
+    font-size: 0.7rem;
+    color: var(--text-dim);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
-.stat-label { font-size: 0.65rem; color: var(--text-dim); text-transform: uppercase; }
-.stat-value { font-size: 0.95rem; font-weight: 700; }
-
-/* Invulnerable save: a GW/Wahapedia-card-style box below the M/T/Sv/W/Ld/Oc row, aligned under Sv
-   specifically. Reuses .stat-tile itself (label-on-top, value-below, one bordered box) rather than
-   a separate box+label pair beside each other, so it matches the other Statline attributes' own
-   layout exactly. grid-column: 3 (Sv's own column, single-column not spanning) so only that
-   column's auto-width grows to fit a wider value/icon combination, leaving the other five tiles'
-   widths alone - spanning would let a long value bleed its width into every column it crosses. */
-.insv-tile { grid-column: 3; }
-/* Feel No Pain: same row as InSv, under W, the characteristic it protects. */
-.fnp-tile { grid-column: 4; }
 /* Value provenance highlight: "an ability has something to say about this value; tap to judge".
    The --amber-tint fill and --amber border mark the tile; the bottom-right corner tick reads as
    "there's a note about this". On a Statline tile the button is the whole tile; in a weapon table it
@@ -725,22 +797,6 @@ button.filter-flag:hover { opacity: 0.8; }
 }
 .insv-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; }
 
-/* An Attacks contribution line: the ability trigger and its trailing "(Count×Amount)" on one row. */
-.attacks-contribution-line {
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
-}
-
-.loadout-breakdown {
-    list-style: none;
-    margin: 0 0 0.35rem;
-    padding-left: 1rem;
-    font-size: 0.75rem;
-    color: var(--text-dim);
-}
-.loadout-breakdown li { padding: 0.05rem 0; }
-
 /* ── Selection toggles (Statline section) ──
    .statline-toggle: single-loadout statline, binary selected/deselected, toggled directly.
    .statline-toggle-group: multi-loadout statline header - tri-state, derived from its loadouts,
@@ -753,7 +809,6 @@ button.filter-flag:hover { opacity: 0.8; }
 }
 .statline-toggle:hover, .statline-toggle-group:hover, .loadout-toggle:hover { opacity: 0.8; }
 
-.loadout-toggle { display: flex; align-items: center; }
 
 .select-indicator {
     display: inline-flex;
@@ -794,26 +849,6 @@ button.filter-flag:hover { opacity: 0.8; }
    be independently hidden by either mechanism without the two fighting over the same attribute. */
 .selection-excluded { display: none; }
 
-/* ── Casualty controls (Statline section) ──
-   Right-aligned via margin-left: auto on the flex row (.statline-header/.loadout-toggle are both
-   already display: flex). Buttons reuse .mod-step-btn's existing "− +1 +" step-control sizing
-   (ArmyView's combat panel) rather than a new size scale - safe here because .live-play-page
-   locally redeclares the same --bg3/--text/--border custom properties .mod-step-btn reads, so it
-   renders in this page's light theme automatically, not ArmyView's dark one. A casualty control's
-   click handler calls stopPropagation() before anything else (live-play.js), since it sits inside
-   its row's own selection-toggle click target. Gap is wide enough that the two adjacent +/-
-   buttons are hard to fat-finger the wrong direction on a phone. */
-.casualty-controls {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    margin-left: auto;
-}
-/* Reuses ArmyView's own .mod-step-btn step-control convention directly by class - the markup still
-   combines "casualty-btn mod-step-btn casualty-dec/inc" per button. `color: var(--text)`
-   (near-black, correct on ArmyView's dark --bg3) is overridden to white, the inverse of the light
-   statline-header background these buttons sit on here. Sized larger than ArmyView's own default
-   for the same fat-finger reason as the gap above. */
 .casualty-btn {
     width: 1.8rem;
     height: 1.8rem;
@@ -840,15 +875,12 @@ button.filter-flag:hover { opacity: 0.8; }
     font-size: 0.78rem;
     margin-bottom: 0.5rem;
 }
+/* Fixed-width value columns; the name column takes the rest, so names and chips never crowd the values. */
+.live-play-page .weapon-table > thead > tr > th:not(:first-child) { width: 1.9rem; text-align: center; }
+.live-play-page .weapon-table-ranged > thead > tr > th:nth-child(2) { width: 2.3rem; }
+.live-play-page .weapon-table > tbody > tr.weapon-main > td:not(:first-child) { text-align: center; padding-left: 0.1rem; padding-right: 0.1rem; }
+.weapon-tag { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 
-/* Fixed, shared column widths so Ranged and Melee weapon tables (two independent <table>
-   elements) don't drift apart under content-driven auto-layout - a Melee row with no ability
-   tag and a Ranged row with one otherwise compute different Weapon-column widths per table.
-   col-slot's share is kept small, giving col-weapon/col-weapon-melee more room for the weapon
-   name/tags column; the `<thead>` row and its labels are otherwise unchanged. */
-.live-play-page .weapon-table col.col-weapon { width: 46%; }
-.live-play-page .weapon-table col.col-weapon-melee { width: 55%; }
-.live-play-page .weapon-table col.col-slot { width: 9%; }
 
 /* Child combinators keep these cell rules off the provenance popover tables nested inside weapon cells. */
 .live-play-page .weapon-table > thead > tr > th {
@@ -862,77 +894,48 @@ button.filter-flag:hover { opacity: 0.8; }
     white-space: nowrap;
 }
 
+/* Each weapon is its own <tbody>: the name and values, a full-width chips line, then one row per
+   contribution line with its share of the total under A. The rule sits under the whole group. */
 .live-play-page .weapon-table > tbody > tr > td {
-    padding: 0.3rem 0.3rem;
-    border-bottom: 1px solid var(--border);
+    padding: 0.3rem 0.3rem 0.1rem;
     white-space: nowrap;
+    vertical-align: top;
 }
-
-/* Striping is driven by row.weapon-row-alt (assigned server-side from the weapon's own list
-   index), not :nth-child(even) - a contribution row is a real, always-present DOM sibling even
-   while [hidden], so :nth-child counts it and shifts every later row's parity by one per
-   expandable weapon above it. Tying the class to the semantic weapon index instead of raw DOM
-   position sidesteps that entirely. */
-.live-play-page .weapon-table > tbody > tr.weapon-row-alt > td { background: var(--bg); }
+.live-play-page .weapon-table > tbody > tr.weapon-detail > td { padding-top: 0; white-space: normal; }
+.live-play-page .weapon-table > tbody { border-bottom: 1px solid var(--border); }
+.live-play-page .weapon-table > tbody > tr:last-child > td { padding-bottom: 0.3rem; }
+.live-play-page .weapon-table > tbody.weapon-row-alt > tr > td { background: var(--bg); }
 
 .live-play-page .weapon-table > tbody > tr > td.weapon-name { font-weight: 600; white-space: normal; }
 
-/* Weapon-name toggle: only rendered when a weapon entry has more than one contribution to break
-   down. Reset to plain block text so it keeps the existing td.weapon-name stacking (name line,
-   then .weapon-tags on its own line below) instead of becoming an inline/flex control.
-   .weapon-tags renders as this button's own next *sibling* in the markup, not a child of it -
-   a resolvable chip is itself a <button popovertarget>, and a <button> can never validly contain
-   another interactive/flow-content descendant (also fixes a real bug: nesting it here would let a
-   chip tap bubble up and toggle this button's own breakdown expand/collapse). display: block still
-   makes this stack above the sibling .weapon-tags exactly as before. */
+/* Contribution lines: smaller and dimmer than the weapon, indented one step, row-bound ability
+   lines a step further, whole-row lines level with the contributors. */
+.weapon-name-text { font-size: 0.8rem; }
+.live-play-page .weapon-table > tbody:not(.is-expanded) > tr:is(.contribution, .contribution-ability) { display: none; }
 .weapon-name-toggle {
-    display: block;
-    width: 100%;
+    padding: 0; background: none; border: none; color: inherit;
+    font-family: inherit; font-weight: inherit; text-align: left; cursor: pointer;
+}
+.weapon-name-toggle:hover { opacity: 0.8; }
+.weapon-name-toggle::after { content: " ▸"; color: var(--text-dim); font-size: 0.7rem; }
+tbody.is-expanded .weapon-name-toggle::after { content: " ▾"; }
+.live-play-page .weapon-table > tbody > tr:is(.contribution, .contribution-ability) > td {
+    padding-top: 0; padding-bottom: 0.05rem;
+    font-size: 0.68rem; font-weight: 400; color: var(--text-dim);
+}
+.live-play-page .weapon-table > tbody > tr:is(.contribution, .contribution-ability) > td.contribution-name { padding-left: 1rem; white-space: normal; }
+.live-play-page .weapon-table > tbody > tr.contribution-ability.row-bound > td.contribution-name { padding-left: 2rem; }
+.live-play-page .weapon-table > tbody > tr > td.contribution-subtotal { text-align: center; }
+button.contribution-ability-name {
+    padding: 0;
     background: none;
     border: none;
-    padding: 0;
-    margin: 0;
+    color: var(--accent);
     font: inherit;
-    color: inherit;
-    text-align: left;
+    font-weight: 600;
     cursor: pointer;
 }
-.weapon-name-toggle::before {
-    content: '▸';
-    display: inline-block;
-    font-size: 0.6rem;
-    color: var(--text-dim);
-    margin-right: 0.35rem;
-    transition: transform 0.15s;
-}
-.weapon-name-toggle[aria-expanded="true"]::before { transform: rotate(90deg); }
-
-/* Contribution breakdown rows: dimmer/smaller than primary weapon rows so the two are never
-   confused at a glance. Hidden by default via the [hidden] attribute in markup; live-play.js
-   toggles it on click. */
-.live-play-page .weapon-table > tbody > tr.weapon-contribution-row > td {
-    color: var(--text-dim);
-    font-size: 0.72rem;
-    font-style: italic;
-}
-
-/* Attacks ability-contribution line (resolve-weapon-attacks-effects): a nested addend under a
-   weapon entry's breakdown, not a .weapon-contribution-row - excluded from that class deliberately
-   so it's never mistaken for a real per-contributor row by the selection-filtering group logic
-   (recomputeWeaponRow); its own show/hide is wired into initWeaponProvenanceToggles. Shares
-   .weapon-contribution-row's own dim/italic look. */
-.live-play-page .weapon-table > tbody > tr.weapon-attacks-contribution-row > td {
-    color: var(--text-dim);
-    font-size: 0.72rem;
-    font-style: italic;
-    white-space: normal;
-}
-/* A row-bound/partial line nests one 1rem step deeper than its contributor row (which keeps the
-   table's own 0.3rem td padding); a group-wide line inherits that same padding, level with them. */
-.weapon-attacks-contribution-row.row-bound .weapon-attacks-contribution-label { padding-left: 1.3rem; }
-/* The trailing "(Count×Amount)" text never itself splits across two lines, even if the surrounding
-   .attacks-contribution-line flex row has to wrap the whole phrase down at a very narrow width. */
-.weapon-attacks-contribution-amount { white-space: nowrap; }
+button.contribution-ability-name:hover { opacity: 0.8; }
 
 /* One bordered pill per keyword - matches the GW-app/Wahapedia reference precedent and lets each
    keyword be identified as its own tap target (a joined span can't). */
@@ -957,7 +960,7 @@ button.filter-flag:hover { opacity: 0.8; }
     white-space: nowrap;
 }
 
-/* A resolvable chip is a <button popovertarget> (see _UnitBlock.cshtml) - reset to look like the
+/* A resolvable chip is a rule sheet trigger <button> (see _UnitBlock.cshtml) - reset to look like the
    plain .weapon-tag pill above rather than a native button, then layer on the page's existing
    hover convention (design-tokens.md's Interaction States: "opacity fades to 0.8") as its only tap
    affordance beyond the cursor. */
@@ -1001,85 +1004,9 @@ button.filter-flag:hover { opacity: 0.8; }
     border-color: var(--amber);
 }
 
-/* ── Statline ability columns ── */
 
-/* padding: 0 (not the box's own inset) so every bit of internal spacing comes from
-   .ability-name-line's own padding uniformly, regardless of row parity or position - a separate
-   container-level padding band would reintroduce a visible gap under an odd/unstriped last row.
-   display: flex + flex-direction: column.
-
-   background: var(--bg2) (plain default, same as the card behind it) always, spanning or not -
-   the CONTAINER never carries the "filled ability card" look; that belongs to the buttons inside
-   it (below). Painting the container itself (var(--bg), with a transparent button) instead would
-   only look right by accident for a compact, content-height cell (e.g. Custodian Guard's Vexilla,
-   whose border already hugs its one button almost exactly) - a taller spanning cell (e.g. a
-   component-wide "Invulnerable Save" card) would show that same fill bleeding through the blank
-   space below its button too, reading as one solid grey blob rather than a button sitting in
-   neutral space. Containers are always neutral; only a button (or its zebra stripe) ever carries a
-   background. overflow: hidden + border-radius here clips a
-   flush-fitting button's own corners to match the container's rounding, so a filled first/last
-   button still looks correctly rounded with no separate radius rule needed on the button
-   itself. */
-.statline-cell.col-abilities {
-    border: 1px dashed var(--border);
-    border-radius: 3px;
-    padding: 0.3rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.3rem;
-    font-size: 0.78rem;
-    max-height: 10rem;
-    overflow: hidden;
-    opacity: 1;
-    background: var(--bg2);
-    transition: max-height 0.15s, opacity 0.15s, padding 0.15s, border-color 0.15s;
-}
-
-/* .ability-name-line always sizes to its own content (default flex: 0 1 auto), never grown to fill
-   its container - a button's height should always be just a little bigger than the text inside it,
-   uniformly, whether its container happens to be exactly
-   content-height (a plain, non-spanning cell) or taller (a .spans-component/.spans-whole-unit
-   cell, which still needs to stretch across the full row-track height it covers - see below - so
-   its border keeps visually marking the rows/span it belongs to; only the button inside stays
-   compact, leaving blank neutral space beneath it). */
-
-/* .statline-grid's default grid `align-items: stretch` still stretches a plain, non-spanning
-   ability CELL itself to match its row's height (a separate mechanism from the flex-grow rule
-   above, which only governs the BUTTON inside an already-stretched cell) - so even with that fix, a
-   short one-line ability box next to a taller sibling .col-statline cell (e.g. a flagged/caveated
-   run with its own boxed legend) still renders as an oversized dashed box with a compact button
-   and a large empty gap beneath it. align-self: start opts a plain cell out of that stretch
-   entirely, sizing its box to its own content and leaving any leftover row height as plain page
-   background instead of empty space inside its own border - matching how the exact same box looks
-   in a shorter, isolated row. A spanning cell is deliberately excluded (:not(...)) - it still
-   needs to stretch across its own multi-row span, per the rule above. */
-.statline-cell.col-abilities:not(.spans-component):not(.spans-whole-unit) {
-    align-self: start;
-}
-
-/* Unlike .col-statline (which keeps its header lines visible and only hides the stat-tile beneath
-   them), an ability cell has no header content of its own - it collapses in full, per
-   live-play.js updateRunCollapse(). A row-bound cell collapses with its own run; a
-   .spans-component cell collapses only once every run in its span is collapsed. */
-.statline-cell.col-abilities.run-collapsed {
-    max-height: 0;
-    opacity: 0;
-    padding-top: 0;
-    padding-bottom: 0;
-    border-color: transparent;
-}
-
-/* A <button popovertarget> now, not a plain <div> - reset to keep the exact same look/layout it
-   had as a div (font-weight/flex/alignment all unchanged), plus the button-chrome resets a native
-   <button> needs stripped (background/font/text-align/cursor), matching .weapon-name-toggle's own
-   established reset pattern.
-
-   width: fit-content (was 100%), plus a real border + border-radius (was border-bottom only, flush
-   to the container's own edges) - the pill treatment .weapon-tag already uses, per direct user
-   feedback that a lone short ability name (e.g. "Vexilla") stretched into an oversized, mostly-empty
-   bar reads as messy rather than as a control. Left-aligned, one per row still (not wrapped into a
-   flex-row of pills like .weapon-tags) - the existing per-row zebra striping and column semantics
-   below are unaffected, only the button's own width and shape change. */
+/* A rule sheet trigger in the Army Sheet's rules and in provenance content: a pill-shaped button,
+   one per row, sized to its name. */
 .ability-name-line {
     padding: 0.25rem 0.55rem;
     border: 1px solid var(--border);
@@ -1116,95 +1043,55 @@ button.filter-flag:hover { opacity: 0.8; }
     background: color-mix(in srgb, var(--border) 70%, var(--bg2));
 }
 
-/* ── Rule/ability text popover ── */
-
-/* Explicit centered placement, not a reused implicit UA default - the old fallback relied on the
-   browser's own `[popover]` UA stylesheet already centering via
-   `inset: 0; margin: auto` when nothing else positioned it; that assumption is now stated
-   directly instead of left implicit, since implicit browser defaults are exactly what made local
-   anchor-positioning (removed below) unreliable in the first place. A nested popover overrides
-   this with a small cascading offset - see `[data-depth]` below. */
-.rule-popover {
-    position: fixed;
-    inset: 0;
-    margin: auto;
-    max-width: min(22rem, 90vw);
-    max-height: 70vh;
-    overflow-y: auto;
-    background: var(--bg2);
+/* ── Rule sheet: one bottom sheet for every rule, ability and provenance panel ── */
+dialog.rule-sheet {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    max-width: 900px;
+    max-height: 75vh;
+    margin: 0 auto;
+    padding: 0;
     border: 1px solid var(--border);
-    border-radius: 4px;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    background: var(--bg2);
+    color: var(--text);
 }
-
-/* Dims the page behind an open popover so the player's attention stays on the popover's own
-   content - every `popover="auto"` element gets this pseudo-element automatically in the top
-   layer, so no extra markup/JS is needed. Derived from --text via color-mix (this codebase's
-   existing "named, derived token rather than a bare rgba()" convention - see --amber-tint/
-   --bg3-tint) rather than a flat black, so it tints toward the page's own ink color instead of an
-   unrelated hue. A nested popover's own backdrop stacks above its parent in the top layer, adding
-   a second, compounding dim over the parent's peeking title bar. */
-.rule-popover::backdrop {
-    background: color-mix(in srgb, var(--text) 45%, transparent);
-}
-
-/* A nested [BRACKET] reference popover offsets from the shared centered position by a small,
-   increasing amount per nesting depth (rendered as `data-depth` by RulePopoverRenderer, derived
-   from its own ancestor-chain count) - so a parent popover's own sticky title bar below still
-   peeks out from behind each deeper panel, giving the player a visible "this is still open" cue
-   and something to tap to close only the nested one. Max nesting depth confirmed in the corpus is
-   3 (domain-model-11e.md); deeper is unobserved and reuses the depth-3 offset rather than growing
-   without bound. */
-.rule-popover[data-depth="1"] { transform: translate(0.75rem, 0.75rem); }
-.rule-popover[data-depth="2"] { transform: translate(1.5rem, 1.5rem); }
-.rule-popover[data-depth="3"],
-.rule-popover[data-depth="4"],
-.rule-popover[data-depth="5"] { transform: translate(2.25rem, 2.25rem); }
-
-/* Same visual style as .lp-section summary's own section-title bar (background/color/weight/size/
-   case/letter-spacing) - reused here rather than shared via one selector, since the two sit on
-   structurally different elements (an interactive, toggling <summary> vs. a plain <div>). Sticky
-   within .rule-popover's own scroll container so a long rule's title stays visible while its body
-   scrolls, matching how the page's own section headers are always visible. Flex row so the close
-   button can sit flush at the trailing edge without its own margin hack. */
-.rule-popover-title {
-    position: sticky;
-    top: 0;
+dialog.rule-sheet::backdrop { background: color-mix(in srgb, var(--text) 45%, transparent); }
+.rule-sheet-inner { display: flex; flex-direction: column; max-height: 75vh; }
+.rule-sheet-title {
+    flex: 0 0 auto;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem;
+    min-height: 2.75rem;
     background: var(--bg3-tint);
     color: #fff;
+}
+.rule-sheet-heading {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0 0.75rem;
+    font-size: 0.82rem;
     font-weight: 600;
-    font-size: 0.72rem;
     text-transform: uppercase;
     letter-spacing: 0.02em;
-    padding: 0.35rem 0.6rem;
-    border-radius: 4px 4px 0 0;
 }
-
-/* Explicit close control, a second dismissal path alongside tap-outside -
-   `popovertargetaction="hide"` on the trigger itself, so no JS is involved. Small and square like
-   the page's other icon-only controls (.unit-toolbar-icon-btn/.casualty-btn), but transparent
-   against the title bar's own --bg3-tint fill rather than a solid --bg3 square, since it already
-   sits on a colored bar and doesn't need its own background to read as a button. */
-.rule-popover-close {
+.rule-sheet-back:not([hidden]) + .rule-sheet-heading { padding-left: 0; }
+.rule-sheet-back, .rule-sheet-close {
     flex: 0 0 auto;
-    width: 1.4rem;
-    height: 1.4rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0;
+    width: 2.75rem;
+    height: 2.75rem;
     background: none;
     border: none;
-    border-radius: 2px;
     color: #fff;
-    font-size: 1rem;
+    font-size: 1.4rem;
     line-height: 1;
     cursor: pointer;
 }
-.rule-popover-close:hover { opacity: 0.8; }
+.rule-sheet-back:hover, .rule-sheet-close:hover { opacity: 0.8; }
+.rule-sheet-close:focus:not(:focus-visible), .army-sheet-close:focus:not(:focus-visible) { outline: none; }
+.rule-sheet-body { flex: 1 1 auto; overflow-y: auto; overscroll-behavior: contain; }
 
 .rule-popover-text {
     padding: 0.6rem 0.75rem;
@@ -1375,3 +1262,4 @@ button.filter-flag:hover { opacity: 0.8; }
     color: var(--text);
     white-space: pre-wrap;
 }
+

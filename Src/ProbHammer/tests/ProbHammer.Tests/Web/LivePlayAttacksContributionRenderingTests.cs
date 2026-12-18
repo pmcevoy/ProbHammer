@@ -17,10 +17,11 @@ public class LivePlayAttacksContributionRenderingTests : IClassFixture<WebApplic
 
     public LivePlayAttacksContributionRenderingTests(WebApplicationFactory<Program> factory) => _factory = factory;
 
-    private async Task<IReadOnlyList<string>> RenderBreakdownRowClassesAsync(AggregateWeaponEntry weaponEntry) =>
-        Regex.Matches(await RenderAsync(weaponEntry), "<tr class=\"([^\"]*)\"[^>]*data-weapon-id=")
-            .Select(m => m.Groups[1].Value)
-            .Where(c => c.Contains("contribution-row"))
+    // Contribution line classes in document order: "contribution" for a base row, then
+    // "contribution-ability row-bound|group-wide" for an ability line.
+    private async Task<IReadOnlyList<string>> RenderContributionLineClassesAsync(AggregateWeaponEntry weaponEntry) =>
+        Regex.Matches(await RenderAsync(weaponEntry), "<tr class=\"(contribution(?:-ability)?\\b[^\"]*)\"")
+            .Select(m => m.Groups[1].Value.Trim())
             .ToList();
 
     private async Task<string> RenderAsync(AggregateWeaponEntry weaponEntry)
@@ -56,6 +57,26 @@ public class LivePlayAttacksContributionRenderingTests : IClassFixture<WebApplic
         new() { Name = name, Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic };
 
     [Fact]
+    public async Task EachContributionLine_ShowsItsCountTimesAttacks_AndItsShareOfTheTotalUnderA()
+    {
+        var entry = new AggregateWeaponEntry(
+            Profile: new RangedWeapon("Boltgun", 24, DiceExpression.Fixed(2), 3, 4, 0, 1),
+            TotalAttacks: DiceExpression.Fixed(10),
+            Name: "Boltgun",
+            Contributions:
+            [
+                new WeaponContribution("Squad A", "Plague Champion", 1, DiceExpression.Fixed(2), "Boltgun"),
+                new WeaponContribution("Squad A", "Plague Marine", 4, DiceExpression.Fixed(2), "Boltgun")
+            ]);
+
+        var html = await RenderAsync(entry);
+
+        html.Should().MatchRegex("Plague Champion \\(<span class=\"contribution-count\">1</span>&times;2\\)</span></td>\\s*<td class=\"contribution-subtotal\">2</td>")
+            .And.MatchRegex("Plague Marine \\(<span class=\"contribution-count\">4</span>&times;2\\)</span></td>\\s*<td class=\"contribution-subtotal\">8</td>")
+            .And.MatchRegex("<td class=\"contribution-name\" colspan=\"2\">");
+    }
+
+    [Fact]
     public async Task GroupWideAttacksLine_RendersAfterEveryBaseContributorRow()
     {
         var ability = TestAbility("Aura Buff");
@@ -71,11 +92,11 @@ public class LivePlayAttacksContributionRenderingTests : IClassFixture<WebApplic
                     AttacksContributions: [new AttacksContribution(ability, 1)])
             ]);
 
-        var rows = await RenderBreakdownRowClassesAsync(entry);
+        var rows = await RenderContributionLineClassesAsync(entry);
 
         rows.Should().HaveCount(3);
-        rows.Take(2).Should().OnlyContain(c => c.StartsWith("weapon-contribution-row"));
-        rows.Last().Should().Contain("weapon-attacks-contribution-row").And.Contain("group-wide");
+        rows.Take(2).Should().OnlyContain(c => c == "contribution");
+        rows.Last().Should().Be("contribution-ability group-wide");
     }
 
     [Fact]
@@ -93,11 +114,11 @@ public class LivePlayAttacksContributionRenderingTests : IClassFixture<WebApplic
                 new WeaponContribution("Squad A", "Sarge", 1, DiceExpression.Fixed(2), "Test Blade")
             ]);
 
-        var rows = await RenderBreakdownRowClassesAsync(entry);
+        var rows = await RenderContributionLineClassesAsync(entry);
 
         var rowBoundIndex = rows.ToList().FindIndex(c => c.Contains("row-bound"));
         rowBoundIndex.Should().BePositive();
-        rows[rowBoundIndex - 1].Should().StartWith("weapon-contribution-row");
+        rows[rowBoundIndex - 1].Should().Be("contribution");
         rows.Should().NotContain(c => c.Contains("group-wide"));
     }
 
@@ -118,10 +139,10 @@ public class LivePlayAttacksContributionRenderingTests : IClassFixture<WebApplic
         var html = await RenderAsync(entry);
 
         html.Should().Contain("<td class=\"weapon-attacks-value\"><button type=\"button\"")
-            .And.Contain("class=\"provenance-tile\" popovertarget=")
+            .And.Contain("class=\"provenance-tile\" data-sheet-target=")
             .And.Contain("<span class=\"weapon-attacks-number\">8</span></button>")
             .And.Contain("<span data-prov-original>6</span>")
             .And.Contain("<span data-prov-total>8</span>");
-        (await RenderBreakdownRowClassesAsync(entry)).Should().Contain(c => c.Contains("weapon-attacks-contribution-row"));
+        (await RenderContributionLineClassesAsync(entry)).Should().Contain(c => c.StartsWith("contribution-ability"));
     }
 }

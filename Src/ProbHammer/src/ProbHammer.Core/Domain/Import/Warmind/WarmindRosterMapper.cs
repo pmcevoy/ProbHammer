@@ -107,10 +107,17 @@ public static partial class WarmindRosterMapper
             .SelectMany(m => m.WeaponGroups).SelectMany(g => g.Options).SelectMany(o => o.GrantsAbility)
             .ToHashSet(StringComparer.OrdinalIgnoreCase);
         var grantedWeapons = enhancement?.GrantsWeapon ?? [];
+        var squadLeaders = SquadLeaders(sheet);
         var datasheet = WarmindDatasheetFactory.Create(faction, sheet with
         {
             Abilities = sheet.Abilities.Where(a => !grantedNames.Contains(a.Name)).ToList(),
-            Weapons = [.. sheet.Weapons, .. grantedWeapons]
+            Weapons = [.. sheet.Weapons, .. grantedWeapons],
+            Statlines = sheet.Statlines
+                .SelectMany(s => squadLeaders
+                    .Where(l => string.Equals(l.Statline, s.Label, StringComparison.OrdinalIgnoreCase))
+                    .Select(l => s with { Label = l.Name })
+                    .Append(s))
+                .ToList()
         });
 
         foreach (var name in unit.Composition.Counts.Keys.Where(name => FindModelType(sheet, name) is null))
@@ -132,7 +139,8 @@ public static partial class WarmindRosterMapper
             modelLines.AddRange(loadouts
                 .Select(options => ModelLoadout(sheet, modelType, options))
                 .GroupBy(loadout => loadout.Key)
-                .Select(group => new ModelLine(modelType.Statline, group.First().Weapons, group.Count(),
+                .Select(group => new ModelLine(squadLeaders.Contains(modelType) ? modelType.Name : modelType.Statline,
+                    group.First().Weapons, group.Count(),
                     group.First().Abilities, displayName: modelType.Name)));
         }
 
@@ -145,6 +153,23 @@ public static partial class WarmindRosterMapper
 
         return new Unit(datasheet, EnhancementAbilities(enhancement), modelLines);
     }
+
+    // A squad leader (a Sergeant, Champion and the like) is the one model type fixed at exactly one
+    // model on a profile other types share, unless its name is just that profile plus a weapon. It
+    // gets its own copy of the profile, so it lists apart from the models it leads.
+    private static IReadOnlySet<WarmindModelType> SquadLeaders(WarmindDatasheet sheet) =>
+        sheet.Composition.Models
+            .GroupBy(m => m.Statline, StringComparer.OrdinalIgnoreCase)
+            .Where(g => g.Count() > 1)
+            .Select(g => g.Where(m => m is { Min: 1, Max: 1 } && !IsWeaponVariant(m)).ToList())
+            .Where(fixedAtOne => fixedAtOne.Count == 1)
+            .Select(fixedAtOne => fixedAtOne[0])
+            .Where(l => !sheet.Statlines.Any(s => string.Equals(s.Label, l.Name, StringComparison.OrdinalIgnoreCase)))
+            .ToHashSet();
+
+    private static bool IsWeaponVariant(WarmindModelType model) =>
+        model.Name.StartsWith(model.Statline + " with ", StringComparison.OrdinalIgnoreCase) ||
+        model.Name.StartsWith(model.Statline + " w/ ", StringComparison.OrdinalIgnoreCase);
 
     private static IEnumerable<Ability> EnhancementAbilities(WarmindEnhancement? enhancement) =>
         enhancement is null

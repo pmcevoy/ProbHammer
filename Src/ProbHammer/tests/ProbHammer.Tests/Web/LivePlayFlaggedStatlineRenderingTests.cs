@@ -51,8 +51,7 @@ public class LivePlayFlaggedStatlineRenderingTests : IClassFixture<WebApplicatio
         var html = await RenderAsync(SingleEntryView(
             new Statline(6, 4, 3, 4, 7, ScalarCharacteristicView.Resolved(2, 3, [Vexilla]))));
 
-        html.Should().Contain("class=\"stat-tile provenance-tile\"")
-            .And.Contain("<span class=\"stat-label\">OC</span><span class=\"stat-value\">3</span>")
+        html.Should().MatchRegex("class=\"stat-cell provenance-tile\" data-sheet-target=\"[^\"]+\"><span class=\"stat-label\">OC</span><span class=\"stat-value\">3</span>")
             .And.Contain("provenance-popover")
             .And.Contain(">Vexilla<")
             .And.Contain("Add 1 to the Objective Control characteristic of models in the bearer&#39;s unit.")
@@ -81,7 +80,7 @@ public class LivePlayFlaggedStatlineRenderingTests : IClassFixture<WebApplicatio
 
         var html = await RenderAsync(view);
 
-        (html.Split("class=\"stat-tile provenance-tile\"").Length - 1).Should().Be(2);
+        (html.Split("class=\"stat-cell provenance-tile\"").Length - 1).Should().Be(2);
     }
 
     [Fact]
@@ -99,8 +98,7 @@ public class LivePlayFlaggedStatlineRenderingTests : IClassFixture<WebApplicatio
 
         var html = await RenderAsync(SingleEntryView(statline));
 
-        html.Should().Contain("class=\"stat-tile insv-tile provenance-tile\"")
-            .And.Contain("<span class=\"stat-label\">InSv</span><span class=\"stat-value\">5+</span>");
+        html.Should().MatchRegex("class=\"stat-cell insv-cell provenance-tile\" data-sheet-target=\"[^\"]+\"><span class=\"stat-label\">InSv</span><span class=\"stat-value\">5\\+</span>");
     }
 
     private static readonly Ability SigilOfCorruption = new()
@@ -122,12 +120,12 @@ public class LivePlayFlaggedStatlineRenderingTests : IClassFixture<WebApplicatio
     }
 
     [Fact]
-    public async Task FullyDeadRun_RendersItsHighlightedTileInsideTheSameCollapsedCell()
+    public async Task FullyDeadRun_RendersItsHighlightedTileInsideTheCollapsedRun()
     {
         var html = await RenderAsync(SingleEntryView(
             new Statline(6, 4, 3, 4, 7, ScalarCharacteristicView.Resolved(2, 3, [Vexilla])), remaining: 0));
 
-        var cellStart = html.IndexOf("class=\"statline-cell col-statline run-collapsed\"", StringComparison.Ordinal);
+        var cellStart = html.IndexOf("class=\"models-run run-collapsed\"", StringComparison.Ordinal);
         cellStart.Should().BeGreaterThan(-1);
         var tileStart = html.IndexOf("provenance-tile", StringComparison.Ordinal);
         var cellEnd = html.IndexOf("</details>", cellStart, StringComparison.Ordinal);
@@ -148,8 +146,7 @@ public class LivePlayFlaggedStatlineRenderingTests : IClassFixture<WebApplicatio
         var html = await RenderAsync(SingleEntryView(
             new Statline(6, 6, 2, ScalarCharacteristicView.Caveated(6, AuricMantle), 7, 2)));
 
-        html.Should().Contain("class=\"stat-tile provenance-tile\"")
-            .And.Contain("<span class=\"stat-label\">W</span><span class=\"stat-value\">6</span>")
+        html.Should().MatchRegex("class=\"stat-cell provenance-tile\" data-sheet-target=\"[^\"]+\"><span class=\"stat-label\">W</span><span class=\"stat-value\">6</span>")
             .And.Contain("<th>Datasheet</th>")
             .And.Contain(">✦ Auric Mantle<")
             .And.NotContain("provenance-result")
@@ -172,8 +169,7 @@ public class LivePlayFlaggedStatlineRenderingTests : IClassFixture<WebApplicatio
 
         var html = await RenderAsync(new AttachedUnitAggregateView("Boyz", false, [entry], [], [], new HashSet<string>()));
 
-        html.Should().Contain("class=\"stat-tile insv-tile provenance-tile provenance-cond\"")
-            .And.Contain("<span class=\"stat-label\">InSv</span><span class=\"stat-value\">–</span>")
+        html.Should().MatchRegex("class=\"stat-cell insv-cell provenance-tile provenance-cond\" data-sheet-target=\"[^\"]+\"><span class=\"stat-label\">InSv</span><span class=\"stat-value\">–</span>")
             .And.Contain("While the unit is riled up; not added");
     }
 }

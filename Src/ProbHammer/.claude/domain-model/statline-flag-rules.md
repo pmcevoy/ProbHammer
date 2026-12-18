@@ -96,8 +96,9 @@ without adding it (`value-provenance-popovers`).
 
 **`/LivePlay` display** (`value-provenance-popovers`, replacing the earlier footnote-marker-and-
 legend mechanism): every value an ability has something to say about renders as an amber,
-tappable `.provenance-tile` whose popover lists the original value, each ability line and the
-result - see `.claude/design-tokens.md`'s "Value Provenance Highlight" and `live-play-view`'s
+tappable `.provenance-tile` (a Models stat box, a weapon value, or a Feel No Pain callout since
+`live-play-portrait-redesign`) whose rule-sheet panel lists the original value, each ability line
+and the result - see `.claude/design-tokens.md`'s "Value Provenance Highlight" and `live-play-view`'s
 "Value Provenance Highlight"/"Value Provenance Popover Content". `ValueProvenanceBuilder`
 (`Pages/ValueProvenance.cs`, called from `LivePlayModel.BuildUnitBlock`) builds one
 `ValueProvenance` per highlighted Statline field and InSv (`StatlineBlockViewModel.Provenance`) and
