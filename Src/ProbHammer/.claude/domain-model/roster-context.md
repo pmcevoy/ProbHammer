@@ -158,7 +158,7 @@ AggregateAbilityEntry(ComponentName: string?, StatlineName: string?, Ability: Ab
   row to revert from — see `live-play-view`'s "Stats Hide For Deselected Or Dead Runs" for the
   paired UI behavior. A squad leader resolved at Warmind import has its own statline name (see
   warmind-roster-import.md), so it gets its own entry here.
-- `Weapons` — grouped by `WeaponProfile.EqualityKey()` (excludes Name/Range/Attacks; keywords
+- `Weapons` — grouped by `WeaponProfile.EqualityKey()` (excludes Name/Attacks; keywords
   compare by `WeaponKeyword` identity plus value, so Sustained Hits 1 and 2, or Anti-Infantry and
   Anti-Vehicle, never merge) across only
   `RemainingCount > 0` model-lines. `TotalAttacks` is computed per contribution as

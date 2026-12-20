@@ -529,6 +529,27 @@ public class LivePlayModelTests
     }
 
     [Fact]
+    public void BuildContributionBreakdown_NamesTheWeapon_WhenTheEntryMergesSeveralWeapons()
+    {
+        var profile = new RangedWeapon("Bolt Pistol", 12, DiceExpression.Fixed(1), 3, 5, -1, 1);
+        var entry = new AggregateWeaponEntry(profile, DiceExpression.Fixed(22), "Bolt Pistol and Heavy Bolt Pistol",
+        [
+            new WeaponContribution("Squad A", "Initiate", 11, DiceExpression.Fixed(1), "Bolt Pistol"),
+            new WeaponContribution("Squad A", "Initiate", 11, DiceExpression.Fixed(1), "Heavy Bolt Pistol")
+        ]);
+
+        var breakdown = LivePlayModel.BuildContributionBreakdown(entry);
+
+        breakdown.Should().BeEquivalentTo(
+        [
+            new WeaponContributionRow("Initiate, Bolt Pistol", 11, DiceExpression.Fixed(1), DiceExpression.Fixed(11),
+                "Squad A::Initiate::Bolt Pistol", "Squad A::Initiate"),
+            new WeaponContributionRow("Initiate, Heavy Bolt Pistol", 11, DiceExpression.Fixed(1),
+                DiceExpression.Fixed(11), "Squad A::Initiate::Heavy Bolt Pistol", "Squad A::Initiate")
+        ]);
+    }
+
+    [Fact]
     public void BuildContributionBreakdown_ListsContributionsSeparately_WhenPerModelAttacksDisagree()
     {
         // Synthetic: EqualityKey excludes Attacks, so two contributions sharing a StatlineName

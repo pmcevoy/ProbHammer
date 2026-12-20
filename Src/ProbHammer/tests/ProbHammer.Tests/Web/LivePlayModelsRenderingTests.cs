@@ -104,7 +104,7 @@ public class LivePlayModelsRenderingTests(WebApplicationFactory<Program> factory
                 "class=\"casualty-btn casualty-dec\" data-casualty-key=\"0::Squad::Neophyte\" data-remaining=\"3\" data-initial=\"4\"")
             .And.Contain(
                 "class=\"casualty-btn casualty-inc\" data-casualty-key=\"0::Squad::Neophyte\" data-remaining=\"3\" data-initial=\"4\"")
-            .And.Contain("<button type=\"button\" class=\"stepper-done\">Done</button>");
+            .And.NotContain("stepper-done");
     }
 
     [Fact]

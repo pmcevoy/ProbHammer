@@ -69,6 +69,7 @@ function showUnit(index, scrollToTop = true) {
     if (index < 0 || index >= blocks.length) return;
 
     const changed = index !== currentUnitIndex;
+    const forward = index > currentUnitIndex;
     currentUnitIndex = index;
     blocks.forEach((block, i) => block.classList.toggle('is-current', i === index));
     if (changed) closeOpenStepper();
@@ -82,6 +83,15 @@ function showUnit(index, scrollToTop = true) {
     const hash = `#unit-${index + 1}`;
     if (location.hash !== hash) history.replaceState(null, '', hash);
     if (changed && scrollToTop) window.scrollTo(0, 0);
+    if (changed && scrollToTop) slideIn(block, forward);
+}
+
+// The incoming unit slides in from the side it was paged towards.
+function slideIn(block, forward) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    block.animate(
+        [{transform: `translateX(${forward ? 100 : -100}%)`}, {transform: 'none'}],
+        {duration: 500, easing: 'ease-out'});
 }
 
 // A clearly horizontal swipe pages, unless it starts at a screen edge (the browser's own back
@@ -202,9 +212,6 @@ function initSteppers(unitEl) {
             if (openStepperKey === key) closeOpenStepper();
             else openStepper(unitEl, key);
         });
-    });
-    unitEl.querySelectorAll('.stepper-done').forEach(button => {
-        button.addEventListener('click', () => closeOpenStepper());
     });
     unitEl.querySelectorAll('.casualty-btn').forEach(button => {
         button.addEventListener('click', event => {
@@ -603,7 +610,9 @@ function initUnitSelection(unitEl) {
                 if (Number.isNaN(value)) numericOk = false;
                 else sum += value;
                 selectedModels += Number(l.dataset.count) || 0;
-                abilityLinesOf(l).forEach(a => { rowBoundSum += Number(a.dataset.amountTotal) || 0; });
+                abilityLinesOf(l).forEach(a => {
+                    rowBoundSum += Number(a.dataset.amountTotal) || 0;
+                });
             });
         });
 
@@ -642,7 +651,9 @@ function initUnitSelection(unitEl) {
 }
 
 function setLineCount(line, count, subtotal) {
-    line.querySelectorAll('.contribution-count').forEach(c => { c.textContent = String(count); });
+    line.querySelectorAll('.contribution-count').forEach(c => {
+        c.textContent = String(count);
+    });
     const cell = line.querySelector('.contribution-subtotal');
     if (cell) cell.textContent = subtotal;
 }
@@ -715,13 +726,18 @@ function initRuleSheet() {
         if (!panel) return;
         event.preventDefault();
         if (sheet.open) {
+            // The sheet never shrinks while drilling down, so a shorter reference doesn't jump.
+            sheet.style.minHeight = `${sheet.offsetHeight}px`;
             returnSheetContent();
             showInSheet(panel);
         } else {
             sheetStack.length = 0;
             showInSheet(panel);
             sheet.showModal();
-            sheet.querySelector('.rule-sheet-body').scrollTop = 0;
+            // Focus the body, not ✕, so touch devices don't draw a focus ring on open.
+            const body = sheet.querySelector('.rule-sheet-body');
+            body.focus();
+            body.scrollTop = 0;
         }
     });
 
@@ -749,6 +765,7 @@ function initRuleSheet() {
     sheet.addEventListener('close', () => {
         returnSheetContent();
         sheetStack.length = 0;
+        sheet.style.minHeight = '';
         if (sheetDirty) {
             sheetDirty = false;
             void syncLivePlayState();

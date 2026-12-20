@@ -435,20 +435,24 @@ public class LivePlayModel(
     internal static string SelectKey(string componentName, string statlineName, int loadoutIndex) =>
         loadoutIndex < 0 ? $"{componentName}::{statlineName}" : $"{componentName}::{statlineName}::{loadoutIndex}";
 
-    // Groups contributions by (ComponentName, StatlineName). Every contribution gets a raw line for
-    // selection filtering; a group of several that agree on Attacks also gets a merged line, which
-    // the page shows instead, its count following the selection. Every line is labelled with its
-    // Models line name.
+    // Groups contributions by (ComponentName, StatlineName), and by weapon name too when the entry
+    // merges several weapons. Every contribution gets a raw line for selection filtering; a group of
+    // several that agree on Attacks also gets a merged line, which the page shows instead, its count
+    // following the selection. Lines are labelled with the Models line name, plus the weapon name
+    // when the entry merges several.
     internal static IReadOnlyList<WeaponContributionRow> BuildContributionBreakdown(
         AggregateWeaponEntry entry)
     {
         var groupWidePairs = ResolveGroupWideAttacksPairs(entry.Contributions);
 
+        var byWeapon = entry.Contributions.Select(c => c.Name).Distinct(StringComparer.OrdinalIgnoreCase).Count() > 1;
+        string LabelOf(WeaponContribution c) => byWeapon ? $"{c.StatlineName}, {c.Name}" : c.StatlineName;
+
         var groups = new List<List<WeaponContribution>>();
-        var groupIndex = new Dictionary<(string ComponentName, string StatlineName), List<WeaponContribution>>();
+        var groupIndex = new Dictionary<(string ComponentName, string StatlineName, string? Weapon), List<WeaponContribution>>();
         foreach (var contribution in entry.Contributions)
         {
-            var key = (contribution.ComponentName, contribution.StatlineName);
+            var key = (contribution.ComponentName, contribution.StatlineName, byWeapon ? contribution.Name.ToUpperInvariant() : null);
             if (!groupIndex.TryGetValue(key, out var group))
             {
                 group = [];
@@ -462,7 +466,7 @@ public class LivePlayModel(
         var rows = new List<WeaponContributionRow>();
         foreach (var group in groups)
         {
-            var groupKey = $"{group[0].ComponentName}::{group[0].StatlineName}";
+            var groupKey = $"{group[0].ComponentName}::{group[0].StatlineName}" + (byWeapon ? $"::{group[0].Name}" : "");
             var uniform = group.All(c => c.PerModelAttacks == group[0].PerModelAttacks &&
                                          AttacksContributionsMatch(c.AttacksContributions,
                                              group[0].AttacksContributions));
@@ -471,7 +475,7 @@ public class LivePlayModel(
             {
                 var count = group.Sum(c => c.Count);
                 rows.Add(new WeaponContributionRow(
-                    Label: group[0].StatlineName,
+                    Label: LabelOf(group[0]),
                     Count: count,
                     PerModelAttacks: group[0].PerModelAttacks,
                     Subtotal: group[0].PerModelAttacks.Scale(count),
@@ -483,7 +487,7 @@ public class LivePlayModel(
             foreach (var c in group)
             {
                 rows.Add(new WeaponContributionRow(
-                    Label: c.StatlineName,
+                    Label: LabelOf(c),
                     Count: c.Count,
                     PerModelAttacks: c.PerModelAttacks,
                     Subtotal: c.PerModelAttacks.Scale(c.Count),

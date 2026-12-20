@@ -118,7 +118,17 @@ Keywords section SHALL be flagged too, without expanding that section.
 Every popover this capability describes (rule and ability text, value provenance, granted keyword
 chips) SHALL be presented in one bottom sheet, anchored to the bottom of the viewport, at full width
 and scrolling within itself when its content is taller than the sheet allows. At most one sheet
-SHALL be open at a time. While it is open, the page behind it SHALL render dimmed.
+SHALL be open at a time. While it is open, the page behind it SHALL render dimmed. A sheet opened
+from a unit's ability row or an Army Sheet rule row SHALL name where that ability or rule comes
+from in full above its text, since the row's tag may be cut short: the row's model or component,
+"Whole unit" for an ability with no single component, "Army rule", or "Detachment rule" with the
+Detachment's name.
+
+#### Scenario: A rule's sheet names its Detachment in full
+- **WHEN** a player taps the "Purge and Sanctify" row, tagged with a cut-short "Fist of the
+  God-Emperor"
+- **THEN** the sheet's title is "Purge and Sanctify" and above its text it reads "Detachment rule ·
+  Fist of the God-Emperor"
 
 #### Scenario: Tapping an ability opens the bottom sheet
 - **WHEN** a player taps an ability row
@@ -316,8 +326,8 @@ remaining count of 0.
 - **THEN** its selection state changes, though it contributes nothing to any weapon total
 
 ### Requirement: Stats Hide For Deselected Or Dead Runs
-A run's stats (on its shared stats row, or on a one-entry run's own row) SHALL hide, leaving entry
-names, counts and loadout lines, while every entry in the run is fully deselected or every entry is
+A run's stats (on its shared stats row, or on a one-entry run's own row) SHALL hide and give up their
+space, leaving entry names, counts and loadout lines, while every entry in the run is fully deselected or every entry is
 fully dead. Deselection is client-side and reverses on reselecting any entry; deadness is known when
 the server renders, so a dead run SHALL render with its stats hidden and reverse only when a count
 rises above 0.
@@ -682,7 +692,7 @@ nested loadout lines instead, never on the parent header line itself, since the 
 count is a sum across its loadouts with no single model-line of its own to adjust. The control SHALL
 be the line's remaining/initial count rendered as a button; activating it SHALL open a stepper
 directly beneath that line, showing the count and offering decrease and increase buttons at least
-44px high and a Done control, and activating the count again or Done SHALL close it. At most one
+44px high, and activating the count again SHALL close it. At most one
 stepper SHALL be open at a time on a unit screen. The stepper's decrease action marks a casualty and
 its increase action undoes a mistaken mark, each applying only to the one entry or loadout it
 belongs to, without affecting any sibling
@@ -739,15 +749,15 @@ that selection.
 
 #### Scenario: Tapping the count opens the stepper under its line
 - **WHEN** a player taps the count "4/4" on the Neophytes row
-- **THEN** a stepper opens directly beneath that row, showing "4 of 4 alive" with decrease, increase
-  and Done controls
+- **THEN** a stepper opens directly beneath that row, showing "4 of 4 alive" with decrease and increase
+  controls
 
 #### Scenario: Only one stepper is open at a time
 - **WHEN** the Neophytes stepper is open and the player taps the Sword Brother's count
 - **THEN** the Neophytes stepper closes and the Sword Brother's stepper opens
 
-#### Scenario: Done closes the stepper
-- **WHEN** a stepper is open and the player taps Done or the count again
+#### Scenario: Tapping the count again closes the stepper
+- **WHEN** a stepper is open and the player taps its count again
 - **THEN** the stepper closes and the row shows its current count
 
 ### Requirement: Casualty Adjustments Drive the Existing Aggregate View Rules
@@ -1011,14 +1021,14 @@ showing the ArmyRoster's Name,
 Faction (in declared order), BattleSize together with PointsSpent and PointsLimit, and
 ForceDisposition. Below this, the sheet SHALL render every distinctly-named `ArmyRule`-origin
 ability present on any unit in the roster together with every selected Detachment's own resolved
-rule(s), grouped into two columns — one for army-wide rules, one for Detachment rules — under a
-section heading of its own. This Rules section SHALL follow the same collapsible `lp-section`
+rule(s), as one list of rows in the same style as a unit's Abilities section (a source tag, the
+rule's name, and a one-line preview), army-wide rules first, tagged "Army", then each Detachment's
+rules, tagged with that Detachment's name, under a section heading of its own. This Rules section SHALL follow the same collapsible `lp-section`
 disclosure convention used elsewhere on the page (matching the existing All Keywords section),
 collapsed by default. Each individual rule SHALL render as its own named trigger opening the rule
 sheet (per the existing Ability And Rule Text Popover mechanism), showing that rule's full text when
-tapped, rather than rendering its text inline by default. A Detachment SHALL render its own name
-once, as a plain (non-interactive) label, with one trigger beneath it per rule it
-resolved — including zero triggers when it resolved no rule at all. Neither a Detachment's own DP
+tapped, rather than rendering its text inline by default. A Detachment that resolved no rule at all
+SHALL render one plain (non-interactive) row naming it. Neither a Detachment's own DP
 cost nor any unit's own points cost SHALL be shown anywhere on the page, even though the roster's
 own total PointsSpent/PointsLimit renders in the header.
 
@@ -1033,30 +1043,27 @@ own total PointsSpent/PointsLimit renders in the header.
   triggers until expanded
 
 #### Scenario: A Detachment with one rule shows one popover trigger under its name
-- **WHEN** a selected Detachment resolved exactly one rule
-- **THEN** the header shows that Detachment's own name as a plain label, with one trigger
-  beneath it for its rule
+- **WHEN** a selected Detachment (e.g. "Marshal's Household") resolved exactly one rule
+- **THEN** the rules list shows one row for that rule, tagged "Marshal's Household", with the rule's
+  name and a one-line preview, opening the rule sheet when tapped
 
 #### Scenario: A Detachment with more than one rule shows one trigger per rule
 - **WHEN** a selected Detachment resolved more than one rule (e.g. "Black Spear Task Force",
   resolving both "Kill Teams" and "Mission Tactics")
-- **THEN** the header shows that Detachment's own name once, as a plain label, with one
-  trigger per resolved rule listed beneath it
+- **THEN** the rules list shows one row per resolved rule, each tagged with that Detachment's name
 
 #### Scenario: A Detachment with no resolved rule shows its name with no popover trigger
 - **WHEN** a selected Detachment's resolved rule list is empty
-- **THEN** the header shows that Detachment's own name as a plain label with no trigger
-  beneath it
+- **THEN** the rules list shows one non-interactive row naming that Detachment
 
 #### Scenario: More than one ArmyRule-origin ability renders in the army-wide column
 - **WHEN** the roster's units carry more than one distinctly-named `ArmyRule`-origin ability (e.g.
   a Drukhari army's "Power from Pain" and "Corsairs and Travelling Players")
-- **THEN** the header's army-wide column shows one trigger per distinctly-named ability
+- **THEN** the rules list shows one row tagged "Army" per distinctly-named ability
 
 #### Scenario: No ArmyRule ability omits the army-wide column
 - **WHEN** no unit in the roster carries an `ArmyRule`-origin ability
-- **THEN** the header's rules section omits the army-wide column entirely, rather than rendering it
-  empty
+- **THEN** the rules list has no row tagged "Army"
 
 #### Scenario: An ArmyRule ability continues to render on its own unit too
 - **WHEN** a unit carries an `ArmyRule`-origin ability that is also shown in the header's army-wide

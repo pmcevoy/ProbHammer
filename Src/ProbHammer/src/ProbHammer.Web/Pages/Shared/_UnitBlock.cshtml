@@ -103,7 +103,8 @@
                       $"<span class=\"ability-row-main\"><span class=\"ability-row-name\">{nameHtml}</span>" +
                       $"<span class=\"ability-preview\">{WebUtility.HtmlEncode(AbilityPreview.FirstLine(row.Ability.Text))}</span></span>";
         var (trigger, trailer) = popovers.BuildRulePopover(nameHtml, "ability-row" + (row.IsDead ? " is-dead" : ""),
-            row.Ability.Text, noShownRuleNames, ability: row.Ability, triggerContentHtml: content);
+            row.Ability.Text, noShownRuleNames, ability: row.Ability, triggerContentHtml: content,
+            sourceLabel: row.Tag == "All" ? "Whole unit" : row.Tag);
         return trigger + trailer;
     }
 
@@ -118,15 +119,14 @@
         return $"<div class=\"casualty-stepper\" data-stepper-for=\"{key}\" hidden>" +
                $"<span class=\"stepper-count\">{remaining} of {initial} alive</span>" +
                $"<button type=\"button\" class=\"casualty-btn casualty-dec\" {data} aria-label=\"Mark casualty\"{(remaining == 0 ? " disabled" : "")}>&minus;</button>" +
-               $"<button type=\"button\" class=\"casualty-btn casualty-inc\" {data} aria-label=\"Restore model\"{(remaining == initial ? " disabled" : "")}>+</button>" +
-               "<button type=\"button\" class=\"stepper-done\">Done</button></div>";
+               $"<button type=\"button\" class=\"casualty-btn casualty-inc\" {data} aria-label=\"Restore model\"{(remaining == initial ? " disabled" : "")}>+</button></div>";
     }
 
     string RenderValueCell(WeaponRowViewModel row, string field)
     {
-        var valueHtml = WebUtility.HtmlEncode(LivePlayModel.GetWeaponScalarField(row.Entry.Profile, field).Value.ToString());
-        if (field == "Skill")
-            valueHtml += "+";
+        var value = LivePlayModel.GetWeaponScalarField(row.Entry.Profile, field).Value;
+        // A skill of 0 is the catalogue's "N/A" (e.g. Torrent weapons).
+        var valueHtml = field == "Skill" ? (value == 0 ? "N/A" : $"{value}+") : WebUtility.HtmlEncode(value.ToString());
         if (row.ProvenanceFor(field) is not { } provenance)
             return $"<td>{valueHtml}</td>";
 

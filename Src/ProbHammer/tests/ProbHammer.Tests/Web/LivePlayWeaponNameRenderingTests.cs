@@ -201,4 +201,14 @@ public class LivePlayWeaponNameRenderingTests : IClassFixture<WebApplicationFact
 
         html.Should().Contain("<td>4+</td>").And.NotContain("provenance-tile");
     }
+
+    [Fact]
+    public async Task ANotApplicableWeaponSkill_RendersAsNA()
+    {
+        var weapon = new RangedWeapon("Hand Flamer", 9, 3, 0, 4, 0, 1) { KeywordsText = ["Torrent"] };
+
+        var html = await RenderAsync(SingleContributionEntry(weapon), statlineCount: 1);
+
+        html.Should().Contain("<td>N/A</td>").And.NotContain("0+");
+    }
 }

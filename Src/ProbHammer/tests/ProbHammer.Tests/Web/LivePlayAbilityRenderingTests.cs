@@ -167,6 +167,24 @@ public class LivePlayAbilityRenderingTests : IClassFixture<WebApplicationFactory
     }
 
     [Fact]
+    public async Task AnAbilitySheet_NamesItsSourceInFull_AndAComponentLessOneAsWholeUnit()
+    {
+        var own = new Ability
+            { Name = "Litanies of the Devout", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.Intrinsic };
+        var inbound = new Ability
+            { Name = "Faith-Fuelled Resolve", Text = "...", Scope = AbilityScope.Unit, Origin = AbilityOrigin.DetachmentRule };
+        var html = await RenderAsync([
+            new AggregateAbilityEntry(ComponentName: null, StatlineName: null, Ability: inbound,
+                ContributingComponentNames: ["Test Unit"]),
+            new AggregateAbilityEntry(ComponentName: "Test Unit", StatlineName: null, Ability: own,
+                ContributingComponentNames: ["Test Unit"])
+        ]);
+
+        html.Should().Contain("<div class=\"rule-source\">Whole unit</div>")
+            .And.Contain("<div class=\"rule-source\">Test Unit</div>");
+    }
+
+    [Fact]
     public async Task AComponentLessAbility_WithContributingComponentNamesSetToEveryComponent_IsNotDimmed()
     {
         // Regression: an empty ContributingComponentNames made an .All() liveness check vacuously

@@ -56,5 +56,24 @@ interaction and reading DOM state, not just screenshots.
 ## 8. Integration checks
 
 - [x] 8.1 Run the full test suite and `openspec validate live-play-portrait-redesign --strict`; verify both pass
-- [ ] 8.2 Real-device pass on the iPhone (Firefox), portrait and landscape: paging, swipe against vertical scroll and edge-back, stepper, sheet with back stack and Apply, Army Sheet filter; record findings under this task and fix or park each
 - [x] 8.3 Re-read the root `CLAUDE.md` and `.claude/domain-model-11e.md` summaries of `/LivePlay` and update any statement this change made untrue
+- [ ] 8.2 Real-device pass on the iPhone (Firefox), portrait and landscape: paging, swipe against vertical scroll and edge-back, stepper, sheet with back stack and Apply, Army Sheet filter; record findings under this task and fix or park each
+  - Findings 2026-12-20 (Templars November list):
+    - Paging, ‹ ›, sticky bar and phase carry-over work. Firefox's edge-back beats a left-edge swipe: accepted.
+    - No sense of transition when paging: fix (8.4).
+    - Stepper's Done is redundant, the count pill already toggles it: fix (8.5).
+    - A dead run leaves an empty stats row: fix, collapse it (8.6).
+    - Sheet cramped against the bottom on a one-line rule, and it shrinks when a reference has less text than its parent: fix (8.7).
+    - ✕ shows a focus ring on open: fix (8.7).
+    - A long rule in landscape covers the page: accepted, the sheet is read then closed.
+    - Army Sheet Rules still use the old pills and two-column table: fix, restyle as ability rows (8.8).
+    - Hand Flamer (Torrent, skill "N/A") shows BS "0+": fix (8.9).
+    - "Bolt Pistol and Heavy Bolt Pistol" shows Initiate (22×1) on an 11-model run: fix (8.9).
+- [x] 8.4 Slide the incoming unit in full-width from the swipe side (500ms) for swipes and ‹ ›
+- [x] 8.5 Remove the stepper's Done button; the count pill closes it
+- [x] 8.6 Collapse a dead or fully deselected run's stats row instead of hiding its boxes
+- [x] 8.7 Rule sheet: a minimum height and bottom padding, height that never shrinks while the back stack is open, and no focus ring on ✕ when opened by touch
+- [x] 8.8 Restyle the Army Sheet's Rules as `.ability-row` rows tagged "Army" or the Detachment name, replacing the two-column table
+- [x] 8.9 Render a "N/A" skill as "N/A", and find out why the merged pistol row counts 22 Initiates
+  - Each Initiate carries a fixed Bolt Pistol plus the Heavy Bolt Pistol from its option (Warmind data), so 22 is weapons, not models. They merged because the weapon merge key ignored Range (12" vs 18"). User decisions: Range joins the merge key, and when a row does merge several weapon names, each contribution line names its weapon ("Initiate, Bolt Pistol (11×1)").
+- [x] 8.10 Move the Army Sheet's Rules out of the header card to sit beside All Keywords, and name each rule's or ability's source in full at the top of its sheet ("Detachment rule · Name", "Army rule", the unit's model or component, "Whole unit"), since row tags get cut short

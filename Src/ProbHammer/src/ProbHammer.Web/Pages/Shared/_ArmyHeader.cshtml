@@ -7,6 +7,17 @@
 
     // "hdr" scopes this instance's rule sheet panel ids, distinct from each unit block's "u{i}".
     var popovers = new RulePopoverRenderer(glossary, "hdr");
+
+    string RenderRuleRow(string tag, string sourceLabel, string name, string text)
+    {
+        var nameHtml = WebUtility.HtmlEncode(name);
+        var content = $"<span class=\"ability-tag\">{WebUtility.HtmlEncode(tag)}</span>" +
+                      $"<span class=\"ability-row-main\"><span class=\"ability-row-name\">{nameHtml}</span>" +
+                      $"<span class=\"ability-preview\">{WebUtility.HtmlEncode(AbilityPreview.FirstLine(text))}</span></span>";
+        var (trigger, trailer) = popovers.BuildRulePopover(nameHtml, "ability-row", text, new HashSet<string>(),
+            triggerContentHtml: content, sourceLabel: sourceLabel);
+        return trigger + trailer;
+    }
 }
 <div class="army-header">
     <h1 class="army-header-name">@header.Name</h1>
@@ -19,69 +30,31 @@
             <span class="army-header-meta-item">@header.ForceDisposition</span>
         }
     </div>
-
-    @if (header.ArmyRules.Any() || header.Detachments.Any())
-    {
-        <details class="lp-section" data-section="army-rules">
-            <summary>
-                <span class="section-title">Rules</span>
-            </summary>
-            <table class="army-rules-table">
-                <thead>
-                <tr>
-                    @if (header.ArmyRules.Any())
-                    {
-                        <th>Army</th>
-                    }
-                    @if (header.Detachments.Any())
-                    {
-                        <th>Detachment</th>
-                    }
-                </tr>
-                </thead>
-                <tbody>
-                <tr>
-                    @if (header.ArmyRules.Any())
-                    {
-                        <td>
-                            <div class="army-rules-cell">
-                                @foreach (var rule in header.ArmyRules)
-                                {
-                                    var (trigger, trailer) = popovers.BuildRulePopover(WebUtility.HtmlEncode(rule.Name), "ability-name-line", rule.Text, new HashSet<string>());
-                                    @Html.Raw(trigger)
-                                    @Html.Raw(trailer)
-                                }
-                            </div>
-                        </td>
-                    }
-                    @if (header.Detachments.Any())
-                    {
-                        <td>
-                            <div class="detachment-rules-cell">
-                                @foreach (var detachment in header.Detachments)
-                                {
-                                    <div class="detachment-entry">
-                                        <span class="detachment-name">@detachment.Name</span>
-                                        @if (detachment.Rules.Any())
-                                        {
-                                            <div class="detachment-entry-rules">
-                                                @foreach (var rule in detachment.Rules)
-                                                {
-                                                    var (trigger, trailer) = popovers.BuildRulePopover(WebUtility.HtmlEncode(rule.Name), "ability-name-line", rule.Text, new HashSet<string>());
-                                                    @Html.Raw(trigger)
-                                                    @Html.Raw(trailer)
-                                                }
-                                            </div>
-                                        }
-                                    </div>
-                                }
-                            </div>
-                        </td>
-                    }
-                </tr>
-                </tbody>
-            </table>
-        </details>
-    }
-
 </div>
+
+@if (header.ArmyRules.Any() || header.Detachments.Any())
+{
+    <details class="lp-section" data-section="army-rules">
+        <summary>
+            <span class="section-title">Rules</span>
+        </summary>
+        <div class="ability-list">
+            @foreach (var rule in header.ArmyRules)
+            {
+                @Html.Raw(RenderRuleRow("Army", "Army rule", rule.Name, rule.Text))
+            }
+            @foreach (var detachment in header.Detachments)
+            {
+                if (detachment.Rules.Count == 0)
+                {
+                    <div class="ability-row is-plain"><span class="ability-tag">Detachment</span><span
+                            class="ability-row-main"><span class="ability-row-name">@detachment.Name</span></span></div>
+                }
+                @foreach (var rule in detachment.Rules)
+                {
+                    @Html.Raw(RenderRuleRow(detachment.Name, $"Detachment rule · {detachment.Name}", rule.Name, rule.Text))
+                }
+            }
+        </div>
+    </details>
+}

@@ -46,4 +46,13 @@ public class WeaponProfileTests
 
         a.EqualityKey().Should().Be(b.EqualityKey());
     }
+
+    [Fact]
+    public void EqualityKey_distinguishes_weapons_that_differ_only_in_range()
+    {
+        var boltPistol = new RangedWeapon("Bolt Pistol", 12, 1, 3, 5, -1, 1) { KeywordsText = ["Close-quarters"] };
+        var heavyBoltPistol = new RangedWeapon("Heavy Bolt Pistol", 18, 1, 3, 5, -1, 1) { KeywordsText = ["Close-quarters"] };
+
+        boltPistol.EqualityKey().Should().NotBe(heavyBoltPistol.EqualityKey());
+    }
 }

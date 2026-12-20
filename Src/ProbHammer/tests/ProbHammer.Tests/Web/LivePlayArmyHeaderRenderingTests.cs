@@ -12,8 +12,8 @@ using ProbHammer.Web.Services;
 namespace ProbHammer.Tests.Web;
 
 /// <summary>Exercises `_ArmyHeader.cshtml` against hand-built `ArmyRoster`s - roster metadata,
-/// Detachment rule rendering (zero/one/many rules per Detachment), the roster-wide `ArmyRule`
-/// column (including the two-simultaneous-abilities case, architecturally sound but otherwise
+/// Detachment rule rows (zero/one/many rules per Detachment), the roster-wide `ArmyRule`
+/// rows (including the two-simultaneous-abilities case, architecturally sound but otherwise
 /// unexercised since no real captured export in the repo is Drukhari), and that the existing
 /// per-unit `ArmyRule` box is unaffected. Same real-Razor-path harness as
 /// `LivePlayAbilityRenderingTests`.</summary>
@@ -77,7 +77,7 @@ public class LivePlayArmyHeaderRenderingTests : IClassFixture<WebApplicationFact
     }
 
     [Fact]
-    public async Task ADetachmentWithOneRule_ShowsOnePopoverTriggerBeneathItsName()
+    public async Task ADetachmentRule_IsAnAbilityRowTaggedWithItsDetachment()
     {
         var detachment = new ResolvedDetachment("Marshal's Household",
             [new DetachmentRule("Faith-Fuelled Resolve", "Full text.")]);
@@ -88,13 +88,15 @@ public class LivePlayArmyHeaderRenderingTests : IClassFixture<WebApplicationFact
         // Razor HTML-encodes the apostrophe in "Marshal's Household" (@detachment.Name is a plain
         // encoded expression, not @Html.Raw) - matched loosely rather than asserting the exact
         // entity form.
-        html.Should().MatchRegex("Marshal.{1,6}s Household");
-        html.Should().Contain("Faith-Fuelled Resolve");
-        Regex.Matches(html, "detachment-name").Count.Should().Be(1);
+        html.Should().MatchRegex("<span class=\"ability-tag\">Marshal.{1,6}s Household</span>");
+        html.Should().Contain("<span class=\"ability-row-name\">Faith-Fuelled Resolve</span>");
+        html.Should().Contain("<span class=\"ability-preview\">Full text.</span>");
+        Regex.Matches(html, "class=\"ability-row\" data-sheet-target=").Count.Should().Be(1);
+        html.Should().MatchRegex("<div class=\"rule-source\">Detachment rule .{1,8} Marshal.{1,6}s Household</div>");
     }
 
     [Fact]
-    public async Task ADetachmentWithMoreThanOneRule_ShowsOneTriggerPerRule()
+    public async Task ADetachmentWithMoreThanOneRule_ShowsOneRowPerRule()
     {
         var detachment = new ResolvedDetachment("Black Spear Task Force",
             [new DetachmentRule("Kill Teams", "..."), new DetachmentRule("Mission Tactics", "...")]);
@@ -105,22 +107,23 @@ public class LivePlayArmyHeaderRenderingTests : IClassFixture<WebApplicationFact
         html.Should().Contain("Black Spear Task Force");
         html.Should().Contain("Kill Teams");
         html.Should().Contain("Mission Tactics");
+        Regex.Matches(html, "class=\"ability-row\" data-sheet-target=").Count.Should().Be(2);
     }
 
     [Fact]
-    public async Task AZeroRuleDetachment_ShowsItsNameWithNoPopoverTrigger()
+    public async Task AZeroRuleDetachment_ShowsAPlainRowWithNoSheetTrigger()
     {
         var detachment = new ResolvedDetachment("Warhost", []);
         var roster = Roster([], [detachment]);
 
         var html = await RenderHeaderAsync(roster);
 
-        html.Should().Contain("Warhost");
-        html.Should().NotContain("ability-name-line");
+        html.Should().Contain("class=\"ability-row is-plain\"").And.Contain("Warhost");
+        html.Should().NotContain("data-sheet-target");
     }
 
     [Fact]
-    public async Task TwoSimultaneousArmyRuleAbilities_BothRenderIndependentlyInTheArmyColumn()
+    public async Task TwoSimultaneousArmyRuleAbilities_EachGetTheirOwnRowTaggedArmy()
     {
         // "Corsairs and Travelling Players" is a mustering rule (composition eligibility for
         // allied units), never genuinely ArmyRule-origin in real data - using Tyranids' own real,
@@ -139,13 +142,14 @@ public class LivePlayArmyHeaderRenderingTests : IClassFixture<WebApplicationFact
 
         var html = await RenderHeaderAsync(roster);
 
-        html.Should().Contain(">Army<");
+        Regex.Matches(html, "<span class=\"ability-tag\">Army</span>").Count.Should().Be(2);
+        Regex.Matches(html, "<div class=\"rule-source\">Army rule</div>").Count.Should().Be(2);
         html.Should().Contain("Synapse");
         html.Should().Contain("Shadow in the Warp");
     }
 
     [Fact]
-    public async Task NoArmyRuleAbility_OmitsTheArmyColumnEntirely()
+    public async Task NoArmyRuleAbility_RendersNoArmyRow()
     {
         var roster = Roster([], [new ResolvedDetachment("Test Detachment", [])]);
 

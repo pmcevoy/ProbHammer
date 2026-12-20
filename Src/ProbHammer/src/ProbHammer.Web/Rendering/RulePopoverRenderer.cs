@@ -31,16 +31,18 @@ public sealed class RulePopoverRenderer(
     /// earlier in this panel's back stack: a reference to one of them is plain text, since real rules
     /// reference themselves ("Sustained Hits", "Anti", "Cleave"). <paramref name="depth"/> is how many
     /// references deep the panel is, rendered as <c>data-depth</c>. <paramref name="ability"/> is the
-    /// ability whose text this is, if any, for its Apply section.</summary>
+    /// ability whose text this is, if any, for its Apply section. <paramref name="sourceLabel"/>, if
+    /// given, names where the rule comes from, shown above its text.</summary>
     public (string Trigger, string Trailer) BuildRulePopover(
         string triggerHtml, string triggerClass, string ruleText, IReadOnlySet<string> shownRuleNames, int depth = 0,
-        Ability? ability = null, string? triggerContentHtml = null)
+        Ability? ability = null, string? triggerContentHtml = null, string? sourceLabel = null)
     {
         var popoverId = NextPopoverId();
         var (bodyInline, bodyPopovers) =
             RuleTextEmphasisRenderer.Render(ruleText, raw => RenderNestedReference(raw, shownRuleNames, depth));
+        var source = sourceLabel is null ? "" : $"<div class=\"rule-source\">{Encode(sourceLabel)}</div>";
         var panel =
-            $"<div id=\"p-{popoverId}\" class=\"rule-popover\" hidden data-depth=\"{depth}\"><div class=\"rule-popover-title\">{triggerHtml}</div><div class=\"rule-popover-text\">{bodyInline}</div>{ApplySection(ability, popoverId)}</div>";
+            $"<div id=\"p-{popoverId}\" class=\"rule-popover\" hidden data-depth=\"{depth}\"><div class=\"rule-popover-title\">{triggerHtml}</div>{source}<div class=\"rule-popover-text\">{bodyInline}</div>{ApplySection(ability, popoverId)}</div>";
         return (Trigger(popoverId, triggerClass, triggerContentHtml ?? triggerHtml), panel + bodyPopovers);
     }
 

@@ -109,7 +109,7 @@ selector, same mechanism as before, just no longer the default case.
   The value cells (Rng/A/BS-WS/S/AP/D) are fixed narrow centered columns, so the name column takes
   the rest, and the values sit level with the weapon name. A changed S/AP/D value adds no line; the
   value itself is its provenance trigger.
-- **Zebra striping** (ability buttons in the Army Header's rules, `.ability-name-line`; the
+- **Zebra striping** (stacked `.ability-name-line` buttons in a provenance sheet; the
   Abilities section's `.ability-row`): an unstriped button is `var(--bg)`; an even one is the darker
   `color-mix(in srgb, var(--border) 70%, var(--bg2))`, via `:nth-of-type(even)`, which counts only
   same-tag siblings, so the hidden rule-sheet panel `<div>`s interleaved between the buttons never
@@ -186,17 +186,15 @@ layout in both orientations.
 
 Deliberately introduces no new visual pattern. Since `live-play-portrait-redesign` it lives inside
 the Army Sheet (below) and no longer collapses: a plain `div.army-header` card with its `--bg3`
-`h1.army-header-name` bar, the meta line, and the Rules table.
+`h1.army-header-name` bar and the meta line. The Rules section sits below the card, a sibling of
+All Keywords with the same weight, not nested inside the header.
 
 - `.army-header`/`.army-header-name` reuse the unit card's shape and `--bg3` name bar.
 - `.army-header-meta`'s bordered-cell dividers (`border-left` between adjacent items, no literal
   "|" character) reuse `.unit-toolbar-item`'s convention.
-- `.army-rules-title` duplicates `.lp-section summary`'s section-title bar styling directly (a
-  plain `<div>` can't share a selector with a toggling `<summary>`).
-- `.army-rules-table`'s `<thead><th>` column labels (Army/Detachment) reuse the weapon-table
-  label-bar convention. A column with nothing to show doesn't render.
-- Every rule trigger is `.ability-name-line`, the same rule-sheet trigger button used elsewhere,
-  built by `RulePopoverRenderer`. A Detachment's own name (`.detachment-name`) is plain text.
+- The Rules list reuses the Abilities section's `.ability-row` rows (see "Abilities Section"),
+  tagged "Army" or with the Detachment's name. A Detachment with no rule is a plain
+  `.ability-row.is-plain` row (no hover fade, nothing to open).
 
 ---
 
@@ -224,6 +222,8 @@ bleeding to the page edges. See `.claude/domain-model/phase-turn-tracker.md` for
   text, so the two turns read differently at a glance. Then five phase cells in one outlined strip
   (`--bg3-tint` border and dividers, no gaps, `0.62rem`); the current phase is filled `--bg2` with
   `--bg3` text. Cells are `2.25rem` tall. Plain buttons, not rule-sheet triggers.
+- **Paging**: the incoming unit slides in full-width from the side it was paged towards (500ms, `ease-out`),
+  skipped under `prefers-reduced-motion`.
 - **Landscape** (short viewport): the tracker moves beside the name row, keeping the bar one line.
 - **Unit toolbar** (Half Strength / Battle-shock / Reset Casualties) is the first thing in the unit
   card below the bar, unchanged.
@@ -236,13 +236,17 @@ Every ability row, keyword chip, provenance value and FNP callout is a `data-she
 for one shared bottom sheet, `dialog.rule-sheet`, instead of a native popover. See
 `.claude/domain-model/rules-glossary-and-popovers.md` for the wiring.
 
-- **Sheet**: pinned to the bottom, full width up to `900px`, at most `75vh` tall with its body
-  scrolling (`overscroll-behavior: contain`), `--bg2`, `--border` outline, `4px` top corners. The
+- **Sheet**: pinned to the bottom, full width up to `900px`, at least `12rem` and at most `75vh`
+  tall (never shrinking while drilling down), its body scrolling (`overscroll-behavior: contain`), `--bg2`, `--border` outline, `4px` top corners. The
   page behind is dimmed by a `--text` 45% backdrop; tapping it closes the sheet.
 - **Title bar**: `--bg3-tint` with white `0.82rem` 600 uppercase text, the same look as an
   `.lp-section` summary, holding a `‹` back button (hidden at the first level), the subject's name
   (an Enhancement keeps its `✦`), and a `✕` close button. Both buttons are ≥44px; the focus ring
   shows for keyboard focus only.
+- **Source line** (`.rule-source`): a sheet opened from an ability row or Army Sheet rule row starts
+  with where it comes from, in full (`0.68rem` uppercase, `--text-dim`): the row's model or
+  component, "Whole unit", "Army rule", or "Detachment rule · Name". It restores what a cut-short
+  row tag hides; nested references and provenance lines don't get one.
 - **Back stack**: a `[BRACKET]` reference or a provenance popover's ability line opens its target
   in the same sheet, with `‹` returning to the previous one. No nested panels.
 - **Provenance content** (`value-provenance-popovers`): a `.provenance-body` table: the original
@@ -268,10 +272,10 @@ for one shared bottom sheet, `dialog.rule-sheet`, instead of a native popover. S
   dim.
 - **Stat boxes**: `.stat-cell`, `--bg` fill, `--border` outline, `3px` radius, `2.3rem` tall, label
   over value. Seven columns: six `2.6rem` (M T Sv W Ld OC) and InSv at `3.2rem`. A dead or
-  fully deselected run hides its boxes (`visibility: hidden`) but keeps its rows.
+  fully deselected run collapses its boxes (`display: none`) but keeps its name rows.
 - **Count button**: `.count-btn`, a small bordered `--bg` pill showing "remaining/initial", filled
   `--bg3` while its stepper is open. Opens a `.casualty-stepper` strip under the row: "n of m alive",
-  `2.75rem` square −/+ buttons and Done. One strip is open at a time.
+  `2.75rem` square −/+ buttons; tapping the count again closes it. One strip is open at a time.
 - **Callout area**: under the Models header. Feel No Pain renders as `.fnp-callout` chips
   ("Prefix: Feel No Pain 5+"), provenance-highlighted like any value; a callout whose models are all
   dead dims to `0.45`.
@@ -341,13 +345,13 @@ only the visual decisions.
 
 ### Ability button vs. container: the general rule (`resolve-known-ability-effects`)
 
-Every ability/rule name in the Army Header's rules and in a provenance sheet is an
-`.ability-name-line` button opening the rule sheet; the Abilities section uses `.ability-row`
-(see "Abilities Section"). The settled rule, after several rounds of user correction:
+Every ability/rule name in a provenance sheet is an `.ability-name-line` button opening the rule
+sheet; the Abilities section and the Army Header's rules use `.ability-row` (see "Abilities
+Section"). The settled rule, after several rounds of user correction:
 
 - **The button carries the fill**: `var(--bg)`, or the darker
   `color-mix(in srgb, var(--border) 70%, var(--bg2))` on even rows when several stack (no token,
   just the inline mix). Height is its own content; width fills the container.
-- **The container never carries a fill**: `.army-rules-cell` and `.detachment-entry-rules` stay
-  `--bg2` whether they hold one button or several. Filling the container instead was tried and
+- **The container never carries a fill**: a container of these buttons stays `--bg2` whether it
+  holds one button or several. Filling the container instead was tried and
   read as one grey blob once a container was taller than its buttons.

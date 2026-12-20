@@ -51,17 +51,15 @@ public abstract record WeaponProfile(
     public IReadOnlyList<string> KeywordsText { get; init; } = [];
 
     /// <summary>
-    ///     Structural equality for aggregation purposes: (Type, Skill, Strength, Ap, Damage, and
-    ///     a normalized keyword set). Excludes Name/Range/Attacks - count/attacks are the
-    ///     quantity being aggregated, not part of the profile's identity. Mirrors
-    ///     SimulationAdapter.WeaponGroupKey. Two weapons differing in any real keyword are
-    ///     different profiles and must not be merged, even if their damage-relevant stats
-    ///     coincide.
+    ///     Structural equality for aggregation purposes: (Type, Range, Skill, Strength, Ap, Damage,
+    ///     and a normalized keyword set). Excludes Name/Attacks - count/attacks are the quantity
+    ///     being aggregated, not part of the profile's identity. Two weapons differing in Range or
+    ///     any real keyword are different profiles and must not be merged.
     /// </summary>
     public WeaponProfileEqualityKey EqualityKey()
     {
         return new WeaponProfileEqualityKey(
-            Type, Skill, S, Ap, D,
+            Type, Range, Skill, S, Ap, D,
             NormaliseKeywords(KeywordsText));
     }
 
@@ -84,6 +82,7 @@ public abstract record WeaponProfile(
 
 public sealed record WeaponProfileEqualityKey(
     WeaponType WeaponType,
+    int Range,
     ScalarCharacteristicView Skill,
     ScalarCharacteristicView S,
     ScalarCharacteristicView Ap,

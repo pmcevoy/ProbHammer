@@ -86,6 +86,9 @@ but did not (`granted-weapon-keyword-chips`, `WeaponRowViewModel.Chips`), is bui
 `BuildKeywordChipPopover` instead: always a trigger, even with no glossary match, its panel listing
 each granting ability (a depth-1 nested trigger) and its note ("replaces …", or the condition plus
 "not added") above the keyword's rule text. A weapon's own chip keeps the markup above unchanged.
+`BuildRulePopover`'s optional `sourceLabel` adds a `.rule-source` line above the text; the unit's
+ability rows pass their full tag ("Whole unit" for "All"), the Army Sheet's rule rows pass "Army
+rule" or "Detachment rule · Name".
 
 **Army header** (`display-army-header-and-detachment-rules`): `LivePlay.cshtml` renders a new
 `_ArmyHeader.cshtml` partial above the unit-block loop, fed
@@ -94,10 +97,9 @@ each granting ability (a depth-1 nested trigger) and its note ("replaces …", o
 `LivePlayModel.BuildArmyHeader(roster)`/`BuildArmyRules(roster)` compute, why the ArmyRule
 aggregation is deliberately separate from `AttachedUnitAggregator.PromoteArmyRuleAbilities`'s
 existing per-unit dedup (which is unchanged — the per-unit box keeps rendering alongside the new
-header), and why it carries no DP/points cost. The rules section lays out two columns
-(Army/Detachment) via the same `<thead><th>` convention the weapon tables use; a Detachment renders
-its own name once as plain text with one `RulePopoverRenderer`-built trigger per resolved rule
-beneath it.
+header), and why it carries no DP/points cost. The rules section is one `.ability-list` of
+`.ability-row` triggers, the same rows as a unit's Abilities section: Army rules tagged "Army", then
+each Detachment's rules tagged with its name; a Detachment with no rule gets one plain row.
 
 Since `live-play-portrait-redesign` the header renders inside the Army Sheet (`_ArmySheet.cshtml`,
 a full-screen `<dialog>` opened from the unit bar's title): first the "Import a new list" link and
