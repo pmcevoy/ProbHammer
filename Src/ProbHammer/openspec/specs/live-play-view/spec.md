@@ -9,14 +9,15 @@ and the current phase/turn — tracked per player and rebuilt from the stored li
 ## Requirements
 
 ### Requirement: Live Play Page Lists Example Army Units
-The `/LivePlay` page SHALL render one block per `AttachedUnitAggregateView` produced from the
+The `/LivePlay` page SHALL provide one unit screen per `AttachedUnitAggregateView` produced from the
 current session's imported and enriched `ArmyRoster` (see `army-list-import`'s Per-Session Roster
-Storage requirement), with no unit omitted or duplicated, ordered as follows: views whose source
-`ICombatUnit` is an `AttachedUnit` SHALL render before views sourced from a plain `Unit`; within
+Storage requirement), with no unit omitted or duplicated, shown one at a time (see "Unit Paging") and
+listed on the Army Sheet, ordered as follows: views whose source
+`ICombatUnit` is an `AttachedUnit` SHALL come before views sourced from a plain `Unit`; within
 each of those two groups, views SHALL be ordered by descending total model count (the sum of
 `InitialCount` across the view's `Statlines`). Views with equal total model count within a group
-SHALL be ordered by ascending `Name` (ordinal, case-insensitive). Each block SHALL be labeled with
-that view's `Name` rather than a positional ordinal.
+SHALL be ordered by ascending `Name` (ordinal, case-insensitive). Each unit screen and Army Sheet row
+SHALL be labeled with that view's `Name` rather than a positional ordinal.
 
 An `AttachedUnit` with zero attached units still counts as attached-sourced for this ordering —
 it sorts ahead of plain `Unit`-sourced views even though its rendered content (statlines, weapons,
@@ -24,34 +25,34 @@ abilities) is identical to what a plain `Unit` with the same Bodyguard would pro
 
 #### Scenario: Page loads with the example army
 - **WHEN** a user with an active session import navigates to `/LivePlay`
-- **THEN** the page displays one rendered block for each unit in that session's enriched
-  `ArmyRoster`, with no unit omitted or duplicated
+- **THEN** the page shows the first unit's screen, and the Army Sheet lists one row for each unit in
+  that session's enriched `ArmyRoster`, with no unit omitted or duplicated
 
 #### Scenario: Unit block is labeled with its resolved Name
 - **WHEN** a unit's aggregate view has `Name` "Sword Brethren with Marshal"
-- **THEN** the rendered block's header displays "Sword Brethren with Marshal", not a positional
+- **THEN** its unit bar and Army Sheet row display "Sword Brethren with Marshal", not a positional
   label such as "Unit 3"
 
 #### Scenario: Attached-sourced units render before plain units
 - **WHEN** the session's imported army contains both `AttachedUnit`-sourced and plain
   `Unit`-sourced views
-- **THEN** every attached-sourced block renders above every plain-unit block, regardless of either
-  group's model counts
+- **THEN** every attached-sourced unit comes before every plain unit, in paging order and on the
+  Army Sheet, regardless of either group's model counts
 
 #### Scenario: Larger units render first within a group
 - **WHEN** two views in the same group (both attached-sourced, or both plain-unit-sourced) have
   different total model counts
-- **THEN** the view with the larger total model count renders first
+- **THEN** the view with the larger total model count comes first
 
 #### Scenario: Equal-sized units within a group break ties by name
 - **WHEN** two views in the same group have equal total model counts (e.g. two "Crusader Squad
-  with ..." blocks with the same total model count)
-- **THEN** they render adjacent to each other, ordered by ascending `Name`
+  with ..." units with the same total model count)
+- **THEN** they are adjacent, ordered by ascending `Name`
 
 #### Scenario: An attached unit with no attachments still sorts as attached
 - **WHEN** a view is sourced from an `AttachedUnit` with zero attached units
 - **THEN** it is grouped with the attached-sourced units for ordering purposes, ahead of
-  plain-`Unit`-sourced views, even though its rendered block looks identical to a plain unit's
+  plain-`Unit`-sourced views, even though its unit screen looks identical to a plain unit's
 
 ### Requirement: Live Play Redirects Without An Active Import
 When `/LivePlay` is requested by a session with no successfully imported army list, the system
@@ -64,17 +65,21 @@ requirement) rather than rendering an empty or erroring page.
 
 ### Requirement: Any Orientation
 `/LivePlay` SHALL render the roster in both portrait and landscape orientation, at any viewport
-width, with no prompt to rotate the device.
+width, with no prompt to rotate the device, using the same one-unit layout in both orientations.
 
 #### Scenario: A phone in portrait shows the roster
 - **WHEN** a session with a phone-class viewport navigates to `/LivePlay` while held in portrait
   orientation
 - **THEN** the page renders the roster, with no rotate prompt
 
+#### Scenario: Landscape uses the same layout
+- **WHEN** a phone is turned from portrait to landscape on `/LivePlay`
+- **THEN** the same unit stays shown in the same one-unit layout, with the same sections
+
 ### Requirement: Selection-Scoped Weapon Filtering
 Each unit block SHALL maintain one shared statline/loadout selection state, driving both its
-Statline section's selection indicators (see "Statline Section Rendering") and its Ranged/Melee
-Weapons sections' filtering (see "Weapon Section Rendering") — a single act of selecting or
+Models section's selection indicators (see "Model Row Selection Toggles") and its Ranged/Melee
+Weapons sections' filtering (see "Weapon Rows Follow The Selection") — a single act of selecting or
 deselecting a statline or loadout affects all three sections of the same unit block together, never
 just one of them. Selection state SHALL default to every statline and loadout selected when the
 page loads, matching this page's rendering before this requirement existed. Each unit block SHALL
@@ -97,466 +102,89 @@ rebuilding every unit block fresh from the server on each request.
   selection is fully selected again
 
 #### Scenario: One selection state drives all three sections of a unit block
-- **WHEN** a statline or loadout in a unit block's Statline section is deselected
+- **WHEN** a statline or loadout in a unit block's Models section is deselected
 - **THEN** that same unit block's Ranged and Melee Weapons sections immediately reflect the change
-  (per "Weapon Section Rendering"), without any separate, section-specific selection state
+  (per "Weapon Rows Follow The Selection"), without any separate, section-specific selection state
 
 #### Scenario: Selection state does not persist across a page reload
 - **WHEN** the player has deselected one or more statlines or loadouts and then reloads the page
 - **THEN** the reloaded page shows every statline and loadout selected again, since selection state
   is not part of any persisted session or server-side state
 
-### Requirement: Statline Section Rendering
-Each unit block SHALL group the view's `Statlines` into contiguous runs, where consecutive entries
-belong to the same run only if they share both the same `ComponentName` and an identical Statline
-value (M/T/Sv/W/Ld/Oc, and InSv and FNP when present); an entry whose `ComponentName` or Statline value
-differs from its immediate predecessor starts a new run. For each run, the unit block SHALL render
-one shared stat-tile showing that run's M/T/Sv/W/Ld/Oc values, and SHALL render one header line per
-entry in the run — showing that entry's own name and remaining/initial model count as its own
-distinct element, never concatenated with another entry's header — above the shared stat-tile, in
-the run's order. Each entry's header line SHALL render its own nested loadout breakdown listing
-every entry in that statline's `Loadouts`, showing each loadout's own remaining/initial count and a
-label computed from that loadout's own weapon list and ability-name list, each independently
-reduced by subtracting the multiset (bag) intersection shared by every loadout in that same
-statline entry's `Loadouts` — i.e. only the weapons and ability names that distinguish this loadout
-from its siblings under the same entry, joined together into one label (distinguishing weapons
-before distinguishing ability names). A loadout distinguished from its siblings by neither its
-weapons nor its ability names SHALL instead render its own `DisplayName` as its label — the loadout's
-own name as recorded by whichever import produced it, distinct from the shared `StatlineName` when
-the source data offers something more specific (e.g. "Plague Champion", "Custodian Warden w/
-Vexilla"), and equal to the bare `StatlineName` when it does not — so every loadout line always
-shows readable, and where available maximally distinguishing, text rather than appearing to be a
-rendering gap or repeating an identical label across every tied sibling. This statline rendering
-occupies the first of three columns in the unit block's Statline area — see "Statline Ability Column
-Rendering" for the other two.
-
-A run's shared invulnerable save, when present, SHALL render as its own tile in the same visual
-family as the M/T/Sv/W/Ld/Oc tiles (a label above its value, inside one bordered box), positioned
-below that row and aligned under the Sv tile specifically. Its label is always "InSv" (or "InSv*"
-when caveated) — never varying with the save's shape — and any attack-type indicator instead rides
-alongside the value itself, inside the tile:
-- A uniform, non-caveated save (melee and ranged values equal and non-zero) renders a single value
-  with no attack-type indicator, since it applies equally to both.
-- A non-caveated save restricted to one attack type (the other value 0) renders that single value
-  paired with an indicator for only the attack type it applies to.
-- A non-caveated save with two known, non-zero, differing values renders both values, each paired
-  with its own attack-type indicator, as two stacked rows within the tile — the ranged value above
-  the melee value, mirroring the page's own Ranged-before-Melee weapon section ordering — rather
-  than a single merged value or a single line joined by a separator.
-- A caveated save renders its single kept value with no attack-type indicator — since which attack
-  type it applies to is not known at this layer — in a tile background visually distinct from the
-  non-caveated tile's background, per "Flagged Statline Characteristic Rendering" below, which
-  governs how the save's source is shown to the player.
-- A save whose melee and ranged values are both 0 (the default) renders no box at all.
-
-A run's shared Feel No Pain, when present, SHALL render as its own tile in the same family, labelled
-"FNP", on the same row as the invulnerable save tile and aligned under the W tile, showing its
-threshold (e.g. "5+"). A run with no Feel No Pain renders no FNP tile, unless the tile is highlighted
-(see "Value Provenance Highlight"), in which case it shows "–".
-
-Each entry's header line, and each of its nested loadout lines when rendered, SHALL act as an
-independent selection toggle within the unit block's shared selection state (see "Selection-Scoped
-Weapon Filtering"). A statline entry with more than one loadout SHALL render one of three visually
-distinct states: fully selected (every loadout selected), fully deselected (no loadout selected),
-or partial (some but not all loadouts selected) — this state SHALL always be derived from the
-entry's current loadout selections, never stored independently of them. Activating a loadout line
-SHALL toggle only that loadout's own selection. Activating a statline entry's own header line
-SHALL select all of its loadouts if the entry's current state is anything other than fully
-selected, or deselect all of them if the entry's current state is fully selected. A statline entry
-with exactly one loadout (which renders no nested breakdown, per the existing single-loadout rule
-below) has only the fully-selected/fully-deselected states, toggled directly by activating its own
-header line. This selection toggle remains available on an entry/loadout whose remaining count is
-0, per "Casualty Tracking Is Independent of Selection Filtering" — activating it still updates the
-selection state, even though a fully-dead entry or loadout contributes nothing to any weapon total
-regardless of its selection state (see the Aggregate Weapon Count View requirement).
-
-A run's shared stat-tile SHALL collapse to a header-only presentation — every entry's header line
-(and nested loadout breakdown, when rendered) still shown, but the M/T/Sv/W/Ld/Oc stat-tile itself,
-the invulnerable save box, any other flagged Statline tile the run has, and their shared legend (per
-"Flagged Statline Characteristic Rendering" below), hidden — whenever either of two independent
-conditions holds for every entry belonging to that run:
-every entry is in the fully-deselected state, or every entry has a remaining count of 0 (i.e. is
-fully dead — for a multi-loadout entry, every one of its loadouts is at 0 remaining). The stat-tile
-SHALL expand back to its full presentation the moment any one entry in the run no longer meets
-either condition. A run of one entry collapses under the same rule using that entry's own state.
-The fully-deselected trigger is purely a rendering consequence of the entries' current, client-side
-selection state, and reverses the moment any entry in the run is reselected or becomes partial. The
-fully-dead trigger is a consequence of `RemainingCount`, which is known at render time on the
-server; the page SHALL render a run already collapsed on this basis in its initial markup, so it is
-the default appearance after a reload rather than something a player must re-trigger — unlike the
-fully-deselected trigger, it SHALL NOT reverse by reselecting the entry, only by increasing its
-remaining count back above 0. Neither trigger changes which weapons render in the Ranged/Melee
-sections beyond what "Selection-Scoped Weapon Filtering" and the Aggregate Weapon Count View
-requirement already govern.
-
-#### Scenario: Squad with a distinct sergeant statline sharing the same values
-- **WHEN** a unit's aggregate view contains two consecutive same-component statline entries with
-  identical M/T/Sv/W/Ld/Oc values but different names (e.g. "Sword Brother" and "Initiate", both
-  Sv3+ — or "Assault Intercessor Sergeant" and "Assault Intercessor")
-- **THEN** the rendered block shows one shared stat-tile with two header lines above it, one per
-  name, each showing that entry's own remaining/initial count — this reverses the no-merge
-  scenario `live-play-gw-layout` introduced, now that each entry's own name/count/loadouts render
-  as independent elements within the shared block rather than being lost to a data-level merge
-
-#### Scenario: Statlines with differing values stay on separate rows
-- **WHEN** a unit's aggregate view contains three consecutive same-component statline entries
-  where the first two share an identical value and the third has a different value (e.g. Sword
-  Brother and Initiate at Sv3+, followed by Neophyte at Sv4+)
-- **THEN** the rendered page shows the first two under one shared stat-tile, and Neophyte under its
-  own separate stat-tile immediately after
-
-#### Scenario: A component boundary breaks the run even when values match
-- **WHEN** an AttachedUnit's last-rendered Attached-unit entry and its first-rendered Bodyguard
-  entry are adjacent in the Statlines list and happen to share an identical M/T/Sv/W/Ld/Oc value
-- **THEN** they render under two separate stat-tiles, never combined into one
-
-#### Scenario: A statline with no adjacent value-equal neighbor renders alone
-- **WHEN** a statline entry's Statline value differs from both its predecessor's and successor's
-  values (or it has none)
-- **THEN** it renders as a run of one: its own header line above its own stat-tile, identical in
-  appearance to how a single entry rendered before this change
-
-#### Scenario: Loadout breakdown lists every contributing model-line
-- **WHEN** a statline entry's `Loadouts` contains two entries whose weapon lists share some but not
-  all weapons (e.g. one loadout carries `[Bolt pistol, Heavy Bolt pistol, Power fist]` and the other
-  carries `[Bolt pistol, Heavy Bolt pistol, Astartes chainsword]`)
-- **THEN** that entry's header line's nested breakdown shows both, each labeled with only the
-  weapons not shared by every loadout in that entry (`"Power fist"` and `"Astartes chainsword"`
-  respectively) alongside its own remaining/initial count, regardless of whether the entry is
-  sharing a stat-tile with others
-
-#### Scenario: Shared weapons need not be contiguous or equally ordered to be excluded
-- **WHEN** a statline entry's `Loadouts` contains two entries whose weapon lists share weapons that
-  do not appear at the same list position in each (e.g. one loadout carries
-  `[Bolt pistol, Chainsword, Frag grenades]` and the other carries
-  `[Chainsword, Plasma pistol, Frag grenades]`)
-- **THEN** the shared weapons (`Chainsword`, `Frag grenades`) are excluded from both loadouts'
-  labels regardless of position, leaving `"Bolt pistol"` and `"Plasma pistol"` respectively
-
-#### Scenario: A loadout keeps its genuinely-extra copy of an otherwise-shared weapon
-- **WHEN** a statline entry's `Loadouts` contains one loadout carrying two copies of a weapon and a
-  sibling loadout carrying only one copy of that same weapon
-- **THEN** the shared multiset subtracted from each loadout's label contains only one copy of that
-  weapon, so the loadout carrying two copies still shows one remaining copy in its label; the
-  subtraction never removes more copies of a weapon than a loadout's siblings collectively share
-
-#### Scenario: Loadout label falls back to a distinguishing ability when weapons don't distinguish
-- **WHEN** a statline entry's `Loadouts` contains two entries whose weapon lists are identical
-  (e.g. both carry `[Guardian Spear, Guardian Spear]`) but one loadout's `ModelLine` carries an
-  ability the other's does not (e.g. one carries a "Vexilla" ability granted by its own wargear
-  selection, the other carries none), and neither loadout's `DisplayName` differs from the entry's
-  own `StatlineName`
-- **THEN** the weapon-only subtraction leaves both loadouts with nothing distinguishing, so the
-  label falls to the ability-name subtraction instead: the loadout with no distinguishing ability
-  renders its own `DisplayName` (here, equal to the bare `StatlineName`, per the
-  no-distinguishing-feature fallback below), and the loadout carrying the extra ability renders that
-  ability's own name (`"Vexilla"`) as its label — never leaving both loadouts' labels blank the way
-  a weapons-only computation would
-
-#### Scenario: A loadout with nothing distinguishing it in either weapons or abilities falls back to its own DisplayName
-- **WHEN** a statline entry's `Loadouts` contains two entries whose weapon lists and ability-name
-  lists are both fully shared (nothing left after either subtraction), and the import that produced
-  them gave each loadout its own distinct `DisplayName` (e.g. `"Plague Champion"` and `"Plague
-  Marine w/ boltgun"`, both resolving to the shared catalogue statline `"Plague Marine"`)
-- **THEN** each loadout renders its own `DisplayName` as its label — `"Plague Champion"` and
-  `"Plague Marine w/ boltgun"` respectively — rather than both rendering the identical bare
-  `StatlineName` `"Plague Marine"`, which would leave the reader with no way to tell the two
-  loadouts apart despite the source import distinguishing them clearly
-
-#### Scenario: A loadout with no DisplayName of its own falls back to the bare statline name
-- **WHEN** a statline entry's `Loadouts` contains two entries whose weapon lists, ability-name
-  lists, and `DisplayName`s are all identical to (or absent and therefore defaulted from) the
-  entry's own `StatlineName`
-- **THEN** both loadouts render that bare `StatlineName` as their label, rather than an empty one —
-  the same outcome this fallback originally specified, now reached as `DisplayName`'s own default
-  rather than a separate code path
-
-#### Scenario: Single-loadout entry has no redundant breakdown row
-- **WHEN** a statline entry's `Loadouts` contains exactly one entry
-- **THEN** its header line shows that entry's remaining/initial count and renders no nested
-  loadout breakdown, regardless of whether the entry is sharing a stat-tile with others
-
-#### Scenario: Invulnerable save renders when present
-- **WHEN** a run's shared Statline value has a non-caveated invulnerable save whose melee and
-  ranged values are equal and non-zero
-- **THEN** the rendered tile shows "InSv" as its label and that single value beneath it, with no
-  attack-type indicator alongside the value
-
-#### Scenario: Invulnerable save is omitted when absent
-- **WHEN** a run's shared Statline value has an invulnerable save whose melee and ranged values are
-  both 0 (the default)
-- **THEN** the run renders no invulnerable save tile
-
-#### Scenario: Feel No Pain renders under W
-- **WHEN** a run's shared Statline value has a Feel No Pain of 5+
-- **THEN** the run renders a tile labelled "FNP" showing "5+", below the stat row and aligned under
-  the W tile
-
-#### Scenario: Feel No Pain is omitted when absent and untouched
-- **WHEN** a run has no Feel No Pain and no ability has anything to say about it
-- **THEN** the run renders no FNP tile
-
-#### Scenario: Runs differing only in Feel No Pain stay separate
-- **WHEN** two consecutive same-component entries share M/T/Sv/W/Ld/Oc and invulnerable save but only
-  one has a Feel No Pain
-- **THEN** they render under two separate stat-tiles
-
-#### Scenario: Melee-only invulnerable save renders with a melee-specific indicator
-- **WHEN** a run's shared Statline value has a non-caveated invulnerable save whose ranged value is
-  0 and melee value is non-zero
-- **THEN** the rendered tile shows "InSv" as its label and the melee value, paired with an
-  indicator for melee attacks only, beneath it
-
-#### Scenario: Ranged-only invulnerable save renders with a ranged-specific indicator
-- **WHEN** a run's shared Statline value has a non-caveated invulnerable save whose melee value is
-  0 and ranged value is non-zero
-- **THEN** the rendered tile shows "InSv" as its label and the ranged value, paired with an
-  indicator for ranged attacks only, beneath it
-
-#### Scenario: Differing melee and ranged values render distinctly
-- **WHEN** a run's shared Statline value has a non-caveated invulnerable save whose melee and
-  ranged values are both non-zero and differ from each other
-- **THEN** the rendered tile shows "InSv" as its label and both values as two stacked rows beneath
-  it, the ranged value above the melee value, each paired with its own attack-type indicator,
-  rather than a single merged value or a single line joined by a separator
-
-#### Scenario: Caveated invulnerable save renders with an indicator
-- **WHEN** a run's shared Statline value has a caveated invulnerable save
-- **THEN** the rendered tile shows "InSv*" as its label and its single kept value beneath it, with
-  no attack-type indicator, in a background visually distinct from a non-caveated tile's background
-
-#### Scenario: Caveated invulnerable save's ability text renders beneath the box
-- **WHEN** a run's shared Statline value has a caveated invulnerable save
-- **THEN** per "Flagged Statline Characteristic Rendering" below, that run renders a legend entry
-  naming the associated `CaveatAbility` via an interactive popover trigger, beneath the invulnerable
-  save tile — its full descriptive text is available on demand through that trigger, not rendered
-  inline by default
-
-#### Scenario: Deselecting one loadout leaves its statline in a partial state
-- **WHEN** a statline entry has two loadouts, both currently selected, and the player deselects one
-  of them
-- **THEN** the statline entry's own rendered state becomes partial (neither fully selected nor
-  fully deselected), and the still-selected loadout's own state is unaffected
-
-#### Scenario: Activating a partial or fully-deselected statline selects all of its loadouts
-- **WHEN** a statline entry's current state is partial, or fully deselected, and the player
-  activates that entry's own header line
-- **THEN** every one of its loadouts becomes selected, and the entry's own state becomes fully
-  selected
-
-#### Scenario: Activating a fully-selected statline deselects all of its loadouts
-- **WHEN** a statline entry's current state is fully selected and the player activates that
-  entry's own header line
-- **THEN** every one of its loadouts becomes deselected, and the entry's own state becomes fully
-  deselected
-
-#### Scenario: A single-entry run collapses when its one entry is fully deselected
-- **WHEN** a run has exactly one entry (e.g. Helbrecht, a unique character with no loadout
-  variants) and the player deselects it
-- **THEN** the run's stat-tile hides, leaving only that entry's own header line (name and count)
-  visible in the statline column
-
-#### Scenario: A multi-entry run stays expanded while any of its entries is still selected
-- **WHEN** a run has two entries (e.g. Sword Brother and Initiate sharing one Sv3+ stat-tile) and
-  the player deselects only one of them
-- **THEN** the run's stat-tile remains fully visible, since Initiate is still selected — only once
-  Sword Brother and Initiate are both fully deselected does the shared stat-tile hide
-
-#### Scenario: Deselecting one loadout of a multi-loadout entry does not collapse that entry's run
-- **WHEN** a statline entry has two loadouts and the player deselects only one, leaving the entry in
-  its partial state
-- **THEN** the entry's run does not collapse, since a partial entry counts as not fully deselected
-
-#### Scenario: Reselecting any entry in a collapsed run expands it immediately
-- **WHEN** a run's stat-tile is currently collapsed because every entry in it is fully deselected,
-  and the player reselects any one entry (or any one of its loadouts)
-- **THEN** the run's stat-tile becomes visible again immediately
-
-#### Scenario: A run collapses once every entry in it is fully dead
-- **WHEN** every entry belonging to a run has a remaining count of 0 (for a multi-loadout entry,
-  every one of its loadouts is at 0)
-- **THEN** the run's stat-tile hides, leaving only each entry's own header line (and nested loadout
-  breakdown, when rendered) visible, showing 0 against its initial count
-
-#### Scenario: A fully-dead run is collapsed by default after a reload
-- **WHEN** a player reloads the page (or reopens the browser) after every entry in a run has
-  reached a remaining count of 0
-- **THEN** the run's stat-tile renders already collapsed in the page's initial markup, without
-  requiring the player to deselect anything first
-
-#### Scenario: Reselecting a fully-dead entry does not expand its run
-- **WHEN** a run is collapsed because every entry in it is fully dead, and the player activates one
-  of those entries' (or loadouts') selection toggle
-- **THEN** the toggle's own selection state changes as usual, but the run's stat-tile remains
-  collapsed, since the fully-dead trigger is independent of selection state
-
-#### Scenario: Reverting a casualty on the last entry of a fully-dead run expands it again
-- **WHEN** a run is collapsed because every entry in it is fully dead, and the player increases one
-  entry's remaining count back above 0
-- **THEN** that entry no longer meets the fully-dead condition, and the run's stat-tile expands back
-  to its full presentation
-
-#### Scenario: A run with one dead and one living entry does not collapse
-- **WHEN** a run has two entries and only one of them has a remaining count of 0, the other still
-  having models remaining and being selected
-- **THEN** the run's stat-tile remains fully visible, since not every entry in the run meets the
-  fully-deselected or fully-dead condition
-
-### Requirement: Statline Ability Column Rendering
-Each unit block's Statline area SHALL render one additional Abilities column alongside the
-statline column, holding both Model-scoped and Unit-scoped ability entries stacked together in one
-list — never as two separate side-by-side columns. Within this column, an ability entry bound to a
-specific statline row SHALL render beside that row only; an ability entry with no statline-row
-binding but belonging to one component (a component-wide ability) SHALL render beside the first
-rendered statline row belonging to its component, and SHALL visually span every row belonging to
-that component; an ability entry belonging to no single component (an Army Rule-origin ability,
-always promoted regardless of contributor count) SHALL render as its own row, above every
-component's statline rows, aligned to none of them. Within a single cell holding both scopes,
-Model-scoped entries SHALL render before Unit-scoped entries. Each ability SHALL render by Name
-only; ability descriptive Text is not rendered inline by this requirement, but is available on
-demand via the "Ability And Rule Text Popover" requirement below.
-
-A row-bound ability cell SHALL collapse (hide its ability names) whenever its own row's run is
-collapsed, per "Statline Section Rendering" — i.e. whenever every entry in that run is either
-fully deselected or fully dead. A component-wide, row-spanning ability cell SHALL collapse whenever
-every run within its visual span is collapsed by that same rule. It SHALL remain fully expanded as
-long as at least one entry in at least one row within its span is neither fully deselected nor
-fully dead. This applies regardless of the scope(s) of ability held in the cell. An ability entry
-belonging to no single component SHALL collapse only once every component that contributes to it
-has every one of its model-lines reach a remaining count of 0 — not per this-entry's-own-span like
-the component-wide case, since the fact it represents remains true as long as any part of the
-attached formation still lives.
-
-#### Scenario: A row-bound ability renders beside its own statline row
-- **WHEN** an ability entry carries the name of a specific statline
-- **THEN** it renders in the Abilities column beside that specific statline row, not beside any
-  other row of the same component
-
-#### Scenario: A component-wide ability spans every row of its component
-- **WHEN** an ability entry carries no statline name (a Datasheet-sourced, component-wide ability)
-  and its owning component renders three statline rows (e.g. two merged into one shared tile and
-  one separate)
-- **THEN** it renders once, beside the first of those three rows, visually spanning all three
-
-#### Scenario: A component-less ability renders above every component, aligned to none
-- **WHEN** an ability entry belongs to no single component (an Army Rule-origin ability, promoted
-  whether contributed by one component of a standalone Unit or shared by several of an
-  AttachedUnit)
-- **THEN** it renders once, in its own row above every component's statline rows, not aligned to
-  or spanning any one component's rows specifically
-
-#### Scenario: Column placement is determined by Ability Scope
-- **WHEN** a component contributes both a Model-scoped and a Unit-scoped ability at the same
-  position (row-bound, component-wide, or component-less)
-- **THEN** both render together as one stacked list in the same single Abilities column, with the
-  Model-scoped entry appearing before the Unit-scoped entry — Ability Scope determines each entry's
-  position within the shared list, not which of two columns it renders in
-
-#### Scenario: Only the ability name renders
-- **WHEN** an ability entry renders in the Abilities column
-- **THEN** only its Name is shown inline; its descriptive Text is not rendered inline (see
-  "Ability And Rule Text Popover" for on-demand access to it)
-
-#### Scenario: A row-bound ability cell collapses with its own row
-- **WHEN** a row-bound ability entry's own row is collapsed because every entry in that row's run
-  is fully deselected or fully dead
-- **THEN** that ability's name is hidden along with the rest of the row's collapsed content
-
-#### Scenario: A component-wide ability cell stays expanded while any spanned row is still selected
-- **WHEN** a component-wide ability visually spans three statline rows and only two of those rows
-  are collapsed (fully deselected or fully dead), with the third still having a selected or partial
-  entry with a nonzero remaining count
-- **THEN** the ability cell remains fully expanded
-
-#### Scenario: A component-wide ability cell collapses once every spanned row is fully deselected
-- **WHEN** a component-wide ability visually spans three statline rows and every entry in all three
-  rows becomes fully deselected
-- **THEN** the ability cell collapses (its ability names hide)
-
-#### Scenario: A component-wide ability cell collapses once every spanned row is fully dead
-- **WHEN** a component-wide ability visually spans three statline rows and every entry in all three
-  rows reaches a remaining count of 0
-- **THEN** the ability cell collapses (its ability names hide), matching the fully-deselected case
-
-#### Scenario: A component-less ability cell stays expanded while any contributing component lives
-- **WHEN** a component-less ability entry is contributed by three components, and only two of them
-  have every model-line reach a remaining count of 0
-- **THEN** the ability cell remains fully expanded, since the third contributing component still
-  has a present model-line
-
-#### Scenario: A component-less ability cell collapses once every contributing component is dead
-- **WHEN** a component-less ability entry is contributed by three components, and every one of them
-  has every model-line reach a remaining count of 0
-- **THEN** the ability cell collapses (its ability name hides)
-
-#### Scenario: A row-bound ability sharing a single-row component's span renders together, not hidden
-- **WHEN** a component renders exactly one statline row, and that row carries both a row-bound
-  ability and a component-wide ability in the same column
-- **THEN** both abilities render together in one cell at that row's position — the row-bound
-  ability is never rendered as a separate cell that would occupy the identical grid position as
-  the component-wide cell and be visually hidden behind it
-
-#### Scenario: A row-bound ability on a multi-row component still renders in its own cell
-- **WHEN** a component renders more than one statline row, and one of those rows carries a
-  row-bound ability while a component-wide ability spans all of that component's rows
-- **THEN** the row-bound ability still renders in its own cell at its specific row, distinct from
-  the component-wide cell spanning the full range — only the single-row case merges them
-
 ### Requirement: Casualty Marking Control
 Each statline entry with exactly one loadout SHALL provide a casualty control on its own header
 line; a statline entry with more than one loadout SHALL provide a casualty control on each of its
 nested loadout lines instead, never on the parent header line itself, since the header's remaining
-count is a sum across its loadouts with no single model-line of its own to adjust. Each such
-control SHALL offer a decrease action (mark a casualty) and an increase action (undo a mistaken
-mark), each applying only to the one entry or loadout it belongs to, without affecting any sibling
+count is a sum across its loadouts with no single model-line of its own to adjust. The control SHALL
+be the line's remaining/initial count rendered as a button; activating it SHALL open a stepper
+directly beneath that line, showing the count and offering decrease and increase buttons at least
+44px high, and activating the count again SHALL close it. At most one
+stepper SHALL be open at a time on a unit screen. The stepper's decrease action marks a casualty and
+its increase action undoes a mistaken mark, each applying only to the one entry or loadout it
+belongs to, without affecting any sibling
 entry, loadout, or statline. A decrease action SHALL have no effect once that entry's or loadout's
 remaining count is already 0; an increase action SHALL have no effect once it already equals its
 initial count. Activating either action SHALL update the page without a full page reload, and SHALL
 NOT change that entry's or loadout's own current selection state (see "Casualty Tracking Is
 Independent of Selection Filtering") — including on an entry or loadout whose header/line also acts
-as a selection toggle, where activating the casualty control SHALL NOT also toggle that selection.
+as a selection toggle, where activating the count, the stepper or its actions SHALL NOT also toggle
+that selection.
 
 #### Scenario: Marking a casualty on a single-loadout entry
-- **WHEN** a player activates the decrease control on a statline entry showing 5/5 remaining
+- **WHEN** a player opens the stepper on a statline entry showing 5/5 remaining and activates its
+  decrease button
 - **THEN** that entry's remaining count becomes 4/5, and no other entry's count changes, and the
   entry's own current selection state is unchanged
 
 #### Scenario: Marking a casualty on one loadout of a multi-loadout entry
-- **WHEN** a player activates the decrease control on one loadout line of a statline entry with two
-  loadouts
+- **WHEN** a player activates the decrease button in the stepper of one loadout line of a statline
+  entry with two loadouts
 - **THEN** only that loadout's own remaining count decreases; its sibling loadout's remaining count
   is unaffected, and the parent statline entry's own remaining count (the sum across its loadouts,
   per the Aggregate Statline View requirement) decreases to match
 
 #### Scenario: A multi-loadout entry's own header line has no casualty control
 - **WHEN** a statline entry has more than one loadout
-- **THEN** its own header line (showing the summed remaining/initial count) provides no casualty
-  control; only its individual loadout lines do
+- **THEN** its own header line (showing the summed remaining/initial count) shows that count as plain
+  text, not as a button; only its individual loadout lines offer a stepper
 
 #### Scenario: Activating a casualty control does not toggle selection
-- **WHEN** a player activates the decrease or increase control on an entry or loadout whose header
-  or line also acts as a selection toggle (per "Statline Section Rendering")
-- **THEN** that entry's or loadout's remaining count changes as expected, and its current selection
-  state (selected/deselected/partial) is unchanged by that activation
+- **WHEN** a player activates the count button, or a stepper action, on an entry or loadout whose
+  header or line also acts as a selection toggle (per "Model Row Selection Toggles")
+- **THEN** that entry's or loadout's remaining count changes as expected (or the stepper opens),
+  and its current selection state (selected/deselected/partial) is unchanged by that activation
 
 #### Scenario: Decrease control has no effect at zero
-- **WHEN** a player activates the decrease control on an entry or loadout already at a remaining
+- **WHEN** a player activates the decrease button on an entry or loadout already at a remaining
   count of 0
 - **THEN** its remaining count stays at 0
 
 #### Scenario: Undoing a mistaken casualty mark
-- **WHEN** a player activates the increase control on an entry or loadout whose remaining count is
+- **WHEN** a player activates the increase button on an entry or loadout whose remaining count is
   currently below its initial count
 - **THEN** its remaining count increases by 1
 
 #### Scenario: Increase control has no effect at the initial count
-- **WHEN** a player activates the increase control on an entry or loadout already at its initial
+- **WHEN** a player activates the increase button on an entry or loadout already at its initial
   count
 - **THEN** its remaining count stays at the initial count
 
 #### Scenario: A casualty adjustment does not trigger a page reload
-- **WHEN** a player activates a decrease or increase control
+- **WHEN** a player activates a decrease or increase button
 - **THEN** the page reflects the updated count without a full page navigation/reload
+
+#### Scenario: Tapping the count opens the stepper under its line
+- **WHEN** a player taps the count "4/4" on the Neophytes row
+- **THEN** a stepper opens directly beneath that row, showing "4 of 4 alive" with decrease and increase
+  controls
+
+#### Scenario: Only one stepper is open at a time
+- **WHEN** the Neophytes stepper is open and the player taps the Sword Brother's count
+- **THEN** the Neophytes stepper closes and the Sword Brother's stepper opens
+
+#### Scenario: Tapping the count again closes the stepper
+- **WHEN** a stepper is open and the player taps its count again
+- **THEN** the stepper closes and the row shows its current count
 
 ### Requirement: Casualty State Persists Across Reloads and Restarts
 The page SHALL record every casualty adjustment so that reloading the page, or restarting the
@@ -594,8 +222,8 @@ player-initiated casualty adjustment is an input to them like any other remainin
 - **WHEN** a player marks casualties until every model-line sharing a statline name reaches a
   remaining count of 0
 - **THEN** that statline entry still renders, showing 0 remaining against its initial count, per
-  the existing Aggregate Statline View requirement (see "Statline Section Rendering" below for how
-  it renders once every entry in its run is in this state)
+  the existing Aggregate Statline View requirement (see "Stats Hide For Deselected Or Dead Runs" for
+  how it renders once every entry in its run is in this state)
 
 #### Scenario: A weapon's total recomputes after a casualty
 - **WHEN** a player marks a casualty on a model-line that contributes to an aggregated weapon entry
@@ -605,8 +233,8 @@ player-initiated casualty adjustment is an input to them like any other remainin
 #### Scenario: A fully-removed loadout's contribution row disappears from a weapon's breakdown
 - **WHEN** a player marks casualties until one loadout of a multi-loadout statline entry reaches a
   remaining count of 0, and that loadout shared a weapon with a still-surviving contributor
-- **THEN** that weapon's contribution breakdown no longer includes any row for the fully-removed
-  loadout — not a row showing a Count of 0 — per the existing Aggregate Weapon Count View
+- **THEN** that weapon's contribution lines no longer include any line for the fully-removed
+  loadout — not a line showing a Count of 0 — per the existing Aggregate Weapon Count View
   requirement
 
 #### Scenario: A model-line-sourced ability disappears once its bearer is fully removed
@@ -631,296 +259,44 @@ SHALL NOT gate whether its casualty controls are available or functional.
 - **THEN** its casualty controls still function, decreasing or increasing its remaining count as
   usual
 
-### Requirement: Weapon Section Rendering
-Each unit block SHALL group the view's `Weapons` into a Ranged section and a Melee section by each
-entry's `Profile.Type`, rendering the Ranged section before the Melee section, and SHALL omit
-either section entirely when it has no entries. Within each section, entries SHALL be ordered by
-descending expected value of their aggregated `TotalAttacks`. Each entry SHALL show its name (the
-composite display Name computed from every distinct weapon Name merged into it — see the Aggregate
-Weapon Count View requirement — not an arbitrary single contributor's Name), Skill, Strength, AP,
-Damage, the aggregated total Attacks value, and one chip per token in its keyword text
-(`Profile.KeywordsText`, which already includes applied keyword grants — see the Aggregate Weapon
-Count View requirement) followed by one chip per not-added keyword grant (per "Granted Weapon
-Keyword Chips"), each rendered as its own bordered chip immediately alongside the entry's
-name rather than in a separate column or joined with other keywords into a single bracketed group.
-Ranged weapon entries SHALL additionally show
-Range; Melee weapon entries SHALL NOT show a Range value, since it is always the fixed literal
-"Melee" for that weapon type and carries no information beyond the section it's already listed
-under. No entry's default (collapsed) rendering SHALL display a raw per-model Attacks value
-alongside a separate model count.
-
-When the unit has more than one `ModelLine` in total across all of its components, every weapon
-entry's name SHALL be an interactive trigger that toggles a contribution breakdown rendered
-directly beneath that entry's row, regardless of how many contributions that specific entry has -
-knowing which single `ModelLine` a weapon came from is informative on its own when the unit has
-other `ModelLine`s it could be distinguished from. When the unit has exactly one `ModelLine` in
-total, a weapon entry SHALL still render its name as an interactive breakdown trigger if that entry
-carries a recorded Attacks Effect amount (per "Weapon Attacks Breakdown Ability Lines") — so the
-ability line stays reachable even with nothing else to distinguish — and SHALL NOT render such a
-trigger otherwise, since there is no second source to distinguish it from; a changed Strength, AP or
-Damage value is reachable through its own value provenance highlight instead. The breakdown SHALL group contributions by `(ComponentName, StatlineName)`:
-when every contribution in a group shares both the same `PerModelAttacks` and the same set of
-recorded Attacks Effect amounts (a group of exactly one contribution trivially satisfies this), the
-group SHALL render as one row showing that group's name, its summed `Count`, its shared
-`PerModelAttacks`, and the product of the two as a subtotal in the Attacks column, with every other
-stat column left blank; when a group's contributions disagree on `PerModelAttacks`, on their own
-recorded Attacks Effect amounts, or both, each contributing `ModelLine` SHALL instead render as its
-own row within that group, so no subtotal is ever shown that a reader could not verify from the
-values beside it. Breakdown rows SHALL be styled visually distinct from primary weapon-entry rows,
-and SHALL share the same odd/even row styling as the primary entry row they belong to rather than
-alternating independently.
-
-Each weapon entry's rendering in this section is additionally scoped by the unit block's current
-statline/loadout selection (see "Selection-Scoped Weapon Filtering"). An entry with at least one
-contribution belonging to a currently-selected statline or loadout SHALL render, with its Attacks
-total recomputed from only its currently-selected contributions rather than all of them. An entry
-with no contribution belonging to a currently-selected statline or loadout SHALL NOT render in this
-section at all. The contribution-breakdown group-merge rule above is further scoped by selection
-agreement: a group SHALL render as one collapsed row only when every contribution in it shares the
-same `PerModelAttacks`, the same set of recorded Attacks Effect amounts, and the same current
-selection state; a group whose contributions disagree on any of those, SHALL render each
-contributing `ModelLine` as its own row, and any contribution that is not currently selected SHALL be
-omitted from the breakdown entirely rather than rendered as a struck-through or otherwise inert row.
-Each section's disclosure `<summary>` SHALL render a "filtered" indicator whenever the unit block's
-current selection would hide or resize at least one of that specific section's own entries, and
-SHALL render no such indicator when the current selection has no effect on that section, even if it
-affects the other weapon section of the same unit block.
-
-#### Scenario: Weapon count reflects aggregation across components
-- **WHEN** a unit's aggregate view has a weapon entry whose total Attacks was built from
-  contributions with different per-model Attacks values
-- **THEN** the entry's default (collapsed) rendering shows only that entry's aggregated total
-  Attacks, and does not show any individual contribution's per-model Attacks value or a separate
-  model count; that detail is available only by activating the entry's contribution breakdown
-
-#### Scenario: Any weapon entry can expand a contribution breakdown when the unit has multiple ModelLines
-- **WHEN** a unit has more than one `ModelLine` in total across all of its components
-- **THEN** every one of that unit's weapon entries renders its name as an interactive
-  trigger, and activating it reveals a breakdown of rows beneath the entry, one row (or group of
-  rows) per distinct `(ComponentName, StatlineName)` group among its contributions - including an
-  entry whose `Contributions` has only one item
-
-#### Scenario: A single contribution still renders as one breakdown row
-- **WHEN** a weapon entry has exactly one contribution, and the unit has more than one `ModelLine`
-  in total
-- **THEN** activating the entry's trigger reveals exactly one breakdown row naming that single
-  contribution's `(ComponentName, StatlineName)`, its `Count`, its `PerModelAttacks`, and their
-  product as the subtotal
-
-#### Scenario: No breakdown trigger when the unit has only one ModelLine total
-- **WHEN** a unit has exactly one `ModelLine` in total across all of its components, and none of
-  that unit's weapon entries carry a resolved value marker, an unresolved ability reference, or a
-  recorded Attacks Effect amount
-- **THEN** none of that unit's weapon entries render an interactive trigger on their name, and no
-  breakdown is available for any of them
-
-#### Scenario: A flagged weapon entry keeps its breakdown trigger even on a single-ModelLine unit
-- **WHEN** a unit has exactly one `ModelLine` in total, and one of its weapon entries carries a
-  recorded Attacks Effect amount
-- **THEN** that entry still renders its name as an interactive breakdown trigger, while an entry
-  whose only change is a Strength, AP or Damage value renders no trigger
-
-#### Scenario: Uniform contributions within a group collapse to one row
-- **WHEN** a contribution breakdown group's contributions all share the same `PerModelAttacks` and
-  the same set of recorded Attacks Effect amounts
-- **THEN** the group renders as a single row showing the group's `(ComponentName, StatlineName)`
-  label, the contributions' summed `Count`, the shared `PerModelAttacks`, and their product as
-  that row's Attacks subtotal
-
-#### Scenario: Disagreeing contributions within a group render separately
-- **WHEN** a contribution breakdown group's contributions do not all share the same
-  `PerModelAttacks`
-- **THEN** each contributing model-line renders as its own row within that group, each showing
-  its own `Count`, its own `PerModelAttacks`, and their product as that row's Attacks subtotal
-
-#### Scenario: A recorded Attacks amount splits a breakdown group from an otherwise-identical sibling
-- **WHEN** two contributions in the same breakdown group share an identical base `PerModelAttacks`,
-  and one of them has a recorded Attacks Effect amount while the other does not
-- **THEN** the two contributions no longer collapse to one row; each renders as its own row, showing
-  its own `Count`, its own base `PerModelAttacks`, and their product as that row's Attacks subtotal —
-  the affected row's own recorded amount(s) render per "Weapon Ability-Contribution Row Rendering",
-  nested beneath it
-
-#### Scenario: Breakdown rows are visually distinct from weapon entries
-- **WHEN** a contribution breakdown is expanded
-- **THEN** its rows render in a style distinguishable from primary weapon-entry rows, and show no
-  value in any stat column other than the Attacks subtotal
-
-#### Scenario: Ranged weapons show their Range value
-- **WHEN** a unit block renders its Ranged Weapons section
-- **THEN** each entry shows that weapon's Range value
-
-#### Scenario: Melee weapons omit the Range column
-- **WHEN** a unit block renders its Melee Weapons section
-- **THEN** no entry shows a Range value or column, since it would always read "Melee"
-
-#### Scenario: Ranged weapons render before Melee weapons
-- **WHEN** a unit's aggregate view has both Ranged- and Melee-typed weapon entries
-- **THEN** the rendered block shows all Ranged entries in a section preceding the section
-  containing all Melee entries
-
-#### Scenario: A unit with only one weapon type omits the other section
-- **WHEN** a unit's aggregate view has weapon entries of only one `WeaponType`
-- **THEN** the rendered block shows only the matching section, with no empty section rendered for
-  the absent type
-
-#### Scenario: Weapons within a section are ordered by descending expected attacks
-- **WHEN** a section has two weapon entries whose `TotalAttacks` expected values differ (e.g. a
-  fixed value of `12` and a dice expression `D6`)
-- **THEN** the entry with the higher expected value renders above the entry with the lower expected
-  value
-
-#### Scenario: Ability tags render inline next to the weapon name
-- **WHEN** a weapon entry's `Profile.KeywordsText` has more than one token (e.g. `"Torrent"`,
-  `"Pistol"`, and `"Ignores Cover"`, or a token this system has never seen before)
-- **THEN** the rendered entry shows one separate chip per token, immediately alongside the weapon's
-  name, showing that token's exact source text — not one chip containing all of them joined
-  together, and never a chip omitted because the token's meaning is unrecognized
-
-#### Scenario: A keyword chip with no matching glossary entry is not interactive
-- **WHEN** a weapon keyword chip's underlying tag text has no matching entry in the glossary (per
-  `rules-glossary`'s "Glossary Lookup By Normalized Name Or Alias" requirement)
-- **THEN** the chip still renders showing that keyword's text, but is not an interactive trigger
-  and opens no popover
-
-#### Scenario: A weapon entry disappears when none of its contributions are selected
-- **WHEN** every contribution of a weapon entry belongs to a statline or loadout that is currently
-  deselected
-- **THEN** that entry does not render in its Ranged or Melee section at all
-
-#### Scenario: A weapon entry's total recomputes when only some of its contributions are selected
-- **WHEN** a weapon entry has contributions from more than one statline or loadout, and only some
-  of them are currently selected (e.g. Crusader Squad's Bolt Pistol, carried by Neophyte, both
-  Initiate loadouts, and the attached Crusade Ancient, totalling 10 Attacks when everything is
-  selected)
-- **THEN** the entry stays visible with its Attacks total recomputed from only the currently
-  selected contributions (e.g. deselecting only the Power-fist-armed Initiate loadout drops the
-  total from 10 to 8)
-
-#### Scenario: A deselected contribution's breakdown row disappears rather than rendering inert
-- **WHEN** a weapon entry's contribution breakdown group contains a contribution that is currently
-  deselected, alongside one or more contributions that remain selected
-- **THEN** the deselected contribution's row is entirely absent from the breakdown; it does not
-  render struck through, greyed out, or otherwise present-but-inert
-
-#### Scenario: A breakdown group splits when its contributions disagree on selection state
-- **WHEN** a contribution breakdown group's contributions all share the same `PerModelAttacks` but
-  disagree on current selection state (e.g. Crusader Squad's Bolt Pistol "Initiate" group, after
-  the Power-fist-armed Initiate loadout is deselected while the Astartes-chainsword-armed Initiate
-  loadout stays selected)
-- **THEN** the group no longer renders as one collapsed row; each selected contributing `ModelLine`
-  renders as its own row, and the deselected one is omitted
-
-#### Scenario: A weapon section shows a filtered indicator only when it is itself affected
-- **WHEN** the unit block's current selection would hide or resize at least one entry in the
-  Ranged Weapons section, but has no effect on any entry in the Melee Weapons section
-- **THEN** the Ranged Weapons section's disclosure summary shows a filtered indicator and the Melee
-  Weapons section's disclosure summary does not
-
-#### Scenario: A weapon entry merged from differently-named weapons renders its composite name
-- **WHEN** a weapon entry's contributions were merged from weapons named "Bolt rifle" and "Combat
-  rifle" (identical structural profile, different catalogue names)
-- **THEN** the entry's rendered name is "Bolt rifle and Combat rifle", and that composite name is
-  the interactive trigger for the entry's contribution breakdown when the unit has more than one
-  `ModelLine` in total
-
 ### Requirement: Ability And Rule Text Popover
-Tapping an ability name (in the Abilities column) or a weapon keyword chip that has a matching
-entry in the glossary (per `rules-glossary`) SHALL open a popover showing that entry's full
-descriptive text, without navigating away from or reloading the page. A weapon keyword chip with
-no matching glossary entry is not an interactive trigger and opens no popover (see "Weapon Section
-Rendering").
+Tapping an ability row (in the Abilities section) or a weapon keyword chip that has a matching
+entry in the glossary (per `rules-glossary`) SHALL open the rule sheet (see "Rule Sheet") showing
+that entry's full descriptive text, without navigating away from or reloading the page. A weapon
+keyword chip with no matching glossary entry is not an interactive trigger and opens nothing (see
+"Weapon Sections And Columns").
 
 #### Scenario: Tapping an ability name opens its rule text
-- **WHEN** a player taps an ability name rendered in the Abilities column
-- **THEN** a popover opens showing that ability's full descriptive text
+- **WHEN** a player taps an ability row in the Abilities section
+- **THEN** the rule sheet opens showing that ability's full descriptive text
 
 #### Scenario: Tapping a resolvable weapon keyword chip opens its rule text
 - **WHEN** a player taps a weapon keyword chip that has a matching glossary entry (e.g. a
   `[LETHAL HITS]` chip resolving to the universal "Lethal Hits" rule)
-- **THEN** a popover opens showing that rule's full descriptive text
+- **THEN** the rule sheet opens showing that rule's full descriptive text
 
 #### Scenario: Opening a popover does not reload the page
-- **WHEN** a player taps an ability name or a resolvable weapon keyword chip
+- **WHEN** a player taps an ability row or a resolvable weapon keyword chip
 - **THEN** the page's existing state (casualty marks, current statline/loadout selection, expanded
-  disclosure sections) is unchanged and no full page navigation occurs
-
-### Requirement: Popover Is Centered In The Viewport
-A popover SHALL be positioned centered in the viewport, at a consistent size and position
-regardless of which element was tapped to open it, rather than positioned adjacent to its trigger.
-
-#### Scenario: A popover appears centered regardless of what was tapped
-- **WHEN** a player taps an ability name or weapon keyword chip anywhere within a unit block
-- **THEN** the resulting popover renders centered in the viewport, not positioned adjacent to that
-  element
-
-### Requirement: Popover Dims The Page Behind It
-While a popover is open, the page content behind it SHALL render visibly dimmed, so the player's
-attention stays on the popover rather than the surrounding page.
-
-#### Scenario: Opening a popover dims the page behind it
-- **WHEN** a player opens a popover
-- **THEN** the page content behind the popover renders visibly darker than it does with no popover
-  open
-
-#### Scenario: A nested popover's own dimming does not hide its still-open parent
-- **WHEN** a nested reference popover is open on top of its parent (per "Nested Reference
-  Popover")
-- **THEN** the parent popover's own visible portion remains legibly distinguishable from the
-  dimmed page behind both, even though a nested popover's own dimming layers on top of it
+  disclosure sections, the unit shown) is unchanged and no full page navigation occurs
 
 ### Requirement: Popover Dismissal
-A popover SHALL be dismissable either by tapping anywhere outside it, or by tapping its own
+The rule sheet SHALL be dismissable either by tapping anywhere outside it, or by tapping its own
 explicit close control - the two are independent dismissal paths, neither required over the other.
+Either path SHALL close the whole sheet, including every entry in its back stack (see "Rule Sheet
+Back Stack").
 
 #### Scenario: Tapping outside a popover closes it
-- **WHEN** a popover is open and the player taps anywhere outside it
-- **THEN** the popover closes
+- **WHEN** the rule sheet is open and the player taps anywhere outside it
+- **THEN** the sheet closes
 
 #### Scenario: Tapping the close control closes the popover
-- **WHEN** a popover is open and the player taps its own explicit close control
-- **THEN** the popover closes
+- **WHEN** the rule sheet is open and the player taps its own explicit close control
+- **THEN** the sheet closes
 
-### Requirement: Nested Reference Popover
-Within an open popover's own text, a resolved `[BRACKET]` cross-reference (per `rules-glossary`'s
-"Glossary Lookup By Normalized Name Or Alias" requirement) SHALL be an interactive trigger, unless
-it resolves back to a rule already shown somewhere in that popover's own ancestor chain (a direct
-self-reference or a longer cycle), in which case it SHALL be treated the same as an unresolved
-token. Tapping a resolved, non-cyclic reference SHALL open a second popover, centered in the
-viewport like its parent but visually offset from it so the parent's own title bar remains visible
-alongside the new popover, showing the referenced rule's text, without closing the popover it was
-opened from. Tapping outside the second popover but still inside the first (including on the
-parent's own visible title bar) SHALL close only the second popover, leaving the first open.
-Tapping outside both SHALL close both in one action, as SHALL tapping either popover's own close
-control for itself.
-
-#### Scenario: Opening a nested popover keeps the parent open
-- **WHEN** a player taps a resolved cross-reference inside an open popover (e.g. tapping
-  `[PRECISION]` while reading a detachment rule's own text)
-- **THEN** a second popover opens showing the "Precision" rule's text, visually offset from the
-  first so the first popover's own title bar remains visible, and the first popover remains open
-
-#### Scenario: Dismissing between the two closes only the nested popover
-- **WHEN** both a parent and a nested popover are open, and the player taps a location inside the
-  parent's own content but outside the nested popover
-- **THEN** only the nested popover closes; the parent popover remains open
-
-#### Scenario: Dismissing outside both closes the whole stack
-- **WHEN** both a parent and a nested popover are open, and the player taps a location outside both
-- **THEN** both popovers close
-
-#### Scenario: An unresolved reference within popover text is not interactive
-- **WHEN** an open popover's text contains a `[BRACKET]` token with no matching glossary entry
-- **THEN** that token is not an interactive trigger and tapping it opens no further popover
-
-#### Scenario: A self-referencing rule's own reference to itself is not interactive
-- **WHEN** a popover is showing a rule whose own text contains a `[BRACKET]` reference that
-  resolves back to that same rule (confirmed real shape — the "Sustained Hits", "Anti", and
-  "Cleave" sharedRules entries each reference themselves this way in their own description text)
-- **THEN** that reference is not an interactive trigger and tapping it opens no further popover,
-  the same treatment as an unresolved token — this also applies to a longer reference cycle back
-  to any rule already open in the current popover's own ancestor chain, not only a direct
-  self-reference
+#### Scenario: Closing drops the whole back stack
+- **WHEN** the player has drilled two references deep in the sheet and taps outside it
+- **THEN** the sheet closes, and the next ability opened starts a fresh stack with no ‹ control
 
 ### Requirement: Popover Text Preserves Paragraph Breaks
 A popover's rendered text SHALL preserve real line breaks present in the source text as visual
@@ -936,7 +312,7 @@ A popover SHALL render source emphasis markup as visual styling only, using thre
 `*italic*` (single asterisk) as italic text, `**bold**` (double asterisk) as bold text, and
 `^^small-caps^^` (double caret) as small-caps text. None of the three SHALL make the wrapped text
 an interactive/tappable element merely by virtue of that markup — only a resolved `[BRACKET]`
-reference (per "Nested Reference Popover") is tappable, independent of any emphasis markup around
+reference (per "Rule Sheet Back Stack") is tappable, independent of any emphasis markup around
 it.
 
 #### Scenario: Single-asterisk text renders italic
@@ -967,9 +343,9 @@ it.
 ### Requirement: Keyword Section Rendering
 Each unit block SHALL render the view's `Keywords` in a dedicated "Keywords" section, positioned
 immediately after the Melee Weapons section, following the same disclosure/section-header
-convention as the Statline, Ranged Weapons, and Melee Weapons sections. Each keyword in the set
-SHALL render as its own individual pill/chip, not joined with other keywords into a single string.
-The section SHALL be omitted entirely when the view's `Keywords` set is empty.
+convention as the Models, Abilities, Ranged Weapons, and Melee Weapons sections. Each keyword in
+the set SHALL render as its own individual pill/chip, not joined with other keywords into a single
+string. The section SHALL be omitted entirely when the view's `Keywords` set is empty.
 
 #### Scenario: Keywords render when present
 - **WHEN** a unit's aggregate view has a non-empty `Keywords` set
@@ -983,29 +359,29 @@ The section SHALL be omitted entirely when the view's `Keywords` set is empty.
 ### Requirement: Empty Sections Render Without Error
 If any of `Statlines`, `Weapons`, the per-component ability data, or `Keywords` is empty for a
 given unit, the page SHALL render that unit's block without error, omitting or clearly marking the
-empty section or column.
+empty section.
 
 #### Scenario: Unit with no unit-scoped abilities
 - **WHEN** a unit's aggregate view has no Unit-scoped ability entries for any of its components
 - **THEN** the page renders that unit's block successfully, with no exception and no blank/broken
-  markup in the Abilities column
+  markup in the Abilities section
 
 ### Requirement: Per-Section Disclosure Defaults to Collapsed
-Each unit block's statline (including its two ability columns), ranged-weapons, melee-weapons, and
-keywords sections SHALL be independently collapsible. Each section's disclosure state on initial
-page render (no prior render of that unit block to inherit state from) SHALL follow the current
-phase/turn selection's Expanded set (`live-play-phase-tracker`'s "Section Relevance By Turn And
-Phase" requirement) rather than always rendering collapsed. A subsequent re-render of that same unit
-block (a phase/turn change, a casualty adjustment, or a status adjustment) is governed by
-`live-play-phase-tracker`'s own requirements ("Selection Change Recomputes Only The Forced
-Sections", "An Unrelated Unit-Block Re-Render Does Not Reset Section Disclosure"), not by this
-requirement.
+Each unit block's Models, Abilities, Ranged Weapons, Melee Weapons, and Keywords sections SHALL be
+independently collapsible. On initial page render (no prior render of that unit block to inherit
+state from), the Abilities section SHALL render expanded, and the Models, Ranged Weapons, Melee
+Weapons, and Keywords sections SHALL follow the current phase/turn selection's Expanded set
+(`live-play-phase-tracker`'s "Section Defaults By Turn And Phase" requirement) rather than always
+rendering collapsed. A subsequent re-render of that same unit block (a phase/turn change, a casualty
+adjustment, or a status adjustment) is governed by `live-play-phase-tracker`'s own requirements
+("Phase Change Applies Only The Forced Sections", "An Unrelated Unit-Block Re-Render Does Not Reset
+Section Disclosure"), not by this requirement.
 
 #### Scenario: Sections load collapsed
 - **WHEN** a user navigates to `/LivePlay`
-- **THEN** every unit block's statline, ranged-weapons, melee-weapons, and keywords sections render
-  expanded if they are in the current phase/turn selection's Expanded set, and collapsed otherwise
-  — not unconditionally collapsed
+- **THEN** every unit block's Abilities section renders expanded, and its Models, Ranged Weapons,
+  Melee Weapons, and Keywords sections render expanded if they are in the current phase/turn
+  selection's Expanded set, and collapsed otherwise — not unconditionally collapsed
 
 #### Scenario: Expanding one section does not affect others
 - **WHEN** a user expands one unit's ranged-weapons section
@@ -1016,27 +392,27 @@ requirement.
 Wherever an ability's name renders on the page, an ability whose Origin is Enhancement SHALL
 render with a leading `✦` symbol immediately before its name (separated by one space), and an
 ability whose Origin is not Enhancement SHALL render its name unprefixed. This applies uniformly
-to every place an ability name is displayed, including a rule-text popover's title, since that
+to every place an ability name is displayed, including the rule sheet's title, since that
 title reuses the same rendered name as the trigger that opened it.
 
 #### Scenario: An Enhancement-classified ability renders with the indicator
-- **WHEN** an ability entry with Origin Enhancement renders in the Abilities column
+- **WHEN** an ability entry with Origin Enhancement renders in the Abilities section
 - **THEN** its rendered name is prefixed with `✦ ` (the symbol, then a space, then the name)
 
 #### Scenario: A non-Enhancement ability renders with no indicator
 - **WHEN** an ability entry whose Origin is not Enhancement (Intrinsic, Optional Grant, or Core
-  Rule) renders in the Abilities column
+  Rule) renders in the Abilities section
 - **THEN** its rendered name has no leading symbol
 
 #### Scenario: A Core Rule ability renders alongside Datasheet abilities with no dedicated section
 - **WHEN** a unit's Datasheet carries one or more Core Rule-origin abilities (e.g. a Chapter's own
   Vows, or Oath of Moment)
-- **THEN** each renders as its own entry in the Abilities column, in the same list as the
+- **THEN** each renders as its own row in the Abilities section, in the same list as the
   unit's Intrinsic abilities, with no separate "Core Abilities" or "Faction Abilities" section
 
 #### Scenario: The indicator carries through to the ability's popover title
-- **WHEN** a player taps an Enhancement-classified ability's name to open its rule-text popover
-- **THEN** the popover's title bar shows the same `✦`-prefixed name as the trigger that opened it
+- **WHEN** a player taps an Enhancement-classified ability's row to open it in the rule sheet
+- **THEN** the sheet's title bar shows the same `✦`-prefixed name as the trigger that opened it
 
 ### Requirement: Popover Displays A Title Bar Naming Its Subject
 Every rule/ability popover panel SHALL render a title bar above its body text, showing the same
@@ -1134,9 +510,9 @@ not only whichever statline run happens to sit nearest the unit block's own tool
   setting it to 0, and total 0
 
 ### Requirement: Unit Status Toolbar
-Each unit block SHALL render one status toolbar, in its own row, between the unit-name header and
-the Statline section — never inside the unit-name header row itself, and never contingent on that
-header's own text wrapping to more than one line. The toolbar SHALL always render three controls,
+Each unit block SHALL render one status toolbar, in its own row, between the unit bar and the
+Models section — never inside the unit bar itself, and never contingent on the unit name's own
+text wrapping to more than one line. The toolbar SHALL always render three controls,
 in this order: Half Strength, Battle-shock, Reset Casualties, visually separated from one another
 (e.g. by a dividing rule) and centered within the toolbar row. All three controls SHALL always be
 present, regardless of whether their current state is "nothing to show" — unlike the header glyphs
@@ -1167,9 +543,9 @@ The three controls' actionable/active semantics:
   activated.
 
 The toolbar and its controls SHALL remain visible and, for actionable controls, functional
-regardless of whether that unit block's Statline, Ranged Weapons, or Melee Weapons sections are
-currently expanded or collapsed, and regardless of how many lines the unit-name header itself wraps
-to.
+regardless of whether that unit block's Models, Abilities, Ranged Weapons, Melee Weapons or
+Keywords sections are currently expanded or collapsed, and regardless of how many lines the unit
+name itself wraps to.
 
 Each control's activatable (tap/click) region SHALL be its entire toolbar item — the icon glyph
 together with its caption label — not only the icon glyph by itself. The caption label SHALL NOT
@@ -1178,8 +554,8 @@ either the glyph or its adjoining label SHALL activate the same control, with th
 actionable/inert gating.
 
 #### Scenario: The toolbar renders as its own row, independent of the header
-- **WHEN** a unit block's name is long enough to wrap to multiple lines in its header
-- **THEN** the status toolbar still renders as a single row immediately below that header, with all
+- **WHEN** a unit's name is long enough to wrap to multiple lines in the unit bar
+- **THEN** the status toolbar still renders as a single row below the unit bar, with all
   three controls fully visible
 
 #### Scenario: All three controls always render
@@ -1229,7 +605,8 @@ actionable/inert gating.
 - **THEN** its Reset Casualties control renders with an actionable background and an amber glyph
 
 #### Scenario: The toolbar stays visible regardless of section disclosure state
-- **WHEN** a unit block's Statline, Ranged Weapons, and Melee Weapons sections are all collapsed
+- **WHEN** a unit block's Models, Abilities, Ranged Weapons, Melee Weapons and Keywords sections are
+  all collapsed
 - **THEN** its toolbar and all three controls remain visible and, for actionable controls,
   functional
 
@@ -1242,139 +619,72 @@ actionable/inert gating.
 - **WHEN** a player taps or clicks an inert control's caption label text
 - **THEN** the control does not respond, matching the icon's own inert behavior
 
-### Requirement: Unit Block Full Collapse
-Each unit block SHALL support collapsing to show only its own name bar, independent of and in
-addition to its existing per-section (Statline/Ranged/Melee/Keywords) disclosures — collapsing a
-unit block hides its status toolbar and every section together, in one action. Each unit block's
-collapsed/expanded state SHALL be independent of every other unit block's. On initial page render,
-every unit block SHALL render expanded (not collapsed) by default. Collapsing a unit block SHALL
-NOT alter its casualty or status state — it is a presentation-only change, fully reversible by
-expanding the block again. A subsequent re-render of a unit block not itself acted upon (a
-casualty/status/phase-turn sync affecting other units) SHALL preserve that block's own prior
-collapsed/expanded state.
-
-#### Scenario: Collapsing a unit block hides everything but its name bar
-- **WHEN** a player collapses a unit block
-- **THEN** that block's status toolbar and every section (Statline, Ranged Weapons, Melee Weapons,
-  Keywords) are hidden, leaving only its name bar visible
-
-#### Scenario: Collapsing one unit block does not affect others
-- **WHEN** a player collapses one unit block
-- **THEN** every other unit block's own collapsed/expanded state is unchanged
-
-#### Scenario: Unit blocks load expanded by default
-- **WHEN** a player navigates to `/LivePlay`
-- **THEN** every unit block renders expanded (not collapsed)
-
-#### Scenario: An unrelated sync does not reset a collapsed unit block
-- **WHEN** a unit block is collapsed and the player then adjusts a casualty or phase/turn selection
-  affecting a different unit block
-- **THEN** the collapsed unit block remains collapsed after the resulting re-render
-
 ### Requirement: Army Header Rendering
-The `/LivePlay` page SHALL render a header, above every unit block, showing the ArmyRoster's Name,
+The Army Sheet SHALL render a header, at its top beneath the import link and above its unit list,
+showing the ArmyRoster's Name,
 Faction (in declared order), BattleSize together with PointsSpent and PointsLimit, and
-ForceDisposition. Below this, the page SHALL render every distinctly-named `ArmyRule`-origin
+ForceDisposition. Below this, the sheet SHALL render every distinctly-named `ArmyRule`-origin
 ability present on any unit in the roster together with every selected Detachment's own resolved
-rule(s), grouped into two columns — one for army-wide rules, one for Detachment rules — under a
-section heading of its own. This Rules section SHALL follow the same collapsible `lp-section`
+rule(s), as one list of rows in the same style as a unit's Abilities section (a source tag, the
+rule's name, and a one-line preview), army-wide rules first, tagged "Army", then each Detachment's
+rules, tagged with that Detachment's name, under a section heading of its own. This Rules section SHALL follow the same collapsible `lp-section`
 disclosure convention used elsewhere on the page (matching the existing All Keywords section),
-collapsed by default. Each individual rule SHALL render as its own named, popover-capable trigger
-(per the existing Ability And Rule Text Popover mechanism), showing that rule's full text when
-tapped, rather than rendering its text inline by default. A Detachment SHALL render its own name
-once, as a plain (non-interactive) label, with one popover trigger beneath it per rule it
-resolved — including zero triggers when it resolved no rule at all. Neither a Detachment's own DP
+collapsed by default. Each individual rule SHALL render as its own named trigger opening the rule
+sheet (per the existing Ability And Rule Text Popover mechanism), showing that rule's full text when
+tapped, rather than rendering its text inline by default. A Detachment that resolved no rule at all
+SHALL render one plain (non-interactive) row naming it. Neither a Detachment's own DP
 cost nor any unit's own points cost SHALL be shown anywhere on the page, even though the roster's
 own total PointsSpent/PointsLimit renders in the header.
 
 #### Scenario: Army metadata renders above the unit blocks
-- **WHEN** `/LivePlay` renders a roster
-- **THEN** the page shows the roster's Name, Faction, BattleSize, PointsSpent/PointsLimit, and
-  ForceDisposition above every unit block
+- **WHEN** a player opens the Army Sheet
+- **THEN** the sheet shows the roster's Name, Faction, BattleSize, PointsSpent/PointsLimit, and
+  ForceDisposition above its unit list
 
 #### Scenario: Rules section collapses by default
-- **WHEN** a player navigates to `/LivePlay`
+- **WHEN** a player opens the Army Sheet for the first time after navigating to `/LivePlay`
 - **THEN** the Rules section renders in a collapsed state, showing no Army/Detachment rule
   triggers until expanded
 
 #### Scenario: A Detachment with one rule shows one popover trigger under its name
-- **WHEN** a selected Detachment resolved exactly one rule
-- **THEN** the header shows that Detachment's own name as a plain label, with one popover trigger
-  beneath it for its rule
+- **WHEN** a selected Detachment (e.g. "Marshal's Household") resolved exactly one rule
+- **THEN** the rules list shows one row for that rule, tagged "Marshal's Household", with the rule's
+  name and a one-line preview, opening the rule sheet when tapped
 
 #### Scenario: A Detachment with more than one rule shows one trigger per rule
 - **WHEN** a selected Detachment resolved more than one rule (e.g. "Black Spear Task Force",
   resolving both "Kill Teams" and "Mission Tactics")
-- **THEN** the header shows that Detachment's own name once, as a plain label, with one popover
-  trigger per resolved rule listed beneath it
+- **THEN** the rules list shows one row per resolved rule, each tagged with that Detachment's name
 
 #### Scenario: A Detachment with no resolved rule shows its name with no popover trigger
 - **WHEN** a selected Detachment's resolved rule list is empty
-- **THEN** the header shows that Detachment's own name as a plain label with no popover trigger
-  beneath it
+- **THEN** the rules list shows one non-interactive row naming that Detachment
 
 #### Scenario: More than one ArmyRule-origin ability renders in the army-wide column
 - **WHEN** the roster's units carry more than one distinctly-named `ArmyRule`-origin ability (e.g.
   a Drukhari army's "Power from Pain" and "Corsairs and Travelling Players")
-- **THEN** the header's army-wide column shows one popover trigger per distinctly-named ability
+- **THEN** the rules list shows one row tagged "Army" per distinctly-named ability
 
 #### Scenario: No ArmyRule ability omits the army-wide column
 - **WHEN** no unit in the roster carries an `ArmyRule`-origin ability
-- **THEN** the header's rules section omits the army-wide column entirely, rather than rendering it
-  empty
+- **THEN** the rules list has no row tagged "Army"
 
 #### Scenario: An ArmyRule ability continues to render on its own unit too
 - **WHEN** a unit carries an `ArmyRule`-origin ability that is also shown in the header's army-wide
   column
-- **THEN** that unit's own existing per-unit rendering of the ability (per the existing
-  dedupe-and-span behavior) is unchanged by the header also showing it
+- **THEN** that unit's own Abilities section still lists the ability (tagged "All"), unchanged by
+  the header also showing it
 
 #### Scenario: No per-Detachment or per-unit points cost is shown
-- **WHEN** the header renders its Detachment rules, or any unit block renders
+- **WHEN** the header renders its Detachment rules, or any unit screen renders
 - **THEN** no individual Detachment's own DP cost and no individual unit's own points cost is
   rendered anywhere on the page
 
-### Requirement: Army Header Full Collapse
-The Army Header SHALL support collapsing to show only its own name bar, independent of and in
-addition to its existing Rules/All Keywords section disclosures — collapsing it hides the metadata
-line and every section together, in one action, mirroring "Unit Block Full Collapse" exactly (the
-same whole-block collapse mechanism, applied to the one page-wide header instead of a per-unit
-block). The phase/turn tracker (`live-play-phase-tracker`) renders as its own element outside the
-Army Header entirely, so it is never affected by this collapse. On initial page render, the Army
-Header SHALL render expanded (not collapsed) by default. Collapsing it SHALL NOT alter any casualty
-or status state — it is a presentation-only change, fully reversible by expanding it again. Each of
-its own nested sections (Rules, All Keywords) SHALL keep its own independent collapsed/expanded
-state across the header being collapsed and re-expanded.
-
-#### Scenario: Collapsing the Army Header hides its metadata and sections together
-- **WHEN** a player collapses the Army Header
-- **THEN** its metadata line, Rules section, and All Keywords section are all hidden, leaving only
-  its name bar visible
-
-#### Scenario: The phase/turn tracker is unaffected by the Army Header's collapse
-- **WHEN** the Army Header is collapsed
-- **THEN** the phase/turn tracker, rendered separately below it, remains visible and fully
-  functional
-
-#### Scenario: The Army Header loads expanded by default
-- **WHEN** a player navigates to `/LivePlay`
-- **THEN** the Army Header renders expanded, not collapsed
-
-#### Scenario: Expanding the header restores each nested section's own prior state
-- **WHEN** a player had left the Rules section expanded, then collapsed the Army Header, then
-  expands the header again
-- **THEN** the Rules section renders expanded, matching the state it held before the header was
-  collapsed
-
-#### Scenario: Collapsing the Army Header does not affect unit-block collapse state
-- **WHEN** a player collapses or expands the Army Header
-- **THEN** no unit block's own collapsed/expanded state changes as a result
-
 ### Requirement: Army-Wide Keyword Filter Section Rendering
-The Army Header SHALL render an "All Keywords" section directly beneath the existing Rules
-section, following the same collapsible `lp-section` disclosure convention used elsewhere on the
-page, collapsed by default. This section SHALL contain one pill per distinct keyword currently
-present in any unit block's own Keywords section on the page, deduplicated and sorted
+The Army Sheet SHALL render an "All Keywords" section directly beneath the Army Header's Rules
+section and above its unit list, following the same collapsible `lp-section` disclosure convention
+used elsewhere on the page, collapsed by default. This section SHALL contain one pill per distinct
+keyword currently present in any unit block's own Keywords section, deduplicated and sorted
 alphabetically (case-insensitively). The set SHALL reflect only currently-present keywords: a
 keyword contributed solely by a model-line or component that is not currently present (e.g. every
 carrier is a casualty) SHALL NOT appear. The section SHALL be omitted entirely when no unit
@@ -1383,11 +693,11 @@ currently has any keyword.
 #### Scenario: All Keywords section lists the deduplicated, sorted union
 - **WHEN** the roster's units, combined, currently carry a non-empty set of distinct keywords
   across their own Keywords sections
-- **THEN** the Army Header shows an "All Keywords" section beneath the Rules section, containing
+- **THEN** the Army Sheet shows an "All Keywords" section beneath the Rules section, containing
   one pill per distinct keyword, sorted alphabetically case-insensitively, with no duplicates
 
 #### Scenario: All Keywords section collapses by default
-- **WHEN** a player navigates to `/LivePlay`
+- **WHEN** a player opens the Army Sheet for the first time after navigating to `/LivePlay`
 - **THEN** the All Keywords section renders in a collapsed state, showing no pills until expanded
 
 #### Scenario: A keyword whose sole carrier is dead is excluded from the union
@@ -1396,8 +706,8 @@ currently has any keyword.
 - **THEN** that keyword does not appear as a pill in the All Keywords section
 
 #### Scenario: All Keywords section omitted when no unit has any keyword
-- **WHEN** no unit on the page currently has a non-empty Keywords section
-- **THEN** the Army Header renders no "All Keywords" section at all
+- **WHEN** no unit currently has a non-empty Keywords section
+- **THEN** the Army Sheet renders no "All Keywords" section at all
 
 ### Requirement: Keyword Filter Toggle Selects Multiple Keywords
 Each pill in the All Keywords section SHALL act as an independent toggle control for that specific
@@ -1429,71 +739,6 @@ the existing per-unit selection-filter's own non-persistence.
   `/LivePlay`
 - **THEN** no keyword filter is active on the freshly loaded page
 
-### Requirement: Keyword Filter Expands And Highlights Matching Units
-While a keyword's filter is active, every unit block whose own Keywords section contains that
-keyword SHALL have both its Keywords section AND its own containing unit block expanded (if not
-already), without collapsing any section or unit block the player had independently expanded or
-collapsed. Within each such matching unit's Keywords section, the specific pill(s) matching an
-active keyword SHALL render with a distinct flagged/highlighted style, separate from the All
-Keywords section's own active-control pill style, and not itself an interactive control.
-Deactivating a keyword's filter SHALL remove that keyword's flagged style from every unit's pill,
-but SHALL NOT collapse any Keywords section or unit block it had expanded.
-
-#### Scenario: Activating a filter expands every matching unit's Keywords section
-- **WHEN** a player activates a keyword's filter, and one or more units have that keyword in their
-  own Keywords section
-- **THEN** each such unit's Keywords section expands (if collapsed), showing its keyword pills
-
-#### Scenario: Activating a filter also expands the matching unit's own block
-- **WHEN** a player activates a keyword's filter, and a matching unit's own block is currently
-  collapsed (e.g. via a prior row-label phase/turn selection, or a manual collapse)
-- **THEN** that unit's block expands as well as its Keywords section, so the match is actually
-  visible rather than forced open inside a still-collapsed block
-
-#### Scenario: A non-matching unit's Keywords section is left alone
-- **WHEN** a player activates a keyword's filter
-- **THEN** any unit whose Keywords section does not contain that keyword has neither its Keywords
-  section nor its own unit block forced open or closed
-
-#### Scenario: The matching keyword's own pill is flagged within a matching unit
-- **WHEN** a unit's Keywords section is expanded due to an active keyword filter
-- **THEN** that specific keyword's pill within the unit's own section renders with the flagged
-  style, while the unit's other keyword pills render in their ordinary, unflagged style
-
-#### Scenario: Deactivating a filter removes the flag but does not collapse the section
-- **WHEN** a player deactivates a keyword filter that had expanded one or more units' Keywords
-  sections and unit blocks
-- **THEN** the flagged style is removed from every matching pill, but each previously-expanded
-  Keywords section and unit block remains expanded
-
-#### Scenario: A manually-expanded section is unaffected by an unrelated filter change
-- **WHEN** a player has manually expanded a unit's Keywords section, and then activates or
-  deactivates a keyword filter that unit does not carry
-- **THEN** that unit's Keywords section's expanded/collapsed state is unchanged by the filter change
-
-### Requirement: Keyword Filter Scrolls To First Match
-Activating a keyword's filter SHALL scroll the first unit block (in page order) whose Keywords
-section contains that keyword into view, positioned at the top of the viewport. This SHALL happen
-only on activation of that specific keyword, never on deactivation, and never as a side effect of
-an unrelated page update (a casualty adjustment, a phase/turn selection, or activating a different
-keyword) re-evaluating which units currently match any active filter.
-
-#### Scenario: Activating a filter scrolls to the first matching unit
-- **WHEN** a player activates a keyword's filter, and one or more units have that keyword in their
-  own Keywords section
-- **THEN** the page scrolls so that the first such unit, in page order, is positioned at the top of
-  the viewport, with that unit's block and Keywords section both expanded
-
-#### Scenario: Deactivating a filter does not scroll the page
-- **WHEN** a player deactivates an active keyword's filter
-- **THEN** the page does not scroll as a result
-
-#### Scenario: An unrelated page update does not re-trigger the scroll
-- **WHEN** a casualty adjustment, status toggle, or phase/turn selection causes the page to
-  re-render while a keyword filter is already active
-- **THEN** the page does not scroll to the filter's matching unit as a result of that unrelated
-  update
-
 ### Requirement: Keyword Filter Reflects Casualty State
 The All Keywords section and any active keyword filter's matching/highlighting SHALL update to
 reflect a casualty adjustment once the affected unit's block re-renders. If a keyword's only
@@ -1517,20 +762,22 @@ initially inactive (not automatically reactivated).
   subsequent casualty adjustment (e.g. Reset Casualties, or restoring a model) brings a carrier of
   that keyword back to present
 - **THEN** that keyword's pill reappears in the All Keywords section in its inactive style, without
-  automatically reactivating its filter or re-expanding/re-flagging any unit on its own
+  automatically reactivating its filter or re-flagging any unit on its own
 
 #### Scenario: An unaffected active filter keeps matching after another unit's casualty update
 - **WHEN** a keyword filter is active, and a casualty adjustment is made to a unit that does not
   carry that keyword
-- **THEN** every unit matching that active keyword remains expanded and flagged as before
+- **THEN** every unit matching that active keyword remains flagged on the Army Sheet as before
 
 ### Requirement: Value Provenance Highlight
-A Statline tile (M, T, Sv, W, Ld, OC, InSv, FNP) or a weapon-table Attacks, BS/WS, Strength, AP or Damage value
+A Statline value (M, T, Sv, W, Ld, OC, InSv), a Feel No Pain callout, or a weapon-table Attacks,
+BS/WS, Strength, AP or Damage value
 SHALL render as an inset tile with a corner tick whenever an ability has something to say
 about it: an applied ability change, a caveat left unresolved, or a conditional effect that was not
 added. The tile SHALL be amber, except that a value reached only by conditional effects that were
-not added SHALL use the conditional colour. The tile SHALL be a popover trigger. A value nothing
-touches SHALL render plain.
+not added SHALL use the conditional colour. The tile SHALL be a rule sheet trigger. A value nothing
+touches SHALL render plain. A Feel No Pain callout is always a trigger, styled as a callout rather
+than a tile, with the same amber/conditional colour rule.
 
 #### Scenario: An ability-modified weapon value is highlighted
 - **WHEN** Helbrecht leads a Crusader Squad and Crusade of Wrath adds 1 to the Strength of the
@@ -1540,12 +787,12 @@ touches SHALL render plain.
 
 #### Scenario: An ability-modified Statline value is highlighted
 - **WHEN** Faith-Fuelled Resolve adds 1 to a Sword Brethren Squad unit's Objective Control
-- **THEN** each affected run's OC tile renders highlighted
+- **THEN** each affected run's OC value renders highlighted
 
 #### Scenario: A caveated value is highlighted
 - **WHEN** a run's invulnerable save is still caveated because its linked ability could not be
   resolved
-- **THEN** that InSv tile renders highlighted, the same as a modified value
+- **THEN** that InSv value renders highlighted, the same as a modified value
 
 #### Scenario: A value with only a not-added conditional effect is highlighted
 - **WHEN** a Chaos Lord carries Chance for Glory (once per battle, +1 to the Strength, Attacks, AP
@@ -1555,7 +802,8 @@ touches SHALL render plain.
 
 #### Scenario: Tapping a highlighted value opens its provenance popover
 - **WHEN** a player taps a highlighted value
-- **THEN** that value's provenance popover opens, per "Value Provenance Popover Content"
+- **THEN** that value's provenance content opens in the rule sheet, per "Value Provenance Popover
+  Content"
 
 #### Scenario: A value with an applied change and a not-added effect stays amber
 - **WHEN** one value is reached by an applied ability change and by a different ability's conditional
@@ -1565,26 +813,26 @@ touches SHALL render plain.
 #### Scenario: A datasheet or wargear Feel No Pain is highlighted
 - **WHEN** a run's Feel No Pain 5+ comes from its own "Feel No Pain 5+" ability, on its datasheet or
   through wargear
-- **THEN** its FNP tile renders highlighted in amber showing 5+, and its popover lists "Feel No Pain
-  5+" as the source of the value
+- **THEN** its Feel No Pain callout renders in amber showing 5+, and its provenance lists "Feel No
+  Pain 5+" as the source of the value
 
 #### Scenario: A granted Feel No Pain is highlighted
 - **WHEN** an unconditional Feel No Pain 5+ grant reaches a run with no Feel No Pain
-- **THEN** that run's FNP tile renders highlighted in amber showing 5+
+- **THEN** that run's Feel No Pain callout renders in amber showing 5+
 
 #### Scenario: A footnoted Feel No Pain is highlighted
 - **WHEN** a run's Feel No Pain is caveated because its datasheet name is "Feel No Pain 3+*" and no
   qualified Feel No Pain 3+ grant reaches it
-- **THEN** its FNP tile renders highlighted in amber showing 3+
+- **THEN** its Feel No Pain callout renders in amber showing 3+
 
 #### Scenario: A caveated value stays amber
 - **WHEN** a run's invulnerable save is still caveated and no other ability reaches it
-- **THEN** that InSv tile renders highlighted in amber, not the conditional colour
+- **THEN** that InSv value renders highlighted in amber, not the conditional colour
 
 #### Scenario: An ability-modified weapon skill is highlighted
 - **WHEN** Knight Diabolus improves the Weapon Skill of the bearer's melee weapons by 1
 - **THEN** each melee weapon's WS value renders as the highlighted tile showing the improved value,
-  and tapping it opens a provenance popover listing Knight Diabolus
+  and tapping it opens provenance content listing Knight Diabolus
 
 #### Scenario: An unselected choice-branch skill change is shown as conditional
 - **WHEN** a unit has Doctrina Imperatives and no Imperative is selected
@@ -1597,59 +845,59 @@ touches SHALL render plain.
   its melee weapons' WS values render plain
 
 ### Requirement: Value Provenance Popover Content
-A highlighted value's popover SHALL show a title naming the characteristic and the statline or
+A highlighted value's provenance SHALL show a title naming the characteristic and the statline or
 weapon, the original value, one line per ability that has something to say about it, and the
-resulting value. Each ability line SHALL be an ability-name popover trigger (opening that ability's
-own text, per "Nested Reference Popover") with the change it makes, and SHALL note the ability's
-unmodelled residue when its classification records one.
+resulting value. Each ability line SHALL be an ability-name trigger (opening that ability's own text
+in the rule sheet, per "Rule Sheet Back Stack") with the change it makes, and SHALL note the
+ability's unmodelled residue when its classification records one.
 
 #### Scenario: A modified value's popover shows original, ability and total
 - **WHEN** a player taps the highlighted Strength 9 of a Power fist in Helbrecht's Crusader Squad
-- **THEN** the popover shows original 8, a Crusade of Wrath line with +1, and total 9
+- **THEN** the provenance shows original 8, a Crusade of Wrath line with +1, and total 9
 
 #### Scenario: An ability line opens the ability's text
-- **WHEN** a player taps the Crusade of Wrath line inside a provenance popover
-- **THEN** a nested popover opens showing Crusade of Wrath's rules text, and the provenance popover
-  stays open beneath it
+- **WHEN** a player taps the Crusade of Wrath line inside provenance content
+- **THEN** the sheet shows Crusade of Wrath's rules text, and its ‹ back control returns to the
+  provenance content
 
 #### Scenario: Residue is noted under its ability
-- **WHEN** a provenance popover lists Faith-Fuelled Resolve, whose classification records an
+- **WHEN** provenance content lists Faith-Fuelled Resolve, whose classification records an
   unmodelled army-construction restriction
 - **THEN** that restriction renders as a note beneath the Faith-Fuelled Resolve line
 
 #### Scenario: A resolved datasheet footnote shows the printed value as the original
-- **WHEN** a player taps an Impulsor's InSv tile whose footnoted datasheet save was resolved by
+- **WHEN** a player taps an Impulsor's InSv value whose footnoted datasheet save was resolved by
   Refractor Field
-- **THEN** the popover shows the printed save as the original, a Refractor Field line, and the
+- **THEN** the provenance shows the printed save as the original, a Refractor Field line, and the
   resolved save as the total
 
 ### Requirement: Conditional Effects Are Shown But Not Added
 A conditional effect (usage limit, turn restriction, residual condition, or choice branch) reaching
-a value SHALL appear in its popover as an ability line with its change, its condition text, and a
-note that it was not added. The value shown SHALL NOT include it. A popover holding only such lines
+a value SHALL appear in its provenance as an ability line with its change, its condition text, and a
+note that it was not added. The value shown SHALL NOT include it. Provenance holding only such lines
 SHALL end with the shown value rather than a total. A conditional effect the player has activated is
 not shown this way (see "Activated Effects Are Marked In Provenance").
 
 #### Scenario: A once-per-battle effect is listed but not added
 - **WHEN** a player taps the highlighted Strength 8 of a Chaos Lord's Daemon hammer
-- **THEN** the popover shows original 8, a Chance for Glory line with +1 noting once per battle and
-  not added, and shown value 8
+- **THEN** the provenance shows original 8, a Chance for Glory line with +1 noting once per battle
+  and not added, and shown value 8
 
 #### Scenario: A conditional effect beside an applied one
 - **WHEN** one value is reached by an applied ability change and by a different ability's
   conditional effect
-- **THEN** the popover lists both lines, and its total includes only the applied change
+- **THEN** the provenance lists both lines, and its total includes only the applied change
 
 #### Scenario: A conditional invulnerable save gives an otherwise absent save a tile
 - **WHEN** a unit with no invulnerable save carries Waaagh! (5+ invulnerable save while riled up)
-- **THEN** the run renders a highlighted InSv tile showing no save, and its popover lists Waaagh!
-  with 5+ and the condition "while the unit is riled up", not added
+- **THEN** the run's InSv box shows a highlighted "–" in the conditional colour, and its
+  provenance lists Waaagh! with 5+ and the condition "while the unit is riled up", not added
 
 #### Scenario: A once-per-battle Feel No Pain gives an otherwise absent value a tile
 - **WHEN** a Custodian Wardens unit with no Feel No Pain carries Living Fortress (once per battle,
   Feel No Pain 4+ until the end of the phase)
-- **THEN** each run renders an FNP tile in the conditional colour showing "–", and its popover lists
-  Living Fortress with 4+, noting once per battle and not added
+- **THEN** the Models callout area shows "Feel No Pain –" in the conditional colour, and its
+  provenance lists Living Fortress with 4+, noting once per battle and not added
 
 ### Requirement: Caveated Value Popover Content
 A caveated value's popover SHALL show the datasheet value and state that it may be modified by the
@@ -1662,25 +910,26 @@ resolved value exists.
 
 ### Requirement: Weapon Attacks Total Provenance
 A weapon row's total Attacks SHALL be highlighted when any contribution carries an applied or
-not-added Attacks effect. Its popover's original SHALL be the total without ability contributions,
+not-added Attacks effect. Its provenance's original SHALL be the total without ability contributions,
 each ability line SHALL show its total amount with the per-model amount and model count, and the
-total SHALL equal the row's displayed A. The expanded breakdown SHALL keep its ability lines.
+total SHALL equal the row's displayed A. The weapon's contribution lines SHALL keep their ability
+lines.
 
 #### Scenario: A Power fist's total Attacks popover
 - **WHEN** a player taps the highlighted A 8 of a Power fist carried by two Initiates with Crusade of
   Wrath applied
-- **THEN** the popover shows original 6, a Crusade of Wrath line with +2 (+1 per model, 2 models),
-  and total 8
+- **THEN** the provenance shows original 6, a Crusade of Wrath line with +2 (+1 per model, 2
+  models), and total 8
 
 #### Scenario: The breakdown still lists the ability line
-- **WHEN** a player expands that Power fist's contribution breakdown
-- **THEN** the breakdown shows the Initiate row (2×3) 6 followed by the Crusade of Wrath (2×1) 2
-  line, unchanged
+- **WHEN** that Power fist's row renders
+- **THEN** its contribution lines show the Initiate line (2×3) followed by the Crusade of Wrath
+  (2×1) line, unchanged
 
 #### Scenario: Selection filtering keeps the popover in step
 - **WHEN** a player deselects some of a weapon's contributors and the row's displayed A is
   recomputed
-- **THEN** the A popover's original and total match the recomputed value
+- **THEN** the A provenance's original and total match the recomputed value
 
 ### Requirement: No Footnote Markers Or Flag Legends
 The page SHALL NOT render footnote markers on Statline labels, weapon values or weapon names, nor any
@@ -1697,42 +946,43 @@ are listed.
   highlighted instead
 
 ### Requirement: Weapon Attacks Breakdown Ability Lines
-Within a weapon entry's contribution breakdown, a matched, non-caveated Attacks-characteristic
-effect SHALL render as a separate line naming its source ability (a popover trigger), in the
-`(Count×Amount)` notation the base rows use, additive to the row(s) it reaches. Every rendered
-number SHALL be a genuine addend of the total, and a base row SHALL show its unmutated value.
+Within a weapon entry's contribution lines, a matched, non-caveated Attacks-characteristic
+effect SHALL render as a separate `+ Ability` line naming its source ability (a rule sheet trigger),
+in the `(Count×Amount)` notation the base lines use, additive to the line(s) it reaches. Every
+rendered number SHALL be a genuine addend of the total, and a base line SHALL show its unmutated
+value.
 
 #### Scenario: A row-bound ability contribution nests under its own contributor row
-- **WHEN** a weapon entry's contribution breakdown includes one contributor row whose Attacks value
+- **WHEN** a weapon entry's contribution lines include one contributor whose Attacks value
   is affected by a matched, non-caveated ability reaching only that contributor
-- **THEN** that ability renders as its own line nested directly under that contributor's row, one
+- **THEN** that ability renders as its own line nested directly under that contributor's line, one
   indent step deeper, showing the reaching Count and the resolved per-model Amount, and the
-  contributor's own row still shows its base (unaffected) value
+  contributor's own line still shows its base (unaffected) value
 
 #### Scenario: A group-wide ability contribution renders once, after the breakdown's base rows
 - **WHEN** a matched, non-caveated ability's effect reaches every one of a weapon entry's current
   contributors identically
-- **THEN** that ability renders as a single line after the last base contributor row of the
-  breakdown (including merged and selection-excluded rows), at the same indent as the base
-  contributor rows, not repeated under any individual contributor row
+- **THEN** that ability renders as a single line after the last base contributor line, at the same
+  indent as the base contributor lines, not repeated under any individual contributor line
 
 #### Scenario: A partial-reach ability contribution nests under each contributor row it reaches
 - **WHEN** a matched, non-caveated ability's effect reaches some, but not all, of a weapon entry's
   current contributors
-- **THEN** that ability renders nested under each of the reached contributor rows, and does not
-  render under an unreached row
+- **THEN** that ability renders nested under each of the reached contributor lines, and does not
+  render under an unreached line
 
 #### Scenario: Every rendered number is a genuine addend
-- **WHEN** a weapon entry's contribution breakdown includes both unaffected contributor rows and one
-  or more ability-contribution lines
+- **WHEN** a weapon entry's contribution lines include both unaffected contributor lines and one
+  or more ability lines
 - **THEN** the entry's own aggregated total Attacks value equals the sum of every rendered
-  contributor-row value and every rendered ability-contribution amount, with no rendered number
+  contributor-line value and every rendered ability-line amount, with no rendered number
   itself already including another
 
 #### Scenario: An ability affecting Strength, AP or Damage does not add a breakdown line
 - **WHEN** a matched, non-caveated effect targets Strength, Armour Penetration, or Damage rather than
   Attacks
-- **THEN** no breakdown line renders for it; it surfaces through that value's provenance highlight
+- **THEN** no contribution line renders for it; it surfaces through that value's provenance
+  highlight
 
 ### Requirement: Granted Weapon Keyword Chips
 A keyword an applied grant added to a weapon, or that replaced one of its own keywords, SHALL render
@@ -1855,12 +1105,12 @@ same guarantee made for casualty and Battle-shocked state.
   Hits selected
 
 ### Requirement: Live Play Links To The Import Page
-`/LivePlay` SHALL show a link to the import page at the top of the page, above the army header.
-Following it SHALL NOT change the session's list or any game state.
+`/LivePlay` SHALL show a link to the import page at the top of the Army Sheet, above the army
+header. Following it SHALL NOT change the session's list or any game state.
 
 #### Scenario: The import link is at the top of the page
-- **WHEN** `/LivePlay` renders an imported list
-- **THEN** a link to the import page appears above the army header
+- **WHEN** a player opens the Army Sheet for an imported list
+- **THEN** a link to the import page appears at its top, above the army header
 
 #### Scenario: Following the link and coming back loses nothing
 - **WHEN** a player with marked casualties follows the import link and then returns to
@@ -1868,38 +1118,626 @@ Following it SHALL NOT change the session's list or any game state.
 - **THEN** the same list renders with the same casualties and phase/turn
 
 ### Requirement: Qualified Feel No Pain Popover Line
-A Feel No Pain effect whose record names a qualifier, reaching a run, SHALL highlight that run's FNP
-tile and appear in its popover as a line naming its ability, its threshold and its qualifier, noting
-that it is not included in the shown value. It SHALL NOT change the shown value. The line SHALL be
-marked not added, with its condition, when the effect is also conditional and not activated.
+A Feel No Pain effect whose record names a qualifier, reaching a run, SHALL highlight that run's Feel
+No Pain callout and appear in its provenance as a line naming its ability, its threshold and its
+qualifier, noting that it is not included in the shown value. It SHALL NOT change the shown value.
+The line SHALL be marked not added, with its condition, when the effect is also conditional and not
+activated.
 
 #### Scenario: An always-on qualified Feel No Pain
 - **WHEN** a unit with Feel No Pain 6+ carries an ability classified as an unconditional Feel No
   Pain 5+ against mortal wounds
-- **THEN** its FNP tile shows 6+ highlighted in amber, and the popover lists that ability with 5+
-  and its qualifier "mortal wounds", noting it is not included in the value
+- **THEN** its callout shows "Feel No Pain 6+" in amber, and the provenance lists that ability with
+  5+ and its qualifier "mortal wounds", noting it is not included in the value
 
 #### Scenario: A qualified Feel No Pain on a unit without one
 - **WHEN** a unit with no Feel No Pain carries an ability classified as an unconditional Feel No
   Pain 4+ for CHARACTER models only
-- **THEN** each run renders an amber FNP tile showing "–", and the popover lists that ability with
-  4+ and its qualifier "CHARACTER models only", noting it is not included in the value
+- **THEN** the Models callout area shows an amber "Feel No Pain –", and the provenance lists that
+  ability with 4+ and its qualifier "CHARACTER models only", noting it is not included in the value
 
 ### Requirement: Valueless Feel No Pain Entry Hidden Beside An FNP Tile
 An ability named exactly "Feel No Pain", with no value, SHALL NOT be listed in a component's
-abilities while any run of that component renders an FNP tile. Otherwise it SHALL be listed as
-before.
+abilities while a Feel No Pain callout reaches any run of that component. Otherwise it SHALL be
+listed as before.
 
 #### Scenario: Custodian Wardens with Living Fortress
 - **WHEN** a Custodian Wardens unit carries a valueless "Feel No Pain" ability and Living Fortress
-- **THEN** its runs render the conditional FNP tile, and its ability list shows Living Fortress but
-  no "Feel No Pain" entry
+- **THEN** the Models callout area shows the conditional Feel No Pain callout, and the Abilities
+  section lists Living Fortress but no "Feel No Pain" entry
 
 #### Scenario: A valueless entry with nothing to show stays listed
-- **WHEN** a component carries a valueless "Feel No Pain" ability and none of its runs renders an
-  FNP tile
-- **THEN** its ability list still shows "Feel No Pain"
+- **WHEN** a component carries a valueless "Feel No Pain" ability and no Feel No Pain callout
+  reaches its runs
+- **THEN** its abilities still list "Feel No Pain"
 
 #### Scenario: A valued Feel No Pain entry stays listed
-- **WHEN** a component carries "Feel No Pain 5+" and its runs render an FNP tile showing 5+
-- **THEN** its ability list still shows "Feel No Pain 5+"
+- **WHEN** a component carries "Feel No Pain 5+" and a "Feel No Pain 5+" callout reaches its runs
+- **THEN** its abilities still list "Feel No Pain 5+"
+
+### Requirement: Unit Paging
+`/LivePlay` SHALL show exactly one unit screen at a time, for one aggregate view, in the order of
+"Live Play Page Lists Example Army Units". A sticky unit bar SHALL show the unit's name, its
+position (e.g. "2 of 8") and ‹ › controls stepping to the previous and next unit; ‹ SHALL be inert
+on the first unit and › on the last. Paging SHALL NOT reload the page or change any game state.
+
+#### Scenario: Next shows the following unit
+- **WHEN** the second of eight units is shown and the player taps ›
+- **THEN** the third unit's screen is shown, and the unit bar reads "3 of 8"
+
+#### Scenario: No previous unit before the first
+- **WHEN** the first unit is shown
+- **THEN** the ‹ control is inert, and tapping it changes nothing
+
+#### Scenario: No next unit after the last
+- **WHEN** the last unit is shown
+- **THEN** the › control is inert, and tapping it changes nothing
+
+#### Scenario: Paging keeps game state
+- **WHEN** a player marks a casualty on one unit, pages to another unit and pages back
+- **THEN** the first unit still shows that casualty, and no page reload occurred
+
+#### Scenario: Paging keeps a unit's weapon selection
+- **WHEN** a player deselects a model row on one unit, pages away and pages back without reloading
+- **THEN** that model row is still deselected and the weapons are still filtered
+
+### Requirement: Swipe Between Units
+A horizontal swipe across the unit screen SHALL step to the previous or next unit exactly as ‹ and
+› do, including being inert past the first and last unit. A swipe that starts on horizontally
+scrollable content, or within the screen-edge area the browser reserves for its own navigation
+gesture, SHALL NOT page.
+
+#### Scenario: Swiping left shows the next unit
+- **WHEN** a player swipes from right to left across the unit screen of the second of eight units
+- **THEN** the third unit's screen is shown
+
+#### Scenario: Swiping right shows the previous unit
+- **WHEN** a player swipes from left to right across the unit screen of the third of eight units
+- **THEN** the second unit's screen is shown
+
+#### Scenario: A vertical scroll does not page
+- **WHEN** a player scrolls the unit screen vertically with a slight sideways drift
+- **THEN** the page scrolls and the same unit stays shown
+
+### Requirement: Current Unit Kept In The URL
+The page URL SHALL identify the unit shown, by its position in paging order (e.g. `#unit-3`).
+Paging and swiping SHALL update it without adding a browser history entry per step. Opening
+`/LivePlay` with a fragment naming a unit SHALL show that unit; with no fragment, or one naming no
+unit, it SHALL show the first unit.
+
+#### Scenario: A reload returns to the same unit
+- **WHEN** a player pages to the fourth unit and reloads the page
+- **THEN** the reloaded page shows the fourth unit
+
+#### Scenario: Paging does not fill the history
+- **WHEN** a player pages through three units and then uses the browser's back action
+- **THEN** the browser leaves `/LivePlay` for the page visited before it, rather than stepping back
+  through the units
+
+#### Scenario: An unknown fragment shows the first unit
+- **WHEN** `/LivePlay` is opened with `#unit-12` for a roster of eight units
+- **THEN** the first unit is shown
+
+### Requirement: Army Sheet
+Tapping the unit name in the unit bar SHALL open the Army Sheet: a screen with, from the top, the
+import link, the Army Header, the All Keywords filter, and one row per unit in paging order showing
+its name and alive/initial model count, with the currently shown unit marked. Tapping a unit row
+SHALL close the sheet and show that unit. The sheet SHALL offer a control that returns to the current
+unit unchanged.
+
+#### Scenario: The Army Sheet lists every unit in paging order
+- **WHEN** a player opens the Army Sheet for a roster of eight units
+- **THEN** it lists eight unit rows, in the same order as paging, each with its name and alive/
+  initial model count
+
+#### Scenario: Tapping a unit row jumps to it
+- **WHEN** a player opens the Army Sheet while viewing the second unit and taps the sixth unit's row
+- **THEN** the sheet closes and the sixth unit is shown, with the unit bar reading "6 of 8"
+
+#### Scenario: The current unit is marked
+- **WHEN** a player opens the Army Sheet while viewing the third unit
+- **THEN** the third unit's row is visibly marked as the current one
+
+#### Scenario: Closing the sheet keeps the current unit
+- **WHEN** a player opens the Army Sheet and uses its return control
+- **THEN** the same unit is shown as before the sheet opened
+
+### Requirement: Keyword Filter Highlights Matching Units On The Army Sheet
+While at least one keyword filter is active, each Army Sheet unit row SHALL show that unit's
+combined keywords, the union across its components, with every keyword matching an active filter
+flagged; a row whose unit matches no active keyword SHALL show its keywords unflagged. With no
+filter active, unit rows SHALL show no keywords. A matching keyword's chip in the unit screen's own
+Keywords section SHALL be flagged too, without expanding that section.
+
+#### Scenario: Activating a filter shows keywords on every unit row
+- **WHEN** a player activates the INFANTRY filter on the Army Sheet
+- **THEN** every unit row shows its combined keywords, and the INFANTRY chip is flagged on each row
+  that has it
+
+#### Scenario: No active filter keeps the sheet compact
+- **WHEN** no keyword filter is active
+- **THEN** no unit row on the Army Sheet shows its keywords
+
+#### Scenario: An Attached Unit row shows the union of its components' keywords
+- **WHEN** a filter is active and an Attached Unit's Leader has CHARACTER and its Bodyguard does not
+- **THEN** that unit's row shows CHARACTER among its keywords
+
+#### Scenario: The unit screen flags a matching chip without expanding
+- **WHEN** the INFANTRY filter is active and the player views a unit with INFANTRY whose Keywords
+  section is collapsed
+- **THEN** the Keywords section stays collapsed, and when expanded its INFANTRY chip is flagged
+
+### Requirement: Rule Sheet
+Every popover this capability describes (rule and ability text, value provenance, granted keyword
+chips) SHALL be presented in one bottom sheet, anchored to the bottom of the viewport, at full width
+and scrolling within itself when its content is taller than the sheet allows. At most one sheet
+SHALL be open at a time. While it is open, the page behind it SHALL render dimmed. A sheet opened
+from a unit's ability row or an Army Sheet rule row SHALL name where that ability or rule comes
+from in full above its text, since the row's tag may be cut short: the row's model or component,
+"Whole unit" for an ability with no single component, "Army rule", or "Detachment rule" with the
+Detachment's name.
+
+#### Scenario: A rule's sheet names its Detachment in full
+- **WHEN** a player taps the "Purge and Sanctify" row, tagged with a cut-short "Fist of the
+  God-Emperor"
+- **THEN** the sheet's title is "Purge and Sanctify" and above its text it reads "Detachment rule ·
+  Fist of the God-Emperor"
+
+#### Scenario: Tapping an ability opens the bottom sheet
+- **WHEN** a player taps an ability row
+- **THEN** a sheet rises from the bottom of the viewport showing that ability, and the unit screen
+  behind it renders dimmed
+
+#### Scenario: A provenance tile uses the same sheet
+- **WHEN** a player taps a highlighted Strength value
+- **THEN** its provenance content opens in the same bottom sheet
+
+#### Scenario: Long content scrolls inside the sheet
+- **WHEN** a rule's text is taller than the sheet's maximum height
+- **THEN** the sheet's content scrolls while its title bar stays visible
+
+### Requirement: Rule Sheet Back Stack
+Within the open sheet, a resolved `[BRACKET]` reference SHALL be an interactive trigger unless it
+resolves to a rule already in the sheet's current stack, in which case it SHALL be treated as an
+unresolved token. Tapping a trigger, including an ability line in provenance content, SHALL replace
+the sheet's content with the referenced entry and push it onto the stack. The title bar SHALL show a
+‹ back control whenever the stack holds a previous entry, returning to it.
+
+#### Scenario: A reference replaces the sheet's content
+- **WHEN** a player taps `[PRECISION]` while reading a Detachment rule in the sheet
+- **THEN** the sheet shows the "Precision" rule, with a ‹ back control in its title bar
+
+#### Scenario: Back returns to the previous entry
+- **WHEN** a player has opened `[PRECISION]` from a Detachment rule and taps ‹
+- **THEN** the sheet shows the Detachment rule again, with no ‹ control
+
+#### Scenario: Two levels of drill-down
+- **WHEN** a player opens a provenance sheet, taps its Crusade of Wrath line, then taps a reference
+  inside Crusade of Wrath's text
+- **THEN** the sheet shows that reference, and two taps on ‹ return to Crusade of Wrath and then to
+  the provenance content
+
+#### Scenario: An unresolved reference is not interactive
+- **WHEN** the sheet's text contains a `[BRACKET]` token with no matching glossary entry
+- **THEN** that token is not an interactive trigger
+
+#### Scenario: A self-referencing rule's reference to itself is not interactive
+- **WHEN** the sheet shows a rule whose own text contains a `[BRACKET]` reference resolving back to
+  that same rule (as "Sustained Hits", "Anti" and "Cleave" do), or to any rule earlier in the stack
+- **THEN** that reference is not an interactive trigger
+
+### Requirement: Models Section Rows
+The Models section SHALL list the view's `Statlines` in order, grouped under one band per component
+naming it. Consecutive same-component entries with an identical Statline value (M/T/Sv/W/Ld/Oc,
+InSv and FNP) form a run. Each entry row SHALL show its name and remaining/initial count on one line;
+a run of one entry SHALL show M, T, Sv, W, Ld, OC and InSv on a second line of that entry's row,
+under its name, so a long name never narrows the stats; a run of several SHALL show them once, on a
+shared stats row below its entries' rows. Each stat SHALL render as a box with its label stacked
+above its value; the section has no separate row of column headings.
+
+#### Scenario: A squad leader lists apart from the models it leads
+- **WHEN** a Plague Marines unit has a Plague Champion and nine Plague Marines across six loadouts
+  (per "Model Lines From Model-Type Counts" in warmind-roster-import)
+- **THEN** the Models section shows "Plague Champion" 1/1 and "Plague Marine" 9/9, the latter with
+  one loadout line per loadout, then one shared stats row
+
+#### Scenario: Squad with a distinct sergeant statline sharing the same values
+- **WHEN** a unit's aggregate view contains two consecutive same-component statline entries with
+  identical values but different names (e.g. "Sword Brother" and "Initiate", both Sv3+)
+- **THEN** the Models section shows two entry rows, one per name and each with its own
+  remaining/initial count, followed by one shared stats row
+
+#### Scenario: Statlines with differing values stay on separate rows
+- **WHEN** three consecutive same-component entries have the first two sharing a value and the
+  third differing (Sword Brother and Initiate at Sv3+, then Neophyte at Sv4+)
+- **THEN** the first two render above one shared stats row, and Neophyte renders as its own row with
+  its stats under its name
+
+#### Scenario: A component boundary breaks the run even when values match
+- **WHEN** an AttachedUnit's last Attached-unit entry and its first Bodyguard entry are adjacent and
+  share an identical value
+- **THEN** they render as two runs, each under its own component band
+
+#### Scenario: A statline with no value-equal neighbour shows its stats on its own row
+- **WHEN** an entry's Statline value differs from both neighbours'
+- **THEN** it renders as one row showing its name and remaining/initial count, with its stats on the
+  line under the name
+
+#### Scenario: Runs differing only in Feel No Pain stay separate
+- **WHEN** two consecutive same-component entries share M/T/Sv/W/Ld/Oc and invulnerable save but
+  only one has a Feel No Pain
+- **THEN** they render as two separate runs
+
+#### Scenario: Each component has its own band
+- **WHEN** an AttachedUnit has a Leader and a Bodyguard
+- **THEN** the Models section shows a band naming the Leader above its rows and a band naming the
+  Bodyguard above its rows
+
+### Requirement: Invulnerable Save Column
+A run's invulnerable save SHALL render as the InSv box of its stats, labelled "InSv" like the other
+stat boxes:
+- A uniform, non-caveated save renders one value with no attack-type indicator.
+- A save restricted to one attack type renders that value with an indicator for that type.
+- Two differing non-zero values render stacked, ranged above melee, each with its indicator.
+- A caveated save renders its kept value as a highlight.
+- No save renders "–".
+
+#### Scenario: Invulnerable save renders when present
+- **WHEN** a run has a non-caveated invulnerable save whose melee and ranged values are equal and
+  non-zero
+- **THEN** its InSv box shows that single value with no attack-type indicator
+
+#### Scenario: Invulnerable save shows a dash when absent
+- **WHEN** a run's invulnerable save is 0 for both melee and ranged and no ability reaches it
+- **THEN** its InSv box shows a plain "–"
+
+#### Scenario: Melee-only invulnerable save renders with a melee-specific indicator
+- **WHEN** a run's save has a ranged value of 0 and a non-zero melee value
+- **THEN** its InSv box shows the melee value with an indicator for melee attacks only
+
+#### Scenario: Ranged-only invulnerable save renders with a ranged-specific indicator
+- **WHEN** a run's save has a melee value of 0 and a non-zero ranged value
+- **THEN** its InSv box shows the ranged value with an indicator for ranged attacks only
+
+#### Scenario: Differing melee and ranged values render distinctly
+- **WHEN** a run's save has two differing non-zero values
+- **THEN** its InSv box shows both values stacked, ranged above melee, each with its own
+  attack-type indicator
+
+#### Scenario: Caveated invulnerable save renders as a highlight
+- **WHEN** a run's invulnerable save is caveated
+- **THEN** its InSv box shows the kept value as a value provenance highlight whose sheet names the
+  caveat's ability
+
+### Requirement: Loadout Lines
+A statline entry with more than one loadout SHALL list each loadout as a line indented under the
+entry's row, with its own remaining/initial count and a label made of the weapons and then ability
+names that distinguish it: each loadout's lists minus the multiset intersection shared by every
+loadout of that entry. A loadout with nothing distinguishing SHALL show its `DisplayName`. An entry
+with one loadout SHALL show no loadout lines.
+
+#### Scenario: Loadout breakdown lists every contributing model-line
+- **WHEN** an entry has two loadouts carrying `[Bolt pistol, Heavy Bolt pistol, Power fist]` and
+  `[Bolt pistol, Heavy Bolt pistol, Astartes chainsword]`
+- **THEN** the entry shows two loadout lines labelled "Power fist" and "Astartes chainsword", each
+  with its own remaining/initial count
+
+#### Scenario: Shared weapons need not be contiguous or equally ordered to be excluded
+- **WHEN** an entry's loadouts carry `[Bolt pistol, Chainsword, Frag grenades]` and `[Chainsword,
+  Plasma pistol, Frag grenades]`
+- **THEN** their labels are "Bolt pistol" and "Plasma pistol"
+
+#### Scenario: A loadout keeps its genuinely-extra copy of an otherwise-shared weapon
+- **WHEN** one loadout carries two copies of a weapon and its sibling carries one copy
+- **THEN** the loadout carrying two copies still shows one copy in its label
+
+#### Scenario: Loadout label falls back to a distinguishing ability when weapons don't distinguish
+- **WHEN** two loadouts carry identical weapons, one carries a "Vexilla" ability the other lacks,
+  and neither `DisplayName` differs from the entry's `StatlineName`
+- **THEN** the loadout without the ability is labelled with its `DisplayName` and the other is
+  labelled "Vexilla"
+
+#### Scenario: A loadout with nothing distinguishing it in either weapons or abilities falls back to its own DisplayName
+- **WHEN** two loadouts share every weapon and ability and have the `DisplayName`s "Plague
+  Champion" and "Plague Marine w/ boltgun"
+- **THEN** they are labelled "Plague Champion" and "Plague Marine w/ boltgun"
+
+#### Scenario: A loadout with no DisplayName of its own falls back to the bare statline name
+- **WHEN** two loadouts share every weapon and ability and their `DisplayName`s equal the entry's
+  `StatlineName`
+- **THEN** both are labelled with that `StatlineName`, not left blank
+
+#### Scenario: Single-loadout entry has no redundant breakdown row
+- **WHEN** an entry has exactly one loadout
+- **THEN** it shows no loadout lines
+
+### Requirement: Model Row Selection Toggles
+Each entry row and loadout line SHALL be a selection toggle in the unit's shared selection state
+(see "Selection-Scoped Weapon Filtering"). A multi-loadout entry SHALL show fully selected, fully
+deselected or partial, derived from its loadouts. A loadout line toggles only itself; an entry row
+selects all its loadouts unless fully selected, else deselects all. Toggles stay available at a
+remaining count of 0.
+
+#### Scenario: Deselecting one loadout leaves its statline in a partial state
+- **WHEN** an entry has two selected loadouts and the player deselects one
+- **THEN** the entry shows the partial state, and the other loadout stays selected
+
+#### Scenario: Activating a partial or fully-deselected statline selects all of its loadouts
+- **WHEN** an entry is partial or fully deselected and the player activates its row
+- **THEN** every one of its loadouts becomes selected
+
+#### Scenario: Activating a fully-selected statline deselects all of its loadouts
+- **WHEN** an entry is fully selected and the player activates its row
+- **THEN** every one of its loadouts becomes deselected
+
+#### Scenario: A single-loadout entry toggles directly
+- **WHEN** an entry has one loadout and the player activates its row
+- **THEN** it toggles between fully selected and fully deselected
+
+#### Scenario: A fully-dead entry can still be toggled
+- **WHEN** an entry's remaining count is 0 and the player activates its row
+- **THEN** its selection state changes, though it contributes nothing to any weapon total
+
+### Requirement: Stats Hide For Deselected Or Dead Runs
+A run's stats (on its shared stats row, or on a one-entry run's own row) SHALL hide and give up their
+space, leaving entry names, counts and loadout lines, while every entry in the run is fully deselected or every entry is
+fully dead. Deselection is client-side and reverses on reselecting any entry; deadness is known when
+the server renders, so a dead run SHALL render with its stats hidden and reverse only when a count
+rises above 0.
+
+#### Scenario: A single-entry run collapses when its one entry is fully deselected
+- **WHEN** a run has one entry (e.g. Helbrecht) and the player deselects it
+- **THEN** its stats hide, leaving its name and count
+
+#### Scenario: A multi-entry run stays expanded while any of its entries is still selected
+- **WHEN** a run has two entries and the player deselects only one
+- **THEN** the shared stats row stays visible
+
+#### Scenario: Deselecting one loadout of a multi-loadout entry does not collapse that entry's run
+- **WHEN** an entry has two loadouts and the player deselects only one
+- **THEN** the run's stats stay visible, since a partial entry is not fully deselected
+
+#### Scenario: Reselecting any entry in a collapsed run expands it immediately
+- **WHEN** a run's stats are hidden because every entry is fully deselected, and the player
+  reselects one entry or loadout
+- **THEN** the run's stats show again immediately
+
+#### Scenario: A run collapses once every entry in it is fully dead
+- **WHEN** every entry in a run has a remaining count of 0
+- **THEN** the run's stats hide, and each entry row shows 0 against its initial count
+
+#### Scenario: A fully-dead run is collapsed by default after a reload
+- **WHEN** a player reloads the page after every entry in a run reached 0
+- **THEN** the run's stats render already hidden
+
+#### Scenario: Reselecting a fully-dead entry does not expand its run
+- **WHEN** a run's stats are hidden because every entry is dead and the player toggles an entry's
+  selection
+- **THEN** the selection changes but the stats stay hidden
+
+#### Scenario: Reverting a casualty on the last entry of a fully-dead run expands it again
+- **WHEN** a dead run's entry has its remaining count raised above 0
+- **THEN** the run's stats show again
+
+#### Scenario: A run with one dead and one living entry does not collapse
+- **WHEN** a run has one dead entry and one living, selected entry
+- **THEN** the run's stats stay visible
+
+### Requirement: Abilities Section Rendering
+The Abilities section SHALL list each ability entry of the view once, as a row with a source tag, its
+name and a one-line preview of its text (markup shown as plain text, truncated with an ellipsis).
+Component-less abilities come first, tagged "All"; then each component's in Models order, Model-
+scoped before Unit-scoped, tagged with the component's name, or the entry's name when row-bound.
+Tapping a row SHALL open the rule sheet; a row SHALL NOT expand in place.
+
+#### Scenario: An ability row shows its tag, name and preview
+- **WHEN** a Marshal leads a Crusader Squad and carries Inspirational Exemplar
+- **THEN** the Abilities section shows a row tagged with the Marshal's component name, named
+  "Inspirational Exemplar", with the first line of its text beneath the name
+
+#### Scenario: An Army Rule ability is tagged All and listed first
+- **WHEN** a unit carries an Army Rule-origin ability belonging to no single component
+- **THEN** it is listed above every component's abilities, tagged "All"
+
+#### Scenario: A row-bound ability is tagged with its entry
+- **WHEN** an ability is bound to the "Sword Brother" statline entry
+- **THEN** its row is tagged "Sword Brother"
+
+#### Scenario: Tapping an ability row opens the sheet, not an inline expansion
+- **WHEN** a player taps an ability row
+- **THEN** the rule sheet opens with that ability's text, and the row itself does not change height
+
+#### Scenario: Model-scoped abilities precede Unit-scoped ones within a component
+- **WHEN** a component has a Model-scoped and a Unit-scoped ability
+- **THEN** the Model-scoped ability's row comes first
+
+### Requirement: Ability Rows Follow Their Source's Liveness
+An ability row SHALL render dimmed once every model-line it belongs to has a remaining count of 0:
+its own entry's for a row-bound ability, its component's for a component-wide one, and every
+contributing component's for a component-less one. It SHALL return to normal when any of them rises
+above 0. The weapon selection SHALL NOT affect ability rows.
+
+#### Scenario: A dead Leader's abilities dim
+- **WHEN** a player marks the Marshal of a Crusader Squad as destroyed
+- **THEN** every ability row tagged with the Marshal renders dimmed, and the squad's rows do not
+
+#### Scenario: A component-less ability stays normal while any contributor lives
+- **WHEN** an Army Rule ability is contributed by a Leader and a Bodyguard, and only the Leader is
+  destroyed
+- **THEN** its row renders normally
+
+#### Scenario: Deselecting a model row leaves abilities alone
+- **WHEN** a player deselects the Marshal's model row
+- **THEN** the Marshal's ability rows render normally
+
+### Requirement: Feel No Pain Callout
+Feel No Pain SHALL render in a callout area directly under the Models section's header, never as a
+statline value. Runs with the same Feel No Pain and provenance SHALL share one callout, "Feel No Pain
+5+" (or "Feel No Pain –" when highlighted with no value), prefixed with the component's name when
+it reaches only part of the unit, or with the entry's name when only part of a component. The
+callout area SHALL render only when it holds a callout.
+
+#### Scenario: A whole-unit Feel No Pain has no prefix
+- **WHEN** every run of a Poxwalkers unit has Feel No Pain 5+ from its datasheet ability
+- **THEN** the Models callout area shows one callout "Feel No Pain 5+"
+
+#### Scenario: A Leader-only Feel No Pain is prefixed with the Leader
+- **WHEN** only the Leader of an Attached Unit has Feel No Pain 4+
+- **THEN** the callout reads "Leader name: Feel No Pain 4+", using that component's name
+
+#### Scenario: A wargear Feel No Pain on one entry is prefixed with that entry
+- **WHEN** one model-line of a Bodyguard carries Feel No Pain 4+ through its wargear
+- **THEN** the callout is prefixed with that entry's name
+
+#### Scenario: No Feel No Pain, no callout area
+- **WHEN** no run has a Feel No Pain and no ability reaches one
+- **THEN** the Models section renders no callout area
+
+#### Scenario: The callout is a provenance trigger
+- **WHEN** a player taps a Feel No Pain callout
+- **THEN** the rule sheet opens with that Feel No Pain's provenance content
+
+#### Scenario: A callout dims when its source is gone
+- **WHEN** every model-line a prefixed Feel No Pain callout reaches has a remaining count of 0
+- **THEN** that callout renders dimmed
+
+### Requirement: Weapon Sections And Columns
+Weapons SHALL be split into a Ranged section before a Melee section by `Profile.Type`, a section with
+no entries omitted, each ordered by descending expected `TotalAttacks`. Each row SHALL show the
+composite name, its keyword chips (`Profile.KeywordsText` tokens, then not-added grants), the
+total Attacks, Skill, Strength, AP and Damage; Ranged rows also show Range. A row SHALL NOT show a
+raw per-model Attacks value beside a model count, except in its contribution lines.
+
+#### Scenario: Ranged weapons show their Range value
+- **WHEN** a unit screen renders its Ranged Weapons section
+- **THEN** each row shows that weapon's Range value
+
+#### Scenario: Melee weapons omit the Range column
+- **WHEN** a unit screen renders its Melee Weapons section
+- **THEN** no row shows a Range value or column, since it would always read "Melee"
+
+#### Scenario: Ranged weapons render before Melee weapons
+- **WHEN** a unit's aggregate view has both Ranged- and Melee-typed weapon entries
+- **THEN** the Ranged section precedes the Melee section
+
+#### Scenario: A unit with only one weapon type omits the other section
+- **WHEN** a unit's aggregate view has weapon entries of only one `WeaponType`
+- **THEN** only the matching section renders, with no empty section for the absent type
+
+#### Scenario: Weapons within a section are ordered by descending expected attacks
+- **WHEN** a section has two weapon entries whose `TotalAttacks` expected values differ (e.g. a
+  fixed value of `12` and a dice expression `D6`)
+- **THEN** the entry with the higher expected value renders above the other
+
+#### Scenario: Ability tags render inline next to the weapon name
+- **WHEN** a weapon entry's `Profile.KeywordsText` has more than one token (e.g. `"Torrent"`,
+  `"Pistol"`, and `"Ignores Cover"`, or a token this system has never seen before)
+- **THEN** the row shows one separate chip per token, beneath the weapon's name, showing that
+  token's exact source text, never one joined chip and never omitting an unrecognised token
+
+#### Scenario: A keyword chip with no matching glossary entry is not interactive
+- **WHEN** a weapon keyword chip's tag text has no matching glossary entry (per `rules-glossary`'s
+  "Glossary Lookup By Normalized Name Or Alias" requirement)
+- **THEN** the chip still shows that keyword's text, but is not an interactive trigger
+
+#### Scenario: A weapon entry merged from differently-named weapons renders its composite name
+- **WHEN** a weapon entry was merged from weapons named "Bolt rifle" and "Combat rifle"
+- **THEN** the row's name is "Bolt rifle and Combat rifle"
+
+### Requirement: Weapon Contribution Lines
+When the unit has more than one `ModelLine`, or the weapon entry carries a recorded Attacks Effect
+amount, each weapon row SHALL show its contributions beneath its name as compact lines, folded by
+default: the weapon's name SHALL be a toggle that unfolds and folds them, and a weapon with no
+contribution lines SHALL have a plain name. A weapon unfolded before its unit re-renders (a casualty,
+a phase change) SHALL stay unfolded. Contributions group by `(ComponentName, StatlineName)`; a group whose
+contributions share `PerModelAttacks` and recorded Attacks amounts shows one line,
+`name (count×A)`, whose count covers only its selected contributions; otherwise each `ModelLine` gets its own line.
+A line's name SHALL be its entry's `StatlineName`, the name its Models entry row shows, never a
+list of the loadout's weapons or wargear: the row already names the weapon. Each contribution
+line and `+ Ability` line SHALL show its share of the row's Attacks total in the A column, so the
+lines visibly add up to the total.
+
+#### Scenario: Tapping a weapon name unfolds its contribution lines
+- **WHEN** a unit has several `ModelLine`s and the player taps a weapon's name
+- **THEN** that weapon's contribution lines appear beneath it, and tapping the name again folds them
+
+#### Scenario: Contribution subtotals sit under the A column
+- **WHEN** a Boltgun row totals 10 Attacks from a Plague Champion (1×2) and Plague Marines (4×2)
+- **THEN** the lines read "Plague Champion (1×2)" with 2 under A and "Plague Marine (4×2)" with 8
+  under A
+
+#### Scenario: A per-loadout line names the model, not its other weapons
+- **WHEN** one Initiate loadout (of several) carries a Bolt Rifle
+- **THEN** the Bolt Rifle row's contribution line reads "Initiate (1×2)", not "Initiate w/ Bolt
+  Rifle - Focused Fire, Bolt Rifle - Saturation 1×2"
+
+#### Scenario: Weapon count reflects aggregation across components
+- **WHEN** a weapon entry's total Attacks was built from contributions with different per-model
+  Attacks values
+- **THEN** the row's A column shows only the aggregated total, and each contribution's count and
+  per-model Attacks appear only in its contribution lines
+
+#### Scenario: A single contribution still renders as one line
+- **WHEN** a weapon entry has exactly one contribution and the unit has more than one `ModelLine`
+- **THEN** the row shows one contribution line naming that contribution, e.g. "Marshal (1×1)"
+
+#### Scenario: No contribution lines when the unit has only one ModelLine
+- **WHEN** a unit has exactly one `ModelLine` and a weapon entry carries no recorded Attacks Effect
+  amount
+- **THEN** that weapon row shows no contribution lines
+
+#### Scenario: A recorded Attacks amount shows lines on a single-ModelLine unit
+- **WHEN** a unit has exactly one `ModelLine` and a weapon entry carries a recorded Attacks Effect
+  amount
+- **THEN** that row shows its contribution line and the ability's `+ Ability` line
+
+#### Scenario: Uniform contributions within a group collapse to one line
+- **WHEN** a group's contributions share `PerModelAttacks`, recorded Attacks amounts and selection
+  state
+- **THEN** the group renders as one line with its name, summed count and shared per-model Attacks
+
+#### Scenario: Disagreeing contributions within a group render separately
+- **WHEN** a group's contributions do not all share the same `PerModelAttacks`
+- **THEN** each contributing model-line renders as its own line with its own count and per-model
+  Attacks
+
+#### Scenario: A recorded Attacks amount splits a group from an otherwise-identical sibling
+- **WHEN** two contributions in one group share a base `PerModelAttacks` and only one has a
+  recorded Attacks Effect amount
+- **THEN** each renders as its own line, and the affected one's ability line nests beneath it (per
+  "Weapon Attacks Breakdown Ability Lines")
+
+#### Scenario: Contribution lines are visually secondary
+- **WHEN** a weapon row renders contribution lines
+- **THEN** they render smaller and dimmer than the weapon name, as rows under the weapon's name and
+  chips, indented, with nothing in any stat column but A
+
+### Requirement: Weapon Rows Follow The Selection
+A weapon row SHALL render while at least one of its contributions belongs to a selected statline or
+loadout, with its Attacks total and contribution lines computed from selected contributions only;
+otherwise it SHALL NOT render. A deselected contribution SHALL be omitted from the lines, not shown
+inert. A section's header SHALL show a "filtered" indicator exactly when the selection hides or
+resizes at least one of that section's own rows.
+
+#### Scenario: A weapon entry disappears when none of its contributions are selected
+- **WHEN** every contribution of a weapon entry belongs to a deselected statline or loadout
+- **THEN** that row does not render in its section
+
+#### Scenario: A weapon entry's total recomputes when only some of its contributions are selected
+- **WHEN** Crusader Squad's Bolt Pistol totals 10 Attacks across Neophyte, both Initiate loadouts and
+  the attached Crusade Ancient, and only the Power-fist-armed Initiate loadout is deselected
+- **THEN** the row stays visible with its total dropping from 10 to 8
+
+#### Scenario: A deselected contribution's line disappears rather than rendering inert
+- **WHEN** a group contains a deselected contribution alongside selected ones
+- **THEN** the deselected contribution's line is absent, not struck through or greyed out
+
+#### Scenario: A merged line counts only its selected contributions
+- **WHEN** the Bolt Pistol "Initiate" group's Power-fist-armed loadout (2 models) is deselected while
+  the Astartes-chainsword-armed loadout (3 models) stays selected
+- **THEN** the group still shows one line, now "Initiate (3×1)" with 3 under A
+
+#### Scenario: A weapon section shows a filtered indicator only when it is itself affected
+- **WHEN** the current selection hides or resizes a Ranged row but no Melee row
+- **THEN** the Ranged Weapons header shows the filtered indicator and the Melee Weapons header does
+  not

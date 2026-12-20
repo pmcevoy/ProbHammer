@@ -41,6 +41,7 @@ interaction and reading DOM state, not just screenshots.
 - [x] 5.1 Add the bottom-sheet `<dialog>` and route every popover trigger (ability rows, keyword chips, provenance tiles, granted chips, FNP callout) into it, moving content in and back out; verify with rendering tests that every trigger targets the sheet, and a live check of the "Rule Sheet" scenarios
 - [x] 5.2 Add the back stack (references and provenance ability lines push, ‹ pops, cycle references inert, closing clears); verify with `RulePopoverRendererTests` updated for the stack-aware cycle rule and a live check of a two-level drill-down
 - [ ] 5.3 Keep Apply controls working inside the sheet, applying on close; verify `LivePlayConditionControlRenderingTests` and a live check of Dark Pacts and Chance for Glory, including after a back-stack round trip
+  - Archived open 2026-12-20 (user decision): no Warmind ability text matches the classification catalogue, which is still keyed by BSData text, so no Apply control renders on a real list. `LivePlayConditionControlRenderingTests` pass; the live check moves to the Warmind ability reclassification work.
 - [x] 5.4 Update `.claude/domain-model/rules-glossary-and-popovers.md` and `.claude/design-tokens.md` ("Popovers") for the sheet
 
 ## 6. Army Sheet and keyword filter
@@ -57,7 +58,7 @@ interaction and reading DOM state, not just screenshots.
 
 - [x] 8.1 Run the full test suite and `openspec validate live-play-portrait-redesign --strict`; verify both pass
 - [x] 8.3 Re-read the root `CLAUDE.md` and `.claude/domain-model-11e.md` summaries of `/LivePlay` and update any statement this change made untrue
-- [ ] 8.2 Real-device pass on the iPhone (Firefox), portrait and landscape: paging, swipe against vertical scroll and edge-back, stepper, sheet with back stack and Apply, Army Sheet filter; record findings under this task and fix or park each
+- [x] 8.2 Real-device pass on the iPhone (Firefox), portrait and landscape: paging, swipe against vertical scroll and edge-back, stepper, sheet with back stack and Apply, Army Sheet filter; record findings under this task and fix or park each
   - Findings 2026-12-20 (Templars November list):
     - Paging, ‹ ›, sticky bar and phase carry-over work. Firefox's edge-back beats a left-edge swipe: accepted.
     - No sense of transition when paging: fix (8.4).
@@ -69,6 +70,7 @@ interaction and reading DOM state, not just screenshots.
     - Army Sheet Rules still use the old pills and two-column table: fix, restyle as ability rows (8.8).
     - Hand Flamer (Torrent, skill "N/A") shows BS "0+": fix (8.9).
     - "Bolt Pistol and Heavy Bolt Pistol" shows Initiate (22×1) on an 11-model run: fix (8.9).
+  - Re-checked on the iPhone 2026-12-20: every fix confirmed (slide tuned to 500ms on the device).
 - [x] 8.4 Slide the incoming unit in full-width from the swipe side (500ms) for swipes and ‹ ›
 - [x] 8.5 Remove the stepper's Done button; the count pill closes it
 - [x] 8.6 Collapse a dead or fully deselected run's stats row instead of hiding its boxes

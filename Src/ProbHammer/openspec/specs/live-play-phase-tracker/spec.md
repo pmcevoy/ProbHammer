@@ -8,57 +8,6 @@ which of each unit block's own sections open by default.
 
 ## Requirements
 
-### Requirement: Phase/Turn Selector Control
-The `/LivePlay` page SHALL render exactly one phase/turn selector control for the whole page — never
-one per unit block, unlike the per-unit status toolbar (Half Strength/Battle-shock/Reset
-Casualties) — positioned between the Army Header and the first unit block, outside the Army Header
-entirely, so the control remains visible regardless of whether the Army Header is currently
-collapsed (see `live-play-view`'s "Army Header Full Collapse"). The control is structured as
-a grid with two rows (My Turn, Their Turn) and five phase columns (Command, Movement, Shooting,
-Charge, Fight). Each row's own label SHALL also be independently selectable, as
-a twelfth and thirteenth cell alongside the ten Turn/Phase cells. Exactly one of these twelve cells
-SHALL be the current selection at all times. A row-label cell's selection carries that row's Turn
-with no specific Phase. A browser/session that has never recorded a selection SHALL default to the
-My Turn / Command Phase cell. Selecting a different cell SHALL replace the current selection with
-the newly selected cell; the previously selected cell SHALL no longer be shown as selected.
-
-#### Scenario: The control renders as a 2x5 grid with two selectable row labels
-- **WHEN** a player navigates to `/LivePlay`
-- **THEN** the page shows one selector control with two rows (My Turn, Their Turn), each with five
-  phase cells (Command, Movement, Shooting, Charge, Fight), and each row's own label is itself a
-  selectable cell
-
-#### Scenario: Exactly one control renders for the whole page, not one per unit
-- **WHEN** a player navigates to `/LivePlay` with a roster containing more than one unit block
-- **THEN** exactly one phase/turn selector control renders on the page, between the Army Header and
-  the first unit block, regardless of how many unit blocks the roster has — unlike the per-unit
-  status toolbar, it is not repeated per unit block
-
-#### Scenario: A session with no prior selection defaults to My Turn / Command Phase
-- **WHEN** `/LivePlay` is opened in a session that has never recorded a phase/turn selection
-- **THEN** the My Turn / Command cell renders as the current selection
-
-#### Scenario: Selecting a cell replaces the current selection
-- **WHEN** a player selects a cell other than the currently selected one
-- **THEN** the newly selected cell becomes the current selection and the previously selected cell no
-  longer renders as selected
-
-#### Scenario: Selecting a row label selects that turn with no specific phase
-- **WHEN** a player selects the "My Turn" (or "Their Turn") row label itself, rather than one of its
-  five phase cells
-- **THEN** that row label renders as the current selection, distinct from any of its own row's five
-  phase cells
-
-#### Scenario: Exactly one cell is ever selected
-- **WHEN** the page is in any state
-- **THEN** exactly one of the twelve selectable cells (ten Turn/Phase cells, two row labels) renders
-  as the current selection, never zero and never more than one
-
-#### Scenario: The control stays visible when the Army Header is collapsed
-- **WHEN** the Army Header is collapsed
-- **THEN** the phase/turn selector control remains visible and fully functional, since it renders
-  outside the Army Header entirely
-
 ### Requirement: Phase/Turn Selection Is Genuine Server-Side State
 The current phase/turn selection SHALL be recorded as server-side state (not merely client-side
 browser storage), associated with the same session as the player's imported army list, so that any
@@ -80,112 +29,8 @@ import begins again at the default selection.
 - **THEN** the newly started session's phase/turn selection is the default (My Turn / Command),
   independent of whatever was selected before the session was lost
 
-### Requirement: Section Relevance By Turn And Phase
-Each unit block's Statline, Ranged Weapons, Melee Weapons, and Keywords sections (`_UnitBlock`'s
-own sections — never the Army Header's own Rules section or All Keywords section, which this
-capability never touches, regardless of the current selection) SHALL have their expanded/collapsed
-state governed by the current phase/turn selection as follows. For a given selection, an
-**Expanded** set (the sections that render open) and a **Forced** set (the sections whose state
-this selection actually dictates — a superset of Expanded, since a Forced-but-not-Expanded section
-is dictated closed) are:
-
-| Selection | Expanded | Forced |
-|---|---|---|
-| Either row label (no Phase) | none | Statline, Ranged, Melee, Keywords (all four) |
-| My Turn / Command | Statline | Statline |
-| My Turn / Movement | Statline | Statline |
-| My Turn / Shooting | Statline, Ranged | Statline, Ranged, Melee |
-| My Turn / Charge | Statline | Statline |
-| My Turn / Fight | Statline, Melee | Statline, Melee, Ranged |
-| Their Turn / Command | Statline | Statline, Ranged, Melee, Keywords (all four) |
-| Their Turn / Movement | Statline | Statline, Ranged, Melee, Keywords (all four) |
-| Their Turn / Shooting | Statline | Statline, Ranged, Melee, Keywords (all four) |
-| Their Turn / Charge | Statline | Statline, Ranged, Melee, Keywords (all four) |
-| Their Turn / Fight | Statline, Melee | Statline, Ranged, Melee, Keywords (all four) |
-
-A section in the current selection's Forced set SHALL render expanded if it is also in the Expanded
-set, and collapsed otherwise. A section NOT in the current selection's Forced set is left exactly as
-its own most recent state (see "Selection Change Recomputes Only The Forced Sections" — this
-requirement defines the table only; that requirement defines how the table is applied to an
-already-rendered page).
-
-#### Scenario: A row label selection forces every section closed
-- **WHEN** the current selection is a row label (either "My Turn" or "Their Turn", no Phase)
-- **THEN** every unit block's Statline, Ranged Weapons, Melee Weapons, and Keywords sections are all
-  in the Forced set and none are in the Expanded set, so all four render collapsed
-
-#### Scenario: My Turn Command/Movement/Charge force only Statline
-- **WHEN** the current selection is My Turn / Command, My Turn / Movement, or My Turn / Charge
-- **THEN** only the Statline section is in the Forced set (expanded); Ranged Weapons, Melee Weapons,
-  and Keywords are not in the Forced set at all
-
-#### Scenario: My Turn Shooting expands Ranged and forces Melee closed
-- **WHEN** the current selection is My Turn / Shooting
-- **THEN** Statline and Ranged Weapons are in the Forced set and expanded, Melee Weapons is in the
-  Forced set and collapsed, and Keywords is not in the Forced set at all
-
-#### Scenario: My Turn Fight expands Melee and forces Ranged closed
-- **WHEN** the current selection is My Turn / Fight
-- **THEN** Statline and Melee Weapons are in the Forced set and expanded, Ranged Weapons is in the
-  Forced set and collapsed, and Keywords is not in the Forced set at all
-
-#### Scenario: Any Their Turn phase forces all four sections
-- **WHEN** the current selection is any Their Turn phase (Command, Movement, Shooting, or Charge)
-- **THEN** all four sections are in the Forced set; only Statline is also in the Expanded set, so
-  Ranged Weapons, Melee Weapons, and Keywords render collapsed
-
-#### Scenario: Their Turn Fight forces all four sections and expands Melee too
-- **WHEN** the current selection is Their Turn / Fight
-- **THEN** all four sections are in the Forced set; Statline and Melee Weapons are also in the
-  Expanded set, so Ranged Weapons and Keywords render collapsed
-
-#### Scenario: This capability never touches the Army Header's own sections
-- **WHEN** any phase/turn selection is made
-- **THEN** the Army Header's own Rules section and All Keywords section (per `live-play-view`'s
-  "Army Header Rendering" and "Army-Wide Keyword Filter Section Rendering" requirements) are
-  unaffected — their own expanded/collapsed state is governed solely by their own existing
-  requirements
-
-### Requirement: Selection Change Recomputes Only The Forced Sections
-Selecting a different phase/turn cell SHALL update, for every currently-rendered unit block, only
-the sections in the newly selected cell's Forced set (per "Section Relevance By Turn And Phase") to
-that set's dictated expanded/collapsed state — overriding any manual toggle a player had made to one
-of those specific sections. Every section NOT in the newly selected cell's Forced set SHALL be left
-exactly as it was immediately before the selection changed, whether that state came from an earlier
-phase/turn selection, a player's own manual toggle, or the section's original default.
-
-#### Scenario: A row label selection collapses even a manually-expanded section
-- **WHEN** a player manually expands a unit block's Keywords section, and then selects a row label
-  (My Turn or Their Turn)
-- **THEN** that unit block's Keywords section collapses, since a row label's Forced set includes
-  Keywords
-
-#### Scenario: Switching to a Their Turn phase overrides a manual toggle on a forced section
-- **WHEN** a player manually expands a unit block's Ranged Weapons section, and then selects any
-  Their Turn phase
-- **THEN** that unit block's Ranged Weapons section collapses, since every Their Turn phase's Forced
-  set includes Ranged Weapons
-
-#### Scenario: My Turn Command leaves a manually-expanded Keywords section alone
-- **WHEN** a player manually expands a unit block's Keywords section, and then selects My Turn /
-  Command
-- **THEN** that unit block's Keywords section remains expanded, since My Turn / Command's Forced set
-  does not include Keywords at all
-
-#### Scenario: My Turn Shooting leaves a manually-expanded Keywords section alone
-- **WHEN** a player manually expands a unit block's Keywords section, and then selects My Turn /
-  Shooting
-- **THEN** that unit block's Keywords section remains expanded, since My Turn / Shooting's Forced
-  set is Statline, Ranged Weapons, and Melee Weapons only
-
-#### Scenario: Switching between two My Turn phases can leave a section exactly as it was
-- **WHEN** a unit block's Ranged Weapons section is currently expanded (from an earlier My Turn /
-  Shooting selection), and the player selects My Turn / Charge
-- **THEN** that unit block's Ranged Weapons section remains expanded, since My Turn / Charge's
-  Forced set is Statline only and does not include Ranged Weapons
-
 ### Requirement: An Unrelated Unit-Block Re-Render Does Not Reset Section Disclosure
-A unit block's Statline, Ranged Weapons, Melee Weapons, and Keywords sections' current
+A unit block's Models, Abilities, Ranged Weapons, Melee Weapons, and Keywords sections' current
 expanded/collapsed state SHALL be unaffected by a re-render triggered by something other than a
 phase/turn selection change (e.g. a casualty or unit-status adjustment on that same unit),
 regardless of whether that state came from the current selection's Forced set or from a section left
@@ -215,57 +60,105 @@ activation state.
 - **THEN** every re-rendered unit block still shows those casualties, that status and that
   activation
 
-### Requirement: Phase/Turn Selection Also Drives Unit Block Collapse
-Every phase/turn selection SHALL, in addition to the existing inner-section Forced set described in
-"Section Relevance By Turn And Phase", also fully set every unit block's own collapsed/expanded
-state (per `live-play-view`'s "Unit Block Full Collapse"), determined by the kind of cell selected:
-a row label (either "My Turn" or "Their Turn", no Phase) SHALL collapse every unit block to its own
-name bar, giving a compact, low-scroll list of every unit's name; a specific phase-column cell (one
-of the five phases under either Turn) SHALL instead expand every unit block, so that phase's own
-Forced/Expanded inner sections (per "Section Relevance By Turn And Phase") are actually visible
-rather than forced open server-side yet hidden inside a still-collapsed block. This is a full
-override applied on every phase/turn selection, not a one-time transition or a carry-forward: a
-unit block the player manually collapsed or expanded themselves is still overridden the next time
-any phase/turn cell is selected, including reselecting the cell already active. This bulk
-collapse/expand SHALL NOT alter any unit's own casualty or status state, matching the
-presentation-only guarantee `live-play-view`'s Unit Block Full Collapse requirement already makes
-for a single block.
+### Requirement: Phase/Turn Selector In The Unit Bar
+`/LivePlay` SHALL render exactly one phase/turn selector, in the sticky unit bar beneath the unit
+name, staying visible while the unit screen scrolls and when paging. It SHALL show a turn control
+(My Turn or Their Turn, swapped on tap) and five phase cells (Command, Movement, Shooting, Charge,
+Fight). The selection is always one turn and one phase; a session with none recorded SHALL default
+to My Turn / Command.
 
-#### Scenario: Selecting a row label collapses every unit block
-- **WHEN** a player selects the "My Turn" (or "Their Turn") row-label cell
-- **THEN** every unit block on the page collapses to its own name bar, regardless of its prior
-  collapsed/expanded state
+#### Scenario: One selector in the unit bar
+- **WHEN** a player navigates to `/LivePlay` with a roster of several units
+- **THEN** exactly one selector renders, in the unit bar, with a turn control and five phase cells
 
-#### Scenario: Selecting a phase column expands every unit block
-- **WHEN** a player selects a specific phase-column cell (e.g. My Turn / Shooting)
-- **THEN** every unit block on the page expands, regardless of its prior collapsed/expanded state,
-  so that phase's own Forced/Expanded inner sections are visible rather than hidden
+#### Scenario: The selector stays put while paging
+- **WHEN** a player pages from one unit to the next
+- **THEN** the selector stays in the unit bar with the same selection
 
-#### Scenario: A unit block expanded by a phase-column selection can still be manually collapsed
-- **WHEN** a unit block has been expanded by a phase-column selection
-- **THEN** the player can still collapse that individual block by activating its own name bar,
-  independent of the current phase/turn selection - until the next phase/turn selection overrides
-  it again
+#### Scenario: A session with no prior selection defaults to My Turn / Command Phase
+- **WHEN** `/LivePlay` is opened in a session that has never recorded a phase/turn selection
+- **THEN** the turn control shows My Turn and the Command cell renders as selected
 
-#### Scenario: Moving from a row label into a specific phase re-expands every unit block
-- **WHEN** a player selects a row-label cell, collapsing every unit block, and then selects one of
-  that row's own phase columns
-- **THEN** every unit block expands, and that phase's own Forced/Expanded inner sections (per
-  "Section Relevance By Turn And Phase") render correctly rather than staying hidden inside a
-  collapsed block
+#### Scenario: Tapping a phase selects it in the current turn
+- **WHEN** the selection is My Turn / Command and the player taps the Shooting cell
+- **THEN** the selection becomes My Turn / Shooting, and Command no longer renders as selected
 
-#### Scenario: Moving from one phase to another leaves unit blocks expanded
-- **WHEN** a player has a specific phase column selected, with every unit block expanded, and
-  selects a different phase column
-- **THEN** every unit block remains expanded; only the inner Forced/Expanded sections change, per
-  "Section Relevance By Turn And Phase"
+#### Scenario: Tapping the turn control swaps the turn and keeps the phase
+- **WHEN** the selection is My Turn / Fight and the player taps the turn control
+- **THEN** the selection becomes Their Turn / Fight
 
-#### Scenario: Reselecting the row label already active re-collapses every unit block
-- **WHEN** a player has a row label selected, with every unit block collapsed, and a unit block has
-  since been manually expanded, and the player reselects that same row label
-- **THEN** every unit block - including the manually-expanded one - collapses again
+#### Scenario: A stored turn-only selection falls back to Command
+- **WHEN** a session recorded a turn with no phase before this change (a row-label selection)
+- **THEN** the page treats it as that turn's Command phase
 
-#### Scenario: The bulk collapse/expand does not alter casualty or status state
-- **WHEN** a phase/turn selection changes every unit block's collapsed/expanded state
-- **THEN** no unit's casualty counts, Half Strength status, or Battle-shocked status changes as a
-  result
+### Requirement: Section Defaults By Turn And Phase
+Each unit block's Models, Ranged Weapons, Melee Weapons and Keywords sections SHALL have an
+**Expanded** set and a **Forced** set (a superset of Expanded) per selection, as tabled below. The
+Abilities section is never Forced. A Forced section renders expanded if also Expanded, else
+collapsed; a section outside the Forced set keeps its most recent state.
+
+| Selection | Expanded | Forced |
+|---|---|---|
+| My Turn / Command, Movement or Charge | Models | Models |
+| My Turn / Shooting | Models, Ranged | Models, Ranged, Melee |
+| My Turn / Fight | Models, Melee | Models, Melee, Ranged |
+| Their Turn / Command, Movement, Shooting or Charge | Models | Models, Ranged, Melee, Keywords |
+| Their Turn / Fight | Models, Melee | Models, Ranged, Melee, Keywords |
+
+#### Scenario: Models is open in every phase
+- **WHEN** any phase/turn selection is made
+- **THEN** every unit block's Models section is in the Forced and Expanded sets, so it renders open
+
+#### Scenario: My Turn Command/Movement/Charge force only Models
+- **WHEN** the selection is My Turn / Command, My Turn / Movement, or My Turn / Charge
+- **THEN** only Models is in the Forced set; Ranged, Melee and Keywords are not Forced
+
+#### Scenario: My Turn Shooting expands Ranged and forces Melee closed
+- **WHEN** the selection is My Turn / Shooting
+- **THEN** Models and Ranged Weapons are Forced and expanded, Melee Weapons is Forced and
+  collapsed, and Keywords is not Forced
+
+#### Scenario: My Turn Fight expands Melee and forces Ranged closed
+- **WHEN** the selection is My Turn / Fight
+- **THEN** Models and Melee Weapons are Forced and expanded, Ranged Weapons is Forced and
+  collapsed, and Keywords is not Forced
+
+#### Scenario: Any Their Turn phase before Fight forces all four sections
+- **WHEN** the selection is Their Turn / Command, Movement, Shooting or Charge
+- **THEN** all four sections are Forced; only Models is Expanded
+
+#### Scenario: Their Turn Fight forces all four sections and expands Melee too
+- **WHEN** the selection is Their Turn / Fight
+- **THEN** all four sections are Forced; Models and Melee Weapons are Expanded
+
+#### Scenario: The Abilities section is never forced
+- **WHEN** a player has collapsed a unit's Abilities section and then selects any phase
+- **THEN** the Abilities section stays collapsed
+
+#### Scenario: The Army Sheet's sections are untouched
+- **WHEN** any phase/turn selection is made
+- **THEN** the Army Sheet's Rules and All Keywords sections keep their own expanded/collapsed state
+
+### Requirement: Phase Change Applies Only The Forced Sections
+Selecting a different turn or phase SHALL set, for every unit block, only the sections in the new
+selection's Forced set to their dictated state, overriding any manual toggle of those sections.
+Every other section SHALL stay exactly as it was, whether that state came from an earlier selection,
+a manual toggle or the section's default.
+
+#### Scenario: Switching to a Their Turn phase overrides a manual toggle on a forced section
+- **WHEN** a player manually expands a unit's Ranged Weapons section and then selects any Their Turn
+  phase
+- **THEN** that Ranged Weapons section collapses
+
+#### Scenario: My Turn Command leaves a manually-expanded Keywords section alone
+- **WHEN** a player manually expands a unit's Keywords section and then selects My Turn / Command
+- **THEN** that Keywords section stays expanded
+
+#### Scenario: Switching between two My Turn phases can leave a section exactly as it was
+- **WHEN** a unit's Ranged Weapons section is expanded from an earlier My Turn / Shooting selection
+  and the player selects My Turn / Charge
+- **THEN** that Ranged Weapons section stays expanded
+
+#### Scenario: A manual collapse of Models lasts until the next selection
+- **WHEN** a player collapses a unit's Models section and then selects another phase
+- **THEN** the Models section opens again, since every selection Forces it expanded
