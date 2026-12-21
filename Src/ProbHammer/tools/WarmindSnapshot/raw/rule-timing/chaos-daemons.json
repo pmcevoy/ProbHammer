@@ -1,0 +1,2166 @@
+{
+  "armyRules": [],
+  "detachments": {
+    "Blood Legion": [
+      {
+        "id": "detachment:murdercall",
+        "name": "Murdercall",
+        "text": "Whenever an enemy unit (excluding AIRCRAFT) finishes any move within 8\" of one or more of your LEGIONES DAEMONICA KHORNE units during your opponent's Movement phase, one of those units can make a surge move of up to D6\".",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Khorne"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_yz7ccbq3"
+      }
+    ],
+    "Cavalcade of Chaos": [
+      {
+        "id": "detachment:unholy avalanche",
+        "name": "Unholy Avalanche",
+        "text": "Falling Back this turn does not stop a friendly LEGIONES DAEMONICA MOUNTED unit from shooting or declaring a charge.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Mounted"
+          ]
+        },
+        "ruleId": "dr_y2ft9tbn"
+      },
+      {
+        "id": "detachment:unholy avalanche:charge",
+        "name": "Unholy Avalanche",
+        "text": "Falling Back this turn does not stop a friendly LEGIONES DAEMONICA MOUNTED unit from shooting or declaring a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Mounted"
+          ]
+        },
+        "ruleId": "dr_y2ft9tbn"
+      }
+    ],
+    "Daemonic Incursion": [
+      {
+        "id": "detachment:warp rifts",
+        "name": "Warp Rifts",
+        "text": "When one of your LEGIONES DAEMONICA units is set up through Deep Strike wholly inside your army's Shadow of Chaos, and/or wholly within 6\" of a friendly BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND unit with the same KHORNE, TZEENTCH, NURGLE or SLAANESH keyword as it, the unit only has to be set up more than 6\" horizontally away from every enemy model, rather than more than 8\".",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "ruleId": "dr_yrnzq8n5"
+      }
+    ],
+    "Legion of Excess": [
+      {
+        "id": "detachment:beguiling aura",
+        "name": "Beguiling Aura",
+        "text": "Having Fell Back in a turn does not stop your LEGIONES DAEMONICA SLAANESH units from declaring a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Slaanesh"
+          ]
+        },
+        "ruleId": "dr_tjg2szjv"
+      },
+      {
+        "id": "detachment:seductive gambit",
+        "name": "Seductive Gambit",
+        "text": "Your Legiones Daemonica Slaanesh units have the following ability:\nSeductive Gambit: whenever this unit ends a Charge move, a Seductive Gambit may be declared for it. If you do, this unit loses the Fights First ability until the end of the turn; instead, each time one of its models makes an attack, you may re-roll the Hit roll and also re-roll a Wound roll of 1.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Slaanesh"
+          ]
+        },
+        "ruleId": "dr_gfzc9c66"
+      }
+    ],
+    "Plague Legion": [
+      {
+        "id": "detachment:melancholic miasma",
+        "name": "Melancholic Miasma",
+        "text": "An enemy unit within 9\" of any of your LEGIONES DAEMONICA NURGLE units counts as being within your army's Shadow of Chaos. In each player's Command phase, pick one enemy unit within your army's Shadow of Chaos: it must take a Battle-shock test.",
+        "phase": "command",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Nurgle"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_czqyjw9s"
+      }
+    ],
+    "Scintillating Legion": [
+      {
+        "id": "detachment:fates in flux",
+        "name": "Fates in Flux",
+        "text": "You begin the battle with three Flux tokens (a dice makes a handy tracker). Just after a Hazardous test, saving throw, Damage roll, Wound roll, Hit roll or Advance roll has been made for one of your LEGIONES DAEMONICA TZEENTCH models or units, you may spend one Flux token to re-roll it. Spending Flux tokens can also boost some Stratagems. Every token you spend passes to your opponent.\n\nWhile your opponent holds Flux tokens, they may spend one to re-roll a saving throw, Wound roll, Hit roll or Advance roll just made for their own model or unit, and that token then passes back to you. (Should your opponent also be using the Fates in Flux Detachment rule, skip this paragraph.)\n\nIn your Command phase, if your opponent holds any Flux tokens, you gain one.\n\n(With fast dice rolling, you may spend several tokens at once to re-roll that many dice from a batched roll.)",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Tzeentch"
+          ]
+        },
+        "prompt": "reminder",
+        "ruleId": "dr_9pkdx4dg"
+      }
+    ],
+    "Shadow Legion": [
+      {
+        "id": "detachment:first prince of chaos",
+        "name": "First Prince of Chaos",
+        "text": "Each unit in your army gains the one of these abilities that matches it.\nMurderer's Cowl (only for Shadow Legion Khorne units): Advancing does not stop this unit from shooting or from declaring a charge that turn.\nPenumbral Puppetry (only for Shadow Legion Tzeentch units): in your opponent's Shooting phase, your Shadow Legion Tzeentch units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot; and a melee attack that targets this unit subtracts 1 from its Hit roll.\nGloam Rot (only for Shadow Legion Nurgle units): an attack against this unit subtracts 1 from its Wound roll if its Strength is higher than this unit's Toughness.\nShadow's Caress (only for Shadow Legion Slaanesh units): this unit can never be the target of an enemy's snap shooting attacks.\nDisciples of Be'lakor (only for Shadow Legion Undivided units):\n• Although Heretic Astartes is not your Army Faction, this unit can make Dark Pacts by that army rule from Codex: Chaos Space Marines, and Be'lakor passes the Leadership test a Dark Pact needs without rolling.\n• Deep Strike is given to the Shadow Legion Heretic Astartes models in this unit.\nArmies whose Army Faction is Legiones Daemonica can take this Shadow Legion Detachment rule too.\nThe Shadow Legion keyword goes to your Be'lakor, Heretic Astartes and Legiones Daemonica units, and the Undivided keyword to your Be'lakor and Heretic Astartes units.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Tzeentch"
+          ]
+        },
+        "lines": [
+          2
+        ],
+        "ruleId": "dr_s65kjwym"
+      }
+    ],
+    "Warptide": [
+      {
+        "id": "detachment:shudderblink",
+        "name": "Shudderblink",
+        "text": "When a friendly LEGIONES DAEMONICA BATTLELINE unit is picked to Advance:\n• Until the end of the turn, its ranged attacks have [ASSAULT].\n• Declaring a charge stays open to it despite that move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Battleline"
+          ]
+        },
+        "ruleId": "dr_6wnw4fp6"
+      }
+    ]
+  },
+  "units": {
+    "aetaos rau keres": [
+      {
+        "id": "unit:aetaos rau keres:emissary of the great mutator aura:standing",
+        "name": "Emissary of the Great Mutator (Aura)",
+        "text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, Battle-shock tests taken for that unit can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aetaos'rau'keres",
+        "ruleId": "ab_bp6gt3bw"
+      },
+      {
+        "id": "unit:aetaos rau keres:master of magicks psychic",
+        "name": "Master of Magicks (Psychic)",
+        "text": "Each Shooting phase of yours, choose one of [IGNORES COVER], [LETHAL HITS] or [SUSTAINED HITS D3] for this model's ranged weapon to have until the phase ends.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aetaos'rau'keres",
+        "ruleId": "ab_nfdkzxg2"
+      }
+    ],
+    "an ggrath the unbound": [
+      {
+        "id": "unit:an ggrath the unbound:emissary of the blood god aura:standing",
+        "name": "Emissary of the Blood God (Aura)",
+        "text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, Battle-shock tests taken for that unit can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "An'ggrath the Unbound",
+        "ruleId": "ab_9x49nw3x"
+      },
+      {
+        "id": "unit:an ggrath the unbound:relentless carnage",
+        "name": "Relentless Carnage",
+        "text": "At the end of the Fight phase, one enemy unit within Engagement Range of this model can be picked and eight D6 rolled: every 4+ costs that unit 1 mortal wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "An'ggrath the Unbound",
+        "ruleId": "ab_3mkws92y"
+      }
+    ],
+    "be lakor": [
+      {
+        "id": "unit:be lakor:shadow form",
+        "name": "Shadow Form",
+        "text": "As each battle round starts, pick one Shadow Form ability (see below); this model has it until the battle round ends.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Be'lakor",
+        "ruleId": "ab_6b6vh7wq"
+      },
+      {
+        "id": "unit:be lakor:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Be'lakor",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:be lakor:wreathed in shadows aura psychic:standing",
+        "name": "Wreathed in Shadows (Aura, Psychic)",
+        "text": "A friendly Legiones Daemonica or Shadow Legion unit within 6\" of this model is the target of a ranged attack only when the model making it is within 18\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Be'lakor",
+        "ruleId": "ab_dgf7rkdn"
+      },
+      {
+        "id": "unit:be lakor:pall of despair aura psychic",
+        "name": "Pall of Despair (Aura, Psychic)",
+        "text": "Each enemy unit within 9\" of this model that is below its Starting Strength must take a Battle-shock test during the Battle-shock step of your opponent's Command phase (a unit whose Starting Strength is 1 counts as below it once it has lost any wounds), and this model regains up to D3 lost wounds for each enemy unit within 9\" of it that fails such a test.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Be'lakor",
+        "ruleId": "ab_y236zb4j"
+      },
+      {
+        "id": "unit:be lakor:shadow lord aura psychic:standing",
+        "name": "Shadow Lord (Aura, Psychic)",
+        "text": "While one or more friendly Legiones Daemonica or Shadow Legion units are within 6\" of this model, every attack by those units re-rolls a Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Be'lakor",
+        "ruleId": "ab_qhz9g8zg"
+      },
+      {
+        "id": "unit:be lakor:shadow lord aura psychic:standing:fight",
+        "name": "Shadow Lord (Aura, Psychic)",
+        "text": "While one or more friendly Legiones Daemonica or Shadow Legion units are within 6\" of this model, every attack by those units re-rolls a Hit roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Be'lakor",
+        "ruleId": "ab_qhz9g8zg"
+      }
+    ],
+    "beasts of nurgle": [
+      {
+        "id": "unit:beasts of nurgle:grotesque regeneration:standing",
+        "name": "Grotesque Regeneration",
+        "text": "At the end of each phase, every Beasts of Nurgle model in this unit that has lost any wounds without being destroyed regains every lost wound.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Beasts of Nurgle",
+        "ruleId": "ab_mrg6jxwv"
+      },
+      {
+        "id": "unit:beasts of nurgle:grotesque regeneration:standing:movement",
+        "name": "Grotesque Regeneration",
+        "text": "At the end of each phase, every Beasts of Nurgle model in this unit that has lost any wounds without being destroyed regains every lost wound.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Beasts of Nurgle",
+        "ruleId": "ab_mrg6jxwv"
+      },
+      {
+        "id": "unit:beasts of nurgle:grotesque regeneration:standing:shooting",
+        "name": "Grotesque Regeneration",
+        "text": "At the end of each phase, every Beasts of Nurgle model in this unit that has lost any wounds without being destroyed regains every lost wound.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Beasts of Nurgle",
+        "ruleId": "ab_mrg6jxwv"
+      },
+      {
+        "id": "unit:beasts of nurgle:grotesque regeneration:standing:charge",
+        "name": "Grotesque Regeneration",
+        "text": "At the end of each phase, every Beasts of Nurgle model in this unit that has lost any wounds without being destroyed regains every lost wound.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Beasts of Nurgle",
+        "ruleId": "ab_mrg6jxwv"
+      },
+      {
+        "id": "unit:beasts of nurgle:grotesque regeneration:standing:fight",
+        "name": "Grotesque Regeneration",
+        "text": "At the end of each phase, every Beasts of Nurgle model in this unit that has lost any wounds without being destroyed regains every lost wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Beasts of Nurgle",
+        "ruleId": "ab_mrg6jxwv"
+      }
+    ],
+    "bloodcrushers": [
+      {
+        "id": "unit:bloodcrushers:brass stampede",
+        "name": "Brass Stampede",
+        "text": "Each time this unit ends a Charge move, one enemy unit within Engagement Range of it is picked, and one D6 rolled per model in this unit: every 4+ costs that enemy unit D3 mortal wounds.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bloodcrushers",
+        "ruleId": "ab_rr6j4783"
+      },
+      {
+        "id": "unit:bloodcrushers:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bloodcrushers",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "bloodletters": [
+      {
+        "id": "unit:bloodletters:bane of cowards",
+        "name": "Bane of Cowards",
+        "text": "Whenever an enemy unit (excluding Monsters and Vehicles) Falls Back while in Engagement Range of one or more of your units that have this ability, every model in that enemy unit has to take a Desperate Escape test, and if that enemy unit is Battle-shocked, 1 is subtracted from each of those tests.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Bloodletters",
+        "ruleId": "ab_x8hz9tdv"
+      },
+      {
+        "id": "unit:bloodletters:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bloodletters",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "bloodmaster": [
+      {
+        "id": "unit:bloodmaster:bloodmaster:standing",
+        "name": "Bloodmaster",
+        "text": "While this model leads a unit, that unit's attacks get +1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bloodmaster",
+        "ruleId": "ab_v35yfx96"
+      },
+      {
+        "id": "unit:bloodmaster:bloodmaster:standing:fight",
+        "name": "Bloodmaster",
+        "text": "While this model leads a unit, that unit's attacks get +1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Bloodmaster",
+        "ruleId": "ab_v35yfx96"
+      },
+      {
+        "id": "unit:bloodmaster:a gory path:standing",
+        "name": "A Gory Path",
+        "text": "Whenever this model's unit Consolidates, 6\" rather than 3\" is how far it can move.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Bloodmaster",
+        "ruleId": "ab_hfwqczzx"
+      }
+    ],
+    "bloodthirster": [
+      {
+        "id": "unit:bloodthirster:daemon lord of khorne aura:standing",
+        "name": "Daemon Lord of Khorne (Aura)",
+        "text": "Melee attacks made by a friendly Khorne Legiones Daemonica unit within 6\" of this model add 1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Bloodthirster",
+        "ruleId": "ab_342v84hc"
+      },
+      {
+        "id": "unit:bloodthirster:relentless carnage",
+        "name": "Relentless Carnage",
+        "text": "At the end of the Fight phase, one enemy unit within Engagement Range of this model can be picked and eight D6 rolled: every 4+ costs that unit 1 mortal wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Bloodthirster",
+        "ruleId": "ab_3mkws92y"
+      }
+    ],
+    "blue horrors": [
+      {
+        "id": "unit:blue horrors:split:standing",
+        "name": "Split",
+        "text": "Whenever a Blue Horror model of this unit is destroyed, roll one D6 for it once the attacking unit's attacks are all resolved, so long as this unit itself is not destroyed: a 4+ adds one Brimstone Horror model to this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Blue Horrors",
+        "ruleId": "ab_pjcxkm28"
+      },
+      {
+        "id": "unit:blue horrors:split:standing:fight",
+        "name": "Split",
+        "text": "Whenever a Blue Horror model of this unit is destroyed, roll one D6 for it once the attacking unit's attacks are all resolved, so long as this unit itself is not destroyed: a 4+ adds one Brimstone Horror model to this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Blue Horrors",
+        "ruleId": "ab_pjcxkm28"
+      },
+      {
+        "id": "unit:blue horrors:sullen malevolence aura:standing",
+        "name": "Sullen Malevolence (Aura)",
+        "text": "While one or more Blue Horror models are in this unit, the Leadership characteristic of models in each enemy unit within 6\" of it is worsened by 1.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Blue Horrors",
+        "ruleId": "ab_7v8gxz3y"
+      },
+      {
+        "id": "unit:blue horrors:exploding horrors",
+        "name": "Exploding Horrors",
+        "text": "Each time this unit is selected to fight, one enemy unit within Engagement Range of it can be picked, along with one or more Brimstone Horror models in this unit. Roll one D6 for each Brimstone Horror model picked: a 4+ destroys that model and costs the enemy unit 1 mortal wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Blue Horrors",
+        "ruleId": "ab_wxz7py3k"
+      }
+    ],
+    "burning chariot": [
+      {
+        "id": "unit:burning chariot:eldritch flames psychic",
+        "name": "Eldritch Flames (Psychic)",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit that one or more of its shots hit: until the end of the phase, it cannot have the Benefit of Cover.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Burning Chariot",
+        "ruleId": "ab_qvjq853z"
+      }
+    ],
+    "changecaster": [
+      {
+        "id": "unit:changecaster:changecaster:standing",
+        "name": "Changecaster",
+        "text": "While this model leads a unit, that unit's ranged weapons gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Changecaster",
+        "ruleId": "ab_jcbcp3bz"
+      },
+      {
+        "id": "unit:changecaster:storm of mutating sorcery psychic",
+        "name": "Storm of Mutating Sorcery (Psychic)",
+        "text": "Once this model's shooting in your Shooting phase is done, one enemy Infantry unit that one or more of its shots hit must take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Changecaster",
+        "ruleId": "ab_6ybzzxj2"
+      }
+    ],
+    "contorted epitome": [
+      {
+        "id": "unit:contorted epitome:horrible fascination psychic",
+        "name": "Horrible Fascination (Psychic)",
+        "text": "At the start of your opponent's Shooting phase, one PSYKER model of yours that has this ability can use it to pick one enemy unit that is within 12\" of that PSYKER model and visible to it. Roll one D6: a 1 means that PSYKER model suffers D3 mortal wounds; a 2-5 means that, until the end of the phase, every attack by that enemy unit's models has 1 subtracted from its Hit roll; a 6 means that enemy unit is not eligible to shoot this phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Contorted Epitome",
+        "ruleId": "ab_y8s8qt3n"
+      }
+    ],
+    "daemon prince of chaos": [
+      {
+        "id": "unit:daemon prince of chaos:prince of darkness aura:standing",
+        "name": "Prince of Darkness (Aura)",
+        "text": "Friendly LEGIONES DAEMONICA units within 6\" of this unit are shrouded:\n• As an enemy unit is picked to shoot, your shrouded units over 12\" from it gain Stealth until it has finished shooting.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemon Prince of Chaos",
+        "ruleId": "ab_2tv4qzdv"
+      },
+      {
+        "id": "unit:daemon prince of chaos:unholy vigour",
+        "name": "Unholy Vigour",
+        "text": "Once per battle, as any phase starts, you may call on this ability for this model, granting it a 3+ invulnerable save until the end of that phase.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemon Prince of Chaos",
+        "ruleId": "ab_dcb88djw",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of chaos:unholy vigour:movement",
+        "name": "Unholy Vigour",
+        "text": "Once per battle, as any phase starts, you may call on this ability for this model, granting it a 3+ invulnerable save until the end of that phase.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemon Prince of Chaos",
+        "ruleId": "ab_dcb88djw",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of chaos:unholy vigour:shooting",
+        "name": "Unholy Vigour",
+        "text": "Once per battle, as any phase starts, you may call on this ability for this model, granting it a 3+ invulnerable save until the end of that phase.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemon Prince of Chaos",
+        "ruleId": "ab_dcb88djw",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of chaos:unholy vigour:charge",
+        "name": "Unholy Vigour",
+        "text": "Once per battle, as any phase starts, you may call on this ability for this model, granting it a 3+ invulnerable save until the end of that phase.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemon Prince of Chaos",
+        "ruleId": "ab_dcb88djw",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of chaos:unholy vigour:fight",
+        "name": "Unholy Vigour",
+        "text": "Once per battle, as any phase starts, you may call on this ability for this model, granting it a 3+ invulnerable save until the end of that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemon Prince of Chaos",
+        "ruleId": "ab_dcb88djw",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "daemon prince of chaos with wings": [
+      {
+        "id": "unit:daemon prince of chaos with wings:malefic destruction",
+        "name": "Malefic Destruction",
+        "text": "Once per battle, at the start of the Fight phase, this ability can be used. If it is, add 3 to the Attacks characteristic of this model's hellforged weapons until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemon Prince of Chaos with Wings",
+        "ruleId": "ab_56t46jk6",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of chaos with wings:harbinger of death",
+        "name": "Harbinger of Death",
+        "text": "As this model is chosen to fight, give its hellforged weapons one of these abilities for the rest of the phase:\n• [LETHAL HITS]\n• [PRECISION]\n• [SUSTAINED HITS 1]",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Chaos with Wings",
+        "ruleId": "ab_6m423q3b"
+      }
+    ],
+    "daemonettes": [
+      {
+        "id": "unit:daemonettes:horrifying beauty",
+        "name": "Horrifying Beauty",
+        "text": "At the start of the Fight phase, every enemy unit within Engagement Range of one or more of your units that have this ability must take a Battle-shock test, with 1 subtracted from the result if that unit is Below Half-strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemonettes",
+        "ruleId": "ab_fxfgyctw"
+      },
+      {
+        "id": "unit:daemonettes:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemonettes",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "exalted flamer": [
+      {
+        "id": "unit:exalted flamer:blazing warpfire psychic:standing",
+        "name": "Blazing Warpfire (Psychic)",
+        "text": "While this model leads a unit, ranged weapons equipped by models in that unit gain the [ASSAULT] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Exalted Flamer",
+        "ruleId": "ab_cktsvtwf"
+      },
+      {
+        "id": "unit:exalted flamer:flames of change psychic",
+        "name": "Flames of Change (Psychic)",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit (excluding MONSTERS and VEHICLES) that one or more of its shots hit, then roll one D6: a 4+ means that unit is aflame until the end of your opponent's next turn. An aflame unit has 2\" subtracted from its Move characteristic and 2 from any Charge roll or Advance roll made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Exalted Flamer",
+        "ruleId": "ab_92h4tyz9"
+      }
+    ],
+    "fateskimmer": [
+      {
+        "id": "unit:fateskimmer:fateskimmer:standing",
+        "name": "Fateskimmer",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fateskimmer",
+        "ruleId": "ab_4w7zk52c"
+      },
+      {
+        "id": "unit:fateskimmer:rider of the immaterial winds:standing",
+        "name": "Rider of the Immaterial Winds",
+        "text": "Once per battle, at the end of your opponent's turn, this model's unit can leave the battlefield for Strategic Reserves, provided it is not within Engagement Range of any enemy units.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fateskimmer",
+        "ruleId": "ab_xqhx75bb",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "feculent gnarlmaw": [
+      {
+        "id": "unit:feculent gnarlmaw:diseased cover:standing",
+        "name": "Diseased Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Feculent Gnarlmaw",
+        "ruleId": "ab_8t8mvzd8"
+      }
+    ],
+    "fiends": [
+      {
+        "id": "unit:fiends:soporific musk",
+        "name": "Soporific Musk",
+        "text": "Whenever an enemy unit (excluding Monsters and Vehicles) Falls Back while in Engagement Range of one or more of your units that have this ability, every model in that enemy unit has to take a Desperate Escape test, and if that enemy unit is Battle-shocked, 1 is subtracted from each of those tests.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fiends",
+        "ruleId": "ab_p38r7fr7"
+      }
+    ],
+    "flamers": [
+      {
+        "id": "unit:flamers:bounding leaps:standing",
+        "name": "Bounding Leaps",
+        "text": "In a turn in which it Fell Back, this unit remains eligible to shoot.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Flamers",
+        "ruleId": "ab_25crgncy"
+      },
+      {
+        "id": "unit:flamers:bounding leaps:standing:shooting",
+        "name": "Bounding Leaps",
+        "text": "In a turn in which it Fell Back, this unit remains eligible to shoot.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Flamers",
+        "ruleId": "ab_25crgncy"
+      }
+    ],
+    "flesh hounds": [
+      {
+        "id": "unit:flesh hounds:hunters from the warp:standing",
+        "name": "Hunters from the Warp",
+        "text": "At the end of your opponent’s turn, this unit can leave the battlefield for Strategic Reserves, provided it is not within Engagement Range of any enemy units.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Flesh Hounds",
+        "ruleId": "ab_22yt55xy"
+      },
+      {
+        "id": "unit:flesh hounds:collar of khorne:standing",
+        "name": "Collar of Khorne",
+        "text": "The equipped model gets Feel No Pain 3+, but only against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Flesh Hounds",
+        "ruleId": "ab_w6gmbsks"
+      }
+    ],
+    "fluxmaster": [
+      {
+        "id": "unit:fluxmaster:fluxmaster:defence",
+        "name": "Fluxmaster",
+        "text": "• This unit has Stealth.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fluxmaster",
+        "ruleId": "ab_5hxvr2sr"
+      },
+      {
+        "id": "unit:fluxmaster:fluxmaster:defence:fight",
+        "name": "Fluxmaster",
+        "text": "• This unit has Stealth.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fluxmaster",
+        "ruleId": "ab_5hxvr2sr"
+      }
+    ],
+    "furies": [
+      {
+        "id": "unit:furies:prey on the weak:standing",
+        "name": "Prey on the Weak",
+        "text": "Add 1 to the Wound roll each time this model makes an attack targeting a Battle-shocked enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Furies",
+        "ruleId": "ab_xff5s9kk"
+      }
+    ],
+    "giant chaos spawn": [
+      {
+        "id": "unit:giant chaos spawn:regenerating monstrosity",
+        "name": "Regenerating Monstrosity",
+        "text": "At the start of each player's Command phase, up to D3 of this model's lost wounds come back.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Giant Chaos Spawn",
+        "ruleId": "ab_qw2tstwd"
+      },
+      {
+        "id": "unit:giant chaos spawn:daemonic allegiance:standing",
+        "name": "Daemonic Allegiance",
+        "text": "When you muster your army, give this model one of these keywords, which it keeps, with the modifier listed, for the whole battle: Khorne (its melee weapons add 2 to their Strength), Tzeentch (it has a 4+ invulnerable save), Nurgle (it adds 1 to its Toughness), Slaanesh (it adds 2\" to its Move). Some of this model's rules work only while it has a certain keyword.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Giant Chaos Spawn",
+        "ruleId": "ab_8gp764x6"
+      },
+      {
+        "id": "unit:giant chaos spawn:creature of khorne:standing",
+        "name": "Creature of Khorne",
+        "text": "With the KHORNE keyword, this model's melee weapons have +2 Strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Giant Chaos Spawn",
+        "ruleId": "ab_y5dwwtcd"
+      }
+    ],
+    "great unclean one": [
+      {
+        "id": "unit:great unclean one:nurgle s rot psychic",
+        "name": "Nurgle’s Rot (Psychic)",
+        "text": "When your Movement phase ends, you can pick one enemy unit within 12\" of this model: you subtract 1 from the Toughness characteristic of that unit's models until the start of your next Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Great Unclean One",
+        "ruleId": "ab_sdxkdmtm"
+      },
+      {
+        "id": "unit:great unclean one:reverberating summons:standing",
+        "name": "Reverberating Summons",
+        "text": "Whenever this weapon destroys a model, one friendly Plaguebearers unit within 12\" of the equipped model can be picked, and 1 of its destroyed Plaguebearer models returned to it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Great Unclean One",
+        "ruleId": "ab_2yfcnsy9"
+      },
+      {
+        "id": "unit:great unclean one:reverberating summons:standing:fight",
+        "name": "Reverberating Summons",
+        "text": "Whenever this weapon destroys a model, one friendly Plaguebearers unit within 12\" of the equipped model can be picked, and 1 of its destroyed Plaguebearer models returned to it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Great Unclean One",
+        "ruleId": "ab_2yfcnsy9"
+      }
+    ],
+    "hellflayers": [
+      {
+        "id": "unit:hellflayers:cutting down the foe:standing",
+        "name": "Cutting Down the Foe",
+        "text": "In a turn this unit made a Charge move, each melee attack made by a model in the unit improves its Strength and Damage characteristics by 1.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hellflayers",
+        "ruleId": "ab_gzfm7463"
+      }
+    ],
+    "herald of slaanesh on steed of slaanesh": [
+      {
+        "id": "unit:herald of slaanesh on steed of slaanesh:lethal caress:standing",
+        "name": "Lethal Caress",
+        "text": "While this model leads a unit, improve by 1 the Armour Penetration characteristic of melee weapons equipped by models in that unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Herald of Slaanesh on Steed of Slaanesh",
+        "ruleId": "ab_6b542g5g"
+      },
+      {
+        "id": "unit:herald of slaanesh on steed of slaanesh:symphony of pain psychic",
+        "name": "Symphony of Pain (Psychic)",
+        "text": "When your Movement phase ends, you can pick one enemy unit within 12\" of this model that is Battle-shocked. Until the turn ends, attacks made by SLAANESH LEGIONES DAEMONICA models from your army against that unit can re-roll the Hit roll and the Wound roll.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Herald of Slaanesh on Steed of Slaanesh",
+        "ruleId": "ab_nkp7mxvg"
+      }
+    ],
+    "horticulous slimux": [
+      {
+        "id": "unit:horticulous slimux:beast handler:standing",
+        "name": "Beast Handler",
+        "text": "While this model leads a unit, Charge rolls made for that unit can be re-rolled. Once per battle, the Heroic Intervention Stratagem can target this unit however many other uses of it there have been this phase. When it does:\n• That use costs 1CP less.\n• Other units can still be targeted with it this phase.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Horticulous Slimux",
+        "ruleId": "ab_ybxmkph4",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:horticulous slimux:seed the garden of nurgle:standing",
+        "name": "Seed the Garden of Nurgle",
+        "text": "At the end of your Movement phase, if one AREA TERRAIN feature holds this model, that AREA TERRAIN feature counts, for the rest of the battle, as part of your army's Shadow of Chaos.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Horticulous Slimux",
+        "ruleId": "ab_mb3zgtv9"
+      }
+    ],
+    "infernal enrapturess": [
+      {
+        "id": "unit:infernal enrapturess:harmonic alignment:standing",
+        "name": "Harmonic Alignment",
+        "text": "While this model leads a unit, D3 destroyed Bodyguard models can be returned to that unit in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Infernal Enrapturess",
+        "ruleId": "ab_skbb3xn6"
+      },
+      {
+        "id": "unit:infernal enrapturess:discordant disruption aura:standing",
+        "name": "Discordant Disruption (Aura)",
+        "text": "An enemy Psyker unit 12\" or less from this model has [HAZARDOUS] on its Psychic weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Infernal Enrapturess",
+        "ruleId": "ab_mjr7bk4m"
+      },
+      {
+        "id": "unit:infernal enrapturess:discordant disruption aura:standing:fight",
+        "name": "Discordant Disruption (Aura)",
+        "text": "An enemy Psyker unit 12\" or less from this model has [HAZARDOUS] on its Psychic weapons.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Infernal Enrapturess",
+        "ruleId": "ab_mjr7bk4m"
+      }
+    ],
+    "kairos fateweaver": [
+      {
+        "id": "unit:kairos fateweaver:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kairos Fateweaver",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kairos fateweaver:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kairos Fateweaver",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kairos fateweaver:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kairos Fateweaver",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kairos fateweaver:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kairos Fateweaver",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kairos fateweaver:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kairos Fateweaver",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "karanak": [
+      {
+        "id": "unit:karanak:pack leader:standing",
+        "name": "Pack Leader",
+        "text": "While this model leads a unit, that unit can re-roll its Advance and Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Karanak",
+        "ruleId": "ab_5cr5dcpx"
+      },
+      {
+        "id": "unit:karanak:pack leader:standing:charge",
+        "name": "Pack Leader",
+        "text": "While this model leads a unit, that unit can re-roll its Advance and Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Karanak",
+        "ruleId": "ab_5cr5dcpx"
+      },
+      {
+        "id": "unit:karanak:prey of the blood god",
+        "name": "Prey of the Blood God",
+        "text": "At the start of the first battle round, pick one enemy unit as this model's prey. Whenever a model of this model's unit makes a melee attack targeting the prey, you can re-roll its Wound roll. Whenever the prey is destroyed, pick one new enemy unit as this model's prey.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Karanak",
+        "ruleId": "ab_wp2qyrgh"
+      },
+      {
+        "id": "unit:karanak:brass collar of bloody vengeance:standing",
+        "name": "Brass Collar of Bloody Vengeance",
+        "text": "The equipped model has the Feel No Pain 3+ ability against mortal wounds and against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Karanak",
+        "ruleId": "ab_8bp4p87j"
+      }
+    ],
+    "keeper of secrets": [
+      {
+        "id": "unit:keeper of secrets:daemon lord of slaanesh aura:standing",
+        "name": "Daemon Lord of Slaanesh (Aura)",
+        "text": "Melee attacks made by a friendly Slaanesh Legiones Daemonica unit within 6\" of this model improve their Armour Penetration by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Keeper of Secrets",
+        "ruleId": "ab_vnnq5h5y"
+      },
+      {
+        "id": "unit:keeper of secrets:mesmerising form:defence",
+        "name": "Mesmerising Form",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Keeper of Secrets",
+        "ruleId": "ab_zf2rtx3d"
+      },
+      {
+        "id": "unit:keeper of secrets:mesmerising form:defence:fight",
+        "name": "Mesmerising Form",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Keeper of Secrets",
+        "ruleId": "ab_zf2rtx3d"
+      }
+    ],
+    "lord of change": [
+      {
+        "id": "unit:lord of change:daemon lord of tzeentch aura:standing",
+        "name": "Daemon Lord of Tzeentch (Aura)",
+        "text": "Ranged attacks made by a friendly TZEENTCH LEGIONES DAEMONICA unit within 6\" of this model have +1 Strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord of Change",
+        "ruleId": "ab_tsrq45vq"
+      },
+      {
+        "id": "unit:lord of change:master of magicks psychic",
+        "name": "Master of Magicks (Psychic)",
+        "text": "In your Shooting phase, select one of [Ignores Cover], [Lethal Hits] or [Sustained Hits D3] for this model's Bolt of Change to have until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord of Change",
+        "ruleId": "ab_dv5wwyc6"
+      }
+    ],
+    "nurglings": [
+      {
+        "id": "unit:nurglings:mischief makers aura:standing",
+        "name": "Mischief Makers (Aura)",
+        "text": "Whenever an enemy unit (excluding Titanic units) is selected to fight while within Engagement Range of one or more units with this ability, subtract 1 from the Hit roll of each melee attack made by a model in that enemy unit until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nurglings",
+        "ruleId": "ab_qvqd93sd"
+      }
+    ],
+    "pink horrors": [
+      {
+        "id": "unit:pink horrors:split:standing",
+        "name": "Split",
+        "text": "Whenever a Pink Horror or Blue Horror model in this unit is destroyed, roll one D6 for it once the attacking unit's attacks are all resolved, provided this unit is not destroyed. On a 4+: a Pink Horror adds two Blue Horror models to this unit, and a Blue Horror adds one Brimstone Horror model to this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Pink Horrors",
+        "ruleId": "ab_fq8gxn7b"
+      },
+      {
+        "id": "unit:pink horrors:split:standing:fight",
+        "name": "Split",
+        "text": "Whenever a Pink Horror or Blue Horror model in this unit is destroyed, roll one D6 for it once the attacking unit's attacks are all resolved, provided this unit is not destroyed. On a 4+: a Pink Horror adds two Blue Horror models to this unit, and a Blue Horror adds one Brimstone Horror model to this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Pink Horrors",
+        "ruleId": "ab_fq8gxn7b"
+      },
+      {
+        "id": "unit:pink horrors:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pink Horrors",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "plague drones": [
+      {
+        "id": "unit:plague drones:death s heads",
+        "name": "Death’s Heads",
+        "text": "When this unit has shot in your Shooting phase, choose one enemy unit it hit at least once. Until the turn ends, attacks made by friendly NURGLE LEGIONES DAEMONICA units can re-roll the Wound roll against that unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Plague Drones",
+        "ruleId": "ab_sytw9cpd"
+      },
+      {
+        "id": "unit:plague drones:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Plague Drones",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "plague toads": [
+      {
+        "id": "unit:plague toads:pouncing leap",
+        "name": "Pouncing Leap",
+        "text": "The Heroic Intervention Stratagem can target this unit regardless of any other uses of it this phase. When it does:\n• That use costs 1CP less.\n• That use doesn't stop other units being targeted with it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Plague Toads",
+        "ruleId": "ab_d3khw4xq"
+      }
+    ],
+    "plaguebearers": [
+      {
+        "id": "unit:plaguebearers:infected outbreak",
+        "name": "Infected Outbreak",
+        "text": "At the end of your Command phase, an objective marker you control that this unit is within range of stays yours until your opponent takes it over at the start or end of a turn, even while none of your models are in range of it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Plaguebearers",
+        "ruleId": "ab_rdxj9pz4"
+      },
+      {
+        "id": "unit:plaguebearers:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Plaguebearers",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "pox riders": [
+      {
+        "id": "unit:pox riders:bounding assault:standing",
+        "name": "Bounding Assault",
+        "text": "Whenever this unit ends a Charge move, Pox Rider plagueswords equipped by models in it have the [LANCE] ability until the end of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pox Riders",
+        "ruleId": "ab_kw7rjrcr"
+      },
+      {
+        "id": "unit:pox riders:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pox Riders",
+        "battlegear": "Instrument of Chaos",
+        "ruleId": "ab_vv2fsjcp"
+      }
+    ],
+    "poxbringer": [
+      {
+        "id": "unit:poxbringer:poxbringer:standing",
+        "name": "Poxbringer",
+        "text": "While this model leads a unit, each successful unmodified Hit roll of 5+ scores a Critical Hit for the attacks of that unit's models.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Poxbringer",
+        "ruleId": "ab_qww3bbhb"
+      },
+      {
+        "id": "unit:poxbringer:poxbringer:standing:fight",
+        "name": "Poxbringer",
+        "text": "While this model leads a unit, each successful unmodified Hit roll of 5+ scores a Critical Hit for the attacks of that unit's models.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Poxbringer",
+        "ruleId": "ab_qww3bbhb"
+      },
+      {
+        "id": "unit:poxbringer:feculent despair aura psychic:standing",
+        "name": "Feculent Despair (Aura, Psychic)",
+        "text": "Each Battle-shock test for an enemy unit within 6\" of this model has 1 subtracted from it.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Poxbringer",
+        "ruleId": "ab_hnvf9mhj"
+      }
+    ],
+    "rendmaster on blood throne": [
+      {
+        "id": "unit:rendmaster on blood throne:blood throne",
+        "name": "Blood Throne",
+        "text": "When the Fight phase starts, choose one enemy unit this model can see within 18\". For the rest of that phase, whenever a friendly KHORNE LEGIONES DAEMONICA unit makes an attack targeting the chosen unit, improve its Strength, Armour Penetration and Damage by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Rendmaster on Blood Throne",
+        "ruleId": "ab_9bw4mps3"
+      },
+      {
+        "id": "unit:rendmaster on blood throne:champion slayer",
+        "name": "Champion Slayer",
+        "text": "Each time this model makes a melee attack targeting a CHARACTER or MONSTER unit, you can re-roll its Wound roll. Whenever this model destroys an enemy CHARACTER or MONSTER unit, up to D6 of its lost wounds come back.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Rendmaster on Blood Throne",
+        "ruleId": "ab_52hqzmnx"
+      }
+    ],
+    "rotigus": [
+      {
+        "id": "unit:rotigus:virulent blessing psychic",
+        "name": "Virulent Blessing (Psychic)",
+        "text": "When the Fight phase starts, you can pick one enemy unit within 24\" of this model that is visible to it. Until the end of the phase, whenever a model in that unit is allocated an attack made by a NURGLE LEGIONES DAEMONICA model, you add 1 to that attack's Damage characteristic.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Rotigus",
+        "ruleId": "ab_2g94c4pj"
+      },
+      {
+        "id": "unit:rotigus:deluge of nurgle aura:standing",
+        "name": "Deluge of Nurgle (Aura)",
+        "text": "Models in an enemy unit within 6\" of this model have 2 subtracted from their Move characteristic and 1 from their Objective Control characteristic.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Rotigus",
+        "ruleId": "ab_n9zr3rmf"
+      }
+    ],
+    "scabeiathrax the bloated": [
+      {
+        "id": "unit:scabeiathrax the bloated:emissary of the plague god aura:standing",
+        "name": "Emissary of the Plague God (Aura)",
+        "text": "While a friendly NURGLE LEGIONES DAEMONICA unit is within 6\" of this model, Battle-shock tests taken for that unit can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scabeiathrax the Bloated",
+        "ruleId": "ab_mv34gmq9"
+      },
+      {
+        "id": "unit:scabeiathrax the bloated:nurgle s rot psychic",
+        "name": "Nurgle’s Rot (Psychic)",
+        "text": "When your Movement phase ends, you can pick one enemy unit within 12\" of this model: you subtract 1 from the Toughness characteristic of that unit's models until the start of your next Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Scabeiathrax the Bloated",
+        "ruleId": "ab_sdxkdmtm"
+      }
+    ],
+    "screamers": [
+      {
+        "id": "unit:screamers:slashing dive",
+        "name": "Slashing Dive",
+        "text": "After this unit ends a Normal move in your Movement phase, one enemy unit it passed over during that move can be picked, and one D6 rolled per model in this unit: every 4+ costs that unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Screamers",
+        "ruleId": "ab_yprw2gt8"
+      }
+    ],
+    "seekers": [
+      {
+        "id": "unit:seekers:unholy speed:standing",
+        "name": "Unholy Speed",
+        "text": "This unit's Advance rolls and Charge rolls can be re-rolled.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Seekers",
+        "ruleId": "ab_5t6y3tcb"
+      },
+      {
+        "id": "unit:seekers:unholy speed:standing:charge",
+        "name": "Unholy Speed",
+        "text": "This unit's Advance rolls and Charge rolls can be re-rolled.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Seekers",
+        "ruleId": "ab_5t6y3tcb"
+      },
+      {
+        "id": "unit:seekers:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Seekers",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "shalaxi helbane": [
+      {
+        "id": "unit:shalaxi helbane:no prey can evade:standing",
+        "name": "No Prey Can Evade",
+        "text": "This model may re-roll its Advance rolls and its Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shalaxi Helbane",
+        "ruleId": "ab_vnsbv33b"
+      },
+      {
+        "id": "unit:shalaxi helbane:no prey can evade:standing:charge",
+        "name": "No Prey Can Evade",
+        "text": "This model may re-roll its Advance rolls and its Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shalaxi Helbane",
+        "ruleId": "ab_vnsbv33b"
+      },
+      {
+        "id": "unit:shalaxi helbane:monarch of the hunt",
+        "name": "Monarch of the Hunt",
+        "text": "At the start of the first battle round, pick one enemy unit as this model's quarry. Each time this model makes a melee attack targeting its quarry, you can re-roll its Hit roll and its Wound roll. Whenever the quarry is destroyed, pick one new enemy unit as this model's quarry.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Shalaxi Helbane",
+        "ruleId": "ab_7tw75mk6"
+      }
+    ],
+    "skarbrand": [
+      {
+        "id": "unit:skarbrand:rage embodied aura:standing",
+        "name": "Rage Embodied (Aura)",
+        "text": "Each friendly Khorne Legiones Daemonica unit within 6\" of this model has +1 Attacks on the melee weapons its models carry.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skarbrand",
+        "ruleId": "ab_66jt7svj"
+      },
+      {
+        "id": "unit:skarbrand:murderlust",
+        "name": "Murderlust",
+        "text": "Even in a turn in which it Advanced, this unit is eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skarbrand",
+        "ruleId": "ab_gs5kb8sh"
+      }
+    ],
+    "skull altar": [
+      {
+        "id": "unit:skull altar:shadow of khorne aura",
+        "name": "Shadow of Khorne (Aura)",
+        "text": "The battlefield within 6\" of this FORTIFICATION counts as within your army's Shadow of Chaos. Also, while a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this Fortification, Battle-shock tests taken for that unit can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skull Altar",
+        "ruleId": "ab_3czmq9s7"
+      },
+      {
+        "id": "unit:skull altar:cover:standing",
+        "name": "Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Skull Altar",
+        "ruleId": "ab_qy7399mn"
+      }
+    ],
+    "skull cannon": [
+      {
+        "id": "unit:skull cannon:skulls of the fallen",
+        "name": "Skulls of the Fallen",
+        "text": "After this model shoots in your Shooting phase, one enemy unit that one or more of its attacks struck takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skull Cannon",
+        "ruleId": "ab_49qq6859"
+      }
+    ],
+    "skullmaster": [
+      {
+        "id": "unit:skullmaster:skullmaster s fury:standing",
+        "name": "Skullmaster’s Fury",
+        "text": "While this model leads a unit, whenever that unit ends a Charge move, Juggernaut's bladed horns equipped by models in that unit gain [DEVASTATING WOUNDS] until the end of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skullmaster",
+        "ruleId": "ab_bgbrygm8"
+      },
+      {
+        "id": "unit:skullmaster:devastating charge",
+        "name": "Devastating Charge",
+        "text": "As soon as this model's unit completes a Charge move, every enemy unit it is within Engagement Range of takes a Battle-shock test.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skullmaster",
+        "ruleId": "ab_p7vj42ts"
+      }
+    ],
+    "skulltaker": [
+      {
+        "id": "unit:skulltaker:lord of decapitations:standing",
+        "name": "Lord of Decapitations",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [DEVASTATING WOUNDS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skulltaker",
+        "ruleId": "ab_vf9md8m2"
+      }
+    ],
+    "sloppity bilepiper": [
+      {
+        "id": "unit:sloppity bilepiper:jolly gutpipes:standing",
+        "name": "Jolly Gutpipes",
+        "text": "While this model leads a unit, add 1 to the Move characteristic of that unit's models. Advance rolls made for that unit can also be re-rolled.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sloppity Bilepiper",
+        "ruleId": "ab_tb6xk82x"
+      },
+      {
+        "id": "unit:sloppity bilepiper:disease of mirth aura",
+        "name": "Disease of Mirth (Aura)",
+        "text": "As the Fight phase begins, every enemy unit within 6\" of this model takes a Battle-shock test, unless it is a Monster or Vehicle unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Sloppity Bilepiper",
+        "ruleId": "ab_b3428q84"
+      }
+    ],
+    "soul grinder": [
+      {
+        "id": "unit:soul grinder:scuttling walker:standing",
+        "name": "Scuttling Walker",
+        "text": "When it makes a Normal or Advance move, this model can cross friendly Monster and Vehicle models, and any terrain feature 4\" tall or less, as if they were not there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Soul Grinder",
+        "ruleId": "ab_zhbtkxpv"
+      }
+    ],
+    "spined chaos beast": [
+      {
+        "id": "unit:spined chaos beast:warp spines",
+        "name": "Warp Spines",
+        "text": "Each time this model ends a Charge move, pick one enemy unit within Engagement Range of it and roll one D6. A 2-3 deals it D3 mortal wounds, a 4-5 deals it 3 mortal wounds and a 6 deals it D3+3 mortal wounds.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spined Chaos Beast",
+        "ruleId": "ab_x4p2r6b7"
+      },
+      {
+        "id": "unit:spined chaos beast:daemonic allegiance:standing",
+        "name": "Daemonic Allegiance",
+        "text": "When you muster your army, give this model one of these keywords, which it keeps, with the modifier listed, for the whole battle: Khorne (its melee weapons add 2 to their Strength), Tzeentch (it has a 4+ invulnerable save), Nurgle (it adds 1 to its Toughness), Slaanesh (it adds 2\" to its Move). Some of this model's rules work only while it has a certain keyword.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Spined Chaos Beast",
+        "ruleId": "ab_8gp764x6"
+      },
+      {
+        "id": "unit:spined chaos beast:creature of khorne:standing",
+        "name": "Creature of Khorne",
+        "text": "With the KHORNE keyword, this model's melee weapons have +2 Strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Spined Chaos Beast",
+        "ruleId": "ab_y5dwwtcd"
+      }
+    ],
+    "spoilpox scrivener": [
+      {
+        "id": "unit:spoilpox scrivener:keep counting:standing",
+        "name": "Keep Counting!",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [SUSTAINED HITS 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Spoilpox Scrivener",
+        "ruleId": "ab_zx7rwfx6"
+      }
+    ],
+    "syll esske": [
+      {
+        "id": "unit:syll esske:prince of slaanesh:standing",
+        "name": "Prince of Slaanesh",
+        "text": "While this model leads a unit, the melee attacks of that unit's models score a Critical Wound on any successful unmodified Wound roll of 5+.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Syll'esske",
+        "ruleId": "ab_5frkf676"
+      },
+      {
+        "id": "unit:syll esske:delightful agonies:standing",
+        "name": "Delightful Agonies",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Syll'esske",
+        "ruleId": "ab_3crj8vj7"
+      },
+      {
+        "id": "unit:syll esske:delightful agonies:standing:fight",
+        "name": "Delightful Agonies",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Syll'esske",
+        "ruleId": "ab_3crj8vj7"
+      }
+    ],
+    "the blue scribes": [
+      {
+        "id": "unit:the blue scribes:p tarix s sorcerous syphon aura:standing",
+        "name": "P’tarix’s Sorcerous Syphon (Aura)",
+        "text": "Each Psychic Attack made by a model in an enemy unit within 12\" of this model has 1 subtracted from the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "The Blue Scribes",
+        "ruleId": "ab_2zrj7y29"
+      },
+      {
+        "id": "unit:the blue scribes:xirat p s sorcerous barrages psychic:standing",
+        "name": "Xirat’p’s Sorcerous Barrages (Psychic)",
+        "text": "At the end of your Movement phase, roll one D6 per enemy unit within 6\" of this model: a 2-3 means that unit suffers 1 mortal wound, a 4-5 means it suffers D3 mortal wounds, and a 6 means it suffers D6 mortal wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "The Blue Scribes",
+        "ruleId": "ab_wgz4x5tq"
+      },
+      {
+        "id": "unit:the blue scribes:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "The Blue Scribes",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "the changeling": [
+      {
+        "id": "unit:the changeling:formless horror",
+        "name": "Formless Horror",
+        "text": "Each time an enemy unit wants this model as an attack's target, a Battle-shock test comes first; should that test be failed, the unit is Battle-shocked and also loses the option of targeting this model this phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "The Changeling",
+        "prompt": "reminder",
+        "ruleId": "ab_43fc7jms"
+      },
+      {
+        "id": "unit:the changeling:formless horror:fight",
+        "name": "Formless Horror",
+        "text": "Each time an enemy unit wants this model as an attack's target, a Battle-shock test comes first; should that test be failed, the unit is Battle-shocked and also loses the option of targeting this model this phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Changeling",
+        "prompt": "reminder",
+        "ruleId": "ab_43fc7jms"
+      },
+      {
+        "id": "unit:the changeling:mischief and confusion",
+        "name": "Mischief and Confusion",
+        "text": "At the start of your opponent's Shooting phase, pick one enemy unit that is within 12\" of this model and visible to it, then roll one D6: a 2-5 means that, until the end of the phase, every attack by that enemy unit's models has 1 subtracted from its Hit roll; a 6 means that enemy unit is not eligible to shoot this phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "The Changeling",
+        "ruleId": "ab_c4fxm6w3"
+      },
+      {
+        "id": "unit:the changeling:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "The Changeling",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:the changeling:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "The Changeling",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "the masque of slaanesh": [
+      {
+        "id": "unit:the masque of slaanesh:the eternal dance",
+        "name": "The Eternal Dance",
+        "text": "When the Fight phase begins, choose one enemy unit within 6\" of this model. Until that phase ends:\n• Melee attacks made by friendly SLAANESH LEGIONES DAEMONICA units have +1 to the Wound roll against that unit.\n• Melee attacks made by that unit's models get -1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "The Masque of Slaanesh",
+        "ruleId": "ab_7qyrhk68"
+      },
+      {
+        "id": "unit:the masque of slaanesh:dazzling acrobatics",
+        "name": "Dazzling Acrobatics",
+        "text": "In a turn in which it Advanced or Fell Back, this model remains eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "The Masque of Slaanesh",
+        "ruleId": "ab_6856s459"
+      },
+      {
+        "id": "unit:the masque of slaanesh:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "The Masque of Slaanesh",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "tormentbringer": [
+      {
+        "id": "unit:tormentbringer:tormentbringer aura:standing",
+        "name": "Tormentbringer (Aura)",
+        "text": "Every friendly Slaanesh Legiones Daemonica unit within 6\" of this model has [SUSTAINED HITS 1] on its melee weapons.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tormentbringer",
+        "ruleId": "ab_48pzkkk9"
+      },
+      {
+        "id": "unit:tormentbringer:hysterical frenzy:standing",
+        "name": "Hysterical Frenzy",
+        "text": "Whenever it is destroyed before it has fought this phase, a model in this model's unit stays in play long enough to fight once the attacking unit's attacks are all resolved, and only then is removed from play.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tormentbringer",
+        "ruleId": "ab_sgvcrtvs"
+      },
+      {
+        "id": "unit:tormentbringer:hysterical frenzy:standing:fight",
+        "name": "Hysterical Frenzy",
+        "text": "Whenever it is destroyed before it has fought this phase, a model in this model's unit stays in play long enough to fight once the attacking unit's attacks are all resolved, and only then is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tormentbringer",
+        "ruleId": "ab_sgvcrtvs"
+      }
+    ],
+    "tranceweaver": [
+      {
+        "id": "unit:tranceweaver:tranceweaver:standing",
+        "name": "Tranceweaver",
+        "text": "This unit's attacks:\n• Can re-roll every Hit roll of 1.\n• Or: can re-roll the whole Hit roll if their target is within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tranceweaver",
+        "ruleId": "ab_jt6rw64z"
+      },
+      {
+        "id": "unit:tranceweaver:symphony of pain psychic",
+        "name": "Symphony of Pain (Psychic)",
+        "text": "When your Movement phase ends, you can pick one enemy unit within 12\" of this model that is Battle-shocked. Until the turn ends, attacks made by SLAANESH LEGIONES DAEMONICA models from your army against that unit can re-roll the Hit roll and the Wound roll.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Tranceweaver",
+        "ruleId": "ab_nkp7mxvg"
+      }
+    ],
+    "zarakynel": [
+      {
+        "id": "unit:zarakynel:emissary of the prince of excess aura:standing",
+        "name": "Emissary of the Prince of Excess (Aura)",
+        "text": "While a friendly SLAANESH LEGIONES DAEMONICA unit is within 6\" of this model, Battle-shock tests taken for that unit can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Zarakynel",
+        "ruleId": "ab_t2jgz5yx"
+      },
+      {
+        "id": "unit:zarakynel:mesmerising form:defence",
+        "name": "Mesmerising Form",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Zarakynel",
+        "ruleId": "ab_zf2rtx3d"
+      },
+      {
+        "id": "unit:zarakynel:mesmerising form:defence:fight",
+        "name": "Mesmerising Form",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Zarakynel",
+        "ruleId": "ab_zf2rtx3d"
+      }
+    ]
+  },
+  "enhancements": {
+    "brazenmaw": [
+      {
+        "id": "enhancement:brazenmaw:standing",
+        "name": "Brazenmaw",
+        "text": "The equipped model's unit adds 2 to its Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Brazenmaw",
+        "ruleId": "en_w23xn4fx"
+      }
+    ],
+    "fury s cage": [
+      {
+        "id": "enhancement:fury s cage",
+        "name": "Fury's Cage",
+        "text": "Whenever the equipped model is picked to fight, it may use this Enhancement: it suffers D3+1 mortal wounds, and until the end of the phase its attacks can re-roll their Hit and Wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Fury's Cage",
+        "ruleId": "en_8yj7ky3b"
+      }
+    ],
+    "soul shattering charge": [
+      {
+        "id": "upgrade:soul shattering charge",
+        "name": "Soul-shattering Charge",
+        "text": "When this unit is picked to fight after making a charge move this turn, you may use this ability: each friendly model in it within 3\" of an enemy unit that this unit is engaged with counts as able to fight, and can attack that enemy unit.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Soul-shattering Charge",
+        "ruleId": "up_zkjn93yq"
+      }
+    ],
+    "a rgath the king of blades": [
+      {
+        "id": "enhancement:a rgath the king of blades:standing",
+        "name": "A'rgath, the King of Blades",
+        "text": "The equipped model's melee weapons get +1 Attacks and Strength (+2 instead while it's within your army's Shadow of Chaos).",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "A'rgath, the King of Blades",
+        "ruleId": "en_bzcrgtb7"
+      }
+    ],
+    "soulstealer": [
+      {
+        "id": "enhancement:soulstealer",
+        "name": "Soulstealer",
+        "text": "Whenever the equipped model destroys an enemy model using a melee attack, roll a D6 (+1 if it stands within your Shadow of Chaos), and on a 4+ it regains one lost wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Soulstealer",
+        "ruleId": "en_52dzzj7h"
+      }
+    ],
+    "the everstave": [
+      {
+        "id": "enhancement:the everstave:standing",
+        "name": "The Everstave",
+        "text": "The equipped model's ranged weapons get +1 Strength and +3\" Range (+2 and +6\" instead while it's within your Shadow of Chaos).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "The Everstave",
+        "ruleId": "en_8pr3syx2"
+      }
+    ],
+    "avatar of perfection": [
+      {
+        "id": "enhancement:avatar of perfection:standing",
+        "name": "Avatar of Perfection",
+        "text": "At the start of each phase, while the equipped model has no other friendly units within 6\", its Advance rolls and Charge rolls can be re-rolled, and you can ignore any or all modifiers to its Move characteristic and to its Advance and Charge rolls.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Avatar of Perfection",
+        "ruleId": "en_h5y7tgnb"
+      },
+      {
+        "id": "enhancement:avatar of perfection:standing:movement",
+        "name": "Avatar of Perfection",
+        "text": "At the start of each phase, while the equipped model has no other friendly units within 6\", its Advance rolls and Charge rolls can be re-rolled, and you can ignore any or all modifiers to its Move characteristic and to its Advance and Charge rolls.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Avatar of Perfection",
+        "ruleId": "en_h5y7tgnb"
+      },
+      {
+        "id": "enhancement:avatar of perfection:standing:shooting",
+        "name": "Avatar of Perfection",
+        "text": "At the start of each phase, while the equipped model has no other friendly units within 6\", its Advance rolls and Charge rolls can be re-rolled, and you can ignore any or all modifiers to its Move characteristic and to its Advance and Charge rolls.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Avatar of Perfection",
+        "ruleId": "en_h5y7tgnb"
+      },
+      {
+        "id": "enhancement:avatar of perfection:standing:charge",
+        "name": "Avatar of Perfection",
+        "text": "At the start of each phase, while the equipped model has no other friendly units within 6\", its Advance rolls and Charge rolls can be re-rolled, and you can ignore any or all modifiers to its Move characteristic and to its Advance and Charge rolls.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Avatar of Perfection",
+        "ruleId": "en_h5y7tgnb"
+      },
+      {
+        "id": "enhancement:avatar of perfection:standing:fight",
+        "name": "Avatar of Perfection",
+        "text": "At the start of each phase, while the equipped model has no other friendly units within 6\", its Advance rolls and Charge rolls can be re-rolled, and you can ignore any or all modifiers to its Move characteristic and to its Advance and Charge rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Avatar of Perfection",
+        "ruleId": "en_h5y7tgnb"
+      }
+    ],
+    "soul glutton": [
+      {
+        "id": "enhancement:soul glutton",
+        "name": "Soul Glutton",
+        "text": "At the end of the Fight phase, if the equipped model's attacks destroyed any enemy models this phase, it may use this Enhancement: it regains up to D3 lost wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Soul Glutton",
+        "ruleId": "en_46gbz4xx"
+      }
+    ],
+    "cankerblight": [
+      {
+        "id": "enhancement:cankerblight",
+        "name": "Cankerblight",
+        "text": "Whenever an enemy unit (Monsters and Vehicles excluded) within 6\" of the equipped model fails a Battle-shock test, it may use this Enhancement: one model in that unit is destroyed (its controller's choice). Each use replaces the mortal wounds your army's Daemonic Terror rule would inflict.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Cankerblight",
+        "ruleId": "en_4fqwsbsz"
+      }
+    ],
+    "maggot maws": [
+      {
+        "id": "enhancement:maggot maws",
+        "name": "Maggot Maws",
+        "text": "In your Shooting phase, pick one enemy unit within 6\" of the equipped model; it takes a Battle-shock test, then roll a D6: on a 3+ it suffers D3 mortal wounds. Each use replaces the mortal wounds your army's Daemonic Terror rule would inflict.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Maggot Maws",
+        "ruleId": "en_w2nqt3xz"
+      }
+    ],
+    "improbable shield": [
+      {
+        "id": "enhancement:improbable shield:standing",
+        "name": "Improbable Shield",
+        "text": "Models in friendly Legiones Daemonica Tzeentch units have Feel No Pain 4+ against Psychic Attacks and mortal wounds while their unit is within 6\" of the equipped model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Improbable Shield",
+        "ruleId": "en_h3nnnn4v"
+      }
+    ],
+    "inescapable eye": [
+      {
+        "id": "enhancement:inescapable eye:standing",
+        "name": "Inescapable Eye",
+        "text": "In your Command phase, while the equipped model is on the battlefield and your opponent holds any Flux tokens, you gain one extra Flux token.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Inescapable Eye",
+        "ruleId": "en_jtby4csw"
+      }
+    ],
+    "infernal puppeteer": [
+      {
+        "id": "enhancement:infernal puppeteer",
+        "name": "Infernal Puppeteer",
+        "text": "In your Shooting phase, from the moment the equipped model's unit is picked to shoot until it has shot, enemy units have +9\" detection range while any friendly Legiones Daemonica Tzeentch unit can see them.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "prompt": "reminder",
+        "enhancement": "Infernal Puppeteer",
+        "ruleId": "en_fk4rrm9w"
+      }
+    ],
+    "neverblade": [
+      {
+        "id": "enhancement:neverblade:standing",
+        "name": "Neverblade",
+        "text": "The equipped model's melee weapons get +2 Strength and +1 Attacks and Armour Penetration, and its melee attacks add 1 to their Hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Neverblade",
+        "ruleId": "en_h8vdhyth"
+      }
+    ],
+    "fade to darkness": [
+      {
+        "id": "enhancement:fade to darkness",
+        "name": "Fade to Darkness",
+        "text": "At the end of the Fight phase, the equipped model's unit can go into Strategic Reserves, provided it destroyed an enemy unit this phase and is outside Engagement Range.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Fade to Darkness",
+        "ruleId": "en_vjcrrmdy"
+      }
+    ],
+    "malice made manifest": [
+      {
+        "id": "enhancement:malice made manifest",
+        "name": "Malice Made Manifest",
+        "text": "At the start of the Fight phase, choose one enemy unit that the equipped model's unit has within Engagement Range, then roll a D6: a 2-5 deals it D3 mortal wounds, and a 6 deals it 3.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Malice Made Manifest",
+        "ruleId": "en_zsw8rjh4"
+      }
+    ],
+    "bane forged weapons": [
+      {
+        "id": "upgrade:bane forged weapons:standing",
+        "name": "Bane-forged Weapons",
+        "text": "This unit's attacks get +1 Strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Bane-forged Weapons",
+        "ruleId": "up_6rv5wk34"
+      },
+      {
+        "id": "upgrade:bane forged weapons:standing:fight",
+        "name": "Bane-forged Weapons",
+        "text": "This unit's attacks get +1 Strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Bane-forged Weapons",
+        "ruleId": "up_6rv5wk34"
+      }
+    ],
+    "soul hungry slaughterers": [
+      {
+        "id": "upgrade:soul hungry slaughterers:standing",
+        "name": "Soul-hungry Slaughterers",
+        "text": "Using the Heroic Intervention or Fire Overwatch stratagem on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "upgrade": "Soul-hungry Slaughterers",
+        "ruleId": "up_r3kgpdgz"
+      },
+      {
+        "id": "upgrade:soul hungry slaughterers:standing:charge",
+        "name": "Soul-hungry Slaughterers",
+        "text": "Using the Heroic Intervention or Fire Overwatch stratagem on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "upgrade": "Soul-hungry Slaughterers",
+        "ruleId": "up_r3kgpdgz"
+      }
+    ]
+  }
+}

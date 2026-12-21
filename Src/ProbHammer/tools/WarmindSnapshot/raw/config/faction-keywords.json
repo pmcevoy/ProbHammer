@@ -1,0 +1,98 @@
+{
+  "space-marines": [
+    "Adeptus Astartes",
+    "Space Marines"
+  ],
+  "blood-angels": [
+    "Adeptus Astartes",
+    "Blood Angels"
+  ],
+  "dark-angels": [
+    "Adeptus Astartes",
+    "Dark Angels"
+  ],
+  "deathwatch": [
+    "Adeptus Astartes",
+    "Deathwatch"
+  ],
+  "space-wolves": [
+    "Adeptus Astartes",
+    "Space Wolves"
+  ],
+  "black-templars": [
+    "Adeptus Astartes",
+    "Black Templars"
+  ],
+  "chaos-space-marines": [
+    "Heretic Astartes"
+  ],
+  "world-eaters": [
+    "World Eaters",
+    "Heretic Astartes"
+  ],
+  "death-guard": [
+    "Death Guard",
+    "Heretic Astartes"
+  ],
+  "emperors-children": [
+    "Emperor's Children",
+    "Heretic Astartes"
+  ],
+  "thousand-sons": [
+    "Thousand Sons",
+    "Heretic Astartes"
+  ],
+  "chaos-daemons": [
+    "Legiones Daemonica"
+  ],
+  "chaos-knights": [
+    "Chaos Knights"
+  ],
+  "imperial-knights": [
+    "Imperial Knights"
+  ],
+  "necrons": [
+    "Necrons"
+  ],
+  "orks": [
+    "Orks"
+  ],
+  "tau-empire": [
+    "T'au Empire"
+  ],
+  "tyranids": [
+    "Tyranids"
+  ],
+  "genestealer-cults": [
+    "Genestealer Cults"
+  ],
+  "aeldari": [
+    "Aeldari"
+  ],
+  "drukhari": [
+    "Drukhari",
+    "Aeldari"
+  ],
+  "astra-militarum": [
+    "Astra Militarum"
+  ],
+  "adeptus-mechanicus": [
+    "Adeptus Mechanicus"
+  ],
+  "adepta-sororitas": [
+    "Adepta Sororitas"
+  ],
+  "adeptus-custodes": [
+    "Adeptus Custodes"
+  ],
+  "grey-knights": [
+    "Grey Knights"
+  ],
+  "imperial-agents": [
+    "Imperial Agents",
+    "Agents of the Imperium"
+  ],
+  "leagues-of-votann": [
+    "Leagues of Votann"
+  ]
+}

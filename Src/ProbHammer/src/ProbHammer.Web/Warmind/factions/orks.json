@@ -1,8 +1,8 @@
 {
   "id": "orks",
   "name": "Orks",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.536Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.149Z",
   "armyRules": [
     {
       "name": "Waaagh!",
@@ -179,7 +179,7 @@
         {
           "name": "Armed To Da Teef",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "A friendly MEGANOBZ/NOBZ unit is selected to attack, in your Shooting phase or the Fight phase.",
           "effect": "Attacks made by your unit can re-roll hit rolls of 1, and can re-roll all hit rolls while your unit is riled up.",
           "category": "Bully Boyz"
@@ -200,6 +200,12 @@
           "text": "MEGA ARMOUR model only. This unit has Deep Strike, unless it is a VEHICLE.",
           "restrictedTo": [
             "mega armour"
+          ],
+          "grants": [
+            {
+              "name": "Deep Strike",
+              "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+            }
           ]
         }
       ],
@@ -244,7 +250,7 @@
           "cost": 1,
           "turn": "opponent",
           "when": "In your opponent's Shooting phase, an enemy unit targets a friendly ORKS INFANTRY unit that is not GRETCHIN.",
-          "effect": "Target one friendly GRETCHIN unit no more than 3\" from that ORKS INFANTRY unit. Should a hit roll for those attacks score a hit while a model in your GRETCHIN unit is on the battlefield, that attack's sequence ends and your GRETCHIN unit suffers 1 mortal wound instead.",
+          "effect": "Target one friendly GRETCHIN unit no more than 3\" from that ORKS INFANTRY unit. Once the Hit Rolls step is over for an enemy unit's attacks against that ORKS INFANTRY unit, your opponent picks one of the hits, ends its attack sequence, and your GRETCHIN unit suffers 1 mortal wound. Your opponent keeps doing so, hit by hit, until no hits are left or your GRETCHIN unit is destroyed, whichever comes first. Once your GRETCHIN unit is destroyed, the hits still left carry on with their attack sequence.",
           "category": "Runt Swarm"
         }
       ],
@@ -414,7 +420,7 @@
       "upgrades": [
         {
           "name": "Targetin' Gizmos",
-          "points": 25,
+          "points": 35,
           "text": "WAGON unit only. With a BIG MEK model embarked within it, this unit's ranged attacks have [IGNORES COVER], plus [SUSTAINED HITS 1] while it is riled up.",
           "restrictedTo": [
             "wagon"
@@ -507,7 +513,7 @@
           "cost": 1,
           "turn": "your",
           "when": "In your Shooting phase, a friendly BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit that is unengaged has shot.",
-          "effect": "Your unit may make a normal move of up to 6\" that has to end within range of an objective; until the turn ends, your unit is not eligible to declare a charge.",
+          "effect": "• Your unit can move up to 6\" as a normal move, finishing within range of an objective.\n• Moved or not, it cannot declare a charge or embark within a Transport for the rest of the turn.",
           "category": "Wreckas"
         },
         {
@@ -522,7 +528,7 @@
       "enhancements": [
         {
           "name": "Kaptin's Hat",
-          "points": 25,
+          "points": 35,
           "text": "BIG MEK/WARBOSS INFANTRY model only. Once both players have deployed their armies, up to three friendly ORKS INFANTRY units can be redeployed. Those units may be set up in strategic reserves as you do so, whatever number of units is already held there. This model may be attached to Flash Gitz.",
           "restrictedTo": [
             "big mek/warboss infantry"
@@ -1169,7 +1175,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 30
+          "points": 25
         }
       ],
       "attachTo": [
@@ -1543,13 +1549,20 @@
             "to": [
               "big shoota"
             ]
+          },
+          {
+            "from": [
+              "tracks and wheels"
+            ],
+            "to": [],
+            "model": "Battlewagon"
           }
         ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 160
+          "points": 170
         }
       ],
       "attachTo": []
@@ -1827,7 +1840,15 @@
             "weaponGroups": []
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "slugga and choppa"
+            ],
+            "to": [],
+            "model": "Beast Snagga Boy"
+          }
+        ]
       },
       "pricing": [
         {
@@ -2636,7 +2657,8 @@
         "Flash Gitz",
         "Mek Gunz",
         "Nobz",
-        "Tankbustas"
+        "Tankbustas",
+        "Lootas"
       ]
     },
     {
@@ -2783,7 +2805,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 160
+          "points": 165
         }
       ],
       "attachTo": []
@@ -4181,7 +4203,8 @@
         "Tankbustas",
         "Boyz",
         "Mek Gunz",
-        "Nobz"
+        "Nobz",
+        "Lootas"
       ]
     },
     {
@@ -6014,6 +6037,27 @@
               "big choppa"
             ],
             "model": "Nob"
+          },
+          {
+            "from": [
+              "slugga and choppa"
+            ],
+            "to": [],
+            "model": "Boy"
+          },
+          {
+            "from": [
+              "shoota"
+            ],
+            "to": [],
+            "model": "Boy"
+          },
+          {
+            "from": [
+              "shoota and close combat weapon"
+            ],
+            "to": [],
+            "model": "Boy"
           }
         ]
       },
@@ -6374,13 +6418,20 @@
               "2x rokkit pistol"
             ],
             "model": "Nob"
+          },
+          {
+            "from": [
+              "smash hammer"
+            ],
+            "to": [],
+            "model": "Breaka Boy"
           }
         ]
       },
       "pricing": [
         {
           "models": 6,
-          "points": 120
+          "points": 110
         }
       ],
       "attachTo": []
@@ -7291,6 +7342,138 @@
       "attachTo": [
         "Gretchin"
       ]
+    },
+    {
+      "id": "da-red-gobbo-s-squigmobile",
+      "name": "Da Red Gobbo's Squigmobile",
+      "role": "Epic Hero",
+      "keywords": [
+        "Epic Hero",
+        "Character",
+        "Mounted",
+        "Grots",
+        "Explosives",
+        "Da Red Gobbo",
+        "Da Red Gobbo's Squigmobile"
+      ],
+      "factionKeywords": [
+        "Orks"
+      ],
+      "legends": true,
+      "statlines": [
+        {
+          "label": "Da Red Gobbo's Squigmobile",
+          "M": "12\"",
+          "T": "6",
+          "Sv": "4+",
+          "W": "4",
+          "Ld": "7+",
+          "OC": "2"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Kustom Grot Blasta",
+          "kind": "ranged",
+          "range": "12\"",
+          "a": "D3",
+          "skill": "3+",
+          "s": "5",
+          "ap": "-1",
+          "d": "2",
+          "keywords": [
+            "Close-quarters",
+            "Lethal Hits (non-MONSTER/VEHICLE)"
+          ]
+        },
+        {
+          "name": "Sack of Gifts",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "3",
+          "skill": "3+",
+          "s": "3",
+          "ap": "0",
+          "d": "1",
+          "keywords": []
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Redistributin' da Gifts",
+          "description": "The Explosives Stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase."
+        },
+        {
+          "name": "Da Boss",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Waaagh!",
+          "description": "Friendly ORKS units that have this ability can:\n• Re-roll their advance rolls.\n• Become riled up, where another rule says so. All of the following apply while a unit is riled up:\n  ◦ It has 5+ InSv.\n  ◦ Its ranged attacks have [ASSAULT].\n  ◦ Selecting it to make an advance move does not stop it being eligible to declare a charge.\n\nWar Cry (Once per battle, per army): use this at the start of the Command phase. Every friendly ORKS unit with the Waaagh! ability is then riled up until the end of the next turn."
+        },
+        {
+          "name": "Deadly Demise 1",
+          "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals 1 mortal wound to every unit within 6\"."
+        },
+        {
+          "name": "Lone Operative",
+          "description": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit."
+        },
+        {
+          "name": "Scouts 6\"",
+          "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "This model has a 5+ invulnerable save."
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Da Red Gobbo's Squigmobile",
+            "statline": "Da Red Gobbo's Squigmobile",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Kustom Grot Blasta",
+                "kind": "ranged",
+                "range": "12\"",
+                "a": "D3",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-1",
+                "d": "2",
+                "keywords": [
+                  "Close-quarters",
+                  "Lethal Hits (non-MONSTER/VEHICLE)"
+                ]
+              },
+              {
+                "name": "Sack of Gifts",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "3",
+                "ap": "0",
+                "d": "1",
+                "keywords": []
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 60
+        }
+      ],
+      "attachTo": []
     },
     {
       "id": "dakkajet",
@@ -9689,7 +9872,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Waaagh!",
@@ -10128,7 +10311,7 @@
         },
         {
           "name": "Super-Heavy Walker",
-          "description": "Whenever a model with this ability makes a Normal, Advance or Fall Back move, models (excluding Titanic models) and terrain features no taller than 4\" are no obstacle to it."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Invulnerable Save",
@@ -10247,7 +10430,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 325
+          "points": 305
         }
       ],
       "attachTo": []
@@ -10360,7 +10543,7 @@
         },
         {
           "models": 20,
-          "points": 80
+          "points": 90
         }
       ],
       "attachTo": []
@@ -12792,7 +12975,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 175
+          "points": 185
         }
       ],
       "attachTo": []
@@ -14061,7 +14244,15 @@
             "weaponGroups": []
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "Kan shoota"
+            ],
+            "to": [],
+            "model": "Killa Kan"
+          }
+        ]
       },
       "pricing": [
         {
@@ -14070,7 +14261,7 @@
         },
         {
           "models": 6,
-          "points": 275
+          "points": 285
         }
       ],
       "attachTo": []
@@ -14599,7 +14790,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 125
+          "points": 115
         }
       ],
       "attachTo": []
@@ -16222,12 +16413,20 @@
             "weaponGroups": []
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "wrench"
+            ],
+            "to": [],
+            "model": "Mek"
+          }
+        ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 55
+          "points": 65
         }
       ],
       "attachTo": [
@@ -16235,7 +16434,8 @@
         "Flash Gitz",
         "Mek Gunz",
         "Nobz",
-        "Tankbustas"
+        "Tankbustas",
+        "Lootas"
       ]
     },
     {
@@ -16967,7 +17167,7 @@
         },
         {
           "name": "Super-Heavy Walker",
-          "description": "Whenever a model with this ability makes a Normal, Advance or Fall Back move, models (excluding Titanic models) and terrain features no taller than 4\" are no obstacle to it."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Invulnerable Save",
@@ -17073,7 +17273,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 345
+          "points": 325
         }
       ],
       "attachTo": []
@@ -17648,11 +17848,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 115
+          "points": 110
         },
         {
           "models": 10,
-          "points": 230
+          "points": 220
         }
       ],
       "attachTo": []
@@ -18210,7 +18410,9 @@
         "Breaka Boyz",
         "Flash Gitz",
         "Nobz",
-        "Tankbustas"
+        "Tankbustas",
+        "Burna Boyz",
+        "Lootas"
       ]
     },
     {
@@ -19116,11 +19318,11 @@
       "pricing": [
         {
           "models": 4,
-          "points": 130
+          "points": 120
         },
         {
           "models": 8,
-          "points": 260
+          "points": 240
         }
       ],
       "attachTo": []
@@ -19258,7 +19460,7 @@
         },
         {
           "name": "Super-Heavy Walker",
-          "description": "Whenever a model with this ability makes a Normal, Advance or Fall Back move, models (excluding Titanic models) and terrain features no taller than 4\" are no obstacle to it."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Invulnerable Save",
@@ -19584,11 +19786,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 70
+          "points": 65
         },
         {
           "models": 10,
-          "points": 140
+          "points": 130
         }
       ],
       "attachTo": []
@@ -19995,7 +20197,7 @@
       "pricing": [
         {
           "models": 6,
-          "points": 160
+          "points": 170
         }
       ],
       "attachTo": []
@@ -20263,7 +20465,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 60
+          "points": 70
         }
       ],
       "attachTo": []
@@ -20623,7 +20825,15 @@
             "weaponGroups": []
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "choppa"
+            ],
+            "to": [],
+            "model": "Warbiker"
+          }
+        ]
       },
       "pricing": [
         {
@@ -22662,7 +22872,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 165
+          "points": 175
         }
       ],
       "attachTo": [

@@ -1,0 +1,4968 @@
+{
+  "11e": {
+    "adepta-sororitas": {
+      "canoness": [
+        {
+          "unitId": "canoness",
+          "unit": "Canoness",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "canoness with jump pack": [
+        {
+          "unitId": "canoness-with-jump-pack",
+          "unit": "Canoness with Jump Pack",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "intranzia fraye": [
+        {
+          "unitId": "intranzia-fraye",
+          "unit": "Intranzia Fraye",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "junith eruita": [
+        {
+          "unitId": "junith-eruita",
+          "unit": "Junith Eruita",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "morvenn vahl": [
+        {
+          "unitId": "morvenn-vahl",
+          "unit": "Morvenn Vahl",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "adeptus-custodes": {
+      "shield captain": [
+        {
+          "unitId": "shield-captain",
+          "unit": "Shield-Captain",
+          "ability": "Aquila Commander",
+          "ruleId": "ab_y6c87j3d",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "shield captain in allarus terminator armour": [
+        {
+          "unitId": "shield-captain-in-allarus-terminator-armour",
+          "unit": "Shield-Captain in Allarus Terminator Armour",
+          "ability": "Aquila Commander",
+          "ruleId": "ab_y6c87j3d",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "shield captain on dawneagle jetbike": [
+        {
+          "unitId": "shield-captain-on-dawneagle-jetbike",
+          "unit": "Shield-Captain on Dawneagle Jetbike",
+          "ability": "Aquila Commander",
+          "ruleId": "ab_y6c87j3d",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "trajann valoris": [
+        {
+          "unitId": "trajann-valoris",
+          "unit": "Trajann Valoris",
+          "ability": "Aquila Commander",
+          "ruleId": "ab_y6c87j3d",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "valerian": [
+        {
+          "unitId": "valerian",
+          "unit": "Valerian",
+          "ability": "Aquila Commander",
+          "ruleId": "ab_y6c87j3d",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "adeptus-mechanicus": {
+      "archaeopter fusilave": [
+        {
+          "unitId": "archaeopter-fusilave",
+          "unit": "Archaeopter Fusilave",
+          "ability": "Command Uplink",
+          "ruleId": "ab_hjxh2b4g",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "archaeopter stratoraptor": [
+        {
+          "unitId": "archaeopter-stratoraptor",
+          "unit": "Archaeopter Stratoraptor",
+          "ability": "Command Uplink",
+          "ruleId": "ab_hjxh2b4g",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "archaeopter transvector": [
+        {
+          "unitId": "archaeopter-transvector",
+          "unit": "Archaeopter Transvector",
+          "ability": "Command Uplink",
+          "ruleId": "ab_hjxh2b4g",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "belisarius cawl": [
+        {
+          "unitId": "belisarius-cawl",
+          "unit": "Belisarius Cawl",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "ironstrider ballistarii": [
+        {
+          "unitId": "ironstrider-ballistarii",
+          "unit": "Ironstrider Ballistarii",
+          "ability": "Broad Spectrum Data-tether",
+          "ruleId": "ab_v7y7rtc6",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever this unit becomes the target of a Stratagem you use, roll one D6; a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "onager dunecrawler": [
+        {
+          "unitId": "onager-dunecrawler",
+          "unit": "Onager Dunecrawler",
+          "ability": "Broad spectrum data-tether",
+          "ruleId": "ab_2hfhkwhh",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "The equipped model loses the SMOKE keyword; in exchange, each time a Stratagem of yours targets it, roll one D6 and on a 5+ you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "secutarii hoplites": [
+        {
+          "unitId": "secutarii-hoplites",
+          "unit": "Secutarii Hoplites",
+          "ability": "Enhanced data-tether",
+          "ruleId": "ab_qvwtggnr",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "secutarii peltasts": [
+        {
+          "unitId": "secutarii-peltasts",
+          "unit": "Secutarii Peltasts",
+          "ability": "Enhanced data-tether",
+          "ruleId": "ab_qvwtggnr",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "serberys raiders": [
+        {
+          "unitId": "serberys-raiders",
+          "unit": "Serberys Raiders",
+          "ability": "Enhanced data-tether",
+          "ruleId": "ab_qvwtggnr",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "skitarii rangers": [
+        {
+          "unitId": "skitarii-rangers",
+          "unit": "Skitarii Rangers",
+          "ability": "Enhanced data-tether",
+          "ruleId": "ab_qvwtggnr",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "skitarii vanguard": [
+        {
+          "unitId": "skitarii-vanguard",
+          "unit": "Skitarii Vanguard",
+          "ability": "Enhanced data-tether",
+          "ruleId": "ab_qvwtggnr",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model's unit is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "skorpius disintegrator": [
+        {
+          "unitId": "skorpius-disintegrator",
+          "unit": "Skorpius Disintegrator",
+          "ability": "Broad spectrum data-tether",
+          "ruleId": "ab_3bznhgvy",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "skorpius dunerider": [
+        {
+          "unitId": "skorpius-dunerider",
+          "unit": "Skorpius Dunerider",
+          "ability": "Broad spectrum data-tether",
+          "ruleId": "ab_3bznhgvy",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "sydonian dragoons with radium jezzails": [
+        {
+          "unitId": "sydonian-dragoons-with-radium-jezzails",
+          "unit": "Sydonian Dragoons with Radium Jezzails",
+          "ability": "Broad Spectrum Data-tether",
+          "ruleId": "ab_4brrzc8f",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "sydonian dragoons with taser lances": [
+        {
+          "unitId": "sydonian-dragoons-with-taser-lances",
+          "unit": "Sydonian Dragoons with Taser Lances",
+          "ability": "Broad Spectrum Data-tether",
+          "ruleId": "ab_4brrzc8f",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever the equipped model is picked as a Stratagem's target, one D6 is rolled, and a 5+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "tech priest dominus": [
+        {
+          "unitId": "tech-priest-dominus",
+          "unit": "Tech-Priest Dominus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "tech priest manipulus": [
+        {
+          "unitId": "tech-priest-manipulus",
+          "unit": "Tech-Priest Manipulus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "thulia ghuld": [
+        {
+          "unitId": "thulia-ghuld",
+          "unit": "Thulia Ghuld",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "aeldari": {
+      "autarch": [
+        {
+          "unitId": "autarch",
+          "unit": "Autarch",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "autarch wayleaper": [
+        {
+          "unitId": "autarch-wayleaper",
+          "unit": "Autarch Wayleaper",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "eldrad ulthran": [
+        {
+          "unitId": "eldrad-ulthran",
+          "unit": "Eldrad Ulthran",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "prince yriel": [
+        {
+          "unitId": "prince-yriel",
+          "unit": "Prince Yriel",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "astra-militarum": {
+      "cadian castellan": [
+        {
+          "unitId": "cadian-castellan",
+          "unit": "Cadian Castellan",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "cadian recon squad": [
+        {
+          "unitId": "cadian-recon-squad",
+          "unit": "Cadian Recon Squad",
+          "ability": "Vox-caster",
+          "ruleId": "ab_436pn2q6",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a Stratagem targets the equipped model's unit, roll one D6 and add 1 while one or more friendly Officer models are within 6\"; a 5+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "commissar yarrick": [
+        {
+          "unitId": "commissar-yarrick",
+          "unit": "Commissar Yarrick",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "death korps grenadier squad": [
+        {
+          "unitId": "death-korps-grenadier-squad",
+          "unit": "Death Korps Grenadier Squad",
+          "ability": "Vox-caster",
+          "ruleId": "ab_436pn2q6",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a Stratagem targets the equipped model's unit, roll one D6 and add 1 while one or more friendly Officer models are within 6\"; a 5+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "leman russ commander": [
+        {
+          "unitId": "leman-russ-commander",
+          "unit": "Leman Russ Commander",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord marshal dreir": [
+        {
+          "unitId": "lord-marshal-dreir",
+          "unit": "Lord Marshal Dreir",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord solar leontus": [
+        {
+          "unitId": "lord-solar-leontus",
+          "unit": "Lord Solar Leontus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "rogal dorn commander": [
+        {
+          "unitId": "rogal-dorn-commander",
+          "unit": "Rogal Dorn Commander",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "ursula creed": [
+        {
+          "unitId": "ursula-creed",
+          "unit": "Ursula Creed",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "black-templars": {
+      "apothecary on bike": [
+        {
+          "unitId": "apothecary-on-bike",
+          "unit": "Apothecary on Bike",
+          "ability": "Gene Seed Recovery",
+          "ruleId": "ab_n72y9wr4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Should this model's Bodyguard unit be destroyed, roll one D6: a 2+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain": [
+        {
+          "unitId": "captain",
+          "unit": "Captain",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in gravis armour": [
+        {
+          "unitId": "captain-in-gravis-armour",
+          "unit": "Captain in Gravis Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in phobos armour": [
+        {
+          "unitId": "captain-in-phobos-armour",
+          "unit": "Captain in Phobos Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in terminator armour": [
+        {
+          "unitId": "captain-in-terminator-armour",
+          "unit": "Captain in Terminator Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain on bike": [
+        {
+          "unitId": "captain-on-bike",
+          "unit": "Captain on Bike",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain with jump pack": [
+        {
+          "unitId": "captain-with-jump-pack",
+          "unit": "Captain with Jump Pack",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "high marshal helbrecht": [
+        {
+          "unitId": "high-marshal-helbrecht",
+          "unit": "High Marshal Helbrecht",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "marshal": [
+        {
+          "unitId": "marshal",
+          "unit": "Marshal",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "rhino primaris": [
+        {
+          "unitId": "rhino-primaris",
+          "unit": "Rhino Primaris",
+          "ability": "Orbital Comms Array",
+          "ruleId": "ab_cykvwjc4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a stratagem of yours targets a friendly ADEPTUS ASTARTES unit within 6\" of this unit, roll 1D6:\n• A 5+ gains you 1 CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "blood-angels": {
+      "apothecary on bike": [
+        {
+          "unitId": "apothecary-on-bike",
+          "unit": "Apothecary on Bike",
+          "ability": "Gene Seed Recovery",
+          "ruleId": "ab_n72y9wr4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Should this model's Bodyguard unit be destroyed, roll one D6: a 2+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "blood angels captain": [
+        {
+          "unitId": "blood-angels-captain",
+          "unit": "Blood Angels Captain",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain": [
+        {
+          "unitId": "captain",
+          "unit": "Captain",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in gravis armour": [
+        {
+          "unitId": "captain-in-gravis-armour",
+          "unit": "Captain in Gravis Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in phobos armour": [
+        {
+          "unitId": "captain-in-phobos-armour",
+          "unit": "Captain in Phobos Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in terminator armour": [
+        {
+          "unitId": "captain-in-terminator-armour",
+          "unit": "Captain in Terminator Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain on bike": [
+        {
+          "unitId": "captain-on-bike",
+          "unit": "Captain on Bike",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain with jump pack": [
+        {
+          "unitId": "captain-with-jump-pack",
+          "unit": "Captain with Jump Pack",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chief librarian mephiston": [
+        {
+          "unitId": "chief-librarian-mephiston",
+          "unit": "Chief Librarian Mephiston",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "commander dante": [
+        {
+          "unitId": "commander-dante",
+          "unit": "Commander Dante",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "rhino primaris": [
+        {
+          "unitId": "rhino-primaris",
+          "unit": "Rhino Primaris",
+          "ability": "Orbital Comms Array",
+          "ruleId": "ab_cykvwjc4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a stratagem of yours targets a friendly ADEPTUS ASTARTES unit within 6\" of this unit, roll 1D6:\n• A 5+ gains you 1 CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "chaos-daemons": {
+      "be lakor": [
+        {
+          "unitId": "be-lakor",
+          "unit": "Be'lakor",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "bloodthirster": [
+        {
+          "unitId": "bloodthirster",
+          "unit": "Bloodthirster",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "epidemius": [
+        {
+          "unitId": "epidemius",
+          "unit": "Epidemius",
+          "ability": "Tally of Pestilence",
+          "ruleId": "ab_8bgk3qj9",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "command-phase",
+          "text": "Each time a NURGLE LEGIONES DAEMONICA model from your army destroys an enemy model during the battle, add to a running tally. At the start of your Command phase, if the tally stands at 7 or more, you gain 1CP and it goes back to 0.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "great unclean one": [
+        {
+          "unitId": "great-unclean-one",
+          "unit": "Great Unclean One",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "kairos fateweaver": [
+        {
+          "unitId": "kairos-fateweaver",
+          "unit": "Kairos Fateweaver",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "keeper of secrets": [
+        {
+          "unitId": "keeper-of-secrets",
+          "unit": "Keeper of Secrets",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord of change": [
+        {
+          "unitId": "lord-of-change",
+          "unit": "Lord of Change",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "rotigus": [
+        {
+          "unitId": "rotigus",
+          "unit": "Rotigus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "shalaxi helbane": [
+        {
+          "unitId": "shalaxi-helbane",
+          "unit": "Shalaxi Helbane",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "skarbrand": [
+        {
+          "unitId": "skarbrand",
+          "unit": "Skarbrand",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "skulltaker": [
+        {
+          "unitId": "skulltaker",
+          "unit": "Skulltaker",
+          "ability": "Skulls for Khorne",
+          "ruleId": "ab_w8n4ccbx",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Each time this model makes an attack targeting a Character unit, you can re-roll its Hit roll and its Wound roll. Whenever this model destroys an enemy Character unit, you gain 1CP.",
+          "windows": [
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ]
+    },
+    "chaos-knights": {
+      "chaos acastus knight asterius": [
+        {
+          "unitId": "chaos-acastus-knight-asterius",
+          "unit": "Chaos Acastus Knight Asterius",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos acastus knight porphyrion": [
+        {
+          "unitId": "chaos-acastus-knight-porphyrion",
+          "unit": "Chaos Acastus Knight Porphyrion",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos cerastus knight acheron": [
+        {
+          "unitId": "chaos-cerastus-knight-acheron",
+          "unit": "Chaos Cerastus Knight Acheron",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos cerastus knight atrapos": [
+        {
+          "unitId": "chaos-cerastus-knight-atrapos",
+          "unit": "Chaos Cerastus Knight Atrapos",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos cerastus knight castigator": [
+        {
+          "unitId": "chaos-cerastus-knight-castigator",
+          "unit": "Chaos Cerastus Knight Castigator",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos cerastus knight lancer": [
+        {
+          "unitId": "chaos-cerastus-knight-lancer",
+          "unit": "Chaos Cerastus Knight Lancer",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos questoris knight magaera": [
+        {
+          "unitId": "chaos-questoris-knight-magaera",
+          "unit": "Chaos Questoris Knight Magaera",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos questoris knight styrix": [
+        {
+          "unitId": "chaos-questoris-knight-styrix",
+          "unit": "Chaos Questoris Knight Styrix",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight abominant": [
+        {
+          "unitId": "knight-abominant",
+          "unit": "Knight Abominant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight desecrator": [
+        {
+          "unitId": "knight-desecrator",
+          "unit": "Knight Desecrator",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight despoiler": [
+        {
+          "unitId": "knight-despoiler",
+          "unit": "Knight Despoiler",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight rampager": [
+        {
+          "unitId": "knight-rampager",
+          "unit": "Knight Rampager",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight ruinator": [
+        {
+          "unitId": "knight-ruinator",
+          "unit": "Knight Ruinator",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight tyrant": [
+        {
+          "unitId": "knight-tyrant",
+          "unit": "Knight Tyrant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "chaos-space-marines": {
+      "abaddon the despoiler": [
+        {
+          "unitId": "abaddon-the-despoiler",
+          "unit": "Abaddon the Despoiler",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos lord": [
+        {
+          "unitId": "chaos-lord",
+          "unit": "Chaos Lord",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos lord in terminator armour": [
+        {
+          "unitId": "chaos-lord-in-terminator-armour",
+          "unit": "Chaos Lord in Terminator Armour",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chaos lord with jump pack": [
+        {
+          "unitId": "chaos-lord-with-jump-pack",
+          "unit": "Chaos Lord with Jump Pack",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "haarken worldclaimer": [
+        {
+          "unitId": "haarken-worldclaimer",
+          "unit": "Haarken Worldclaimer",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "heretic astartes daemon prince": [
+        {
+          "unitId": "heretic-astartes-daemon-prince",
+          "unit": "Heretic Astartes Daemon Prince",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "heretic astartes daemon prince with wings": [
+        {
+          "unitId": "heretic-astartes-daemon-prince-with-wings",
+          "unit": "Heretic Astartes Daemon Prince with Wings",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "huron blackheart": [
+        {
+          "unitId": "huron-blackheart",
+          "unit": "Huron Blackheart",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "kravek morne": [
+        {
+          "unitId": "kravek-morne",
+          "unit": "Kravek Morne",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord discordant on helstalker": [
+        {
+          "unitId": "lord-discordant-on-helstalker",
+          "unit": "Lord Discordant on Helstalker",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "master of executions": [
+        {
+          "unitId": "master-of-executions",
+          "unit": "Master of Executions",
+          "ability": "Trophy Taker",
+          "ruleId": "ab_mhy244kr",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "This model profits from enemy Characters: you gain 1CP whenever it destroys an enemy Character model.",
+          "windows": [
+            {
+              "phase": "shooting",
+              "turn": "your"
+            },
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ],
+      "masters of the maelstrom": [
+        {
+          "unitId": "masters-of-the-maelstrom",
+          "unit": "Masters of the Maelstrom",
+          "ability": "Choice Samples",
+          "ruleId": "ab_dg9hdcn3",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "In your Command phase, while this unit still has its Garreon the Corpsemaster model on the battlefield, select one of the following: one destroyed model (excluding Character models) returns to this unit; or, if one or more of your Heretic Astartes Infantry units are below Starting Strength while within 3\" of this unit, you gain 1CP.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "red corsairs reave captain": [
+        {
+          "unitId": "red-corsairs-reave-captain",
+          "unit": "Red Corsairs Reave-Captain",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "vashtorr the arkifane": [
+        {
+          "unitId": "vashtorr-the-arkifane",
+          "unit": "Vashtorr the Arkifane",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "dark-angels": {
+      "apothecary on bike": [
+        {
+          "unitId": "apothecary-on-bike",
+          "unit": "Apothecary on Bike",
+          "ability": "Gene Seed Recovery",
+          "ruleId": "ab_n72y9wr4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Should this model's Bodyguard unit be destroyed, roll one D6: a 2+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "asmodai": [
+        {
+          "unitId": "asmodai",
+          "unit": "Asmodai",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "azrael": [
+        {
+          "unitId": "azrael",
+          "unit": "Azrael",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "belial": [
+        {
+          "unitId": "belial",
+          "unit": "Belial",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain": [
+        {
+          "unitId": "captain",
+          "unit": "Captain",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in gravis armour": [
+        {
+          "unitId": "captain-in-gravis-armour",
+          "unit": "Captain in Gravis Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in phobos armour": [
+        {
+          "unitId": "captain-in-phobos-armour",
+          "unit": "Captain in Phobos Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in terminator armour": [
+        {
+          "unitId": "captain-in-terminator-armour",
+          "unit": "Captain in Terminator Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain on bike": [
+        {
+          "unitId": "captain-on-bike",
+          "unit": "Captain on Bike",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain with jump pack": [
+        {
+          "unitId": "captain-with-jump-pack",
+          "unit": "Captain with Jump Pack",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lazarus": [
+        {
+          "unitId": "lazarus",
+          "unit": "Lazarus",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lion el jonson": [
+        {
+          "unitId": "lion-el-jonson",
+          "unit": "Lion El'Jonson",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "rhino primaris": [
+        {
+          "unitId": "rhino-primaris",
+          "unit": "Rhino Primaris",
+          "ability": "Orbital Comms Array",
+          "ruleId": "ab_cykvwjc4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a stratagem of yours targets a friendly ADEPTUS ASTARTES unit within 6\" of this unit, roll 1D6:\n• A 5+ gains you 1 CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "sammael": [
+        {
+          "unitId": "sammael",
+          "unit": "Sammael",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "death-guard": {
+      "daemon prince of nurgle": [
+        {
+          "unitId": "daemon-prince-of-nurgle",
+          "unit": "Daemon Prince of Nurgle",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "daemon prince of nurgle with wings": [
+        {
+          "unitId": "daemon-prince-of-nurgle-with-wings",
+          "unit": "Daemon Prince of Nurgle with Wings",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord of contagion": [
+        {
+          "unitId": "lord-of-contagion",
+          "unit": "Lord of Contagion",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord of poxes": [
+        {
+          "unitId": "lord-of-poxes",
+          "unit": "Lord of Poxes",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord of virulence": [
+        {
+          "unitId": "lord-of-virulence",
+          "unit": "Lord of Virulence",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "mortarion": [
+        {
+          "unitId": "mortarion",
+          "unit": "Mortarion",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "tallyman": [
+        {
+          "unitId": "tallyman",
+          "unit": "Tallyman",
+          "ability": "Sevenfold Chant",
+          "ruleId": "ab_czchsfcd",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "In your Command phase, roll 2D6 so long as this model has not left the battlefield: a 7+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "typhus": [
+        {
+          "unitId": "typhus",
+          "unit": "Typhus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "deathwatch": {
+      "apothecary on bike": [
+        {
+          "unitId": "apothecary-on-bike",
+          "unit": "Apothecary on Bike",
+          "ability": "Gene Seed Recovery",
+          "ruleId": "ab_n72y9wr4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Should this model's Bodyguard unit be destroyed, roll one D6: a 2+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain": [
+        {
+          "unitId": "captain",
+          "unit": "Captain",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in gravis armour": [
+        {
+          "unitId": "captain-in-gravis-armour",
+          "unit": "Captain in Gravis Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in phobos armour": [
+        {
+          "unitId": "captain-in-phobos-armour",
+          "unit": "Captain in Phobos Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in terminator armour": [
+        {
+          "unitId": "captain-in-terminator-armour",
+          "unit": "Captain in Terminator Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain on bike": [
+        {
+          "unitId": "captain-on-bike",
+          "unit": "Captain on Bike",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain with jump pack": [
+        {
+          "unitId": "captain-with-jump-pack",
+          "unit": "Captain with Jump Pack",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "rhino primaris": [
+        {
+          "unitId": "rhino-primaris",
+          "unit": "Rhino Primaris",
+          "ability": "Orbital Comms Array",
+          "ruleId": "ab_cykvwjc4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a stratagem of yours targets a friendly ADEPTUS ASTARTES unit within 6\" of this unit, roll 1D6:\n• A 5+ gains you 1 CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "watch captain artemis": [
+        {
+          "unitId": "watch-captain-artemis",
+          "unit": "Watch Captain Artemis",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "watch master": [
+        {
+          "unitId": "watch-master",
+          "unit": "Watch Master",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "drukhari": {
+      "archon": [
+        {
+          "unitId": "archon",
+          "unit": "Archon",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lady malys": [
+        {
+          "unitId": "lady-malys",
+          "unit": "Lady Malys",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "succubus": [
+        {
+          "unitId": "succubus",
+          "unit": "Succubus",
+          "ability": "Bloody Spectacle",
+          "ruleId": "ab_76tgnxbj",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Each time this model makes a melee attack targeting a Character unit, you can re-roll the Hit roll and the Wound roll. Whenever a Character model is destroyed by this model's unit, you gain 1CP.",
+          "windows": [
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ]
+    },
+    "emperors-children": {
+      "daemon prince of slaanesh": [
+        {
+          "unitId": "daemon-prince-of-slaanesh",
+          "unit": "Daemon Prince of Slaanesh",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "daemon prince of slaanesh with wings": [
+        {
+          "unitId": "daemon-prince-of-slaanesh-with-wings",
+          "unit": "Daemon Prince of Slaanesh with Wings",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "fulgrim": [
+        {
+          "unitId": "fulgrim",
+          "unit": "Fulgrim",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "infractors": [
+        {
+          "unitId": "infractors",
+          "unit": "Infractors",
+          "ability": "Icon of Excess",
+          "ruleId": "ab_z9whh775",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "At the end of your Shooting phase or the Fight phase, if the equipped model's unit destroyed at least one enemy unit this phase, that unit takes a Leadership test, and passing it means you gain 1CP.",
+          "windows": [
+            {
+              "phase": "shooting",
+              "turn": "your"
+            },
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ],
+      "lord exultant": [
+        {
+          "unitId": "lord-exultant",
+          "unit": "Lord Exultant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lucius the eternal": [
+        {
+          "unitId": "lucius-the-eternal",
+          "unit": "Lucius the Eternal",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "tormentors": [
+        {
+          "unitId": "tormentors",
+          "unit": "Tormentors",
+          "ability": "Icon of Excess",
+          "ruleId": "ab_z9whh775",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "At the end of your Shooting phase or the Fight phase, if the equipped model's unit destroyed at least one enemy unit this phase, that unit takes a Leadership test, and passing it means you gain 1CP.",
+          "windows": [
+            {
+              "phase": "shooting",
+              "turn": "your"
+            },
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ]
+    },
+    "genestealer-cults": {
+      "acolyte hybrids with autopistols": [
+        {
+          "unitId": "acolyte-hybrids-with-autopistols",
+          "unit": "Acolyte Hybrids with Autopistols",
+          "ability": "Claimed for the Cult",
+          "ruleId": "ab_vkvdvj4m",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "command-phase",
+          "text": "At the start of your Command phase, roll one D6 per objective marker you control that one or more of your units with this ability are within range of; should one or more of those results be a 4+, you gain 1CP.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "patriarch": [
+        {
+          "unitId": "patriarch",
+          "unit": "Patriarch",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "primus": [
+        {
+          "unitId": "primus",
+          "unit": "Primus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "grey-knights": {
+      "brotherhood champion": [
+        {
+          "unitId": "brotherhood-champion",
+          "unit": "Brotherhood Champion",
+          "ability": "Inspiring Exemplar",
+          "ruleId": "ab_ggmkqydz",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a Character model is destroyed by this model in the Fight phase, you gain 1CP, and its Nemesis force weapon adds 1 to its Attacks characteristic for the rest of the battle.",
+          "windows": [
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ],
+      "castellan crowe": [
+        {
+          "unitId": "castellan-crowe",
+          "unit": "Castellan Crowe",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "grand master": [
+        {
+          "unitId": "grand-master",
+          "unit": "Grand Master",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "grand master in nemesis dreadknight": [
+        {
+          "unitId": "grand-master-in-nemesis-dreadknight",
+          "unit": "Grand Master in Nemesis Dreadknight",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "grand master voldus": [
+        {
+          "unitId": "grand-master-voldus",
+          "unit": "Grand Master Voldus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "imperial-agents": {
+      "inquisitor": [
+        {
+          "unitId": "inquisitor",
+          "unit": "Inquisitor",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "inquisitor coteaz": [
+        {
+          "unitId": "inquisitor-coteaz",
+          "unit": "Inquisitor Coteaz",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "inquisitor draxus": [
+        {
+          "unitId": "inquisitor-draxus",
+          "unit": "Inquisitor Draxus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "inquisitor greyfax": [
+        {
+          "unitId": "inquisitor-greyfax",
+          "unit": "Inquisitor Greyfax",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "inquisitor in terminator armour": [
+        {
+          "unitId": "inquisitor-in-terminator-armour",
+          "unit": "Inquisitor in Terminator Armour",
+          "ability": "Power of the Rosette",
+          "ruleId": "ab_cfc6bv3p",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a Stratagem targets this model's unit, a roll of 3+ on one D6 means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "inquisitor kroyle": [
+        {
+          "unitId": "inquisitor-kroyle",
+          "unit": "Inquisitor Kroyle",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "spectrus kill team": [
+        {
+          "unitId": "spectrus-kill-team",
+          "unit": "Spectrus Kill Team",
+          "ability": "Infiltrator Comms Array",
+          "ruleId": "ab_cx8msvrc",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a Stratagem targets the equipped model's unit, roll one D6: a 5+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "watch captain artemis": [
+        {
+          "unitId": "watch-captain-artemis",
+          "unit": "Watch Captain Artemis",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "watch master": [
+        {
+          "unitId": "watch-master",
+          "unit": "Watch Master",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "imperial-knights": {
+      "acastus knight asterius": [
+        {
+          "unitId": "acastus-knight-asterius",
+          "unit": "Acastus Knight Asterius",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "acastus knight porphyrion": [
+        {
+          "unitId": "acastus-knight-porphyrion",
+          "unit": "Acastus Knight Porphyrion",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "canis rex": [
+        {
+          "unitId": "canis-rex",
+          "unit": "Canis Rex",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "cerastus knight acheron": [
+        {
+          "unitId": "cerastus-knight-acheron",
+          "unit": "Cerastus Knight Acheron",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "cerastus knight atrapos": [
+        {
+          "unitId": "cerastus-knight-atrapos",
+          "unit": "Cerastus Knight Atrapos",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "cerastus knight castigator": [
+        {
+          "unitId": "cerastus-knight-castigator",
+          "unit": "Cerastus Knight Castigator",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "cerastus knight lancer": [
+        {
+          "unitId": "cerastus-knight-lancer",
+          "unit": "Cerastus Knight Lancer",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight castellan": [
+        {
+          "unitId": "knight-castellan",
+          "unit": "Knight Castellan",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight crusader": [
+        {
+          "unitId": "knight-crusader",
+          "unit": "Knight Crusader",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight defender": [
+        {
+          "unitId": "knight-defender",
+          "unit": "Knight Defender",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight errant": [
+        {
+          "unitId": "knight-errant",
+          "unit": "Knight Errant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight gallant": [
+        {
+          "unitId": "knight-gallant",
+          "unit": "Knight Gallant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight paladin": [
+        {
+          "unitId": "knight-paladin",
+          "unit": "Knight Paladin",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight preceptor": [
+        {
+          "unitId": "knight-preceptor",
+          "unit": "Knight Preceptor",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight valiant": [
+        {
+          "unitId": "knight-valiant",
+          "unit": "Knight Valiant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "knight warden": [
+        {
+          "unitId": "knight-warden",
+          "unit": "Knight Warden",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "questoris knight magaera": [
+        {
+          "unitId": "questoris-knight-magaera",
+          "unit": "Questoris Knight Magaera",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "questoris knight styrix": [
+        {
+          "unitId": "questoris-knight-styrix",
+          "unit": "Questoris Knight Styrix",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "leagues-of-votann": {
+      "berehk stornbr w": [
+        {
+          "unitId": "berehk-stornbrow",
+          "unit": "Berehk Stornbröw",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "buri aegnirssen": [
+        {
+          "unitId": "buri-aegnirssen",
+          "unit": "Buri Aegnirssen",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "hernkyn pioneers": [
+        {
+          "unitId": "hernkyn-pioneers",
+          "unit": "Hernkyn Pioneers",
+          "ability": "Comms array",
+          "ruleId": "ab_k7myp629",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a Stratagem targets the equipped model's unit, roll one D6: a 5+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "k hl": [
+        {
+          "unitId": "kahl",
+          "unit": "Kâhl",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "thar the destined": [
+        {
+          "unitId": "uthar-the-destined",
+          "unit": "ûthar the Destined",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "necrons": {
+      "catacomb command barge": [
+        {
+          "unitId": "catacomb-command-barge",
+          "unit": "Catacomb Command Barge",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "imotekh the stormlord": [
+        {
+          "unitId": "imotekh-the-stormlord",
+          "unit": "Imotekh the Stormlord",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "overlord": [
+        {
+          "unitId": "overlord",
+          "unit": "Overlord",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "overlord with translocation shroud": [
+        {
+          "unitId": "overlord-with-translocation-shroud",
+          "unit": "Overlord with Translocation Shroud",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "the silent king": [
+        {
+          "unitId": "the-silent-king",
+          "unit": "The Silent King",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "trazyn the infinite": [
+        {
+          "unitId": "trazyn-the-infinite",
+          "unit": "Trazyn the Infinite",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "orks": {
+      "beastboss": [
+        {
+          "unitId": "beastboss",
+          "unit": "Beastboss",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "beastboss on squigosaur": [
+        {
+          "unitId": "beastboss-on-squigosaur",
+          "unit": "Beastboss on Squigosaur",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "da red gobbo s squigmobile": [
+        {
+          "unitId": "da-red-gobbo-s-squigmobile",
+          "unit": "Da Red Gobbo's Squigmobile",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "deffkilla wartrike": [
+        {
+          "unitId": "deffkilla-wartrike",
+          "unit": "Deffkilla Wartrike",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "ghazghkull thraka": [
+        {
+          "unitId": "ghazghkull-thraka",
+          "unit": "Ghazghkull Thraka",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "warboss": [
+        {
+          "unitId": "warboss",
+          "unit": "Warboss",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "warboss in mega armour": [
+        {
+          "unitId": "warboss-in-mega-armour",
+          "unit": "Warboss in Mega Armour",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "warboss on warbike": [
+        {
+          "unitId": "warboss-on-warbike",
+          "unit": "Warboss on Warbike",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "nazdreg": [
+        {
+          "unitId": "codex-nazdreg",
+          "unit": "Nazdreg",
+          "ability": "Da Boss",
+          "ruleId": "ab_tfdh8379",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "space-marines": {
+      "adrax agatone": [
+        {
+          "unitId": "adrax-agatone",
+          "unit": "Adrax Agatone",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "aethon shaan": [
+        {
+          "unitId": "aethon-shaan",
+          "unit": "Aethon Shaan",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "apothecary on bike": [
+        {
+          "unitId": "apothecary-on-bike",
+          "unit": "Apothecary on Bike",
+          "ability": "Gene Seed Recovery",
+          "ruleId": "ab_n72y9wr4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Should this model's Bodyguard unit be destroyed, roll one D6: a 2+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "caanok var": [
+        {
+          "unitId": "caanok-var",
+          "unit": "Caanok Var",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain": [
+        {
+          "unitId": "captain",
+          "unit": "Captain",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in gravis armour": [
+        {
+          "unitId": "captain-in-gravis-armour",
+          "unit": "Captain in Gravis Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in phobos armour": [
+        {
+          "unitId": "captain-in-phobos-armour",
+          "unit": "Captain in Phobos Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in terminator armour": [
+        {
+          "unitId": "captain-in-terminator-armour",
+          "unit": "Captain in Terminator Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain on bike": [
+        {
+          "unitId": "captain-on-bike",
+          "unit": "Captain on Bike",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain titus": [
+        {
+          "unitId": "captain-titus",
+          "unit": "Captain Titus",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain with jump pack": [
+        {
+          "unitId": "captain-with-jump-pack",
+          "unit": "Captain with Jump Pack",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "cato sicarius": [
+        {
+          "unitId": "cato-sicarius",
+          "unit": "Cato Sicarius",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "chief librarian tigurius": [
+        {
+          "unitId": "chief-librarian-tigurius",
+          "unit": "Chief Librarian Tigurius",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "darnath lysander": [
+        {
+          "unitId": "darnath-lysander",
+          "unit": "Darnath Lysander",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "iron father feirros": [
+        {
+          "unitId": "iron-father-feirros",
+          "unit": "Iron Father Feirros",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "kayvaan shrike": [
+        {
+          "unitId": "kayvaan-shrike",
+          "unit": "Kayvaan Shrike",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "kor sarro khan": [
+        {
+          "unitId": "kor-sarro-khan",
+          "unit": "Kor'sarro Khan",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "marneus calgar": [
+        {
+          "unitId": "marneus-calgar-in-armour-of-antilochus",
+          "unit": "Marneus Calgar",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "rhino primaris": [
+        {
+          "unitId": "rhino-primaris",
+          "unit": "Rhino Primaris",
+          "ability": "Orbital Comms Array",
+          "ruleId": "ab_cykvwjc4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a stratagem of yours targets a friendly ADEPTUS ASTARTES unit within 6\" of this unit, roll 1D6:\n• A 5+ gains you 1 CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "roboute guilliman": [
+        {
+          "unitId": "roboute-guilliman",
+          "unit": "Roboute Guilliman",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "suboden khan": [
+        {
+          "unitId": "suboden-khan",
+          "unit": "Suboden Khan",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "tor garadon": [
+        {
+          "unitId": "tor-garadon",
+          "unit": "Tor Garadon",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "vulkan he stan": [
+        {
+          "unitId": "vulkan-he-stan",
+          "unit": "Vulkan He'stan",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "space-wolves": {
+      "apothecary on bike": [
+        {
+          "unitId": "apothecary-on-bike",
+          "unit": "Apothecary on Bike",
+          "ability": "Gene Seed Recovery",
+          "ruleId": "ab_n72y9wr4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Should this model's Bodyguard unit be destroyed, roll one D6: a 2+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain": [
+        {
+          "unitId": "captain",
+          "unit": "Captain",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in gravis armour": [
+        {
+          "unitId": "captain-in-gravis-armour",
+          "unit": "Captain in Gravis Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in phobos armour": [
+        {
+          "unitId": "captain-in-phobos-armour",
+          "unit": "Captain in Phobos Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain in terminator armour": [
+        {
+          "unitId": "captain-in-terminator-armour",
+          "unit": "Captain in Terminator Armour",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain on bike": [
+        {
+          "unitId": "captain-on-bike",
+          "unit": "Captain on Bike",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "captain with jump pack": [
+        {
+          "unitId": "captain-with-jump-pack",
+          "unit": "Captain with Jump Pack",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "logan grimnar": [
+        {
+          "unitId": "logan-grimnar",
+          "unit": "Logan Grimnar",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "logan grimnar on stormrider": [
+        {
+          "unitId": "logan-grimnar-on-stormrider",
+          "unit": "Logan Grimnar on Stormrider",
+          "ability": "The Great Wolf",
+          "ruleId": "ab_ghv69gpn",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "You gain 1CP whenever this model destroys an enemy unit.",
+          "windows": [
+            {
+              "phase": "shooting",
+              "turn": "your"
+            },
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ],
+      "ragnar blackmane": [
+        {
+          "unitId": "ragnar-blackmane",
+          "unit": "Ragnar Blackmane",
+          "ability": "Transhuman Strategist",
+          "ruleId": "ab_xtsh7z8q",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, gain 1CP if your WARLORD carries this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "rhino primaris": [
+        {
+          "unitId": "rhino-primaris",
+          "unit": "Rhino Primaris",
+          "ability": "Orbital Comms Array",
+          "ruleId": "ab_cykvwjc4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a stratagem of yours targets a friendly ADEPTUS ASTARTES unit within 6\" of this unit, roll 1D6:\n• A 5+ gains you 1 CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "tau-empire": {
+      "commander farsight": [
+        {
+          "unitId": "commander-farsight",
+          "unit": "Commander Farsight",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "commander in coldstar battlesuit": [
+        {
+          "unitId": "commander-in-coldstar-battlesuit",
+          "unit": "Commander in Coldstar Battlesuit",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "commander in enforcer battlesuit": [
+        {
+          "unitId": "commander-in-enforcer-battlesuit",
+          "unit": "Commander in Enforcer Battlesuit",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "commander shadowsun": [
+        {
+          "unitId": "commander-shadowsun",
+          "unit": "Commander Shadowsun",
+          "ability": "Command-link Drone (Aura)",
+          "ruleId": "ab_x689rrrr",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "While a friendly T’au Empire unit is within 6\" of the equipped model, each time you pick that unit as a Stratagem's target, roll one D6: a 5+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        },
+        {
+          "unitId": "commander-shadowsun",
+          "unit": "Commander Shadowsun",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "ethereal": [
+        {
+          "unitId": "ethereal",
+          "unit": "Ethereal",
+          "ability": "Coordinated Leadership",
+          "ruleId": "ab_trcfbjrp",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "In your Command phase, one D6 is rolled: a 4+ gains you 1CP.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "remote sensor tower": [
+        {
+          "unitId": "remote-sensor-tower",
+          "unit": "Remote Sensor Tower",
+          "ability": "Orbital Comms Array (Aura)",
+          "ruleId": "ab_tvd6cknd",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Each time one of your Stratagems targets a friendly T'AU EMPIRE unit within 6\" of this FORTIFICATION, gain 1CP on a D6 roll of 5+.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "thousand-sons": {
+      "ahriman": [
+        {
+          "unitId": "ahriman",
+          "unit": "Ahriman",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "daemon prince of tzeentch": [
+        {
+          "unitId": "daemon-prince-of-tzeentch",
+          "unit": "Daemon Prince of Tzeentch",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "daemon prince of tzeentch with wings": [
+        {
+          "unitId": "daemon-prince-of-tzeentch-with-wings",
+          "unit": "Daemon Prince of Tzeentch with Wings",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "exalted sorcerer": [
+        {
+          "unitId": "exalted-sorcerer",
+          "unit": "Exalted Sorcerer",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "exalted sorcerer on disc of tzeentch": [
+        {
+          "unitId": "exalted-sorcerer-on-disc-of-tzeentch",
+          "unit": "Exalted Sorcerer on Disc of Tzeentch",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "kairos fateweaver": [
+        {
+          "unitId": "kairos-fateweaver",
+          "unit": "Kairos Fateweaver",
+          "ability": "One Head Looks Forward",
+          "ruleId": "ab_s9hbj75k",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "At the end of your Command phase, while this model is on the battlefield, a Leadership test is taken for it, and you gain 1CP if it is passed.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "magnus the red": [
+        {
+          "unitId": "magnus-the-red",
+          "unit": "Magnus the Red",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "tyranids": {
+      "deathleaper": [
+        {
+          "unitId": "deathleaper",
+          "unit": "Deathleaper",
+          "ability": "Feeder Tendrils",
+          "ruleId": "ab_s8kkngk4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "This model profits from enemy Characters: you gain 1CP whenever it destroys an enemy Character model.",
+          "windows": [
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ],
+      "hive tyrant": [
+        {
+          "unitId": "hive-tyrant",
+          "unit": "Hive Tyrant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lictor": [
+        {
+          "unitId": "lictor",
+          "unit": "Lictor",
+          "ability": "Feeder Tendrils",
+          "ruleId": "ab_s8kkngk4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "This model profits from enemy Characters: you gain 1CP whenever it destroys an enemy Character model.",
+          "windows": [
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ],
+      "neurolictor": [
+        {
+          "unitId": "neurolictor",
+          "unit": "Neurolictor",
+          "ability": "Feeder Tendrils",
+          "ruleId": "ab_s8kkngk4",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "This model profits from enemy Characters: you gain 1CP whenever it destroys an enemy Character model.",
+          "windows": [
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ],
+      "neurotyrant": [
+        {
+          "unitId": "neurotyrant",
+          "unit": "Neurotyrant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "tervigon": [
+        {
+          "unitId": "tervigon",
+          "unit": "Tervigon",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "the swarmlord": [
+        {
+          "unitId": "the-swarmlord",
+          "unit": "The Swarmlord",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "winged hive tyrant": [
+        {
+          "unitId": "winged-hive-tyrant",
+          "unit": "Winged Hive Tyrant",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "world-eaters": {
+      "angron": [
+        {
+          "unitId": "angron",
+          "unit": "Angron",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "daemon prince of khorne": [
+        {
+          "unitId": "daemon-prince-of-khorne",
+          "unit": "Daemon Prince of Khorne",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "daemon prince of khorne with wings": [
+        {
+          "unitId": "daemon-prince-of-khorne-with-wings",
+          "unit": "Daemon Prince of Khorne with Wings",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord invocatus": [
+        {
+          "unitId": "lord-invocatus",
+          "unit": "Lord Invocatus",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "lord on juggernaut": [
+        {
+          "unitId": "lord-on-juggernaut",
+          "unit": "Lord on Juggernaut",
+          "ability": "Strategic Commander",
+          "ruleId": "ab_p8drs86x",
+          "amount": 1,
+          "kind": "auto",
+          "timing": "round-start",
+          "warlord": true,
+          "text": "At the start of the battle round, you gain 1CP if your WARLORD has this ability.",
+          "windows": [
+            {
+              "phase": "round-start",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "master of executions": [
+        {
+          "unitId": "master-of-executions",
+          "unit": "Master of Executions",
+          "ability": "A Worthy Skull",
+          "ruleId": "ab_hk6fnn3p",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Each time this model makes a melee attack targeting a Character unit, you can re-roll the Hit roll and the Wound roll. Whenever a Character model is destroyed by this model's unit, you gain 1CP.",
+          "windows": [
+            {
+              "phase": "shooting",
+              "turn": "your"
+            },
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

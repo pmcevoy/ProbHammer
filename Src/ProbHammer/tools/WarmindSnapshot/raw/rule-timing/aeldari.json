@@ -1,0 +1,3437 @@
+{
+  "armyRules": [
+    {
+      "id": "army:battle focus",
+      "name": "Battle Focus",
+      "text": "If ASURYANI is your Army Faction, you receive Battle Focus tokens at the start of each battle round, the number set by the battle size:\n• Incursion: 2\n• Strike Force: 4\n• Onslaught: 6\nWhenever an Agile Manoeuvres trigger occurs, one Battle Focus token can be spent to let the relevant eligible unit perform that Agile Manoeuvre. To be eligible, a unit must have this ability and must not have performed an Agile Manoeuvre this phase already. Unless a rule says otherwise, the same Agile Manoeuvre can't be triggered more than once per phase. Tokens still unspent when the battle round ends are lost.",
+      "phase": "round-start",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "ruleId": "ar_c8hhvpxb"
+    }
+  ],
+  "detachments": {
+    "Aspect Host": [
+      {
+        "id": "detachment:path of the warrior",
+        "name": "Path of the Warrior",
+        "text": "Whenever one of your Aspect Warriors or Avatar of Khaine units is picked to shoot or fight, choose one ability for it to have until the end of the phase:\n• Its models' attacks re-roll Hit rolls of 1.\n• Its models' attacks re-roll Wound rolls of 1.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Aspect Warrior",
+            "Aspect Warriors"
+          ],
+          "units": [
+            "Avatar of Khaine"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_4x4d6rxd"
+      },
+      {
+        "id": "detachment:path of the warrior:fight",
+        "name": "Path of the Warrior",
+        "text": "Whenever one of your Aspect Warriors or Avatar of Khaine units is picked to shoot or fight, choose one ability for it to have until the end of the phase:\n• Its models' attacks re-roll Hit rolls of 1.\n• Its models' attacks re-roll Wound rolls of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Aspect Warrior",
+            "Aspect Warriors"
+          ],
+          "units": [
+            "Avatar of Khaine"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_4x4d6rxd"
+      }
+    ],
+    "Corsair Coterie": [
+      {
+        "id": "detachment:relentless raiders",
+        "name": "Relentless Raiders",
+        "text": "Whenever a Normal, Advance, Fall Back or Charge move by an enemy unit ends within range of an objective marker you control, roll a D6: on a 2+, that unit suffers D3 mortal wounds.\n\nYour Anhrathe units have the following ability:\n\nVoid Thieves: When a phase ends with this unit within range of an objective marker you control, that marker stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Anhrathe"
+          ]
+        },
+        "prompt": "reminder",
+        "ruleId": "dr_hjpr3crz"
+      },
+      {
+        "id": "detachment:relentless raiders:charge",
+        "name": "Relentless Raiders",
+        "text": "Whenever a Normal, Advance, Fall Back or Charge move by an enemy unit ends within range of an objective marker you control, roll a D6: on a 2+, that unit suffers D3 mortal wounds.\n\nYour Anhrathe units have the following ability:\n\nVoid Thieves: When a phase ends with this unit within range of an objective marker you control, that marker stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Anhrathe"
+          ]
+        },
+        "prompt": "reminder",
+        "ruleId": "dr_hjpr3crz"
+      }
+    ],
+    "Devoted of Ynnead": [
+      {
+        "id": "detachment:strength from death",
+        "name": "Strength From Death",
+        "text": "Lethal Intent\nWhen your opponent's Shooting phase ends, one of your Ynnari Infantry or Ynnari Mounted units may make a normal move of up to 7\" if it was within 6\" of a Ynnari unit of yours destroyed that phase.\n\nLethal Surge\nOnce per turn, one of your Ynnari units performing the Fade Back Agile Manoeuvre may make a surge move of up to D6+1\" in place of its Normal move.\n\nLethal Reprisal\nAs the Fight phase starts, pick one of your Ynnari units below its Starting Strength (never a Titanic unit): it has Fights First until the phase ends.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "detachment",
+        "timing": "end",
+        "appliesTo": {
+          "keywords": [
+            "Ynnari"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_8vyfy5vz",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "detachment:strength from death:fight",
+        "name": "Strength From Death",
+        "text": "Lethal Intent\nWhen your opponent's Shooting phase ends, one of your Ynnari Infantry or Ynnari Mounted units may make a normal move of up to 7\" if it was within 6\" of a Ynnari unit of yours destroyed that phase.\n\nLethal Surge\nOnce per turn, one of your Ynnari units performing the Fade Back Agile Manoeuvre may make a surge move of up to D6+1\" in place of its Normal move.\n\nLethal Reprisal\nAs the Fight phase starts, pick one of your Ynnari units below its Starting Strength (never a Titanic unit): it has Fights First until the phase ends.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Ynnari"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_8vyfy5vz",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "Eldritch Raiders": [
+      {
+        "id": "detachment:yriel s own",
+        "name": "Yriel's Own",
+        "text": "Your Aeldari units may declare a charge in the same turn they Advanced. Advance rolls for your Anhrathe, Rangers and Shroud Runners units can be re-rolled as well.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "ruleId": "dr_w53ykb45"
+      }
+    ],
+    "Seer Council": [
+      {
+        "id": "detachment:strands of fate",
+        "name": "Strands of Fate",
+        "text": "When the first battle round begins, roll a number of D6 set by the battle size and keep them to one side: they are your Fate dice pool.\n• Incursion: 3 Fate dice\n• Strike Force: 6 Fate dice\n• Onslaught: 9 Fate dice\nWhen you use one of this detachment's Stratagems, if a Fate die in your pool shows the number listed for it below, you may discard one such die to reduce that use's cost by 1CP.\n• Presentiment of Dread: a 1\n• Forewarned: a 2\n• Unshrouded Truth: a 3\n• Fate Inescapable: a 4\n• Isha's Fury: a 5\n• Psychic Shield: a 6",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "ruleId": "dr_s93qqqzm"
+      }
+    ],
+    "Windrider Host": [
+      {
+        "id": "detachment:ride the wind",
+        "name": "Ride the Wind",
+        "text": "During the Declare Battle Formations step, you may set up Asuryani Mounted and Vyper units in Reserves. They come in during the battle the way Strategic Reserves do, except that for setting them up the battle round counts as one more than it really is.\n\nAdditionally, at the end of your opponent's turn, you may pick some of your Asuryani Mounted or Vyper units (none within Engagement Range of enemy units), remove them from the battlefield, then place them into Strategic Reserves, up to the number the battle size allows:\n• Incursion: 1 unit\n• Strike Force: 2 units\n• Onslaught: 3 units\n\nYour Windriders units gain the Battleline keyword.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "detachment",
+        "timing": "end",
+        "appliesTo": {
+          "allKeywords": [
+            "Asuryani",
+            "Mounted"
+          ],
+          "units": [
+            "Vyper"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_fdrgmjy7"
+      }
+    ]
+  },
+  "units": {
+    "amallyn shadowguide": [
+      {
+        "id": "unit:amallyn shadowguide:the path least travelled",
+        "name": "The Path Least Travelled",
+        "text": "If your army includes this model, once both players have deployed and the first turn has been determined, you can redeploy one Rangers or Shroud Runners unit from your army; as you do, that unit may go into Strategic Reserves, however many units are already there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Amallyn Shadowguide",
+        "ruleId": "ab_nk447pc6"
+      },
+      {
+        "id": "unit:amallyn shadowguide:path of the outcast",
+        "name": "Path of the Outcast",
+        "text": "In your opponent's Movement phase, if a Normal, Advance or Fall Back move made by an enemy unit ends within 8\" of this model, this model may then make a Normal move of up to D6\", provided no enemy unit is within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Amallyn Shadowguide",
+        "ruleId": "ab_zhvq3vtb"
+      },
+      {
+        "id": "unit:amallyn shadowguide:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Amallyn Shadowguide",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:amallyn shadowguide:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Amallyn Shadowguide",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "asurmen": [
+      {
+        "id": "unit:asurmen:hand of asuryan",
+        "name": "Hand of Asuryan",
+        "text": "Once per battle, when this model is picked to shoot, this ability can be used. Until the end of that phase, its Bloody Twins weapon has a Damage characteristic of 3 and gains the [Devastating Wounds] and [Anti-Infantry 5+] abilities.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Asurmen",
+        "ruleId": "ab_39mpm45v",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:asurmen:tactical acumen:standing",
+        "name": "Tactical Acumen",
+        "text": "While this model leads a unit, that unit can make a Normal move of up to 6\" once it has shot in your Shooting phase. Doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Asurmen",
+        "ruleId": "ab_stkk4f8m"
+      },
+      {
+        "id": "unit:asurmen:tactical acumen:standing:shooting",
+        "name": "Tactical Acumen",
+        "text": "While this model leads a unit, that unit can make a Normal move of up to 6\" once it has shot in your Shooting phase. Doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Asurmen",
+        "ruleId": "ab_stkk4f8m"
+      },
+      {
+        "id": "unit:asurmen:tactical acumen:standing:charge",
+        "name": "Tactical Acumen",
+        "text": "While this model leads a unit, that unit can make a Normal move of up to 6\" once it has shot in your Shooting phase. Doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Asurmen",
+        "ruleId": "ab_stkk4f8m"
+      }
+    ],
+    "autarch": [
+      {
+        "id": "unit:autarch:superlative strategist:standing",
+        "name": "Superlative Strategist",
+        "text": "While this model leads a unit, Advance rolls made for it can be re-rolled, and you can re-roll any roll made for it while it performs an Agile Manoeuvre.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Autarch",
+        "ruleId": "ab_g85jtkp6"
+      },
+      {
+        "id": "unit:autarch:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "autarch skyrunner": [
+      {
+        "id": "unit:autarch skyrunner:path of command",
+        "name": "Path of Command",
+        "text": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Skyrunner",
+        "ruleId": "ab_cjsppgs3",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch skyrunner:path of command:movement",
+        "name": "Path of Command",
+        "text": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Skyrunner",
+        "ruleId": "ab_cjsppgs3",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch skyrunner:path of command:shooting",
+        "name": "Path of Command",
+        "text": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Skyrunner",
+        "ruleId": "ab_cjsppgs3",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch skyrunner:path of command:charge",
+        "name": "Path of Command",
+        "text": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Skyrunner",
+        "ruleId": "ab_cjsppgs3",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch skyrunner:path of command:fight",
+        "name": "Path of Command",
+        "text": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Skyrunner",
+        "ruleId": "ab_cjsppgs3",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "autarch wayleaper": [
+      {
+        "id": "unit:autarch wayleaper:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Wayleaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch wayleaper:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Wayleaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch wayleaper:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Wayleaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch wayleaper:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Wayleaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:autarch wayleaper:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Autarch Wayleaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "avatar of khaine": [
+      {
+        "id": "unit:avatar of khaine:molten form:defence",
+        "name": "Molten Form",
+        "text": "Halve the Damage characteristic of any attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Avatar of Khaine",
+        "ruleId": "ab_8zg7jf3r"
+      },
+      {
+        "id": "unit:avatar of khaine:molten form:defence:fight",
+        "name": "Molten Form",
+        "text": "Halve the Damage characteristic of any attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Avatar of Khaine",
+        "ruleId": "ab_8zg7jf3r"
+      },
+      {
+        "id": "unit:avatar of khaine:the bloody handed aura:standing",
+        "name": "The Bloody Handed (Aura)",
+        "text": "While a friendly Aeldari unit is within 6\" of this model, that unit adds 1 to its Advance rolls and Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Avatar of Khaine",
+        "ruleId": "ab_tp6fb7yr"
+      },
+      {
+        "id": "unit:avatar of khaine:the bloody handed aura:standing:charge",
+        "name": "The Bloody Handed (Aura)",
+        "text": "While a friendly Aeldari unit is within 6\" of this model, that unit adds 1 to its Advance rolls and Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Avatar of Khaine",
+        "ruleId": "ab_tp6fb7yr"
+      }
+    ],
+    "baharroth": [
+      {
+        "id": "unit:baharroth:cry of the wind",
+        "name": "Cry of the Wind",
+        "text": "Whenever this model is set up, until the end of that turn, its ranged attacks score a Critical Hit on any successful unmodified Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Baharroth",
+        "ruleId": "ab_f5pyvnf9"
+      },
+      {
+        "id": "unit:baharroth:cloudstrider:standing",
+        "name": "Cloudstrider",
+        "text": "While this model leads a unit, at the end of your opponent's turn that unit can leave the battlefield for Strategic Reserves, so long as it is not within Engagement Range of any enemy units. Also, while this model leads a unit being set up in your Movement phase through the Deep Strike ability, this ability can be used: if it is, that unit may be placed anywhere on the battlefield, so long as it is more than 6\" horizontally away from all enemy models, and it is then not eligible to declare a charge until the end of the turn.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Baharroth",
+        "ruleId": "ab_yv7wfwbb"
+      }
+    ],
+    "bonesinger": [
+      {
+        "id": "unit:bonesinger:psytronome shaper",
+        "name": "Psytronome Shaper",
+        "text": "In your Command phase, pick one friendly Wraith Construct or Asuryani Vehicle model within 3\" of this model, if you wish: up to D3 of its lost wounds come back.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bonesinger",
+        "ruleId": "ab_2j5q6ywg"
+      }
+    ],
+    "clanblade": [
+      {
+        "id": "unit:clanblade:blade of the clans:standing",
+        "name": "Blade of the Clans",
+        "text": "This unit's melee attacks have [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Clanblade",
+        "ruleId": "ab_dqk95kpf"
+      },
+      {
+        "id": "unit:clanblade:cornered prey:standing",
+        "name": "Cornered Prey",
+        "text": "If an enemy unit picked to fall back is engaged with this unit, desperate escape mode is the only mode it can use, with its hazard rolls at -1 if it is battle-shocked.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Clanblade",
+        "ruleId": "ab_ykjbj3d3"
+      }
+    ],
+    "cobra": [
+      {
+        "id": "unit:cobra:d rift",
+        "name": "D-Rift",
+        "text": "In your Shooting phase, as soon as you choose a target for the D-impaler of this model, roll one D6 each for the target unit and the other units within 3\" of it: on a 5+, a D-rift strikes the unit rolled for. When this model has finished making its attacks against the target unit this phase, every unit a D-rift struck this phase suffers D3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cobra",
+        "ruleId": "ab_fd4djj7k"
+      }
+    ],
+    "corsair cloud dancer band": [
+      {
+        "id": "unit:corsair cloud dancer band:reckless abandon",
+        "name": "Reckless Abandon",
+        "text": "The Heroic Intervention Stratagem can target this unit regardless of any other uses of it this phase. When it does:\n• That use costs 1CP less.\n• That use doesn't stop other units being targeted with it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corsair Cloud Dancer Band",
+        "ruleId": "ab_kj8wvvz6"
+      }
+    ],
+    "corsair reaver band": [
+      {
+        "id": "unit:corsair reaver band:reaver band",
+        "name": "Reaver Band",
+        "text": "In your opponent's Movement phase, this unit may answer an enemy unit's Normal, Advance or Fall Back move that ends 8\" or less away with a Normal move of up to D6\" of its own, as long as no enemy unit is within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Corsair Reaver Band",
+        "ruleId": "ab_wddmhgx8"
+      }
+    ],
+    "corsair skyreavers": [
+      {
+        "id": "unit:corsair skyreavers:raid and run",
+        "name": "Raid and Run",
+        "text": "At the end of the Fight phase, provided this unit was eligible to fight this phase, it can make a Normal move of up to D3+3\" while no enemy unit is within its Engagement Range, or a Fall Back move of up to D3+3\" otherwise.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Corsair Skyreavers",
+        "ruleId": "ab_hh7cjnhc"
+      }
+    ],
+    "corsair voidreavers": [
+      {
+        "id": "unit:corsair voidreavers:reavers of the void:standing",
+        "name": "Reavers of the Void",
+        "text": "This unit's attacks:\n• Can re-roll every Hit roll of 1.\n• Or: can re-roll the whole Hit roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corsair Voidreavers",
+        "ruleId": "ab_65p865pm"
+      },
+      {
+        "id": "unit:corsair voidreavers:reavers of the void:standing:fight",
+        "name": "Reavers of the Void",
+        "text": "This unit's attacks:\n• Can re-roll every Hit roll of 1.\n• Or: can re-roll the whole Hit roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Corsair Voidreavers",
+        "ruleId": "ab_65p865pm"
+      }
+    ],
+    "corsair voidscarred": [
+      {
+        "id": "unit:corsair voidscarred:piratical raiders:standing",
+        "name": "Piratical Raiders",
+        "text": "When the battle begins, choose one unit from your opponent's army. Attacks made by this unit's models against that unit have [LETHAL HITS] and [PRECISION].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corsair Voidscarred",
+        "ruleId": "ab_2x7fhwwk"
+      },
+      {
+        "id": "unit:corsair voidscarred:piratical raiders:standing:fight",
+        "name": "Piratical Raiders",
+        "text": "When the battle begins, choose one unit from your opponent's army. Attacks made by this unit's models against that unit have [LETHAL HITS] and [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Corsair Voidscarred",
+        "ruleId": "ab_2x7fhwwk"
+      },
+      {
+        "id": "unit:corsair voidscarred:faolch:standing",
+        "name": "Faolchú",
+        "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corsair Voidscarred",
+        "battlegear": "Faolchú",
+        "ruleId": "ab_9mrwpyb9"
+      }
+    ],
+    "crimson hunter": [
+      {
+        "id": "unit:crimson hunter:skyhunter:standing",
+        "name": "Skyhunter",
+        "text": "Against a unit that can Fly, this model's ranged attacks get +1 to the Hit roll and +1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crimson Hunter",
+        "ruleId": "ab_bxfd2jmm"
+      }
+    ],
+    "d cannon platform": [
+      {
+        "id": "unit:d cannon platform:structural collapse:standing",
+        "name": "Structural Collapse",
+        "text": "Re-roll a Damage roll of 1 each time this model makes an attack with its D-Cannon. If the target is a Titanic unit, you can re-roll the Damage roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "D-Cannon Platform",
+        "ruleId": "ab_v5zdqzb4"
+      },
+      {
+        "id": "unit:d cannon platform:support weapon:standing",
+        "name": "Support Weapon",
+        "text": "Whenever an attack targets this model's unit, if that unit has one or more other models in it, this model has a Toughness characteristic of 3 until that attack is resolved.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "D-Cannon Platform",
+        "ruleId": "ab_mp889zrj"
+      },
+      {
+        "id": "unit:d cannon platform:support weapon:standing:fight",
+        "name": "Support Weapon",
+        "text": "Whenever an attack targets this model's unit, if that unit has one or more other models in it, this model has a Toughness characteristic of 3 until that attack is resolved.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "D-Cannon Platform",
+        "ruleId": "ab_mp889zrj"
+      }
+    ],
+    "dark reapers": [
+      {
+        "id": "unit:dark reapers:inescapable accuracy",
+        "name": "Inescapable Accuracy",
+        "text": "This unit's ranged attacks may disregard any or all modifiers to their Ballistic Skill and their Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dark Reapers",
+        "ruleId": "ab_gwxrn2c7"
+      },
+      {
+        "id": "unit:dark reapers:aspect shrine token:standing",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dark Reapers",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:dark reapers:aspect shrine token:standing:fight",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Dark Reapers",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "death jester": [
+      {
+        "id": "unit:death jester:death is not enough",
+        "name": "Death Is Not Enough",
+        "text": "After this model has shot in your Shooting phase, one enemy unit (excluding Monsters and Vehicles) that one or more of its attacks hit must take a Battle-shock test, with 1 subtracted from the test if a model in that unit was destroyed by any of those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Death Jester",
+        "ruleId": "ab_27t4xpvj"
+      },
+      {
+        "id": "unit:death jester:cruel amusement",
+        "name": "Cruel Amusement",
+        "text": "In your Shooting phase, each time this model is selected to shoot, pick one of these. Until the end of the phase, its Shrieker Cannon gains that ability:\n• [IGNORES COVER]\n• [PRECISION]\n• [SUSTAINED HITS 3]",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Death Jester",
+        "ruleId": "ab_x94snvgb"
+      },
+      {
+        "id": "unit:death jester:flip belt:standing",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Death Jester",
+        "ruleId": "ab_f476hc2h"
+      },
+      {
+        "id": "unit:death jester:flip belt:standing:charge",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Death Jester",
+        "ruleId": "ab_f476hc2h"
+      },
+      {
+        "id": "unit:death jester:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Death Jester",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "dire avengers": [
+      {
+        "id": "unit:dire avengers:bladestorm:standing",
+        "name": "Bladestorm",
+        "text": "This unit's ranged weapons have [Sustained Hits 1] against an enemy unit within half range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dire Avengers",
+        "ruleId": "ab_79rcs2x4"
+      },
+      {
+        "id": "unit:dire avengers:aspect shrine token:standing",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dire Avengers",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:dire avengers:aspect shrine token:standing:fight",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Dire Avengers",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "dragon knights": [
+      {
+        "id": "unit:dragon knights:on the hunt",
+        "name": "On the Hunt",
+        "text": "Making a fall-back move does not stop this unit from being eligible to shoot or to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dragon Knights",
+        "ruleId": "ab_zt7pbfsx"
+      },
+      {
+        "id": "unit:dragon knights:agile reach:standing",
+        "name": "Agile Reach",
+        "text": "While this unit fights, a model in it that is not engaged may still attack an enemy unit within 3\" of it with its melee weapons, so long as that enemy unit is engaged with this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Dragon Knights",
+        "ruleId": "ab_v9xfv2bx"
+      },
+      {
+        "id": "unit:dragon knights:drakolithe:standing",
+        "name": "Drakolithe",
+        "text": "Should an enemy unit end a move within 8\" of this unit, this ability may be used if this unit is not engaged, or if that enemy unit's move ended with it engaged with this unit: roll one D6, and a 3+ means that enemy unit suffers 1 mortal wound. This unit carries one Drakolithe token for each Drakolithe in its equipment, and loses one per use.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Dragon Knights",
+        "battlegear": "Drakolithe",
+        "ruleId": "ab_3dmwfk97"
+      },
+      {
+        "id": "unit:dragon knights:drakolithe:standing:charge",
+        "name": "Drakolithe",
+        "text": "Should an enemy unit end a move within 8\" of this unit, this ability may be used if this unit is not engaged, or if that enemy unit's move ended with it engaged with this unit: roll one D6, and a 3+ means that enemy unit suffers 1 mortal wound. This unit carries one Drakolithe token for each Drakolithe in its equipment, and loses one per use.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Dragon Knights",
+        "battlegear": "Drakolithe",
+        "ruleId": "ab_3dmwfk97"
+      }
+    ],
+    "eldrad ulthran": [
+      {
+        "id": "unit:eldrad ulthran:doom psychic",
+        "name": "Doom (Psychic)",
+        "text": "When your Movement phase ends, choose one enemy unit that this model can see within 18\". Until your next Command phase starts, attacks made by friendly Aeldari units have +1 to their Wound rolls against that unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Eldrad Ulthran",
+        "ruleId": "ab_q7h4qcfp"
+      },
+      {
+        "id": "unit:eldrad ulthran:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Eldrad Ulthran",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:eldrad ulthran:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Eldrad Ulthran",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:eldrad ulthran:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Eldrad Ulthran",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:eldrad ulthran:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Eldrad Ulthran",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:eldrad ulthran:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Eldrad Ulthran",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "falcon": [
+      {
+        "id": "unit:falcon:fire support",
+        "name": "Fire Support",
+        "text": "Once this model has shot in your Shooting phase, pick one enemy unit that one or more of its attacks hit. Until the end of the turn, whenever a friendly unit that disembarked from this Transport in this turn makes an attack targeting that unit, you can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Falcon",
+        "ruleId": "ab_22syn2vc"
+      }
+    ],
+    "farseer": [
+      {
+        "id": "unit:farseer:branching fates psychic:standing",
+        "name": "Branching Fates (Psychic)",
+        "text": "While this model leads a unit, once per phase one Damage roll, one Wound roll or one Hit roll made for a model of that unit (excluding Support Weapon models) can be turned into an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Farseer",
+        "ruleId": "ab_kjdtxf3g"
+      },
+      {
+        "id": "unit:farseer:branching fates psychic:standing:fight",
+        "name": "Branching Fates (Psychic)",
+        "text": "While this model leads a unit, once per phase one Damage roll, one Wound roll or one Hit roll made for a model of that unit (excluding Support Weapon models) can be turned into an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Farseer",
+        "ruleId": "ab_kjdtxf3g"
+      },
+      {
+        "id": "unit:farseer:guide psychic",
+        "name": "Guide (Psychic)",
+        "text": "When your Movement phase ends, choose one enemy unit that this model can see within 18\". Until your next Command phase starts, attacks made by friendly Aeldari units have +1 to their Hit rolls against that unit. No unit can be chosen for this ability more than once per turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Farseer",
+        "ruleId": "ab_7md46xjm"
+      }
+    ],
+    "farseer skyrunner": [
+      {
+        "id": "unit:farseer skyrunner:branching fates psychic:standing",
+        "name": "Branching Fates (Psychic)",
+        "text": "While this model leads a unit, once per phase one Damage roll, one Wound roll or one Hit roll made for a model of that unit can be turned into an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Farseer Skyrunner",
+        "ruleId": "ab_8sn4953k"
+      },
+      {
+        "id": "unit:farseer skyrunner:branching fates psychic:standing:fight",
+        "name": "Branching Fates (Psychic)",
+        "text": "While this model leads a unit, once per phase one Damage roll, one Wound roll or one Hit roll made for a model of that unit can be turned into an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Farseer Skyrunner",
+        "ruleId": "ab_8sn4953k"
+      },
+      {
+        "id": "unit:farseer skyrunner:misfortune psychic",
+        "name": "Misfortune (Psychic)",
+        "text": "At the end of your Movement phase, pick one enemy unit that is visible to this model and within 18\" of it. Until the start of your next Command phase, subtract 1 from the Wound roll of each attack made by a model in that unit. No unit can be picked for this ability more than once per turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Farseer Skyrunner",
+        "ruleId": "ab_m79fddjk"
+      }
+    ],
+    "fire dragons": [
+      {
+        "id": "unit:fire dragons:assured destruction",
+        "name": "Assured Destruction",
+        "text": "In your Shooting phase, when this unit's ranged attacks target a Monster or Vehicle unit, their Hit rolls, Wound rolls and Damage rolls can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fire Dragons",
+        "ruleId": "ab_bj5hrbxx"
+      },
+      {
+        "id": "unit:fire dragons:aspect shrine token:standing",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fire Dragons",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:fire dragons:aspect shrine token:standing:fight",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fire Dragons",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "fire prism": [
+      {
+        "id": "unit:fire prism:crystal matrix",
+        "name": "Crystal Matrix",
+        "text": "Each time this model is selected to shoot, one Hit roll and one Wound roll are yours to re-roll while resolving those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fire Prism",
+        "ruleId": "ab_m4f57sqg"
+      }
+    ],
+    "firestorm": [
+      {
+        "id": "unit:firestorm:skyfire",
+        "name": "Skyfire",
+        "text": "Whenever the Fire Overwatch Stratagem targets this model right after a Normal, Advance or Fall Back move is started or ended by an enemy unit that can Fly, resolving that Stratagem has this model shooting not only the unit that triggered it but also up to 3 other enemy units that can Fly within 24\" of it, each with its Firestorm scatter laser (as long as each is an eligible target). Those extra shots score a hit only on an unmodified Hit roll of 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Firestorm",
+        "ruleId": "ab_nnk5fhp6"
+      }
+    ],
+    "fuegan": [
+      {
+        "id": "unit:fuegan:unquenchable resolve:standing",
+        "name": "Unquenchable Resolve",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Fuegan",
+        "ruleId": "ab_8tpzxgnm"
+      },
+      {
+        "id": "unit:fuegan:unquenchable resolve:standing:fight",
+        "name": "Unquenchable Resolve",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Fuegan",
+        "ruleId": "ab_8tpzxgnm"
+      }
+    ],
+    "hemlock wraithfighter": [
+      {
+        "id": "unit:hemlock wraithfighter:mindshock pod aura psychic:standing",
+        "name": "Mindshock Pod (Aura, Psychic)",
+        "text": "Battle-shock tests and Leadership tests for an enemy unit within 9\" of this model have 1 subtracted from them.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hemlock Wraithfighter",
+        "ruleId": "ab_bjgxhtnc"
+      }
+    ],
+    "hornet": [
+      {
+        "id": "unit:hornet:lightning assault",
+        "name": "Lightning Assault",
+        "text": "Whenever this model ends a Normal move, one enemy unit (excluding Monster and Vehicle units) it passed over during that move can be picked; if so, roll six D6, and every 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hornet",
+        "ruleId": "ab_brck9fts"
+      }
+    ],
+    "howling banshees": [
+      {
+        "id": "unit:howling banshees:acrobatic",
+        "name": "Acrobatic",
+        "text": "In a turn in which it Advanced or Fell Back, this unit remains eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Howling Banshees",
+        "ruleId": "ab_vn3t59z5"
+      },
+      {
+        "id": "unit:howling banshees:aspect shrine token:standing",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Howling Banshees",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:howling banshees:aspect shrine token:standing:fight",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Howling Banshees",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "illic nightspear": [
+      {
+        "id": "unit:illic nightspear:bringer of the true death:standing",
+        "name": "Bringer of the True Death",
+        "text": "While this model leads a unit, for each attack made by a model in that unit you can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Illic Nightspear",
+        "ruleId": "ab_958jqqbx"
+      },
+      {
+        "id": "unit:illic nightspear:bringer of the true death:standing:fight",
+        "name": "Bringer of the True Death",
+        "text": "While this model leads a unit, for each attack made by a model in that unit you can re-roll the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Illic Nightspear",
+        "ruleId": "ab_958jqqbx"
+      },
+      {
+        "id": "unit:illic nightspear:hunter unseen:standing",
+        "name": "Hunter Unseen",
+        "text": "A ranged attack can target this model's unit only from an attacking model within 12\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Illic Nightspear",
+        "ruleId": "ab_kmndshbn"
+      },
+      {
+        "id": "unit:illic nightspear:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Illic Nightspear",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "irillyth": [
+      {
+        "id": "unit:irillyth:reaper of souls:standing",
+        "name": "Reaper of Souls",
+        "text": "While this model leads a unit, add 1 to the Hit roll each time a model in that unit makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Irillyth",
+        "ruleId": "ab_tgcrdfdx"
+      },
+      {
+        "id": "unit:irillyth:reaper of souls:standing:fight",
+        "name": "Reaper of Souls",
+        "text": "While this model leads a unit, add 1 to the Hit roll each time a model in that unit makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Irillyth",
+        "ruleId": "ab_tgcrdfdx"
+      },
+      {
+        "id": "unit:irillyth:shadow of death aura:standing",
+        "name": "Shadow of Death (Aura)",
+        "text": "Each Battle-shock test and Leadership test for an enemy unit within 6\" of this model has 1 subtracted from it.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Irillyth",
+        "ruleId": "ab_gnqf5w4k"
+      },
+      {
+        "id": "unit:irillyth:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Irillyth",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "jain zar": [
+      {
+        "id": "unit:jain zar:whirling death:standing",
+        "name": "Whirling Death",
+        "text": "While this model leads a unit, whenever that unit Advances no Advance roll is made for it. Instead, until the end of the phase, the Move characteristic of models in that unit is raised by 6\", and vertical distance is ignored when working out how far each model in that unit can be moved during an Advance move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Jain Zar",
+        "ruleId": "ab_phjhw728"
+      },
+      {
+        "id": "unit:jain zar:storm of silence:standing",
+        "name": "Storm of Silence",
+        "text": "Each time this model makes an attack targeting a Character unit, you can re-roll its Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Jain Zar",
+        "ruleId": "ab_6bfkyhm6"
+      },
+      {
+        "id": "unit:jain zar:storm of silence:standing:fight",
+        "name": "Storm of Silence",
+        "text": "Each time this model makes an attack targeting a Character unit, you can re-roll its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Jain Zar",
+        "ruleId": "ab_6bfkyhm6"
+      }
+    ],
+    "karandras": [
+      {
+        "id": "unit:karandras:shadow hunter:standing",
+        "name": "Shadow Hunter",
+        "text": "While this model leads a unit, add 1 to the Hit roll each time a model in that unit makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Karandras",
+        "ruleId": "ab_ccp8phsc"
+      },
+      {
+        "id": "unit:karandras:shadow hunter:standing:fight",
+        "name": "Shadow Hunter",
+        "text": "While this model leads a unit, add 1 to the Hit roll each time a model in that unit makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Karandras",
+        "ruleId": "ab_ccp8phsc"
+      },
+      {
+        "id": "unit:karandras:sustained assault:standing",
+        "name": "Sustained Assault",
+        "text": "If this model made a Charge move this turn, every melee attack it makes scores a Critical Hit on a successful unmodified Hit roll of 4+.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Karandras",
+        "ruleId": "ab_53zt6j88"
+      },
+      {
+        "id": "unit:karandras:the scorpion s bite:standing",
+        "name": "The Scorpion's Bite",
+        "text": "When targeting units without the Titanic keyword, melee weapons equipped by the equipped model have the [DEVASTATING WOUNDS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Karandras",
+        "ruleId": "ab_hdz77c85"
+      }
+    ],
+    "kharseth": [
+      {
+        "id": "unit:kharseth:aethersense psychic",
+        "name": "Aethersense (Psychic)",
+        "text": "Enemy units coming in from Reserves must be set up more than 12\" away from this model when they arrive on the battlefield.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kharseth",
+        "ruleId": "ab_yw87c4yw"
+      },
+      {
+        "id": "unit:kharseth:fury of the void psychic",
+        "name": "Fury of the Void (Psychic)",
+        "text": "When this model's unit has finished shooting in your Shooting phase, pick one enemy unit that its Dread of the Deep Void hit with one or more attacks: that unit is riven until the end of the turn. Whenever an Aeldari model of yours makes an attack targeting a riven unit, add 1 to the Strength characteristic of that attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kharseth",
+        "ruleId": "ab_dhjvdgm3"
+      }
+    ],
+    "leystalker": [
+      {
+        "id": "unit:leystalker:panicked quarry",
+        "name": "Panicked Quarry",
+        "text": "In your Shooting phase, once this unit has shot, choose one enemy unit (excluding Monsters and Vehicles) that those attacks hit: that unit must make a battle-shock roll at -1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Leystalker",
+        "ruleId": "ab_7g9547p2"
+      },
+      {
+        "id": "unit:leystalker:drakolithe:standing",
+        "name": "Drakolithe",
+        "text": "Should an enemy unit end a move within 8\" of this unit, this ability may be used if this unit is not engaged, or if that enemy unit's move ended with it engaged with this unit: roll one D6, and a 3+ means that enemy unit suffers 1 mortal wound. This unit carries one Drakolithe token for each Drakolithe in its equipment, and loses one per use.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leystalker",
+        "ruleId": "ab_3dmwfk97"
+      },
+      {
+        "id": "unit:leystalker:drakolithe:standing:charge",
+        "name": "Drakolithe",
+        "text": "Should an enemy unit end a move within 8\" of this unit, this ability may be used if this unit is not engaged, or if that enemy unit's move ended with it engaged with this unit: roll one D6, and a 3+ means that enemy unit suffers 1 mortal wound. This unit carries one Drakolithe token for each Drakolithe in its equipment, and loses one per use.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leystalker",
+        "ruleId": "ab_3dmwfk97"
+      },
+      {
+        "id": "unit:leystalker:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leystalker",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:leystalker:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leystalker",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "lhykhis": [
+      {
+        "id": "unit:lhykhis:empyric ambush:standing",
+        "name": "Empyric Ambush",
+        "text": "While this model leads a unit, using its Flickerjump ability does not stop that unit from being eligible to declare a charge that turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lhykhis",
+        "ruleId": "ab_m8hh7hm8"
+      },
+      {
+        "id": "unit:lhykhis:whispering web",
+        "name": "Whispering Web",
+        "text": "Once this model has shot in your Shooting phase, pick one enemy unit that one or more of its attacks hit. Until the end of the turn, whenever a friendly Aeldari model makes an attack targeting that unit, that attack scores a Critical Hit on an unmodified Hit roll of 5+.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lhykhis",
+        "ruleId": "ab_356dzsy4"
+      }
+    ],
+    "lynx": [
+      {
+        "id": "unit:lynx:speed of vaul:standing",
+        "name": "Speed of Vaul",
+        "text": "Whenever this model Advances, no Advance roll is made for it; instead, its Move characteristic is raised by 9\" until the end of the phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lynx",
+        "ruleId": "ab_x952nmgd"
+      }
+    ],
+    "maugan ra": [
+      {
+        "id": "unit:maugan ra:harvester of souls:standing",
+        "name": "Harvester of Souls",
+        "text": "While this model leads a unit, in your Shooting phase, after targets are chosen for that unit's attacks, if every attack has the same target, roll one D6 each for the target unit and the other enemy units within 3\" of it: on a 5+, explosive debris strikes the unit rolled for. Once all of the unit's attacks against the target unit are resolved, every unit explosive debris struck suffers D3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Maugan Ra",
+        "ruleId": "ab_7hrqm3gz"
+      },
+      {
+        "id": "unit:maugan ra:face of death",
+        "name": "Face of Death",
+        "text": "Once this model has shot in your Shooting phase, one enemy unit that one or more of its attacks hit must take a Battle-shock test, with 1 subtracted from the result.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Maugan Ra",
+        "ruleId": "ab_vwgt9gfs"
+      }
+    ],
+    "night spinner": [
+      {
+        "id": "unit:night spinner:monofilament web:standing",
+        "name": "Monofilament Web",
+        "text": "In your Shooting phase, once this model has shot, if its doomweaver scored one or more hits on an enemy unit with those attacks, that unit is pinned until the start of your next turn. A pinned unit has 2 subtracted from its Move characteristic and 2 subtracted from Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Night Spinner",
+        "ruleId": "ab_qyn66gsd"
+      }
+    ],
+    "nightwing": [
+      {
+        "id": "unit:nightwing:interceptor:standing",
+        "name": "Interceptor",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Nightwing",
+        "ruleId": "ab_zvgz77jd"
+      }
+    ],
+    "phantom titan": [
+      {
+        "id": "unit:phantom titan:titanic advance:standing",
+        "name": "Titanic Advance",
+        "text": "Whenever this model makes a Normal, Advance or Fall Back move, models (excluding TITANIC models) and terrain features no taller than 4\" do not block it: it can move over them as though nothing were there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Phantom Titan",
+        "ruleId": "ab_bvghknn5"
+      },
+      {
+        "id": "unit:phantom titan:flawless poise",
+        "name": "Flawless Poise",
+        "text": "In a turn in which it Fell Back, this model remains eligible to shoot and declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Phantom Titan",
+        "ruleId": "ab_r79znzdf"
+      }
+    ],
+    "phoenix": [
+      {
+        "id": "unit:phoenix:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that cannot Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Phoenix",
+        "ruleId": "ab_58tpq4xz"
+      }
+    ],
+    "prince yriel": [
+      {
+        "id": "unit:prince yriel:piratical hero:standing",
+        "name": "Piratical Hero",
+        "text": "While this model leads a unit, attacks made by models in that unit have +1 to their Hit rolls and the [Sustained Hits 1] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Prince Yriel",
+        "ruleId": "ab_y4m7ztsk"
+      },
+      {
+        "id": "unit:prince yriel:piratical hero:standing:fight",
+        "name": "Piratical Hero",
+        "text": "While this model leads a unit, attacks made by models in that unit have +1 to their Hit rolls and the [Sustained Hits 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Prince Yriel",
+        "ruleId": "ab_y4m7ztsk"
+      },
+      {
+        "id": "unit:prince yriel:prince of corsairs",
+        "name": "Prince of Corsairs",
+        "text": "If this model is on the battlefield (or embarked within a Transport that is) once both players have deployed their armies, you can redeploy up to three Aeldari units of yours, and any of them may go into Strategic Reserves as you do, even if the usual limit on units there has already been reached.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Prince Yriel",
+        "ruleId": "ab_hbkxtd2n"
+      }
+    ],
+    "rangers": [
+      {
+        "id": "unit:rangers:path of the outcast",
+        "name": "Path of the Outcast",
+        "text": "When an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit may make a Normal move of up to D6\" unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Rangers",
+        "ruleId": "ab_q6qxxqm2"
+      },
+      {
+        "id": "unit:rangers:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Rangers",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "revenant titan": [
+      {
+        "id": "unit:revenant titan:titanic advance:standing",
+        "name": "Titanic Advance",
+        "text": "Whenever this model makes a Normal, Advance or Fall Back move, models (excluding TITANIC models) and terrain features no taller than 4\" do not block it: it can move over them as though nothing were there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Revenant Titan",
+        "ruleId": "ab_bvghknn5"
+      },
+      {
+        "id": "unit:revenant titan:revenant jet pack:standing",
+        "name": "Revenant Jet Pack",
+        "text": "This model makes no Advance roll when it Advances; its Move characteristic is 8\" higher for the rest of the phase instead.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Revenant Titan",
+        "ruleId": "ab_th8868pd"
+      }
+    ],
+    "scorpion": [
+      {
+        "id": "unit:scorpion:lanced obliteration:kill",
+        "name": "Lanced Obliteration",
+        "text": "Whenever this model destroys an enemy model that has Deadly Demise with its twin Scorpion pulsar, the D6 roll for that ability inflicts its mortal wounds on a 4+ instead of a 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scorpion",
+        "ruleId": "ab_v9rgvj7h"
+      },
+      {
+        "id": "unit:scorpion:lanced obliteration:kill:fight",
+        "name": "Lanced Obliteration",
+        "text": "Whenever this model destroys an enemy model that has Deadly Demise with its twin Scorpion pulsar, the D6 roll for that ability inflicts its mortal wounds on a 4+ instead of a 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Scorpion",
+        "ruleId": "ab_v9rgvj7h"
+      }
+    ],
+    "shadow spectres": [
+      {
+        "id": "unit:shadow spectres:shade of twilight",
+        "name": "Shade of Twilight",
+        "text": "Once this unit has shot in your Shooting phase, provided no enemy unit is within its Engagement Range, it may make a Normal move of up to D6\"; doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shadow Spectres",
+        "ruleId": "ab_p4zt5z3c"
+      },
+      {
+        "id": "unit:shadow spectres:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Shadow Spectres",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "shadow weaver platform": [
+      {
+        "id": "unit:shadow weaver platform:monofilament snare",
+        "name": "Monofilament Snare",
+        "text": "Once this model has shot in your Shooting phase, pick one enemy unit that its Shadow Weaver hit with one or more of those shots: that unit is snared until the start of your next turn. Each time a snared unit makes a Normal, Advance or Fall Back move, roll one D6 per model in it, and every 1 rolled costs that unit 1 mortal wound.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shadow Weaver Platform",
+        "ruleId": "ab_sx75qxhg"
+      },
+      {
+        "id": "unit:shadow weaver platform:support weapon:standing",
+        "name": "Support Weapon",
+        "text": "Whenever an attack targets this model's unit, if that unit has one or more other models in it, this model has a Toughness characteristic of 3 until that attack is resolved.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Shadow Weaver Platform",
+        "ruleId": "ab_mp889zrj"
+      },
+      {
+        "id": "unit:shadow weaver platform:support weapon:standing:fight",
+        "name": "Support Weapon",
+        "text": "Whenever an attack targets this model's unit, if that unit has one or more other models in it, this model has a Toughness characteristic of 3 until that attack is resolved.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Shadow Weaver Platform",
+        "ruleId": "ab_mp889zrj"
+      }
+    ],
+    "shadowseer": [
+      {
+        "id": "unit:shadowseer:fog of dreams psychic:standing",
+        "name": "Fog of Dreams (Psychic)",
+        "text": "While this model leads a unit, a ranged attack can target that unit only from an attacking model within 18\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Shadowseer",
+        "ruleId": "ab_cjz8v4kd"
+      },
+      {
+        "id": "unit:shadowseer:treacherous illusion psychic:standing",
+        "name": "Treacherous Illusion (Psychic)",
+        "text": "While targeting this model's unit, the melee weapons that enemy models are equipped with have the [Hazardous] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Shadowseer",
+        "ruleId": "ab_jf4tjh9g"
+      },
+      {
+        "id": "unit:shadowseer:flip belt:standing",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shadowseer",
+        "ruleId": "ab_f476hc2h"
+      },
+      {
+        "id": "unit:shadowseer:flip belt:standing:charge",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shadowseer",
+        "ruleId": "ab_f476hc2h"
+      },
+      {
+        "id": "unit:shadowseer:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Shadowseer",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "shining spears": [
+      {
+        "id": "unit:shining spears:extreme mobility:standing",
+        "name": "Extreme Mobility",
+        "text": "Whenever this unit makes a Normal, Advance, Fall Back or Charge move, vertical distance is ignored when working out how far its models can be moved during that move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shining Spears",
+        "ruleId": "ab_rz7ffb49"
+      },
+      {
+        "id": "unit:shining spears:extreme mobility:standing:charge",
+        "name": "Extreme Mobility",
+        "text": "Whenever this unit makes a Normal, Advance, Fall Back or Charge move, vertical distance is ignored when working out how far its models can be moved during that move.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shining Spears",
+        "ruleId": "ab_rz7ffb49"
+      }
+    ],
+    "shroud runners": [
+      {
+        "id": "unit:shroud runners:target acquisition",
+        "name": "Target Acquisition",
+        "text": "Once this unit's shooting is done in your Shooting phase, pick one enemy unit that a long rifle hit with one or more of those shots: it cannot have the Benefit of Cover until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shroud Runners",
+        "ruleId": "ab_kyzd3h43"
+      },
+      {
+        "id": "unit:shroud runners:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Shroud Runners",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "skathach wraithknight": [
+      {
+        "id": "unit:skathach wraithknight:agile:standing",
+        "name": "Agile",
+        "text": "Whenever this model makes a Normal, Advance or Fall Back move, other models (excluding Titanic models) and terrain features no more than 4\" high are no obstacle to it: it can move over them as though they were not there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skathach Wraithknight",
+        "ruleId": "ab_yx3qx8wx"
+      },
+      {
+        "id": "unit:skathach wraithknight:webway shunt generator:standing",
+        "name": "Webway Shunt Generator",
+        "text": "Once per battle, at the end of your opponent's turn, this model can leave the battlefield for Strategic Reserves, provided it is not within Engagement Range of any enemy units.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Skathach Wraithknight",
+        "ruleId": "ab_4kk627pf",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "skyweavers": [
+      {
+        "id": "unit:skyweavers:acrobatic grace:defence",
+        "name": "Acrobatic Grace",
+        "text": "• Stealth applies to this unit.\n• Subtract 1 from the Hit roll of every melee attack aimed at this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Skyweavers",
+        "ruleId": "ab_jcyvztcj"
+      },
+      {
+        "id": "unit:skyweavers:acrobatic grace:defence:fight",
+        "name": "Acrobatic Grace",
+        "text": "• Stealth applies to this unit.\n• Subtract 1 from the Hit roll of every melee attack aimed at this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skyweavers",
+        "ruleId": "ab_jcyvztcj"
+      }
+    ],
+    "solitaire": [
+      {
+        "id": "unit:solitaire:blitz",
+        "name": "Blitz",
+        "text": "Once per battle, in your Movement phase, this ability can be used before this model makes a Normal move. If it is, until the end of the turn, the Move characteristic of this model is raised by 2D6\" and you add 3 to the Attacks characteristic of its Solitaire weapons.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Solitaire",
+        "ruleId": "ab_xj9tg5kw",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:solitaire:blur of movement",
+        "name": "Blur of Movement",
+        "text": "In a turn when this model Advanced, it is still eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Solitaire",
+        "ruleId": "ab_pqrzvdmm"
+      },
+      {
+        "id": "unit:solitaire:flip belt:standing",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Solitaire",
+        "ruleId": "ab_f476hc2h"
+      },
+      {
+        "id": "unit:solitaire:flip belt:standing:charge",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Solitaire",
+        "ruleId": "ab_f476hc2h"
+      },
+      {
+        "id": "unit:solitaire:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Solitaire",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:solitaire:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Solitaire",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "spiritseer": [
+      {
+        "id": "unit:spiritseer:spirit mark psychic",
+        "name": "Spirit Mark (Psychic)",
+        "text": "Once per turn, as this model begins or finishes a move in your Movement phase, pick one friendly Wraith Construct unit within 6\" of it (not a Titanic unit) and one enemy unit it can see. Until your next Movement phase starts, the weapons of that friendly unit's models have [Sustained Hits 1] while targeting that enemy unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spiritseer",
+        "ruleId": "ab_78xn6f32",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:spiritseer:tears of isha psychic",
+        "name": "Tears of Isha (Psychic)",
+        "text": "In your Command phase, choose one friendly Wraith Construct unit within 6\" of this model. If that unit has lost any models, one destroyed model can be returned to it; otherwise, one of its models regains up to D3 lost wounds. No unit can be chosen for this ability more than once per turn.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spiritseer",
+        "ruleId": "ab_rqcjr9bx"
+      },
+      {
+        "id": "unit:spiritseer:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Spiritseer",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "starfangs": [
+      {
+        "id": "unit:starfangs:hallucinogen grenades",
+        "name": "Hallucinogen Grenades",
+        "text": "After this unit shoots in your Shooting phase, you may choose one enemy unit, other than a MONSTER or VEHICLE, that took a hit from its Starfang grenade launchers. Until your next turn begins, that unit is hallucinating:\n• The range of its ranged attacks drops by 6\", to no less than 6\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Starfangs",
+        "ruleId": "ab_6rwm2yn6"
+      }
+    ],
+    "starweaver": [
+      {
+        "id": "unit:starweaver:rapid embarkation",
+        "name": "Rapid Embarkation",
+        "text": "When the Fight phase ends with nothing embarked within this Transport, pick one friendly Harlequins Infantry unit wholly within 6\" of it that has 6 models or fewer; it may embark, even in the same turn as it disembarked from this Transport, unless one or more enemy units are within its Engagement Range.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Starweaver",
+        "ruleId": "ab_mwcpt3p5"
+      },
+      {
+        "id": "unit:starweaver:acrobatic escape:standing",
+        "name": "Acrobatic Escape",
+        "text": "When a unit aboard this transport makes an emergency disembark move, add 1 to its hazard rolls for that move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Starweaver",
+        "ruleId": "ab_gzt9yqkh"
+      }
+    ],
+    "stonesinger": [
+      {
+        "id": "unit:stonesinger:elemental ensnarement",
+        "name": "Elemental Ensnarement",
+        "text": "When your Fight phase ends, this unit may use this ability if it is not battle-shocked. Roll one D6, and on a 1 this unit becomes battle-shocked. Then pick one enemy Monster or Vehicle unit this unit can see within 18\" (excluding Titanic units): it is ensnared until your next turn starts, which means -2\" Move and no pinning.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Stonesinger",
+        "ruleId": "ab_7588cb3b"
+      }
+    ],
+    "storm guardians": [
+      {
+        "id": "unit:storm guardians:stormblades",
+        "name": "Stormblades",
+        "text": "At the end of your Command phase, an objective marker you control that this unit is within range of stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Storm Guardians",
+        "ruleId": "ab_nd4pntpz"
+      }
+    ],
+    "striking scorpions": [
+      {
+        "id": "unit:striking scorpions:mandiblasters:standing",
+        "name": "Mandiblasters",
+        "text": "If this unit made a Charge move this turn, every melee attack made by a model in it scores a Critical Hit on an unmodified Hit roll of 5+.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Striking Scorpions",
+        "ruleId": "ab_zxphddxr"
+      },
+      {
+        "id": "unit:striking scorpions:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Striking Scorpions",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:striking scorpions:aspect shrine token:standing",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Striking Scorpions",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:striking scorpions:aspect shrine token:standing:fight",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Striking Scorpions",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "swooping hawks": [
+      {
+        "id": "unit:swooping hawks:grenade pack flyover",
+        "name": "Grenade Pack Flyover",
+        "text": "Once per turn, in your Movement phase, this ability can be used when this unit ends a Normal, Advance or Fall Back move or is set up on the battlefield. If it is, pick one enemy unit visible to this unit and within 8\" of it, then roll one D6 per Swooping Hawks model in this unit: every 4+ costs that enemy unit 1 mortal wound, to a maximum of 6. Whenever this unit uses this ability, it cannot be targeted with the Grenades Stratagem until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Swooping Hawks",
+        "ruleId": "ab_vcg7fvb9",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:swooping hawks:aspect shrine token:standing",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Swooping Hawks",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:swooping hawks:aspect shrine token:standing:fight",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Swooping Hawks",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "the yncarne": [
+      {
+        "id": "unit:the yncarne:ethereal form:kill",
+        "name": "Ethereal Form",
+        "text": "Up to D3 of this model's lost wounds come back whenever it destroys an enemy unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "The Yncarne",
+        "ruleId": "ab_ny2dp6pm"
+      },
+      {
+        "id": "unit:the yncarne:ethereal form:kill:fight",
+        "name": "Ethereal Form",
+        "text": "Up to D3 of this model's lost wounds come back whenever it destroys an enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Yncarne",
+        "ruleId": "ab_ny2dp6pm"
+      }
+    ],
+    "troupe": [
+      {
+        "id": "unit:troupe:dance of death",
+        "name": "Dance of Death",
+        "text": "At the start of the Fight phase, choose one of these abilities; this unit has it until the phase ends:\n• Hero's Prowess: attacks made by this unit's models can re-roll every Hit roll of 1.\n• Villain's Doom: attacks made by this unit's models get +1 to the Wound roll.\n• Trickster's Grace: attacks that target this unit get -1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Troupe",
+        "ruleId": "ab_bvrqwz2y"
+      },
+      {
+        "id": "unit:troupe:flip belt:standing",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Troupe",
+        "ruleId": "ab_f476hc2h"
+      },
+      {
+        "id": "unit:troupe:flip belt:standing:charge",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Troupe",
+        "ruleId": "ab_f476hc2h"
+      }
+    ],
+    "troupe master": [
+      {
+        "id": "unit:troupe master:choreographer of war:standing",
+        "name": "Choreographer of War",
+        "text": "While this model leads a unit, whenever a model in that unit makes a Pile In or Consolidate move, that move can be up to 6\" instead of 3\", and it may end farther from the nearest enemy model than it began so long as it ends as near as it can to the nearest enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Troupe Master",
+        "ruleId": "ab_b3snjffz"
+      },
+      {
+        "id": "unit:troupe master:cegorach s favour",
+        "name": "Cegorach’s Favour:",
+        "text": "Each time this model makes a melee attack, add 1 to the Wound roll, and you can re-roll a Hit roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Troupe Master",
+        "ruleId": "ab_prtyq6ch"
+      },
+      {
+        "id": "unit:troupe master:flip belt:standing",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Troupe Master",
+        "ruleId": "ab_f476hc2h"
+      },
+      {
+        "id": "unit:troupe master:flip belt:standing:charge",
+        "name": "Flip Belt",
+        "text": "The equipped model ignores vertical distance when measuring how far it can go in its unit's Normal, Advance, Fall Back and Charge moves.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Troupe Master",
+        "ruleId": "ab_f476hc2h"
+      }
+    ],
+    "vampire hunter": [
+      {
+        "id": "unit:vampire hunter:titan hunter",
+        "name": "Titan Hunter",
+        "text": "Each time this model makes a ranged attack that is allocated to a Vehicle or Monster model, a Damage roll of 1 for that attack can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vampire Hunter",
+        "ruleId": "ab_7yqnc4kn"
+      }
+    ],
+    "vampire raider": [
+      {
+        "id": "unit:vampire raider:into the foe:standing",
+        "name": "Into the Foe",
+        "text": "A unit that leaves this Transport before it has moved is eligible to charge in a turn in which it Advanced, until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vampire Raider",
+        "ruleId": "ab_v7qw5hcg"
+      }
+    ],
+    "vibro cannon platform": [
+      {
+        "id": "unit:vibro cannon platform:sonic destruction:standing",
+        "name": "Sonic Destruction",
+        "text": "In your Shooting phase, attacks this model makes with its Vibro Cannon against an enemy unit improve the Strength, Armour Penetration and Damage characteristics of those attacks by 1 for each other friendly Vibro Cannon Platform model whose own Vibro Cannon attacked the same enemy unit earlier in the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vibro Cannon Platform",
+        "ruleId": "ab_99g6yn89"
+      },
+      {
+        "id": "unit:vibro cannon platform:support weapon:standing",
+        "name": "Support Weapon",
+        "text": "Whenever an attack targets this model's unit, if that unit has one or more other models in it, this model has a Toughness characteristic of 3 until that attack is resolved.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Vibro Cannon Platform",
+        "ruleId": "ab_mp889zrj"
+      },
+      {
+        "id": "unit:vibro cannon platform:support weapon:standing:fight",
+        "name": "Support Weapon",
+        "text": "Whenever an attack targets this model's unit, if that unit has one or more other models in it, this model has a Toughness characteristic of 3 until that attack is resolved.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Vibro Cannon Platform",
+        "ruleId": "ab_mp889zrj"
+      }
+    ],
+    "voidweaver": [
+      {
+        "id": "unit:voidweaver:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Voidweaver",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:voidweaver:polychromatic camouflage:standing",
+        "name": "Polychromatic Camouflage",
+        "text": "A ranged attack can target this unit only from an attacking model within 18\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Voidweaver",
+        "ruleId": "ab_pt7xwzg6"
+      }
+    ],
+    "vyper": [
+      {
+        "id": "unit:vyper:harassment fire",
+        "name": "Harassment Fire",
+        "text": "Once it has finished shooting in your Shooting phase, this unit, if unengaged, may move up to D6\" as a normal move; if it moves, it cannot declare a charge later in the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vyper",
+        "ruleId": "ab_mnz2k2t6"
+      }
+    ],
+    "war walkers": [
+      {
+        "id": "unit:war walkers:crystalline targeting",
+        "name": "Crystalline Targeting",
+        "text": "After this unit shoots in your Shooting phase, choose one enemy unit it hit. For the rest of that phase, whenever a friendly Aeldari unit makes an attack targeting the chosen unit, improve its Armour Penetration by 1. No enemy unit can be chosen for this ability more than once per turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Walkers",
+        "ruleId": "ab_6xxvngtf"
+      }
+    ],
+    "warlock": [
+      {
+        "id": "unit:warlock:runes of fortune psychic:standing",
+        "name": "Runes of Fortune (Psychic)",
+        "text": "Subtract 1 from the Charge roll whenever an enemy unit, as it declares a charge, names one or more units that have this ability among the targets.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Warlock",
+        "ruleId": "ab_9b7hz6yy"
+      },
+      {
+        "id": "unit:warlock:psychic communion psychic:standing",
+        "name": "Psychic Communion (Psychic)",
+        "text": "Each time this model is selected to shoot, its Destructor weapon has 1 added to its Attacks and Strength characteristics until the end of the phase for each other friendly Aeldari Psyker model within 6\" of it, to a maximum of +2.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warlock",
+        "ruleId": "ab_yvskhc87"
+      }
+    ],
+    "warlock conclave": [
+      {
+        "id": "unit:warlock conclave:protect psychic:defence",
+        "name": "Protect (Psychic)",
+        "text": "While a Farseer model leads this unit, subtract 1 from the Wound roll for each attack that targets this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Warlock Conclave",
+        "ruleId": "ab_5dj749jx"
+      },
+      {
+        "id": "unit:warlock conclave:protect psychic:defence:fight",
+        "name": "Protect (Psychic)",
+        "text": "While a Farseer model leads this unit, subtract 1 from the Wound roll for each attack that targets this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Warlock Conclave",
+        "ruleId": "ab_5dj749jx"
+      },
+      {
+        "id": "unit:warlock conclave:psychic communion psychic:standing",
+        "name": "Psychic Communion (Psychic)",
+        "text": "Each time this unit is selected to shoot, for every other friendly Aeldari Psyker model within 6\" of a Warlock model in this unit, that Warlock's Destructor weapon adds 1 to its Attacks and Strength characteristics until the end of the phase (up to +2).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warlock Conclave",
+        "ruleId": "ab_dqk8tzsp"
+      }
+    ],
+    "warlock skyrunners": [
+      {
+        "id": "unit:warlock skyrunners:psychic communion psychic:standing",
+        "name": "Psychic Communion (Psychic)",
+        "text": "Each time this unit is selected to shoot, for every other friendly Aeldari Psyker model within 6\" of a Warlock model in this unit, that Warlock's Destructor weapon adds 1 to its Attacks and Strength characteristics until the end of the phase (up to +2).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warlock Skyrunners",
+        "ruleId": "ab_dqk8tzsp"
+      },
+      {
+        "id": "unit:warlock skyrunners:runes of battle psychic:standing",
+        "name": "Runes of Battle (Psychic)",
+        "text": "This unit's attacks have [Ignores Cover].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warlock Skyrunners",
+        "ruleId": "ab_3g5zp9wf"
+      },
+      {
+        "id": "unit:warlock skyrunners:runes of battle psychic:standing:fight",
+        "name": "Runes of Battle (Psychic)",
+        "text": "This unit's attacks have [Ignores Cover].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Warlock Skyrunners",
+        "ruleId": "ab_3g5zp9wf"
+      }
+    ],
+    "warp hunter": [
+      {
+        "id": "unit:warp hunter:devastating assault",
+        "name": "Devastating Assault",
+        "text": "After this model shoots in your Shooting phase, one enemy unit that one or more of its attacks struck takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warp Hunter",
+        "ruleId": "ab_kkxqxs55"
+      }
+    ],
+    "warp spiders": [
+      {
+        "id": "unit:warp spiders:flickerjump",
+        "name": "Flickerjump",
+        "text": "In your Movement phase, whenever this unit is selected to make a Normal move, you can use this ability for it. If you do, its models have a Move characteristic of 24\" until the end of the turn, and it is not eligible to declare a charge until then. Every use also has you roll one D6 per model in this unit at the end of the phase; each 1 inflicts 1 mortal wound on this unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warp Spiders",
+        "ruleId": "ab_gx2cgr9m"
+      },
+      {
+        "id": "unit:warp spiders:aspect shrine token:standing",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warp Spiders",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:warp spiders:aspect shrine token:standing:fight",
+        "name": "Aspect Shrine Token",
+        "text": "Every Aspect Shrine token on this unit lets you, once per battle, change one Wound roll or one Hit roll for a model of this unit (excluding Character models) to an unmodified 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Warp Spiders",
+        "battlegear": "Aspect Shrine Token",
+        "ruleId": "ab_ytwcgrzk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "wasp assault walker": [
+      {
+        "id": "unit:wasp assault walker:cloudbreakers:standing",
+        "name": "Cloudbreakers",
+        "text": "Whenever this model Advances, no Advance roll is made for it; instead, its Move characteristic is raised by 6\" until the end of the phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wasp Assault Walker",
+        "ruleId": "ab_qwgx53nm"
+      }
+    ],
+    "wave serpent": [
+      {
+        "id": "unit:wave serpent:wave serpent shield:defence",
+        "name": "Wave Serpent Shield",
+        "text": "Whenever a ranged attack aimed at this model has a Strength greater than this model's Toughness, subtract 1 from the Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Wave Serpent",
+        "ruleId": "ab_yghxddtd"
+      }
+    ],
+    "webway gate": [
+      {
+        "id": "unit:webway gate:arcane cover:standing",
+        "name": "Arcane Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Webway Gate",
+        "ruleId": "ab_zxjd4vzs"
+      },
+      {
+        "id": "unit:webway gate:webway strike",
+        "name": "Webway Strike",
+        "text": "When a friendly AELDARI unit arrives from Strategic Reserves, you may place it anywhere wholly within 6\" of this FORTIFICATION instead. Placed like this, it can be set up within 9\" of enemy models and even within their Engagement Range; a unit that arrives within Engagement Range of enemy models this way is treated as if it made a Charge move this turn and can fight this turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Webway Gate",
+        "ruleId": "ab_w9hhs3cb"
+      }
+    ],
+    "windriders": [
+      {
+        "id": "unit:windriders:swift demise",
+        "name": "Swift Demise",
+        "text": "This unit's ranged attacks:\n• Can re-roll every Hit roll of 1.\n• Or: can re-roll the whole Hit roll if their target is the closest eligible target.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Windriders",
+        "ruleId": "ab_bn9vf4g8"
+      }
+    ],
+    "wraithblades": [
+      {
+        "id": "unit:wraithblades:malevolent souls:standing",
+        "name": "Malevolent Souls",
+        "text": "Whenever a melee attack destroys a model in this unit, roll one D6 if that model has not fought this phase: on a 3+, that model stays in play long enough to fight once the unit of the attacking model has finished its attacks, and is removed from play after that.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Wraithblades",
+        "ruleId": "ab_fhnx8697"
+      },
+      {
+        "id": "unit:wraithblades:psychic guidance:standing",
+        "name": "Psychic Guidance",
+        "text": "This unit has +1 to Hit rolls, and its models have a Leadership characteristic of 6+, as long as it stays within 12\" of one or more friendly Aeldari Psyker models.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Wraithblades",
+        "ruleId": "ab_2byxxb32"
+      }
+    ],
+    "wraithguard": [
+      {
+        "id": "unit:wraithguard:war construct:standing",
+        "name": "War Construct",
+        "text": "In a turn in which it Fell Back, this unit remains eligible to shoot.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wraithguard",
+        "ruleId": "ab_grmv7fqr"
+      },
+      {
+        "id": "unit:wraithguard:war construct:standing:shooting",
+        "name": "War Construct",
+        "text": "In a turn in which it Fell Back, this unit remains eligible to shoot.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wraithguard",
+        "ruleId": "ab_grmv7fqr"
+      },
+      {
+        "id": "unit:wraithguard:psychic guidance:standing",
+        "name": "Psychic Guidance",
+        "text": "This unit has +1 to Hit rolls, and its models have a Leadership characteristic of 6+, as long as it stays within 12\" of one or more friendly Aeldari Psyker models.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wraithguard",
+        "ruleId": "ab_2byxxb32"
+      },
+      {
+        "id": "unit:wraithguard:psychic guidance:standing:fight",
+        "name": "Psychic Guidance",
+        "text": "This unit has +1 to Hit rolls, and its models have a Leadership characteristic of 6+, as long as it stays within 12\" of one or more friendly Aeldari Psyker models.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Wraithguard",
+        "ruleId": "ab_2byxxb32"
+      }
+    ],
+    "wraithknight": [
+      {
+        "id": "unit:wraithknight:titanic strides:standing",
+        "name": "Titanic Strides",
+        "text": "Whenever this model makes a Normal, Advance or Fall Back move, models (excluding Titanic models) and parts of terrain features 4\" or less in height are no obstacle to it. When that happens:\nIt can pass within Engagement Range of enemy models during the move, but cannot end the move within Engagement Range of them.\nIt can also pass through parts of terrain features more than 4\" in height; if it does, roll one D6 once it has moved, and a 1 leaves this model battle-shocked.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wraithknight",
+        "ruleId": "ab_t5h96hgc"
+      },
+      {
+        "id": "unit:wraithknight:scattershield:standing",
+        "name": "Scattershield",
+        "text": "A 4+ invulnerable save protects the equipped model, and each time an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Wraithknight",
+        "battlegear": "Scattershield",
+        "ruleId": "ab_mx9tqrsc"
+      },
+      {
+        "id": "unit:wraithknight:scattershield:standing:fight",
+        "name": "Scattershield",
+        "text": "A 4+ invulnerable save protects the equipped model, and each time an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Wraithknight",
+        "battlegear": "Scattershield",
+        "ruleId": "ab_mx9tqrsc"
+      },
+      {
+        "id": "unit:wraithknight:relentless fusillade",
+        "name": "Relentless Fusillade",
+        "text": "Falling back does not stop this unit from being eligible to shoot later in the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wraithknight",
+        "ruleId": "ab_v9zd5h68"
+      }
+    ],
+    "wraithknight with ghostglaive": [
+      {
+        "id": "unit:wraithknight with ghostglaive:titanic agility:standing",
+        "name": "Titanic Agility",
+        "text": "Whenever this model makes a Normal, Advance or Fall Back move, models and terrain features are no obstacle to it, and it can pass within Engagement Range of enemy models during that move, though it cannot end the move within Engagement Range of them.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wraithknight with Ghostglaive",
+        "ruleId": "ab_xpvztzdj"
+      },
+      {
+        "id": "unit:wraithknight with ghostglaive:scattershield:standing",
+        "name": "Scattershield",
+        "text": "A 4+ invulnerable save protects the equipped model, and each time an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Wraithknight with Ghostglaive",
+        "battlegear": "Scattershield",
+        "ruleId": "ab_mx9tqrsc"
+      },
+      {
+        "id": "unit:wraithknight with ghostglaive:scattershield:standing:fight",
+        "name": "Scattershield",
+        "text": "A 4+ invulnerable save protects the equipped model, and each time an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Wraithknight with Ghostglaive",
+        "battlegear": "Scattershield",
+        "ruleId": "ab_mx9tqrsc"
+      }
+    ],
+    "wraithlord": [
+      {
+        "id": "unit:wraithlord:fated hero:standing",
+        "name": "Fated Hero",
+        "text": "At the start of the battle, select one of these keywords: Infantry, Monster, Mounted or Vehicle. Re-roll a Hit roll of 1 and a Wound roll of 1 each time this model makes an attack targeting a unit that has the selected keyword.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wraithlord",
+        "ruleId": "ab_ycb7jyby"
+      },
+      {
+        "id": "unit:wraithlord:fated hero:standing:fight",
+        "name": "Fated Hero",
+        "text": "At the start of the battle, select one of these keywords: Infantry, Monster, Mounted or Vehicle. Re-roll a Hit roll of 1 and a Wound roll of 1 each time this model makes an attack targeting a unit that has the selected keyword.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Wraithlord",
+        "ruleId": "ab_ycb7jyby"
+      }
+    ],
+    "wraithseer": [
+      {
+        "id": "unit:wraithseer:horrify psychic",
+        "name": "Horrify (Psychic)",
+        "text": "After this model shoots in your Shooting phase, one enemy unit that one or more of its attacks struck takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wraithseer",
+        "ruleId": "ab_pty57hw4"
+      }
+    ],
+    "ynnari archon": [
+      {
+        "id": "unit:ynnari archon:overlord:standing",
+        "name": "Overlord",
+        "text": "While this model leads a unit, a Wound roll of 1 is re-rolled for each attack made by a model in that unit; while that unit is below its Starting Strength, the whole Wound roll can be re-rolled instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ynnari Archon",
+        "ruleId": "ab_jvfyhdcc"
+      },
+      {
+        "id": "unit:ynnari archon:overlord:standing:fight",
+        "name": "Overlord",
+        "text": "While this model leads a unit, a Wound roll of 1 is re-rolled for each attack made by a model in that unit; while that unit is below its Starting Strength, the whole Wound roll can be re-rolled instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ynnari Archon",
+        "ruleId": "ab_jvfyhdcc"
+      },
+      {
+        "id": "unit:ynnari archon:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ynnari Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ynnari archon:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ynnari Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ynnari archon:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ynnari Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ynnari archon:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ynnari Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ynnari archon:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ynnari Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "ynnari incubi": [
+      {
+        "id": "unit:ynnari incubi:tormentors",
+        "name": "Tormentors",
+        "text": "At the start of the Fight phase, a Battle-shock test is taken by every enemy unit that is within Engagement Range of one or more units that have this ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Ynnari Incubi",
+        "ruleId": "ab_wt6p9pfy"
+      }
+    ],
+    "ynnari kabalite warriors": [
+      {
+        "id": "unit:ynnari kabalite warriors:sadistic raiders",
+        "name": "Sadistic Raiders",
+        "text": "At the end of your Command phase, an objective marker you control within range of this unit (or of a Transport it is embarked within) stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Ynnari Kabalite Warriors",
+        "ruleId": "ab_z727g3rm"
+      }
+    ],
+    "ynnari raider": [
+      {
+        "id": "unit:ynnari raider:aethersails:standing",
+        "name": "Aethersails",
+        "text": "Whenever this model Advances, no Advance roll is made for it; instead, its Move characteristic is raised by 6\" until the end of the phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ynnari Raider",
+        "ruleId": "ab_x82f8ys9"
+      }
+    ],
+    "ynnari reavers": [
+      {
+        "id": "unit:ynnari reavers:eviscerating fly by",
+        "name": "Eviscerating Fly-by",
+        "text": "Whenever this unit ends a Normal move, one enemy unit (excluding Monster and Vehicle units) that it passed over during that move can be picked; if so, roll one D6 per model in this unit, and every 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ynnari Reavers",
+        "ruleId": "ab_c7vj7cmp"
+      },
+      {
+        "id": "unit:ynnari reavers:grav talon:standing",
+        "name": "Grav-talon",
+        "text": "The equipped model's melee weapons have the [LANCE] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ynnari Reavers",
+        "battlegear": "Grav-talon",
+        "ruleId": "ab_rcsf7dsz"
+      }
+    ],
+    "ynnari succubus": [
+      {
+        "id": "unit:ynnari succubus:empowered by death",
+        "name": "Empowered by Death",
+        "text": "At the start of the Fight phase, models in this model's unit have the Fights First ability if that unit is below its Starting Strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Ynnari Succubus",
+        "ruleId": "ab_3jdjjsz2"
+      },
+      {
+        "id": "unit:ynnari succubus:storm of blades:standing",
+        "name": "Storm of Blades",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [SUSTAINED HITS 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ynnari Succubus",
+        "ruleId": "ab_9qxkz7jb"
+      }
+    ],
+    "ynnari venom": [
+      {
+        "id": "unit:ynnari venom:lithe embarkation",
+        "name": "Lithe Embarkation",
+        "text": "When the Fight phase ends with nothing embarked within this Transport, pick one friendly Ynnari Infantry unit wholly within 6\" of it that has 6 models or fewer and only models from the units in this unit's Transport section; it may embark, even in the same turn as it disembarked from this Transport, unless one or more enemy units are within its Engagement Range.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Ynnari Venom",
+        "ruleId": "ab_m53s83sj"
+      },
+      {
+        "id": "unit:ynnari venom:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ynnari Venom",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "ynnari wyches": [
+      {
+        "id": "unit:ynnari wyches:no escape",
+        "name": "No Escape",
+        "text": "Whenever an enemy unit (excluding Monsters and Vehicles) is picked to Fall Back while it is within Engagement Range of one or more of your units with this ability, every model in it must take a Desperate Escape test, subtracting 1 from each test if that enemy unit is Battle-shocked.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ynnari Wyches",
+        "ruleId": "ab_n29wxrdr"
+      }
+    ],
+    "yvraine": [
+      {
+        "id": "unit:yvraine:herald of ynnead",
+        "name": "Herald of Ynnead",
+        "text": "When the Fight phase begins, choose one enemy unit in this model's Engagement Range. Until that phase ends, attacks made by friendly AELDARI models against that unit can:\n• Re-roll Hit rolls of 1.\n• Re-roll Wound rolls of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Yvraine",
+        "ruleId": "ab_px9xmpfx"
+      },
+      {
+        "id": "unit:yvraine:word of the phoenix psychic:standing",
+        "name": "Word of the Phoenix (Psychic)",
+        "text": "While this model leads a unit, roll one D6 in your Command phase: a 2+ brings D3+1 destroyed Bodyguard models (excluding Support Weapon models) back to that unit at their full wounds.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Yvraine",
+        "ruleId": "ab_44tnkb48"
+      }
+    ],
+    "kygharil s protectors dire avengers": [
+      {
+        "id": "unit:kygharil s protectors dire avengers:bladestorm:standing",
+        "name": "Bladestorm",
+        "text": "Ranged attacks from this unit gain [SUSTAINED HITS 1] against a target within half range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kygharil's Protectors Dire Avengers"
+      }
+    ],
+    "kygharil s protectors warp spiders": [
+      {
+        "id": "unit:kygharil s protectors warp spiders:engulfing flames once per battle per unit",
+        "name": "Engulfing Flames (Once per battle per unit)",
+        "text": "Use this ability as this unit is chosen to shoot, and its ranged attacks gain [ANTI-INFANTRY 3+].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kygharil's Protectors Warp Spiders"
+      }
+    ],
+    "kygharil s protectors wraithblades": [
+      {
+        "id": "unit:kygharil s protectors wraithblades:psychic guidance:standing",
+        "name": "Psychic Guidance:",
+        "text": "This unit has 6+ Ld, and +1 to hit rolls with its attacks, while one or more friendly models with the AELDARI PSYKER keywords are within 12\" of it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kygharil's Protectors Wraithblades"
+      },
+      {
+        "id": "unit:kygharil s protectors wraithblades:malevolent souls:standing",
+        "name": "Malevolent Souls",
+        "text": "Each time any of this unit's models is destroyed, roll one D6 if the unit has yet to be picked to fight this phase. On a 3+, that model stays on the battlefield until the unit has fought or the phase ends, whichever comes sooner, and is then removed.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kygharil's Protectors Wraithblades"
+      }
+    ],
+    "spiritseer kygharil": [
+      {
+        "id": "unit:spiritseer kygharil:spirit mark psychic once per turn per unit",
+        "name": "Spirit Mark (Psychic) (Once per turn per unit)",
+        "text": "As this unit starts or finishes a move, this ability lets you pick one friendly WRAITH CONSTRUCT unit that is 6\" or less from this model and not TITANIC, and one enemy unit this model can see. Until your next Movement phase starts, the friendly unit's attacks against that enemy unit have [SUSTAINED HITS 1].",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spiritseer Kygharil"
+      },
+      {
+        "id": "unit:spiritseer kygharil:tears of isha psychic",
+        "name": "Tears of Isha (Psychic)",
+        "text": "During your Command phase, you can pick one friendly unit with the WRAITH CONSTRUCT keywords that is 6\" or less from this model and that this ability has not picked yet this turn:\n• If any of its models have been destroyed, one of them returns to the unit.\n• Or: If none have been destroyed, one model in it regains D3 lost wounds.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spiritseer Kygharil"
+      }
+    ]
+  },
+  "enhancements": {
+    "guiding presence": [
+      {
+        "id": "enhancement:guiding presence",
+        "name": "Guiding Presence",
+        "text": "At the start of your Shooting phase, pick one visible friendly AELDARI VEHICLE unit within 6\" of this model: its ranged attacks add 1 to their Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Guiding Presence",
+        "ruleId": "en_9fgwxfbp"
+      }
+    ],
+    "spirit stone of raelyth": [
+      {
+        "id": "enhancement:spirit stone of raelyth:standing",
+        "name": "Spirit Stone of Raelyth",
+        "text": "Grants the model Lone Operative while a friendly AELDARI VEHICLE unit is within 3\" of it.\n• In your Movement phase, when this unit starts or finishes its move, pick one friendly AELDARI VEHICLE model within 3\" of this model: that model heals D3 wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Spirit Stone of Raelyth",
+        "ruleId": "en_22xxr6kd"
+      }
+    ],
+    "aspect of murder": [
+      {
+        "id": "enhancement:aspect of murder:standing",
+        "name": "Aspect of Murder",
+        "text": "The equipped model's melee weapons get +1 Damage and gain [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Aspect of Murder",
+        "ruleId": "en_wt48pjb7"
+      }
+    ],
+    "mantle of wisdom": [
+      {
+        "id": "enhancement:mantle of wisdom:standing",
+        "name": "Mantle of Wisdom",
+        "text": "While the equipped model leads Aspect Warriors, the unit has both Path of the Warrior abilities from the moment it is picked to shoot or fight.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Mantle of Wisdom",
+        "ruleId": "en_wfjz74jg"
+      }
+    ],
+    "webway pathstone": [
+      {
+        "id": "enhancement:webway pathstone",
+        "name": "Webway Pathstone",
+        "text": "This unit's models have Deep Strike. Once per battle, at the end of your opponent's turn, provided it is outside Engagement Range of enemies, this unit can leave the battlefield and go into Strategic Reserves.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Webway Pathstone",
+        "ruleId": "en_xcpzqksk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "borrowed vigour": [
+      {
+        "id": "enhancement:borrowed vigour:standing",
+        "name": "Borrowed Vigour",
+        "text": "The equipped model's melee weapons get +2 Attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Borrowed Vigour",
+        "ruleId": "en_yc9h7522"
+      }
+    ],
+    "storm of whispers": [
+      {
+        "id": "enhancement:storm of whispers",
+        "name": "Storm of Whispers",
+        "text": "Once the equipped model has shot, one enemy unit it hit must take a Battle-shock test (your choice of unit).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Storm of Whispers",
+        "ruleId": "en_zxrprhrv"
+      }
+    ],
+    "alacritous assault": [
+      {
+        "id": "enhancement:alacritous assault:standing",
+        "name": "Alacritous Assault",
+        "text": "Melee weapons carried by this unit's models gain [LANCE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Alacritous Assault",
+        "ruleId": "en_r48nt2k7"
+      }
+    ],
+    "exotic munitions": [
+      {
+        "id": "enhancement:exotic munitions:standing",
+        "name": "Exotic Munitions",
+        "text": "Ranged weapons carried by this unit's models gain [ANTI-MONSTER 5+] and [ANTI-VEHICLE 5+].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Exotic Munitions",
+        "ruleId": "en_m53nfq75"
+      }
+    ],
+    "a foot in the future": [
+      {
+        "id": "enhancement:a foot in the future:standing",
+        "name": "A Foot in the Future",
+        "text": "This unit can re-roll Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "A Foot in the Future",
+        "ruleId": "en_drqh7zn6"
+      }
+    ],
+    "cegorach s coil": [
+      {
+        "id": "enhancement:cegorach s coil:standing",
+        "name": "Cegorach's Coil",
+        "text": "Whenever the equipped model's unit ends a Charge move, pick an enemy unit within Engagement Range of it and roll a D6 for each model in that unit within Engagement Range of the enemy: every 4+ deals 1 mortal wound (6 at most).",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Cegorach's Coil",
+        "ruleId": "en_p6rbrg86"
+      }
+    ],
+    "mask of secrets": [
+      {
+        "id": "enhancement:mask of secrets:standing",
+        "name": "Mask of Secrets",
+        "text": "When an enemy unit other than a Monster or Vehicle Falls Back from the equipped model's unit, it must take Desperate Escape tests, with -1 to them if it is Battle-shocked.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Mask of Secrets",
+        "ruleId": "en_wbcnrqhx"
+      }
+    ],
+    "protector of the paths": [
+      {
+        "id": "enhancement:protector of the paths:standing",
+        "name": "Protector of the Paths",
+        "text": "While the equipped model leads Dire Avengers or Guardians, once per battle round you may Fire Overwatch with that unit for 0CP (hitting on unmodified rolls of 5+, or of 4+ while that unit is within range of an objective marker that you control).",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Protector of the Paths",
+        "ruleId": "en_khds8qwc",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:protector of the paths:standing:charge",
+        "name": "Protector of the Paths",
+        "text": "While the equipped model leads Dire Avengers or Guardians, once per battle round you may Fire Overwatch with that unit for 0CP (hitting on unmodified rolls of 5+, or of 4+ while that unit is within range of an objective marker that you control).",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Protector of the Paths",
+        "ruleId": "en_khds8qwc",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "assassins eye": [
+      {
+        "id": "upgrade:assassins eye:standing",
+        "name": "Assassins' Eye",
+        "text": "This unit's ranged attacks against CHARACTER units get +1 Armour Penetration.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Assassins' Eye",
+        "ruleId": "up_78x97qs7"
+      }
+    ],
+    "camouflaged snipers": [
+      {
+        "id": "upgrade:camouflaged snipers:standing",
+        "name": "Camouflaged Snipers",
+        "text": "Making ranged attacks doesn't stop this unit from being hidden.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Camouflaged Snipers",
+        "ruleId": "up_9xvvw4mx"
+      }
+    ],
+    "lucid eye": [
+      {
+        "id": "enhancement:lucid eye",
+        "name": "Lucid Eye",
+        "text": "In your Command phase, you may raise or lower the value of one of your Fate dice by 1.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Lucid Eye",
+        "ruleId": "en_h248yfpv"
+      }
+    ],
+    "weavers wail": [
+      {
+        "id": "enhancement:weavers wail:standing",
+        "name": "Weavers' Wail",
+        "text": "The equipped model's melee weapons get +3 Strength and +1 Attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Weavers' Wail",
+        "ruleId": "en_v52zq7gz"
+      }
+    ],
+    "higher duty": [
+      {
+        "id": "enhancement:higher duty",
+        "name": "Higher Duty",
+        "text": "During your opponent's Movement phase, an enemy unit finishing a move within 8\" of this unit lets this unit make a Normal move of up to 6\", unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Higher Duty",
+        "ruleId": "en_dpbfd5qk"
+      }
+    ],
+    "light of clarity": [
+      {
+        "id": "enhancement:light of clarity:standing",
+        "name": "Light of Clarity",
+        "text": "In your Command phase, pick a friendly Wraith Construct unit that has the equipped model within 12\" of it: until the next Command phase of yours, its Infantry models have +1 Objective Control and its Monster models +3.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Light of Clarity",
+        "ruleId": "en_jpmw8xm8"
+      }
+    ],
+    "rune of mists": [
+      {
+        "id": "enhancement:rune of mists:standing",
+        "name": "Rune of Mists",
+        "text": "In your Command phase, pick a Wraith unit within 12\": ranged attacks made against it from beyond 18\" grant it the Benefit of Cover until your next Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Rune of Mists",
+        "ruleId": "en_j57nbj54"
+      }
+    ],
+    "stave of kurnous": [
+      {
+        "id": "enhancement:stave of kurnous:standing",
+        "name": "Stave of Kurnous",
+        "text": "In your Command phase, pick a Wraith unit that is not Titanic and has the equipped model within 12\" of it: until the next Command phase of yours, its Critical Wounds have [PRECISION].",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Stave of Kurnous",
+        "ruleId": "en_3pp6xdst"
+      }
+    ],
+    "shadowfall masks": [
+      {
+        "id": "upgrade:shadowfall masks",
+        "name": "Shadowfall Masks",
+        "text": "Grants the unit Fights First.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Shadowfall Masks",
+        "ruleId": "up_z69s7kyq"
+      }
+    ],
+    "gift of foresight": [
+      {
+        "id": "enhancement:gift of foresight",
+        "name": "Gift of Foresight",
+        "text": "Once per battle round, the Command Re-roll Stratagem can be used on the equipped model's unit for 0CP.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Gift of Foresight",
+        "ruleId": "en_p3yndqgr",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "timeless strategist": [
+      {
+        "id": "enhancement:timeless strategist",
+        "name": "Timeless Strategist",
+        "text": "You gain 1 extra Battle Focus token at the start of each battle round while the equipped model is on the battlefield.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Timeless Strategist",
+        "ruleId": "en_ttbd26bt"
+      }
+    ],
+    "seer s hand": [
+      {
+        "id": "enhancement:seer s hand",
+        "name": "Seer's Hand",
+        "text": "When your Movement phase ends, you can pick one friendly unit with the KYGHARIL'S PROTECTORS WRAITHBLADES keywords that is 12\" or less from this model. It regains D3 lost wounds, and until your next Movement phase starts its attacks have [PRECISION].",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Seer's Hand"
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "id": "aeldari",
   "name": "Aeldari",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:10.512Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.187Z",
   "armyRules": [
     {
       "name": "Battle Focus",
@@ -10,11 +10,15 @@
     },
     {
       "name": "Agile Manoeuvres",
-      "description": "SWIFT AS THE WIND: Trigger: you pick an eligible unit for a Fall Back, Advance or Normal move (this one may trigger more than once per phase, for different units). Effect: its models get +2\" Move until the end of the phase.\n\nFLITTING SHADOWS: Trigger: an eligible unit is picked for a Fall Back, Advance or Normal move, or is set up on the battlefield, or it declares a charge. Effect: until the end of the turn, no enemy unit can use the Fire Overwatch Stratagem against it.\n\nSTAR ENGINES: Trigger: you pick an eligible VEHICLE unit to Advance. Effect: its ranged weapons have [ASSAULT] until the end of the turn.\n\nSUDDEN STRIKE: Trigger: an eligible unit of yours ends a Charge move. Effect: until the end of the turn, its models can move up to 6\" rather than 3\" when they Pile In or Consolidate.\n\nOPPORTUNITY SEIZED: Trigger: an enemy unit finishes Falling Back. Effect: one eligible unit (TITANIC units excluded) that began the phase in Engagement Range of it may make a Normal move of up to D6+1\".\n\nFADE BACK: Trigger: your opponent's Shooting phase, once an enemy unit has finished shooting. Effect: one eligible unit (TITANIC units excluded) that took a hit from at least one of those attacks may make a Normal move of up to D6+1\"."
+      "description": "SWIFT AS THE WIND: Trigger: you pick an eligible unit for a Fall Back, Advance or Normal move (usable more than once per phase, for a different unit each time). Effect: its models get +2\" Move until the end of the phase.\n\nFLITTING SHADOWS: Trigger: you pick an eligible unit for a Fall Back, Advance or Normal move, set it up on the battlefield, or declare a charge with it. Effect: for the rest of the turn, that unit can't be shot by the Fire Overwatch Stratagem.\n\nSTAR ENGINES: Trigger: you pick an eligible VEHICLE unit for a Normal move. Effect: its models get +D6+1\" Move until the end of the phase.\n\nSUDDEN STRIKE: Trigger: an eligible unit of yours has just made a Charge move. Effect: for the rest of the turn, its models Pile In and Consolidate up to 6\" rather than 3\".\n\nOPPORTUNITY SEIZED: Trigger: an enemy unit has just Fallen Back. Effect: choose one eligible unit of yours, other than a TITANIC one, that was within Engagement Range of it at the start of the phase: it can make a Normal move of no more than D6+1\".\n\nFADE BACK: Trigger: an enemy unit finishes shooting during your opponent's Shooting phase. Effect: choose one eligible unit of yours, other than a TITANIC one, that those attacks hit at least once: it can make a Normal move of no more than D6+1\"."
     },
     {
       "name": "Disparate Paths",
       "description": "When mustering your army, HARLEQUINS units may be included even though they lack the ASURYANI Faction keyword. Unless a rule says otherwise, neither HARLEQUINS nor YNNARI can be chosen as your Army Faction."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -290,7 +294,11 @@
       "rules": [
         {
           "name": "Strength From Death",
-          "description": "Lethal Intent\nWhen your opponent's Shooting phase ends, one of your Ynnari Infantry or Ynnari Mounted units may make a Normal move of up to D6+1\" if it was within 6\" of a Ynnari unit of yours destroyed that phase.\n\nLethal Surge\nOnce per turn, one of your Ynnari units performing the Fade Back Agile Manoeuvre may make a surge move of up to D6+1\" in place of its Normal move.\n\nLethal Reprisal\nAs the Fight phase starts, pick one of your Ynnari units below its Starting Strength (never a Titanic unit): it has Fights First until the phase ends."
+          "description": "Lethal Intent\nWhen your opponent's Shooting phase ends, one of your Ynnari Infantry or Ynnari Mounted units may make a normal move of up to 7\" if it was within 6\" of a Ynnari unit of yours destroyed that phase.\n\nLethal Surge\nOnce per turn, one of your Ynnari units performing the Fade Back Agile Manoeuvre may make a surge move of up to D6+1\" in place of its Normal move.\n\nLethal Reprisal\nAs the Fight phase starts, pick one of your Ynnari units below its Starting Strength (never a Titanic unit): it has Fights First until the phase ends."
+        },
+        {
+          "name": "Servants of the Whispering God",
+          "description": "Ynnari units may join this army though they are not Asuryani.\nEach of your Asuryani units, Epic Heroes aside, also has the Ynnari keyword.\nYvraine, The Yncarne or both must be in your army, and your Warlord must be one of them."
         }
       ],
       "stratagems": [
@@ -323,7 +331,7 @@
         },
         {
           "name": "Parting the Veil",
-          "cost": 2,
+          "cost": 1,
           "turn": "either",
           "when": "Fight phase, right after an enemy unit picks its targets.",
           "effect": "Until the phase ends, when a model in your unit that has not fought this phase is destroyed, leave it in play: it can fight once the attacking unit finishes making its attacks, then it is removed from play.",
@@ -410,7 +418,7 @@
         {
           "name": "Ruthless Killers",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit add 1 to their Damage characteristic.",
           "target": "One Corsair Voidscarred unit from your army, not yet picked this phase to shoot or Fight.",
@@ -1655,7 +1663,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 125
         }
       ],
       "attachTo": [
@@ -1671,7 +1679,6 @@
         "Infantry",
         "Grenades",
         "Aeldari",
-        "Ynnari",
         "Autarch",
         "Asuryani"
       ],
@@ -1819,10 +1826,6 @@
           "description": "While this model leads a unit, Advance rolls made for it can be re-rolled, and you can re-roll any roll made for it while it performs an Agile Manoeuvre."
         },
         {
-          "name": "Path of Command",
-          "description": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less."
-        },
-        {
           "name": "Leader",
           "description": "This model can lead any one of these units:\n• Dark Reapers\n• Dire Avengers\n• Fire Dragons\n• Guardian Defenders\n• Howling Banshees\n• Storm Guardians\n• Striking Scorpions"
         },
@@ -1837,6 +1840,14 @@
         {
           "name": "Battle Focus",
           "description": "With Asuryani as your Army Faction, you receive Battle Focus tokens at the start of each battle round according to the battle size:\n• Incursion: 2 tokens\n• Strike Force: 4 tokens\n• Onslaught: 6 tokens\nWhenever a trigger listed in the Agile Manoeuvres section of your codex happens, one Battle Focus token can be spent to let the relevant eligible unit perform that Agile Manoeuvre. To be eligible, a unit needs this ability and must not have performed an Agile Manoeuvre this phase already. Unless otherwise stated, the same Agile Manoeuvre cannot be triggered more than once per phase. Battle Focus tokens left unspent at the end of the battle round are lost."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -2054,12 +2065,10 @@
         "Mounted",
         "Fly",
         "Aeldari",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -2309,7 +2318,6 @@
         "Fly",
         "Aeldari",
         "Jump Pack",
-        "Ynnari",
         "Autarch Wayleaper",
         "Asuryani"
       ],
@@ -2453,10 +2461,6 @@
       ],
       "abilities": [
         {
-          "name": "Path of Command",
-          "description": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less."
-        },
-        {
           "name": "Invulnerable Save (Autarch)",
           "description": "This model has a 4+ invulnerable save."
         },
@@ -2475,6 +2479,14 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -2970,12 +2982,10 @@
         "Psyker",
         "Aeldari",
         "Bonesinger",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -3079,7 +3089,6 @@
         "Mobile",
         "Exodite",
         "Asuryani",
-        "Ynnari",
         "Aeldari"
       ],
       "factionKeywords": [
@@ -3230,12 +3239,10 @@
         "Fly",
         "Cobra",
         "Aeldari",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -3530,12 +3537,10 @@
         "Corsair Cloud Dancer Band",
         "Corsairs and Travelling Players",
         "Aeldari",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -4059,12 +4064,10 @@
         "Corsair Reaver Band",
         "Corsairs and Travelling Players",
         "Aeldari",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -4278,7 +4281,7 @@
       "abilities": [
         {
           "name": "Reaver Band",
-          "description": "Once per turn, when an enemy unit's Normal, Advance or Fall Back move ends 8\" or less from this unit, this unit may answer with a Normal move of up to D6\", as long as no enemy unit is within its Engagement Range."
+          "description": "In your opponent's Movement phase, this unit may answer an enemy unit's Normal, Advance or Fall Back move that ends 8\" or less away with a Normal move of up to D6\" of its own, as long as no enemy unit is within its Engagement Range."
         },
         {
           "name": "Corsairs",
@@ -4717,8 +4720,7 @@
         "Fly",
         "Grenades",
         "Corsair Skyreavers",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
         "Asuryani"
@@ -5105,7 +5107,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 75
+          "points": 70
         },
         {
           "models": 10,
@@ -5124,7 +5126,6 @@
         "Grenades",
         "Anhrathe",
         "Aeldari",
-        "Ynnari",
         "Corsairs and Travelling Players",
         "Corsair Voidreavers",
         "Asuryani"
@@ -5645,7 +5646,6 @@
         "Anhrathe",
         "Grenades",
         "Aeldari",
-        "Ynnari",
         "Corsairs and Travelling Players",
         "Psyker",
         "Corsair Voidscarred",
@@ -6416,7 +6416,7 @@
         },
         {
           "models": 10,
-          "points": 140
+          "points": 125
         }
       ],
       "attachTo": []
@@ -6431,7 +6431,6 @@
         "Fly",
         "Aeldari",
         "Aspect Warrior",
-        "Ynnari",
         "Crimson Hunter",
         "Asuryani"
       ],
@@ -6589,7 +6588,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 160
+          "points": 145
         }
       ],
       "attachTo": []
@@ -6602,7 +6601,6 @@
         "Support Weapon",
         "Infantry",
         "Aeldari",
-        "Ynnari",
         "Frame",
         "D-Cannon Platform",
         "Asuryani"
@@ -6744,7 +6742,6 @@
       "keywords": [
         "Infantry",
         "Aeldari",
-        "Ynnari",
         "Aspect Warriors",
         "Dark Reapers",
         "Asuryani"
@@ -7214,7 +7211,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 65
+          "points": 60
         }
       ],
       "attachTo": []
@@ -7227,7 +7224,6 @@
         "Grenades",
         "Infantry",
         "Aeldari",
-        "Ynnari",
         "Aspect Warriors",
         "Dire Avengers",
         "Asuryani"
@@ -7558,7 +7554,18 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "2 Avenger shuriken catapults"
+            ],
+            "to": [
+              "Avenger shuriken catapult",
+              "Additional Avenger shuriken catapult"
+            ],
+            "model": "Dire Avenger Exarch"
+          }
+        ]
       },
       "pricing": [
         {
@@ -7581,7 +7588,6 @@
         "Mobile",
         "Exodite",
         "Asuryani",
-        "Ynnari",
         "Aeldari"
       ],
       "factionKeywords": [
@@ -7915,8 +7921,12 @@
           "description": "With Asuryani as your Army Faction, you receive Battle Focus tokens at the start of each battle round according to the battle size:\n• Incursion: 2 tokens\n• Strike Force: 4 tokens\n• Onslaught: 6 tokens\nWhenever a trigger listed in the Agile Manoeuvres section of your codex happens, one Battle Focus token can be spent to let the relevant eligible unit perform that Agile Manoeuvre. To be eligible, a unit needs this ability and must not have performed an Agile Manoeuvre this phase already. Unless otherwise stated, the same Agile Manoeuvre cannot be triggered more than once per phase. Battle Focus tokens left unspent at the end of the battle round are lost."
         },
         {
-          "name": "Diviner of Futures",
-          "description": "At the start of your Command phase, you gain 1CP while this model is on the battlefield."
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -7979,7 +7989,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 120
+          "points": 110
         }
       ],
       "attachTo": [
@@ -7997,7 +8007,6 @@
         "Transport",
         "Vehicle",
         "Aeldari",
-        "Ynnari",
         "Frame",
         "Falcon",
         "Asuryani"
@@ -8362,7 +8371,6 @@
         "Infantry",
         "Psyker",
         "Aeldari",
-        "Ynnari",
         "Farseer",
         "Asuryani"
       ],
@@ -8598,7 +8606,6 @@
         "Mounted",
         "Psyker",
         "Aeldari",
-        "Ynnari",
         "Farseer Skyrunner",
         "Asuryani"
       ],
@@ -8858,7 +8865,6 @@
         "Infantry",
         "Grenades",
         "Aeldari",
-        "Ynnari",
         "Aspect Warriors",
         "Fire Dragons",
         "Asuryani"
@@ -9190,7 +9196,6 @@
         "Fly",
         "Vehicle",
         "Aeldari",
-        "Ynnari",
         "Frame",
         "Fire Prism",
         "Asuryani"
@@ -9397,7 +9402,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 150
+          "points": 140
         }
       ],
       "attachTo": []
@@ -9761,7 +9766,6 @@
         "Grenades",
         "Guardians",
         "Aeldari",
-        "Ynnari",
         "Guardian Defenders",
         "Asuryani"
       ],
@@ -10083,7 +10087,6 @@
         "Psyker",
         "Wraith Construct",
         "Aeldari",
-        "Ynnari",
         "Hemlock Wraithfighter",
         "Asuryani"
       ],
@@ -10178,7 +10181,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 155
+          "points": 140
         }
       ],
       "attachTo": []
@@ -10192,12 +10195,10 @@
         "Fly",
         "Hornet",
         "Aeldari",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -10488,7 +10489,6 @@
       "role": "Infantry",
       "keywords": [
         "Infantry",
-        "Ynnari",
         "Aeldari",
         "Aspect Warriors",
         "Howling Banshees",
@@ -11575,7 +11575,6 @@
         "Mobile",
         "Exodite",
         "Asuryani",
-        "Ynnari",
         "Aeldari"
       ],
       "factionKeywords": [
@@ -11893,12 +11892,10 @@
         "Fly",
         "Lynx",
         "Aeldari",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -12299,7 +12296,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "attachTo": [
@@ -12316,8 +12313,7 @@
         "Aeldari",
         "Frame",
         "Night Spinner",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
         "Asuryani"
@@ -12495,7 +12491,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 165
+          "points": 155
         }
       ],
       "attachTo": []
@@ -12510,12 +12506,10 @@
         "Aircraft",
         "Nightwing",
         "Aeldari",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -12660,8 +12654,7 @@
         "Wraith Construct",
         "Frame",
         "Phantom Titan",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
         "Asuryani"
@@ -13225,12 +13218,10 @@
         "Aircraft",
         "Fly",
         "Phoenix",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -13478,6 +13469,10 @@
         {
           "name": "Scouts 7\"",
           "description": "This works only if every model in the unit has it. As pre-battle abilities are resolved, you choose one: set the unit up from strategic reserves anywhere wholly within your deployment zone; or, with the unit wholly within your deployment zone, give it a scout move: up to 7\" as in the Movement phase, finishing more than 8\" horizontally from all enemy units; or give that scout move to a Dedicated Transport wholly within your deployment zone, if every model aboard it has this ability."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -13554,7 +13549,6 @@
       "keywords": [
         "Infantry",
         "Aeldari",
-        "Ynnari",
         "Rangers",
         "Asuryani"
       ],
@@ -13714,8 +13708,7 @@
         "Aeldari",
         "Frame",
         "Revenant Titan",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
         "Asuryani"
@@ -13993,12 +13986,10 @@
         "Fly",
         "Titanic",
         "Aeldari",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -14290,12 +14281,10 @@
         "Shadow Spectres",
         "Jump Pack",
         "Aeldari",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -14490,7 +14479,6 @@
         "Support Weapon",
         "Aeldari",
         "Infantry",
-        "Ynnari",
         "Frame",
         "Shadow Weaver Platform",
         "Asuryani"
@@ -14827,7 +14815,6 @@
         "Mounted",
         "Fly",
         "Aeldari",
-        "Ynnari",
         "Aspect Warriors",
         "Shining Spears",
         "Asuryani"
@@ -15200,7 +15187,6 @@
         "Fly",
         "Mounted",
         "Aeldari",
-        "Ynnari",
         "Shroud Runners",
         "Asuryani"
       ],
@@ -15361,7 +15347,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 85
         },
         {
           "models": 6,
@@ -15382,12 +15368,10 @@
         "Walker",
         "Monster",
         "Aeldari",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -15956,11 +15940,11 @@
       "pricing": [
         {
           "models": 2,
-          "points": 90
+          "points": 80
         },
         {
           "models": 4,
-          "points": 180
+          "points": 160
         }
       ],
       "attachTo": []
@@ -16080,7 +16064,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 95
         }
       ],
       "attachTo": []
@@ -16094,7 +16078,6 @@
         "Infantry",
         "Psyker",
         "Aeldari",
-        "Ynnari",
         "Spiritseer",
         "Asuryani"
       ],
@@ -16226,7 +16209,6 @@
         "Vehicle",
         "Aeldari",
         "Fly",
-        "Ynnari",
         "Anhrathe",
         "Grenades",
         "Smoke",
@@ -16290,7 +16272,7 @@
       "abilities": [
         {
           "name": "Hallucinogen Grenades",
-          "description": "At the start of your opponent's Shooting phase, this ability can be used. If it is, pick one Aeldari Infantry unit from your army that is visible to this unit and within 36\" of it: that unit has the Stealth ability until the end of the phase."
+          "description": "After this unit shoots in your Shooting phase, you may choose one enemy unit, other than a MONSTER or VEHICLE, that took a hit from its Starfang grenade launchers. Until your next turn begins, that unit is hallucinating:\n• The range of its ranged attacks drops by 6\", to no less than 6\"."
         },
         {
           "name": "Battle Focus",
@@ -16454,6 +16436,10 @@
         {
           "name": "Firing Deck 6",
           "description": "Only in your Shooting phase: whenever this Transport is picked to shoot while units are embarked within it, choose up to 6 of their models (none from a unit already picked to shoot this phase) and one ranged weapon from each, never a [ONE SHOT] weapon. Until its attacks are resolved, this Transport also has those weapons; for the rest of the turn, the units embarked within it cannot shoot."
+        },
+        {
+          "name": "Acrobatic Escape",
+          "description": "When a unit aboard this transport makes an emergency disembark move, add 1 to its hazard rolls for that move."
         }
       ],
       "composition": {
@@ -16513,7 +16499,6 @@
         "Mobile",
         "Exodite",
         "Asuryani",
-        "Ynnari",
         "Aeldari"
       ],
       "factionKeywords": [
@@ -16718,7 +16703,6 @@
         "Grenades",
         "Guardians",
         "Aeldari",
-        "Ynnari",
         "Storm Guardians",
         "Asuryani"
       ],
@@ -16977,7 +16961,6 @@
       "keywords": [
         "Infantry",
         "Aeldari",
-        "Ynnari",
         "Aspect Warriors",
         "Striking Scorpions",
         "Asuryani"
@@ -17300,11 +17283,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 75
+          "points": 70
         },
         {
           "models": 10,
-          "points": 145
+          "points": 130
         }
       ],
       "attachTo": []
@@ -17319,7 +17302,6 @@
         "Grenades",
         "Aeldari",
         "Jump Pack",
-        "Ynnari",
         "Aspect Warriors",
         "Swooping Hawks",
         "Asuryani"
@@ -17632,7 +17614,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 90
         },
         {
           "models": 10,
@@ -18364,19 +18346,19 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 75
         },
         {
           "models": 6,
-          "points": 100
+          "points": 90
         },
         {
           "models": 11,
-          "points": 190
+          "points": 175
         },
         {
           "models": 12,
-          "points": 205
+          "points": 180
         }
       ],
       "attachTo": []
@@ -18657,12 +18639,10 @@
         "Titanic",
         "Vampire Hunter",
         "Aeldari",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -18829,12 +18809,10 @@
         "Transport",
         "Vampire Raider",
         "Aeldari",
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -18980,7 +18958,6 @@
         "Support Weapon",
         "Infantry",
         "Aeldari",
-        "Ynnari",
         "Frame",
         "Vibro Cannon Platform",
         "Asuryani"
@@ -19323,7 +19300,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 115
+          "points": 105
         }
       ],
       "attachTo": []
@@ -19336,7 +19313,6 @@
         "Vehicle",
         "Aeldari",
         "Fly",
-        "Ynnari",
         "Vypers",
         "Asuryani"
       ],
@@ -19442,7 +19418,7 @@
       "abilities": [
         {
           "name": "Harassment Fire",
-          "description": "Once this unit has shot in your Shooting phase, pick one enemy unit that one or more of its attacks hit: that unit is suppressed until the start of your next turn. A suppressed unit's models subtract 1 from the Hit roll of each attack they make."
+          "description": "Once it has finished shooting in your Shooting phase, this unit, if unengaged, may move up to D6\" as a normal move; if it moves, it cannot declare a charge later in the turn."
         },
         {
           "name": "Battle Focus",
@@ -19612,7 +19588,6 @@
         "Vehicle",
         "Aeldari",
         "Walker",
-        "Ynnari",
         "War Walkers",
         "Asuryani"
       ],
@@ -19986,7 +19961,6 @@
         "Infantry",
         "Psyker",
         "Aeldari",
-        "Ynnari",
         "Warlock",
         "Asuryani"
       ],
@@ -20082,7 +20056,7 @@
         },
         {
           "name": "Runes of Fortune (Psychic)",
-          "description": "Subtract 2 from the Charge roll whenever an enemy unit, as it declares a charge, names one or more units that have this ability among the targets."
+          "description": "Subtract 1 from the Charge roll whenever an enemy unit, as it declares a charge, names one or more units that have this ability among the targets."
         },
         {
           "name": "Psychic Communion (Psychic)",
@@ -20218,7 +20192,6 @@
         "Psyker",
         "Infantry",
         "Aeldari",
-        "Ynnari",
         "Warlocks",
         "Warlock Conclave",
         "Asuryani"
@@ -20455,7 +20428,6 @@
         "Mounted",
         "Aeldari",
         "Fly",
-        "Ynnari",
         "Warlocks",
         "Warlock Skyrunners",
         "Asuryani"
@@ -20720,12 +20692,10 @@
         "Fly",
         "Warp Hunter",
         "Aeldari",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -20941,7 +20911,6 @@
         "Fly",
         "Jump Pack",
         "Aeldari",
-        "Ynnari",
         "Aspect Warriors",
         "Warp Spiders",
         "Asuryani"
@@ -21279,11 +21248,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 105
+          "points": 100
         },
         {
           "models": 10,
-          "points": 200
+          "points": 190
         }
       ],
       "attachTo": []
@@ -21298,12 +21267,10 @@
         "Walker",
         "Wasp Assault Walker",
         "Aeldari",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -21820,7 +21787,6 @@
         "Vehicle",
         "Transport",
         "Aeldari",
-        "Ynnari",
         "Frame",
         "Wave Serpent",
         "Asuryani"
@@ -21979,7 +21945,7 @@
         },
         {
           "name": "Transport",
-          "description": "Transport capacity: 12 Asuryani Infantry models, a Wraith Construct model taking the space of 2. Jump Pack models cannot be carried, and nor can Ynnari models other than Asuryani, Yvraine and The Visarch models."
+          "description": "Transport capacity: 12 Aeldari Infantry models, a Wraith Construct model taking the space of 2. Jump Pack models cannot be carried, and nor can Ynnari models other than Asuryani, Yvraine and The Visarch models."
         },
         {
           "name": "Deadly Demise D3",
@@ -22184,12 +22150,10 @@
         "Fortification",
         "Aeldari",
         "Frame",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -22255,7 +22219,6 @@
         "Mounted",
         "Fly",
         "Aeldari",
-        "Ynnari",
         "Windriders",
         "Asuryani"
       ],
@@ -22449,7 +22412,6 @@
         "Infantry",
         "Wraith Construct",
         "Aeldari",
-        "Ynnari",
         "Wraithblades",
         "Asuryani"
       ],
@@ -22579,7 +22541,6 @@
         "Infantry",
         "Wraith Construct",
         "Aeldari",
-        "Ynnari",
         "Wraithguard",
         "Asuryani"
       ],
@@ -22731,7 +22692,6 @@
         "Towering",
         "Walker",
         "Aeldari",
-        "Ynnari",
         "Wraithknight",
         "Asuryani"
       ],
@@ -22765,11 +22725,11 @@
           "name": "Heavy Wraithcannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D3",
+          "a": "2",
           "skill": "3+",
           "s": "20",
           "ap": "-4",
-          "d": "2D6",
+          "d": "D6+4",
           "keywords": [
             "Devastating Wounds"
           ]
@@ -22778,13 +22738,13 @@
           "name": "Suncannon",
           "kind": "ranged",
           "range": "48\"",
-          "a": "D6+4",
+          "a": "8",
           "skill": "3+",
           "s": "10",
           "ap": "-3",
           "d": "3",
           "keywords": [
-            "Blast"
+            "Blast 2"
           ]
         },
         {
@@ -22835,10 +22795,6 @@
           "description": "Whenever this model makes a Normal, Advance or Fall Back move, models (excluding Titanic models) and parts of terrain features 4\" or less in height are no obstacle to it. When that happens:\nIt can pass within Engagement Range of enemy models during the move, but cannot end the move within Engagement Range of them.\nIt can also pass through parts of terrain features more than 4\" in height; if it does, roll one D6 once it has moved, and a 1 leaves this model battle-shocked."
         },
         {
-          "name": "Point-blank Devastation",
-          "description": "Whenever this model's Suncannon or Heavy Wraithcannon targets a unit within half range, you can re-roll the roll that determines the number of attacks it makes."
-        },
-        {
           "name": "Scattershield",
           "description": "A 4+ invulnerable save protects the equipped model, and each time an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack."
         },
@@ -22849,6 +22805,10 @@
         {
           "name": "Deadly Demise D6",
           "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D6 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Relentless Fusillade",
+          "description": "Falling back does not stop this unit from being eligible to shoot later in the turn."
         }
       ],
       "composition": {
@@ -22883,13 +22843,13 @@
                         "name": "Suncannon",
                         "kind": "ranged",
                         "range": "48\"",
-                        "a": "D6+4",
+                        "a": "8",
                         "skill": "3+",
                         "s": "10",
                         "ap": "-3",
                         "d": "3",
                         "keywords": [
-                          "Blast"
+                          "Blast 2"
                         ]
                       }
                     ]
@@ -22901,11 +22861,11 @@
                         "name": "Heavy Wraithcannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D3",
+                        "a": "2",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-4",
-                        "d": "2D6",
+                        "d": "D6+4",
                         "keywords": [
                           "Devastating Wounds"
                         ]
@@ -22933,11 +22893,11 @@
                         "name": "Heavy Wraithcannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D3",
+                        "a": "2",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-4",
-                        "d": "2D6",
+                        "d": "D6+4",
                         "keywords": [
                           "Devastating Wounds"
                         ]
@@ -23040,7 +23000,6 @@
         "Towering",
         "Walker",
         "Aeldari",
-        "Ynnari",
         "Wraithknight with Ghostglaive",
         "Asuryani"
       ],
@@ -23060,36 +23019,28 @@
       ],
       "weapons": [
         {
-          "name": "➤ Titanic Ghostglaive - Strike",
+          "name": "Titanic Ghostglaive",
           "kind": "melee",
           "range": "Melee",
-          "a": "5",
+          "a": "8",
           "skill": "3+",
-          "s": "16",
+          "s": "14",
           "ap": "-3",
-          "d": "6",
-          "keywords": []
-        },
-        {
-          "name": "➤ Titanic Ghostglaive - Sweep",
-          "kind": "melee",
-          "range": "Melee",
-          "a": "15",
-          "skill": "3+",
-          "s": "8",
-          "ap": "-2",
-          "d": "2",
-          "keywords": []
+          "d": "5",
+          "keywords": [
+            "Cleave 2",
+            "Devastating Wounds"
+          ]
         },
         {
           "name": "Heavy Wraithcannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D3",
+          "a": "2",
           "skill": "3+",
           "s": "20",
           "ap": "-4",
-          "d": "2D6",
+          "d": "D6+4",
           "keywords": [
             "Devastating Wounds"
           ]
@@ -23163,26 +23114,18 @@
             "max": 1,
             "fixedWeapons": [
               {
-                "name": "➤ Titanic Ghostglaive - Strike",
+                "name": "Titanic Ghostglaive",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "5",
+                "a": "8",
                 "skill": "3+",
-                "s": "16",
+                "s": "14",
                 "ap": "-3",
-                "d": "6",
-                "keywords": []
-              },
-              {
-                "name": "➤ Titanic Ghostglaive - Sweep",
-                "kind": "melee",
-                "range": "Melee",
-                "a": "15",
-                "skill": "3+",
-                "s": "8",
-                "ap": "-2",
-                "d": "2",
-                "keywords": []
+                "d": "5",
+                "keywords": [
+                  "Cleave 2",
+                  "Devastating Wounds"
+                ]
               }
             ],
             "weaponGroups": [
@@ -23207,11 +23150,11 @@
                         "name": "Heavy Wraithcannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D3",
+                        "a": "2",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-4",
-                        "d": "2D6",
+                        "d": "D6+4",
                         "keywords": [
                           "Devastating Wounds"
                         ]
@@ -23302,7 +23245,6 @@
         "Monster",
         "Walker",
         "Aeldari",
-        "Ynnari",
         "Wraithlord",
         "Asuryani"
       ],
@@ -23711,12 +23653,10 @@
         "Wraithseer",
         "Psyker",
         "Aeldari",
-        "Ynnari",
         "Asuryani"
       ],
       "factionKeywords": [
-        "Asuryani",
-        "Ynnari"
+        "Asuryani"
       ],
       "legends": true,
       "statlines": [
@@ -24141,10 +24081,6 @@
           "description": "While this model leads a unit, a Wound roll of 1 is re-rolled for each attack made by a model in that unit; while that unit is below its Starting Strength, the whole Wound roll can be re-rolled instead."
         },
         {
-          "name": "Reborn Mastermind",
-          "description": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less."
-        },
-        {
           "name": "Invulnerable Save",
           "description": "This model has a 2+ invulnerable save (see Shadow Field)."
         },
@@ -24159,6 +24095,10 @@
         {
           "name": "Shadow Field",
           "description": "The equipped model's invulnerable saving throws cannot be re-rolled. The first time such a throw is failed, the equipped model has no invulnerable save for the rest of the battle."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -24286,7 +24226,7 @@
           "range": "Melee",
           "a": "3",
           "skill": "3+",
-          "s": "4",
+          "s": "5",
           "ap": "-2",
           "d": "2",
           "keywords": []
@@ -24298,7 +24238,7 @@
           "a": "6",
           "skill": "3+",
           "s": "4",
-          "ap": "-1",
+          "ap": "-2",
           "d": "1",
           "keywords": [
             "Twin-linked"
@@ -24308,9 +24248,9 @@
           "name": "➤ Demiklaives - Single Blade",
           "kind": "melee",
           "range": "Melee",
-          "a": "3",
+          "a": "4",
           "skill": "3+",
-          "s": "4",
+          "s": "5",
           "ap": "-2",
           "d": "2",
           "keywords": []
@@ -24348,7 +24288,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "-2",
                 "d": "2",
                 "keywords": []
@@ -24378,7 +24318,7 @@
                         "range": "Melee",
                         "a": "3",
                         "skill": "3+",
-                        "s": "4",
+                        "s": "5",
                         "ap": "-2",
                         "d": "2",
                         "keywords": []
@@ -24395,7 +24335,7 @@
                         "a": "6",
                         "skill": "3+",
                         "s": "4",
-                        "ap": "-1",
+                        "ap": "-2",
                         "d": "1",
                         "keywords": [
                           "Twin-linked"
@@ -24405,9 +24345,9 @@
                         "name": "➤ Demiklaives - Single Blade",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "3",
+                        "a": "4",
                         "skill": "3+",
-                        "s": "4",
+                        "s": "5",
                         "ap": "-2",
                         "d": "2",
                         "keywords": []
@@ -26086,7 +26026,7 @@
         },
         {
           "name": "Herald of Ynnead",
-          "description": "When the Fight phase begins, choose one enemy unit in this model's Engagement Range. Until that phase ends, attacks made by friendly Aeldari units can re-roll every Wound roll of 1 against that unit."
+          "description": "When the Fight phase begins, choose one enemy unit in this model's Engagement Range. Until that phase ends, attacks made by friendly AELDARI models against that unit can:\n• Re-roll Hit rolls of 1.\n• Re-roll Wound rolls of 1."
         },
         {
           "name": "Word of the Phoenix (Psychic)",

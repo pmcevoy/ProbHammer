@@ -1,8 +1,8 @@
 {
   "id": "leagues-of-votann",
   "name": "Leagues of Votann",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.485Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.100Z",
   "armyRules": [
     {
       "name": "Prioritised Efficiency",
@@ -19,6 +19,10 @@
     {
       "name": "Yield Points",
       "description": "At the end of each player's Command phase, an objective marker you control in your own deployment zone earns you 1YP. From battle round two onwards, each of these conditions you meet earns 1YP more:\n• At least one objective marker outside your deployment zone is under your control.\n• At least two objective markers outside your deployment zone are under your control.\n• Your opponent controls fewer objective markers than you do.\nDuring your turn, the YP from this rule arrive before you check which ability your LEAGUES OF VOTANN units have. A rule that spends YP takes that amount off your total (it can never drop below 0); without enough YP, the rule cannot be used."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -348,7 +352,7 @@
         {
           "name": "Brëkkeknots",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, when an enemy unit picks its targets.",
           "effect": "Until the phase ends, every model in your unit has a 4+ invulnerable save.",
           "target": "One Kâhl, Ûthar the Destined or Einhyr Hearthguard unit from your army, provided the attacking unit has targeted it with at least one attack.",
@@ -441,26 +445,26 @@
       "rules": [
         {
           "name": "Optimal Application",
-          "description": "At the end of your Command phase, every objective marker you control outside your deployment zone with any of your Memnyr Strategist and/or Iron-Master models in range of it earns you 1YP (no more than 2YP per turn from this rule).\n\nIn your Shooting phase, when one of your Arkanyst Evaluator, Brôkhyr or Ironkin Steeljacks units is picked to shoot, you may spend 1YP: until the end of the phase, its models' attacks re-roll Hit rolls of 1."
+          "description": "• Each objective marker you control outside your deployment zone earns you 1YP when your Command phase ends.\n• Hit rolls of 1 can be re-rolled for attacks made by your BRÔKHYR, IRONKIN STEELJACKS and ARKANYST EVALUATOR units.\n• Spending 1YP as one of your LEAGUES OF VOTANN units is picked to shoot in your Shooting phase lets that unit re-roll Hit rolls of 1 for its attacks."
         }
       ],
       "stratagems": [
         {
           "name": "Unwavering Accuracy",
-          "cost": 2,
+          "cost": 1,
           "turn": "your",
-          "when": "Your Shooting phase.",
-          "effect": "Until the phase ends, attacks by models in your unit can ignore any or all modifiers to the attack's Ballistic Skill characteristic, its Armour Penetration characteristic, the Hit roll and the Wound roll.",
-          "target": "One BRÔKHYR THUNDERKYN unit from your army not yet picked to shoot this phase.",
+          "when": "Your Shooting phase, as one of your BRÔKHYR/IRONKIN STEELJACKS units is picked to shoot.",
+          "effect": "For your unit's attacks, ignore every modifier to BS and to Hit rolls; if you spend 1YP, ignore every modifier to Wound rolls too.",
+          "target": "That BRÔKHYR/IRONKIN STEELJACKS unit.",
           "category": "Battle Tactic"
         },
         {
           "name": "First Concern",
           "cost": 1,
           "turn": "your",
-          "when": "Your Shooting phase, right after a BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit from your army shoots.",
-          "effect": "Provided it Remained Stationary in your Movement phase this turn, your unit can make a Normal move.",
-          "target": "That BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit.",
+          "when": "Your Shooting phase, once one of your BRÔKHYR/IRONKIN STEELJACKS units has shot.",
+          "effect": "Your unit, if unengaged, can move up to 5\" as a normal move, finishing within range of an objective. Moved or not, it cannot declare a charge or embark within a TRANSPORT for the rest of the turn.",
+          "target": "That BRÔKHYR/IRONKIN STEELJACKS unit.",
           "category": "Strategic Ploy"
         },
         {
@@ -525,18 +529,18 @@
         },
         {
           "name": "Graviton Vault",
-          "points": 5,
-          "text": "Once the equipped model has shot or fought, choose an enemy Monster or Vehicle unit that it hit: until your next turn, that unit is suppressed (-1 to Hit).",
+          "points": 10,
+          "text": "Whenever this unit finishes its attacks, in any phase, it can suppress one enemy unit it hit; until your next Command phase starts, a suppressed unit subtracts 1 from its Hit rolls.",
           "restrictedTo": [
-            "iron master"
+            "leagues of votann"
           ]
         },
         {
           "name": "Mantle of Elders",
-          "points": 10,
-          "text": "Whenever the equipped model's unit shoots, if you spent YP through Optimal Application, roll a D6, and on a 2+ you gain 1YP.",
+          "points": 15,
+          "text": "Ranged attacks made by this unit have [IGNORES COVER].",
           "restrictedTo": [
-            "memnyr strategist"
+            "iron master/memnyr strategist"
           ]
         }
       ],
@@ -547,14 +551,14 @@
       "rules": [
         {
           "name": "Avatars Of The Ancestors",
-          "description": "Ranged attacks by friendly KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED units against targets within 9\" can re-roll Wound rolls of 1. This detachment carries the HEARTHBAND tag and can't be combined with another HEARTHBAND detachment."
+          "description": "Ranged attacks by friendly KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED units against targets within 9\" can re-roll Wound rolls of 1. Your army can include only one HEARTHBAND detachment, and this is one."
         }
       ],
       "stratagems": [
         {
           "name": "Brëkkeknots",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an enemy unit picks a friendly EINHYR HEARTHGUARD unit to attack.",
           "effect": "Your unit has 4+ InSv.",
           "target": "That EINHYR HEARTHGUARD unit.",
@@ -611,7 +615,7 @@
         {
           "name": "Auxiliary Contract",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, weapons equipped by models in your unit have [PRECISION].",
           "target": "One Leagues of Votann Infantry or Leagues of Votann Mounted unit from your army, not yet picked this phase to shoot or fight.",
@@ -804,7 +808,7 @@
       "rules": [
         {
           "name": "Assailed From Every Angle",
-          "description": "Every Leagues of Votann unit in your army has this ability:\n\nGuerrilla Adepts: in your Shooting phase, right after this unit is picked to shoot, it may use this ability: choose one enemy unit (Monsters and Vehicles excluded). Until the end of the phase, this unit's models may only attack that enemy (and only while it's an eligible target), and if any of those attacks hit, the enemy unit is assailed until the start of your next Shooting phase (a label used by this ability and some Enhancements and Stratagems). If it was already assailed, it's also pinned until then. A pinned unit's Move is reduced by 2\" and its Charge rolls suffer -2."
+          "description": "Your HERNKYN units have this ability:\n\nGuerrilla Adepts: After this unit shoots in your Shooting phase, one enemy unit it hit becomes assailed. [IGNORES COVER] applies to every ranged attack your LEAGUES OF VOTANN units make against an assailed unit."
         }
       ],
       "stratagems": [
@@ -856,10 +860,10 @@
         {
           "name": "Dispersed Formation",
           "cost": 1,
-          "turn": "opponent",
-          "when": "Your opponent's Shooting phase, as soon as an enemy unit has chosen what it will target.",
-          "effect": "Until the phase ends, your unit has the Stealth ability, and its models have the Benefit of Cover against each ranged attack that targets it.",
-          "target": "One LEAGUES OF VOTANN INFANTRY or LEAGUES OF VOTANN MOUNTED unit from your army, provided the attacking unit has targeted it with at least one attack.",
+          "turn": "your",
+          "when": "Your Shooting phase, once one of your LEAGUES OF VOTANN units has shot.",
+          "effect": "Having shot does not stop your unit from starting an action.",
+          "target": "That LEAGUES OF VOTANN unit.",
           "category": "Strategic Ploy"
         }
       ],
@@ -883,15 +887,15 @@
         {
           "name": "Surgical Saboteur",
           "points": 10,
-          "text": "Once the equipped model's unit has shot, choose a Monster or Vehicle unit that it hit: until your next Shooting phase, that unit is pinned.",
+          "text": "After the equipped model's unit shoots in your Shooting phase, choose an enemy unit that took at least one hit from it: that unit is assailed.",
           "restrictedTo": [
             "leagues of votann"
           ]
         },
         {
           "name": "Writ of Acquisition",
-          "points": 10,
-          "text": "Once the equipped model's unit has shot, every assailed enemy unit it hit earns you 1YP, up to 3YP in all.",
+          "points": 20,
+          "text": "While Hostile Acquisition is active for your army, ranged attacks by the equipped model's unit have [ASSAULT].",
           "restrictedTo": [
             "leagues of votann"
           ]
@@ -1165,6 +1169,10 @@
         {
           "name": "Feel No Pain 4+",
           "description": "Roll one D6 whenever this model is about to lose a wound: on a 4+, it keeps that wound."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -1815,6 +1823,10 @@
         {
           "name": "Stealth",
           "description": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5110,6 +5122,10 @@
         {
           "name": "Prioritised Efficiency",
           "description": "With Leagues of Votann as your Army Faction, every Leagues of Votann unit in your army always holds one of two abilities, Hostile Acquisition or Fortify Takeover, picked by your Yield points (YP):\n• From the start of the battle until your first Command phase begins, your units hold Hostile Acquisition.\n• Each time your Command phase ends, your units take Hostile Acquisition if you have under 7YP, or Fortify Takeover if you have 7YP or more, and keep it until your next Command phase begins.\nHostile Acquisition\n• Add 1 to the Hit roll of this unit's attacks against an enemy unit that is within range of one or more objective markers.\n• This unit may re-roll its Advance rolls and its Charge rolls.\nFortify Takeover\n• While this unit is within range of an objective marker you control, add 1 to the Hit roll of its models' attacks against enemy units.\n• When an attack targets this unit and its Strength is greater than this unit's Toughness, subtract 1 from the Wound roll, unless this unit is a Vehicle.\nYield Points\nAt the end of every Command phase, yours and your opponent's, you gain 1YP if you control at least one objective marker within your deployment zone. From the second battle round, you also gain 1 extra YP for each of these that holds:\n• You control at least one objective marker outside your deployment zone.\n• You control at least two objective markers outside your deployment zone.\n• You control more objective markers than your opponent.\nIn your turn, count the YP gained this way before working out which ability your Leagues of Votann units hold. A rule that has you spend YP lowers your total by that much (never below 0); if you cannot pay, you cannot use the rule."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5223,7 +5239,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 65
+          "points": 75
         }
       ],
       "attachTo": [
@@ -6053,16 +6069,20 @@
           "description": "This model has a 4+ invulnerable save."
         },
         {
-          "name": "Grim Efficiency",
-          "description": "Once per battle round, as a Stratagem targets a friendly Leagues of Votann unit within 12\" of this model, this model can use this ability to make that use of that Stratagem cost 1CP less."
-        },
-        {
           "name": "Prioritised Efficiency",
           "description": "With Leagues of Votann as your Army Faction, every Leagues of Votann unit in your army always holds one of two abilities, Hostile Acquisition or Fortify Takeover, picked by your Yield points (YP):\n• From the start of the battle until your first Command phase begins, your units hold Hostile Acquisition.\n• Each time your Command phase ends, your units take Hostile Acquisition if you have under 7YP, or Fortify Takeover if you have 7YP or more, and keep it until your next Command phase begins.\nHostile Acquisition\n• Add 1 to the Hit roll of this unit's attacks against an enemy unit that is within range of one or more objective markers.\n• This unit may re-roll its Advance rolls and its Charge rolls.\nFortify Takeover\n• While this unit is within range of an objective marker you control, add 1 to the Hit roll of its models' attacks against enemy units.\n• When an attack targets this unit and its Strength is greater than this unit's Toughness, subtract 1 from the Wound roll, unless this unit is a Vehicle.\nYield Points\nAt the end of every Command phase, yours and your opponent's, you gain 1YP if you control at least one objective marker within your deployment zone. From the second battle round, you also gain 1 extra YP for each of these that holds:\n• You control at least one objective marker outside your deployment zone.\n• You control at least two objective markers outside your deployment zone.\n• You control more objective markers than your opponent.\nIn your turn, count the YP gained this way before working out which ability your Leagues of Votann units hold. A rule that has you spend YP lowers your total by that much (never below 0); if you cannot pay, you cannot use the rule."
         },
         {
           "name": "Rampart Crest",
           "description": "While the equipped model leads a unit, every model in it has a 5+ invulnerable save."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -6108,7 +6128,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 100
+          "points": 80
         }
       ],
       "attachTo": [

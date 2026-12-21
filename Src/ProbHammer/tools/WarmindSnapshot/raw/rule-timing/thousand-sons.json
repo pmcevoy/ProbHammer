@@ -1,0 +1,1681 @@
+{
+  "armyRules": [
+    {
+      "id": "army:cabal of sorcerers",
+      "name": "Cabal of Sorcerers",
+      "text": "With THOUSAND SONS as your Army Faction, your models with this ability may attempt Rituals as your Shooting phase starts. Each attempt works like this: choose a model with this ability yet to attempt a Ritual this turn, then choose one Ritual that none of your models has tried to manifest this turn, and take a Psychic test for the chosen model.",
+      "phase": "shooting",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "prompt": "choice",
+      "ruleId": "ar_qrtvnvvb"
+    }
+  ],
+  "detachments": {
+    "Grand Coven": [
+      {
+        "id": "detachment:kindred sorcery",
+        "name": "Kindred Sorcery",
+        "text": "In your Command phase, you may pick one ability below to take effect until the start of your next Command phase. Each can only be picked once per battle.\n\nImbued Manifestation\nRanged Psychic weapons carried by your Thousand Sons models get +6\" Range.\n\nPsychic Maelstrom\nAttacks made with your Thousand Sons models' Psychic weapons add 1 to their Wound rolls.\n\nWrath of the Immaterium\nPsychic weapons carried by your Thousand Sons models have [DEVASTATING WOUNDS].",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "excludeKeywords": [
+            "Scintillating Legions"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_vq2qdf9z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          },
+          "army": "battle"
+        }
+      }
+    ],
+    "Ritual of Regeneration": [
+      {
+        "id": "detachment:sorcerous invigoration",
+        "name": "Sorcerous Invigoration",
+        "text": "(Once per turn, per unit) When a friendly THOUSAND SONS PSYKER unit (MONSTERS excluded) successfully manifests a Ritual, it heals D3 wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Psyker"
+          ],
+          "excludeKeywords": [
+            "Monster"
+          ]
+        },
+        "prompt": "reminder",
+        "ruleId": "dr_t688nzfx",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "Warpforged Cabal": [
+      {
+        "id": "detachment:warpfire infusion",
+        "name": "Warpfire Infusion",
+        "text": "Each time one of your Thousand Sons Vehicle units is chosen to shoot or fight, one of these applies to those attacks:\n- While it is within 6\" of a friendly Thousand Sons Psyker model, you may re-roll one of each: a Hit roll, a Wound roll AND a Damage roll.\n- Otherwise, you may re-roll just one roll: a Hit roll, a Wound roll OR a Damage roll.\n\nIf a Thousand Sons Vehicle model of yours with the Deadly Demise ability is destroyed within 6\" of a friendly Thousand Sons Psyker model, its Deadly Demise inflicts its mortal wounds on a D6 roll of 5+ rather than only on a 6.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Vehicle"
+          ]
+        },
+        "ruleId": "dr_4yxtn4m3"
+      },
+      {
+        "id": "detachment:warpfire infusion:fight",
+        "name": "Warpfire Infusion",
+        "text": "Each time one of your Thousand Sons Vehicle units is chosen to shoot or fight, one of these applies to those attacks:\n- While it is within 6\" of a friendly Thousand Sons Psyker model, you may re-roll one of each: a Hit roll, a Wound roll AND a Damage roll.\n- Otherwise, you may re-roll just one roll: a Hit roll, a Wound roll OR a Damage roll.\n\nIf a Thousand Sons Vehicle model of yours with the Deadly Demise ability is destroyed within 6\" of a friendly Thousand Sons Psyker model, its Deadly Demise inflicts its mortal wounds on a D6 roll of 5+ rather than only on a 6.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Vehicle"
+          ]
+        },
+        "ruleId": "dr_4yxtn4m3"
+      }
+    ],
+    "Warpmeld Pact": [
+      {
+        "id": "detachment:warpmeld sacrifice",
+        "name": "Warpmeld Sacrifice",
+        "text": "When an enemy unit is picked to shoot or fight and targets any of your Tzeentch Mutant Infantry or Tzeentch Mutant Mounted units, each targeted Tzeentch Mutant unit may make a Warpmeld Sacrifice: attacks targeting it subtract 1 from their Wound rolls until the end of the phase, and it suffers D3 mortal wounds when the phase ends.\n\nWhen one of your Tzeentch Mutant Infantry or Tzeentch Mutant Mounted units is picked to shoot or fight, before choosing targets it may make a Warpmeld Sacrifice: its models' attacks add 1 to their Wound rolls until the end of the phase, and it suffers D3 mortal wounds when the phase ends.\n\nYour Tzaangors units have the Battleline keyword, and their models get +1 Objective Control while the unit isn't Battle-shocked.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Mutant"
+          ],
+          "units": [
+            "Tzaangors"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_93cnjb7k"
+      },
+      {
+        "id": "detachment:warpmeld sacrifice:fight",
+        "name": "Warpmeld Sacrifice",
+        "text": "When an enemy unit is picked to shoot or fight and targets any of your Tzeentch Mutant Infantry or Tzeentch Mutant Mounted units, each targeted Tzeentch Mutant unit may make a Warpmeld Sacrifice: attacks targeting it subtract 1 from their Wound rolls until the end of the phase, and it suffers D3 mortal wounds when the phase ends.\n\nWhen one of your Tzeentch Mutant Infantry or Tzeentch Mutant Mounted units is picked to shoot or fight, before choosing targets it may make a Warpmeld Sacrifice: its models' attacks add 1 to their Wound rolls until the end of the phase, and it suffers D3 mortal wounds when the phase ends.\n\nYour Tzaangors units have the Battleline keyword, and their models get +1 Objective Control while the unit isn't Battle-shocked.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Mutant"
+          ],
+          "units": [
+            "Tzaangors"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_93cnjb7k"
+      }
+    ],
+    "Prism of Zadophon": [
+      {
+        "id": "detachment:committed to the ritual",
+        "name": "Committed to the Ritual",
+        "text": "• While they are in range of an objective, friendly units with the PRISM OF ZADOPHON keyword get +1 Ld.\n• Binding Ritual (Once per turn, per army): In Combat Patrol battles, if a friendly model in an objective's range manifests a Ritual whose Warp Charge value is 7 or more, your army can bind that Ritual and that objective instead, leaving the Ritual's effects unresolved (the Cult Ritual Objective explains binding).\n• Combat Patrol battles only: the friendly units listed here begin in strategic reserves, arrive no earlier than the battle round given, and are then set up entirely inside your deployment zone.\n  ◦ DAEMON PRINCE: Battle round 3.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment"
+      }
+    ]
+  },
+  "units": {
+    "ahriman": [
+      {
+        "id": "unit:ahriman:scryer of fates psychic",
+        "name": "Scryer of Fates (Psychic)",
+        "text": "If your army includes this model, once both players have deployed, you can pick up to 3 of your Thousand Sons units and redeploy them; they can go into Strategic Reserves this way, however many units are in Strategic Reserves already.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ahriman",
+        "ruleId": "ab_n3z3z2x5"
+      }
+    ],
+    "blue horrors": [
+      {
+        "id": "unit:blue horrors:split:standing",
+        "name": "Split",
+        "text": "Whenever a Blue Horror model of this unit is destroyed, roll one D6 for it once the attacking unit's attacks are all resolved, so long as this unit itself is not destroyed: a 4+ adds one Brimstone Horror model to this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Blue Horrors",
+        "ruleId": "ab_pjcxkm28"
+      },
+      {
+        "id": "unit:blue horrors:split:standing:fight",
+        "name": "Split",
+        "text": "Whenever a Blue Horror model of this unit is destroyed, roll one D6 for it once the attacking unit's attacks are all resolved, so long as this unit itself is not destroyed: a 4+ adds one Brimstone Horror model to this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Blue Horrors",
+        "ruleId": "ab_pjcxkm28"
+      },
+      {
+        "id": "unit:blue horrors:sullen malevolence aura:standing",
+        "name": "Sullen Malevolence (Aura)",
+        "text": "While one or more Blue Horror models are in this unit, the Leadership characteristic of models in each enemy unit within 6\" of it is worsened by 1.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Blue Horrors",
+        "ruleId": "ab_7v8gxz3y"
+      },
+      {
+        "id": "unit:blue horrors:exploding horrors",
+        "name": "Exploding Horrors",
+        "text": "Each time this unit is selected to fight, one enemy unit within Engagement Range of it can be picked, along with one or more Brimstone Horror models in this unit. Roll one D6 for each Brimstone Horror model picked: a 4+ destroys that model and costs the enemy unit 1 mortal wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Blue Horrors",
+        "ruleId": "ab_wxz7py3k"
+      }
+    ],
+    "cerberus": [
+      {
+        "id": "unit:cerberus:atomantic arc reactor:standing",
+        "name": "Atomantic Arc-reactor",
+        "text": "In your Shooting phase, if it Remained Stationary this turn, this unit's Cerberus neutron pulse array has the [LETHAL HITS] ability whenever this unit fires it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerberus",
+        "ruleId": "ab_7cfxd42y"
+      }
+    ],
+    "chaos land raider": [
+      {
+        "id": "unit:chaos land raider:assault ramp",
+        "name": "Assault Ramp",
+        "text": "A unit that disembarks once this Transport has made a Normal move is still eligible to declare a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Land Raider",
+        "ruleId": "ab_n8djj768"
+      }
+    ],
+    "chaos lord on disc of tzeentch": [
+      {
+        "id": "unit:chaos lord on disc of tzeentch:lord of chaos",
+        "name": "Lord of Chaos",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaos Lord on Disc of Tzeentch",
+        "ruleId": "ab_t7yfpdbz",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:chaos lord on disc of tzeentch:lord of chaos:movement",
+        "name": "Lord of Chaos",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaos Lord on Disc of Tzeentch",
+        "ruleId": "ab_t7yfpdbz",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:chaos lord on disc of tzeentch:lord of chaos:shooting",
+        "name": "Lord of Chaos",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaos Lord on Disc of Tzeentch",
+        "ruleId": "ab_t7yfpdbz",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:chaos lord on disc of tzeentch:lord of chaos:charge",
+        "name": "Lord of Chaos",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaos Lord on Disc of Tzeentch",
+        "ruleId": "ab_t7yfpdbz",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:chaos lord on disc of tzeentch:lord of chaos:fight",
+        "name": "Lord of Chaos",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaos Lord on Disc of Tzeentch",
+        "ruleId": "ab_t7yfpdbz",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "chaos predator annihilator": [
+      {
+        "id": "unit:chaos predator annihilator:ensorcelled annihilation",
+        "name": "Ensorcelled Annihilation",
+        "text": "Each time this model makes a ranged attack against a Monster or Vehicle unit that one or more Psychic attacks by a Thousand Sons Psyker unit from your army hit this turn, you can re-roll both the Hit roll and the Damage roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Predator Annihilator",
+        "ruleId": "ab_n9yqt5xh"
+      }
+    ],
+    "chaos predator destructor": [
+      {
+        "id": "unit:chaos predator destructor:ensorcelled destruction:standing",
+        "name": "Ensorcelled Destruction",
+        "text": "Each time this model makes a ranged attack against a unit (excluding Monsters and Vehicles) that one or more Psychic attacks by a Thousand Sons Psyker unit from your army hit this turn, improve that attack's Strength and Armour Penetration characteristics by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Predator Destructor",
+        "ruleId": "ab_ny5nt2gy"
+      }
+    ],
+    "chaos rhino": [
+      {
+        "id": "unit:chaos rhino:sorcerous support",
+        "name": "Sorcerous Support",
+        "text": "Once this model has shot in your Shooting phase, choose an enemy unit that took at least one hit from those attacks. For the rest of the phase, Psychic attacks made against that unit by friendly models that disembarked from this Transport this turn get +1 to the Hit roll and +1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Rhino",
+        "ruleId": "ab_2hgzj3mh"
+      }
+    ],
+    "chaos spawn": [
+      {
+        "id": "unit:chaos spawn:regenerating monstrosities",
+        "name": "Regenerating Monstrosities",
+        "text": "One model in this unit regains up to 3 lost wounds at the start of each player’s Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Chaos Spawn",
+        "ruleId": "ab_nn86ch2g"
+      }
+    ],
+    "chaos thunderhawk": [
+      {
+        "id": "unit:chaos thunderhawk:aerial assault",
+        "name": "Aerial Assault",
+        "text": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Thunderhawk",
+        "ruleId": "ab_6fvxzz5t"
+      },
+      {
+        "id": "unit:chaos thunderhawk:thunderhawk cluster bombs",
+        "name": "Thunderhawk Cluster Bombs",
+        "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Thunderhawk",
+        "battlegear": "Thunderhawk cluster bombs",
+        "ruleId": "ab_ntxpz9pw"
+      }
+    ],
+    "chaos vindicator": [
+      {
+        "id": "unit:chaos vindicator:siege shield:standing",
+        "name": "Siege Shield",
+        "text": "This model's demolisher cannon may make ranged attacks against an enemy unit within Engagement Range of it, so long as no other friendly unit is within Engagement Range of that enemy unit, and its ranged attacks take no Hit roll penalty for having one or more enemy units within Engagement Range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Vindicator",
+        "ruleId": "ab_gf468f75"
+      }
+    ],
+    "daemon prince of tzeentch": [
+      {
+        "id": "unit:daemon prince of tzeentch:glamour of tzeentch aura psychic:standing",
+        "name": "Glamour of Tzeentch (Aura, Psychic)",
+        "text": "Friendly THOUSAND SONS INFANTRY units within 6\" of this unit are shrouded:\n• As an enemy unit is picked to shoot, your shrouded units over 12\" from it gain Stealth until it has finished shooting.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemon Prince of Tzeentch",
+        "ruleId": "ab_g9875x23"
+      }
+    ],
+    "daemon prince of tzeentch with wings": [
+      {
+        "id": "unit:daemon prince of tzeentch with wings:aetherstride psychic",
+        "name": "Aetherstride (Psychic)",
+        "text": "Whenever this model arrives through Deep Strike in your Movement phase, it may make an aetherstride: place it anywhere more than 6\" horizontally from every enemy unit, and for the rest of the turn its Dark Blessing has [Sustained Hits D3] but it may not declare a charge.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemon Prince of Tzeentch with Wings",
+        "ruleId": "ab_59qfdyfb"
+      },
+      {
+        "id": "unit:daemon prince of tzeentch with wings:hunter of souls:kill",
+        "name": "Hunter of Souls",
+        "text": "Attacks this model makes against a Character unit can re-roll every Hit roll of 1 and every Wound roll of 1; against a Psyker Character unit, they can re-roll the Hit roll and the Wound roll instead. Whenever this model destroys a Character unit, it regains up to D3 lost wounds, or up to 3 if that Character unit was a Psyker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemon Prince of Tzeentch with Wings",
+        "ruleId": "ab_tdnb5gwy"
+      },
+      {
+        "id": "unit:daemon prince of tzeentch with wings:hunter of souls:kill:fight",
+        "name": "Hunter of Souls",
+        "text": "Attacks this model makes against a Character unit can re-roll every Hit roll of 1 and every Wound roll of 1; against a Psyker Character unit, they can re-roll the Hit roll and the Wound roll instead. Whenever this model destroys a Character unit, it regains up to D3 lost wounds, or up to 3 if that Character unit was a Psyker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Tzeentch with Wings",
+        "ruleId": "ab_tdnb5gwy"
+      }
+    ],
+    "defiler": [
+      {
+        "id": "unit:defiler:scuttling walker:standing",
+        "name": "Scuttling Walker",
+        "text": "Each time this unit makes a Normal, Advance or Fall Back move, it may pass through models (other than Titanic models) and terrain features, entering the Engagement Range of enemy models on the way but not finishing inside it, and every Desperate Escape test it takes is passed automatically.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Defiler",
+        "ruleId": "ab_bcfbqv8b"
+      },
+      {
+        "id": "unit:defiler:destroyer of futures:standing",
+        "name": "Destroyer of Futures",
+        "text": "Using the Fire Overwatch or Counteroffensive Stratagem on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Defiler",
+        "ruleId": "ab_z5rzdms9"
+      },
+      {
+        "id": "unit:defiler:destroyer of futures:standing:charge",
+        "name": "Destroyer of Futures",
+        "text": "Using the Fire Overwatch or Counteroffensive Stratagem on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Defiler",
+        "ruleId": "ab_z5rzdms9"
+      }
+    ],
+    "deredeo dreadnought": [
+      {
+        "id": "unit:deredeo dreadnought:deredeo strike",
+        "name": "Deredeo Strike",
+        "text": "Against a unit that is not Below Half-strength, Hit rolls for this model's ranged attacks can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deredeo Dreadnought",
+        "ruleId": "ab_sgzj6hxs"
+      }
+    ],
+    "exalted sorcerer": [
+      {
+        "id": "unit:exalted sorcerer:rebind rubricae psychic",
+        "name": "Rebind Rubricae (Psychic)",
+        "text": "In your Command phase, while this model leads a unit, you can roll one D6 for it: on a 1, that unit suffers D3 mortal wounds; on a 2-5, 1 destroyed Bodyguard model can be returned to it; on a 6, up to 2 destroyed Bodyguard models can be returned to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Exalted Sorcerer",
+        "ruleId": "ab_w5ggnnrs"
+      }
+    ],
+    "exalted sorcerer on disc of tzeentch": [
+      {
+        "id": "unit:exalted sorcerer on disc of tzeentch:binding tendrils psychic",
+        "name": "Binding Tendrils (Psychic)",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy Infantry unit hit at least once by its Arcane Fire attacks: until the start of your next turn, that unit is ensnared. An ensnared unit has 2\" subtracted from its Move characteristic and 2 subtracted from its Charge rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Exalted Sorcerer on Disc of Tzeentch",
+        "ruleId": "ab_j5px3dtm"
+      },
+      {
+        "id": "unit:exalted sorcerer on disc of tzeentch:illusions of tzeentch psychic:standing",
+        "name": "Illusions of Tzeentch (Psychic)",
+        "text": "While this model leads a unit, a ranged attack can target that unit only from an attacking model within 18\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Exalted Sorcerer on Disc of Tzeentch",
+        "ruleId": "ab_tmjcjwhg"
+      }
+    ],
+    "falchion": [
+      {
+        "id": "unit:falchion:titan killer:standing",
+        "name": "Titan-killer",
+        "text": "Ranged attacks made by this model with a twin Falchion volcano cannon against a MONSTER or VEHICLE unit have [DEVASTATING WOUNDS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Falchion",
+        "ruleId": "ab_zts6vfk7"
+      }
+    ],
+    "fellblade": [
+      {
+        "id": "unit:fellblade:rolling fortress:standing",
+        "name": "Rolling Fortress",
+        "text": "Whenever a ranged attack is allocated to a model from your army, that model has the Benefit of Cover against that attack if this Fellblade model stops it from being fully visible to each model of the attacking unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fellblade",
+        "ruleId": "ab_vtyrc2ds"
+      }
+    ],
+    "fire raptor gunship": [
+      {
+        "id": "unit:fire raptor gunship:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that cannot Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fire Raptor Gunship",
+        "ruleId": "ab_58tpq4xz"
+      }
+    ],
+    "flamers": [
+      {
+        "id": "unit:flamers:bounding leaps:standing",
+        "name": "Bounding Leaps",
+        "text": "In a turn in which it Fell Back, this unit remains eligible to shoot.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Flamers",
+        "ruleId": "ab_25crgncy"
+      },
+      {
+        "id": "unit:flamers:bounding leaps:standing:shooting",
+        "name": "Bounding Leaps",
+        "text": "In a turn in which it Fell Back, this unit remains eligible to shoot.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Flamers",
+        "ruleId": "ab_25crgncy"
+      }
+    ],
+    "forgefiend": [
+      {
+        "id": "unit:forgefiend:blazing salvoes",
+        "name": "Blazing Salvoes",
+        "text": "After this model shoots in your Shooting phase, pick one enemy unit that one or more of those attacks hit: it is suppressed until your next turn starts, and attacks by its models subtract 1 from the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Forgefiend",
+        "ruleId": "ab_qv63qshx"
+      }
+    ],
+    "helbrute": [
+      {
+        "id": "unit:helbrute:terrifying assault",
+        "name": "Terrifying Assault",
+        "text": "In your Shooting phase and the Fight phase, once this model has shot, pick one enemy unit that one or more of those attacks hit: it has to take a Battle-shock test, subtracting 1 from the result while at least one Thousand Sons Psyker unit from your army is within 9\" of it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Helbrute",
+        "ruleId": "ab_d7jff3gs"
+      },
+      {
+        "id": "unit:helbrute:terrifying assault:fight",
+        "name": "Terrifying Assault",
+        "text": "In your Shooting phase and the Fight phase, once this model has shot, pick one enemy unit that one or more of those attacks hit: it has to take a Battle-shock test, subtracting 1 from the result while at least one Thousand Sons Psyker unit from your army is within 9\" of it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Helbrute",
+        "ruleId": "ab_d7jff3gs"
+      },
+      {
+        "id": "unit:helbrute:devoted to destruction:standing",
+        "name": "Devoted to Destruction",
+        "text": "While this model carries 2 melee weapons besides its close combat weapon, those two weapons add 2 to their Attacks characteristic.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Helbrute",
+        "ruleId": "ab_87b3jpr4"
+      }
+    ],
+    "heldrake": [
+      {
+        "id": "unit:heldrake:flame wreathed",
+        "name": "Flame-wreathed",
+        "text": "Whenever this model ends a Normal move, choose one enemy unit it moved over on the way: models in that unit cannot have the Benefit of Cover until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Heldrake",
+        "ruleId": "ab_c696gbkc"
+      }
+    ],
+    "hell blade": [
+      {
+        "id": "unit:hell blade:interceptor:standing",
+        "name": "Interceptor",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hell Blade",
+        "ruleId": "ab_zvgz77jd"
+      }
+    ],
+    "hell talon": [
+      {
+        "id": "unit:hell talon:bomb rack",
+        "name": "Bomb Rack",
+        "text": "Whenever this model finishes a Normal move, you can pick one enemy unit it moved across on the way and roll six D6: every 3+ costs that unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hell Talon",
+        "ruleId": "ab_t8yq7jf8"
+      }
+    ],
+    "infernal master": [
+      {
+        "id": "unit:infernal master:malefic maelstrom psychic:standing",
+        "name": "Malefic Maelstrom (Psychic)",
+        "text": "While this model leads a unit, that unit's weapons gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Infernal Master",
+        "ruleId": "ab_sdbcbvff"
+      },
+      {
+        "id": "unit:infernal master:malefic maelstrom psychic:standing:fight",
+        "name": "Malefic Maelstrom (Psychic)",
+        "text": "While this model leads a unit, that unit's weapons gain [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Infernal Master",
+        "ruleId": "ab_sdbcbvff"
+      }
+    ],
+    "kratos": [
+      {
+        "id": "unit:kratos:line breaker:standing",
+        "name": "Line-breaker",
+        "text": "This model's Blast weapons may make ranged attacks against an enemy unit within Engagement Range of it, so long as no other friendly unit is within Engagement Range of that enemy unit, and its ranged attacks take no Hit roll penalty for having one or more enemy units within Engagement Range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kratos",
+        "ruleId": "ab_6pzcrks6"
+      }
+    ],
+    "land raider achilles": [
+      {
+        "id": "unit:land raider achilles:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Achilles",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "land raider proteus": [
+      {
+        "id": "unit:land raider proteus:explorator augury web",
+        "name": "Explorator Augury Web",
+        "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from the equipped model, whose Transport Capacity is halved.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Proteus",
+        "battlegear": "Explorator Augury Web",
+        "ruleId": "ab_ft45pf5m"
+      },
+      {
+        "id": "unit:land raider proteus:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Proteus",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "leviathan dreadnought": [
+      {
+        "id": "unit:leviathan dreadnought:duty eternal:defence",
+        "name": "Duty Eternal",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leviathan Dreadnought",
+        "ruleId": "ab_zjffc8kg"
+      },
+      {
+        "id": "unit:leviathan dreadnought:duty eternal:defence:fight",
+        "name": "Duty Eternal",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Leviathan Dreadnought",
+        "ruleId": "ab_zjffc8kg"
+      }
+    ],
+    "lord of change": [
+      {
+        "id": "unit:lord of change:daemon lord of tzeentch aura:standing",
+        "name": "Daemon Lord of Tzeentch (Aura)",
+        "text": "Ranged attacks made by a friendly Scintillating Legions unit within 6\" of this model get +1 Strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord of Change",
+        "ruleId": "ab_p39rh2wm"
+      },
+      {
+        "id": "unit:lord of change:master of magicks aura",
+        "name": "Master of Magicks (Aura)",
+        "text": "In your Shooting phase, select one of [Ignores Cover], [Lethal Hits] or [Sustained Hits D3] for this model's Bolt of Change to have until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord of Change",
+        "ruleId": "ab_f3q8pxsv"
+      }
+    ],
+    "magnus the red": [
+      {
+        "id": "unit:magnus the red:unearthly power",
+        "name": "Unearthly Power",
+        "text": "As each battle round starts, pick one ability from the Crimson King section (see left); this model has it until the next battle round starts.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Magnus the Red",
+        "ruleId": "ab_cnsytw8d"
+      },
+      {
+        "id": "unit:magnus the red:impossible form psychic:defence",
+        "name": "Impossible Form (Psychic)",
+        "text": "Whenever this Psyker is the target of an attack other than a Psychic Attack, that attack's Damage characteristic is reduced by 1.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Magnus the Red",
+        "ruleId": "ab_2vp72p2b"
+      },
+      {
+        "id": "unit:magnus the red:impossible form psychic:defence:fight",
+        "name": "Impossible Form (Psychic)",
+        "text": "Whenever this Psyker is the target of an attack other than a Psychic Attack, that attack's Damage characteristic is reduced by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Magnus the Red",
+        "ruleId": "ab_2vp72p2b"
+      },
+      {
+        "id": "unit:magnus the red:treason of tzeentch psychic",
+        "name": "Treason of Tzeentch (Psychic)",
+        "text": "As your opponent's Shooting phase starts, pick one enemy unit within 24\" of this Psyker: for the rest of the phase, the ranged weapons of its models have [HAZARDOUS].",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Magnus the Red",
+        "ruleId": "ab_n4c9h9tp"
+      }
+    ],
+    "mastodon": [
+      {
+        "id": "unit:mastodon:inviolable transport:standing",
+        "name": "Inviolable Transport",
+        "text": "Once per battle round, the Damage characteristic of one attack allocated to this model can be set to 0.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Mastodon",
+        "ruleId": "ab_k6z2h6zn",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:mastodon:inviolable transport:standing:fight",
+        "name": "Inviolable Transport",
+        "text": "Once per battle round, the Damage characteristic of one attack allocated to this model can be set to 0.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mastodon",
+        "ruleId": "ab_k6z2h6zn",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "maulerfiend": [
+      {
+        "id": "unit:maulerfiend:snarling protector",
+        "name": "Snarling Protector",
+        "text": "The Heroic Intervention stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.\n• Should this unit declare a charge while a friendly engaged Psyker unit is within 12\" of it, this part of the ability may be used:\n◦ The Charge roll can be re-rolled.\n◦ The charge move has to end with this unit engaged with an enemy unit that the friendly Psyker unit is engaged with.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Maulerfiend",
+        "ruleId": "ab_khbd4hdd"
+      }
+    ],
+    "mutalith vortex beast": [
+      {
+        "id": "unit:mutalith vortex beast:mutating vortex aura",
+        "name": "Mutating Vortex (Aura)",
+        "text": "At the end of your Movement phase, roll one D6 for every enemy unit within 6\" of this model: a 2-3 means that unit suffers 1 mortal wound, a 4-5 means D3 mortal wounds, a 6 means D6 mortal wounds. Every enemy unit within 6\" of this model then has to take a Battle-shock test.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Mutalith Vortex Beast",
+        "ruleId": "ab_fnvnj89c"
+      }
+    ],
+    "pink horrors": [
+      {
+        "id": "unit:pink horrors:split:standing",
+        "name": "Split",
+        "text": "Whenever a Pink Horror or Blue Horror model in this unit is destroyed, wait for the attacking unit to finish making its attacks; if this unit has not been destroyed, that model gets one D6 rolled for it. A 4+ adds 2 Blue Horror models to this unit for a Pink Horror, or one Brimstone Horror model for a Blue Horror.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Pink Horrors",
+        "ruleId": "ab_5b28zjrg"
+      },
+      {
+        "id": "unit:pink horrors:split:standing:fight",
+        "name": "Split",
+        "text": "Whenever a Pink Horror or Blue Horror model in this unit is destroyed, wait for the attacking unit to finish making its attacks; if this unit has not been destroyed, that model gets one D6 rolled for it. A 4+ adds 2 Blue Horror models to this unit for a Pink Horror, or one Brimstone Horror model for a Blue Horror.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Pink Horrors",
+        "ruleId": "ab_5b28zjrg"
+      },
+      {
+        "id": "unit:pink horrors:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pink Horrors",
+        "battlegear": "Instrument of Chaos",
+        "ruleId": "ab_vv2fsjcp"
+      }
+    ],
+    "rapier carrier": [
+      {
+        "id": "unit:rapier carrier:powerful volley:standing",
+        "name": "Powerful Volley",
+        "text": "In your Shooting phase, if this model Remained Stationary this turn, the [HEAVY] weapons of the models in this unit have [LETHAL HITS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rapier Carrier",
+        "ruleId": "ab_sn6nzp3j"
+      },
+      {
+        "id": "unit:rapier carrier:powerful volley:standing:fight",
+        "name": "Powerful Volley",
+        "text": "In your Shooting phase, if this model Remained Stationary this turn, the [HEAVY] weapons of the models in this unit have [LETHAL HITS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Rapier Carrier",
+        "ruleId": "ab_sn6nzp3j"
+      }
+    ],
+    "relic contemptor dreadnought": [
+      {
+        "id": "unit:relic contemptor dreadnought:even in death i serve:standing",
+        "name": "Even In Death I Serve",
+        "text": "When this model is destroyed for the first time, its Deadly Demise ability is not resolved; instead it is removed from play, and one D6 is rolled at the end of that phase: on a 2+, it returns to the battlefield with D6 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_gbq8q9vg"
+      },
+      {
+        "id": "unit:relic contemptor dreadnought:even in death i serve:standing:fight",
+        "name": "Even In Death I Serve",
+        "text": "When this model is destroyed for the first time, its Deadly Demise ability is not resolved; instead it is removed from play, and one D6 is rolled at the end of that phase: on a 2+, it returns to the battlefield with D6 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_gbq8q9vg"
+      },
+      {
+        "id": "unit:relic contemptor dreadnought:conversion:standing",
+        "name": "Conversion",
+        "text": "Unmodified successful Hit rolls of 4+ score a Critical Hit whenever an attack made with this weapon targets a unit that is more than 12\" from the equipped model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_x98z6m7k"
+      }
+    ],
+    "rubric marines": [
+      {
+        "id": "unit:rubric marines:bringers of change",
+        "name": "Bringers of Change",
+        "text": "This unit's ranged attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is within range of an objective marker you do not control.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rubric Marines",
+        "ruleId": "ab_96d6mr9h"
+      },
+      {
+        "id": "unit:rubric marines:icon of flame:standing",
+        "name": "Icon of Flame",
+        "text": "Ranged weapons equipped by models in the equipped model's unit (excluding Characters) have the [Ignores Cover] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rubric Marines",
+        "battlegear": "Icon of Flame",
+        "ruleId": "ab_md3hngks"
+      }
+    ],
+    "scarab occult terminators": [
+      {
+        "id": "unit:scarab occult terminators:rites of coalescence:defence",
+        "name": "Rites of Coalescence",
+        "text": "While this unit includes one or more Psyker models, subtract 1 from the Wound roll for each attack that targets it.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Scarab Occult Terminators",
+        "ruleId": "ab_wrm4vzgk"
+      },
+      {
+        "id": "unit:scarab occult terminators:rites of coalescence:defence:fight",
+        "name": "Rites of Coalescence",
+        "text": "While this unit includes one or more Psyker models, subtract 1 from the Wound roll for each attack that targets it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Scarab Occult Terminators",
+        "ruleId": "ab_wrm4vzgk"
+      }
+    ],
+    "screamers": [
+      {
+        "id": "unit:screamers:slashing dive",
+        "name": "Slashing Dive",
+        "text": "In your Movement phase, when this unit has ended a Normal move, choose one enemy unit it moved over on the way and roll one D6 for every model in this unit; each 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Screamers",
+        "ruleId": "ab_xbgwwt8f"
+      }
+    ],
+    "sekhetar robots": [
+      {
+        "id": "unit:sekhetar robots:prophetic sentinels:standing",
+        "name": "Prophetic Sentinels",
+        "text": "Once per turn, using the Fire Overwatch or Heroic Intervention stratagem on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sekhetar Robots",
+        "ruleId": "ab_369ybxyy",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sekhetar robots:prophetic sentinels:standing:charge",
+        "name": "Prophetic Sentinels",
+        "text": "Once per turn, using the Fire Overwatch or Heroic Intervention stratagem on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sekhetar Robots",
+        "ruleId": "ab_369ybxyy",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sekhetar robots:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sekhetar Robots",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "sicaran battle tank": [
+      {
+        "id": "unit:sicaran battle tank:armoured spearhead:standing",
+        "name": "Armoured Spearhead",
+        "text": "This model's attacks can re-roll every Hit roll of 1; if the enemy unit they target is within range of an objective marker that is not under your control, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sicaran Battle Tank",
+        "ruleId": "ab_4thwsj53"
+      },
+      {
+        "id": "unit:sicaran battle tank:armoured spearhead:standing:fight",
+        "name": "Armoured Spearhead",
+        "text": "This model's attacks can re-roll every Hit roll of 1; if the enemy unit they target is within range of an objective marker that is not under your control, they can re-roll the Hit roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sicaran Battle Tank",
+        "ruleId": "ab_4thwsj53"
+      }
+    ],
+    "sicaran venator": [
+      {
+        "id": "unit:sicaran venator:ferocious assault:standing",
+        "name": "Ferocious Assault",
+        "text": "This model's ranged attacks get +1 to the Hit roll against the closest eligible MONSTER or VEHICLE unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sicaran Venator",
+        "ruleId": "ab_4zt3fx73"
+      }
+    ],
+    "sokar pattern stormbird": [
+      {
+        "id": "unit:sokar pattern stormbird:aerial assault",
+        "name": "Aerial Assault",
+        "text": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sokar-Pattern Stormbird",
+        "ruleId": "ab_6fvxzz5t"
+      }
+    ],
+    "sorcerer": [
+      {
+        "id": "unit:sorcerer:twisted sorceries psychic",
+        "name": "Twisted Sorceries (Psychic)",
+        "text": "Once per battle, during your Shooting phase or the Fight phase, the Psychic weapons of this model can be empowered: until that phase is over, improve their Strength and Attacks characteristics by 3.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sorcerer",
+        "ruleId": "ab_w8y72923",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sorcerer:twisted sorceries psychic:fight",
+        "name": "Twisted Sorceries (Psychic)",
+        "text": "Once per battle, during your Shooting phase or the Fight phase, the Psychic weapons of this model can be empowered: until that phase is over, improve their Strength and Attacks characteristics by 3.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sorcerer",
+        "ruleId": "ab_w8y72923",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sorcerer:empyric guidance psychic:standing",
+        "name": "Empyric Guidance (Psychic)",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sorcerer",
+        "ruleId": "ab_d6wrqn9m"
+      },
+      {
+        "id": "unit:sorcerer:empyric guidance psychic:standing:fight",
+        "name": "Empyric Guidance (Psychic)",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sorcerer",
+        "ruleId": "ab_d6wrqn9m"
+      }
+    ],
+    "sorcerer in terminator armour": [
+      {
+        "id": "unit:sorcerer in terminator armour:marked by fate psychic",
+        "name": "Marked by Fate (Psychic)",
+        "text": "When your Shooting phase starts, choose one enemy unit this Psyker model can see. Until that phase ends, this unit's attacks against that enemy unit get +1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Sorcerer in Terminator Armour",
+        "ruleId": "ab_5h2qmc9z"
+      },
+      {
+        "id": "unit:sorcerer in terminator armour:empyric guidance psychic:standing",
+        "name": "Empyric Guidance (Psychic)",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sorcerer in Terminator Armour",
+        "ruleId": "ab_d6wrqn9m"
+      },
+      {
+        "id": "unit:sorcerer in terminator armour:empyric guidance psychic:standing:fight",
+        "name": "Empyric Guidance (Psychic)",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sorcerer in Terminator Armour",
+        "ruleId": "ab_d6wrqn9m"
+      }
+    ],
+    "spartan": [
+      {
+        "id": "unit:spartan:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spartan",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "storm eagle gunship": [
+      {
+        "id": "unit:storm eagle gunship:armoured resilience:defence",
+        "name": "Armoured Resilience",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Storm Eagle Gunship",
+        "ruleId": "ab_9pf49ddf"
+      },
+      {
+        "id": "unit:storm eagle gunship:armoured resilience:defence:fight",
+        "name": "Armoured Resilience",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Storm Eagle Gunship",
+        "ruleId": "ab_9pf49ddf"
+      }
+    ],
+    "terrax pattern termite": [
+      {
+        "id": "unit:terrax pattern termite:termite assault",
+        "name": "Termite Assault",
+        "text": "This model begins the battle in Reserves, and neither it nor any unit embarked within it counts against a limit on how many Reserves units an army may start the battle with. Whatever the mission rules say, it may arrive in the Reinforcements step of your first Movement phase, your second or your third. Units embarked within it may disembark once it is on the battlefield; if they do, they are set up more than 9\" from all enemy models.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Terrax-Pattern Termite",
+        "ruleId": "ab_rs8ds5wv"
+      }
+    ],
+    "typhon": [
+      {
+        "id": "unit:typhon:sunderer of fortresses:standing",
+        "name": "Sunderer of Fortresses",
+        "text": "Whenever this model makes an attack targeting a VEHICLE, you improve the Strength and Damage characteristics of the attack by 1, or by 2 instead if the attack targets a FORTIFICATION unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Typhon",
+        "ruleId": "ab_zxtdygjw"
+      },
+      {
+        "id": "unit:typhon:sunderer of fortresses:standing:fight",
+        "name": "Sunderer of Fortresses",
+        "text": "Whenever this model makes an attack targeting a VEHICLE, you improve the Strength and Damage characteristics of the attack by 1, or by 2 instead if the attack targets a FORTIFICATION unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Typhon",
+        "ruleId": "ab_zxtdygjw"
+      }
+    ],
+    "tzaangor enlightened": [
+      {
+        "id": "unit:tzaangor enlightened:prophesied doom",
+        "name": "Prophesied Doom",
+        "text": "Whenever this unit makes a Charge move, pick one enemy unit within Engagement Range of it, then roll one D6 for every model in this unit within Engagement Range of that enemy unit; each 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tzaangor Enlightened",
+        "ruleId": "ab_jp654q8j"
+      }
+    ],
+    "tzaangor enlightened with fatecaster greatbows": [
+      {
+        "id": "unit:tzaangor enlightened with fatecaster greatbows:malign trickery",
+        "name": "Malign Trickery",
+        "text": "If an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit can respond with a Normal move, moving up to D6\", provided no enemy unit is within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tzaangor Enlightened with Fatecaster Greatbows",
+        "ruleId": "ab_wcr58hk9"
+      }
+    ],
+    "tzaangor shaman": [
+      {
+        "id": "unit:tzaangor shaman:sacrificial blessing:standing",
+        "name": "Sacrificial Blessing",
+        "text": "While this model leads a unit, each time that unit is picked to shoot or fight in your Shooting phase or the Fight phase, this model may use this ability: pick one Bodyguard model of that unit to be destroyed, and until the end of the phase, this model's Psychic weapons add D3 to their Attacks and Strength characteristics.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tzaangor Shaman",
+        "ruleId": "ab_p6drr3wj"
+      },
+      {
+        "id": "unit:tzaangor shaman:bestial prophet:standing",
+        "name": "Bestial Prophet",
+        "text": "While this model leads a unit, add 1 to the Hit roll each time a model in that unit makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tzaangor Shaman",
+        "ruleId": "ab_25brknjj"
+      },
+      {
+        "id": "unit:tzaangor shaman:bestial prophet:standing:fight",
+        "name": "Bestial Prophet",
+        "text": "While this model leads a unit, add 1 to the Hit roll each time a model in that unit makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tzaangor Shaman",
+        "ruleId": "ab_25brknjj"
+      }
+    ],
+    "tzaangors": [
+      {
+        "id": "unit:tzaangors:ambushing hunters:standing",
+        "name": "Ambushing Hunters",
+        "text": "At the end of your opponent's turn, this unit can be removed from the battlefield and placed into Strategic Reserves, provided every enemy unit is more than 6\" horizontally away from it.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tzaangors",
+        "ruleId": "ab_f8zxwpgp"
+      },
+      {
+        "id": "unit:tzaangors:brayhorn:standing",
+        "name": "Brayhorn",
+        "text": "The equipped model's unit may re-roll its Advance and Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tzaangors",
+        "battlegear": "Brayhorn",
+        "ruleId": "ab_8dnst7tp"
+      },
+      {
+        "id": "unit:tzaangors:brayhorn:standing:charge",
+        "name": "Brayhorn",
+        "text": "The equipped model's unit may re-roll its Advance and Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tzaangors",
+        "battlegear": "Brayhorn",
+        "ruleId": "ab_8dnst7tp"
+      }
+    ],
+    "whirlwind scorpius": [
+      {
+        "id": "unit:whirlwind scorpius:pinning bombardment",
+        "name": "Pinning Bombardment",
+        "text": "Once this model's shooting in your Shooting phase is done, if its Scorpius multi-launcher hit an enemy INFANTRY unit with one or more of those shots, that unit takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Whirlwind Scorpius",
+        "ruleId": "ab_7v3qth8p"
+      }
+    ],
+    "xiphon interceptor": [
+      {
+        "id": "unit:xiphon interceptor:interceptor:standing",
+        "name": "Interceptor",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Xiphon Interceptor",
+        "ruleId": "ab_zvgz77jd"
+      }
+    ],
+    "kaa skrek": [
+      {
+        "id": "unit:kaa skrek:bestial prophet:standing",
+        "name": "Bestial Prophet",
+        "text": "Attacks made by this unit get +1 to hit rolls while it is an Attached unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kaa'skrek"
+      },
+      {
+        "id": "unit:kaa skrek:bestial prophet:standing:fight",
+        "name": "Bestial Prophet",
+        "text": "Attacks made by this unit get +1 to hit rolls while it is an Attached unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kaa'skrek"
+      },
+      {
+        "id": "unit:kaa skrek:sacrificial blessing",
+        "name": "Sacrificial Blessing",
+        "text": "As this unit is chosen to attack in your Shooting phase or the Fight phase, if it still has one or more Bodyguard models, this ability can destroy one of them; this model's attacks then have +D3 A and S.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kaa'skrek"
+      },
+      {
+        "id": "unit:kaa skrek:sacrificial blessing:fight",
+        "name": "Sacrificial Blessing",
+        "text": "As this unit is chosen to attack in your Shooting phase or the Fight phase, if it still has one or more Bodyguard models, this ability can destroy one of them; this model's attacks then have +D3 A and S.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kaa'skrek"
+      }
+    ],
+    "prism of zadophon rubric marines": [
+      {
+        "id": "unit:prism of zadophon rubric marines:icon of flame:standing",
+        "name": "Icon of Flame",
+        "text": "Ranged attacks from this unit's non-CHARACTER models gain [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Prism of Zadophon Rubric Marines"
+      },
+      {
+        "id": "unit:prism of zadophon rubric marines:bringers of change",
+        "name": "Bringers of Change",
+        "text": "This unit's ranged attacks:\n• May re-roll every wound roll of 1.\n• Or: May re-roll any wound roll if their target is in range of an objective.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Prism of Zadophon Rubric Marines"
+      }
+    ],
+    "prism of zadophon tzaangor enlightened": [
+      {
+        "id": "unit:prism of zadophon tzaangor enlightened:prophesied doom",
+        "name": "Prophesied Doom",
+        "text": "Once this unit finishes a charge move, you can pick one enemy unit it is engaged with and roll one D6 for every model in this unit that is engaged with it: each 4+ inflicts 1 mortal wound on that unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Prism of Zadophon Tzaangor Enlightened"
+      }
+    ]
+  },
+  "enhancements": {
+    "nethershriek mind eater": [
+      {
+        "id": "enhancement:nethershriek mind eater",
+        "name": "Nethershriek Mind-Eater",
+        "text": "At the start of your Shooting phase, choose one enemy unit within 12\" of the equipped model to take a Battle-shock test: if the test is failed, that unit takes 3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Nethershriek Mind-Eater",
+        "ruleId": "en_kxck35bn"
+      }
+    ],
+    "tome of true names": [
+      {
+        "id": "enhancement:tome of true names",
+        "name": "Tome of True Names",
+        "text": "Once per battle, at the start of any phase, the equipped model has a 2+ invulnerable save until the phase ends.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Tome of True Names",
+        "ruleId": "en_cjfrdhkb",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:tome of true names:movement",
+        "name": "Tome of True Names",
+        "text": "Once per battle, at the start of any phase, the equipped model has a 2+ invulnerable save until the phase ends.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Tome of True Names",
+        "ruleId": "en_cjfrdhkb",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:tome of true names:shooting",
+        "name": "Tome of True Names",
+        "text": "Once per battle, at the start of any phase, the equipped model has a 2+ invulnerable save until the phase ends.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Tome of True Names",
+        "ruleId": "en_cjfrdhkb",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:tome of true names:charge",
+        "name": "Tome of True Names",
+        "text": "Once per battle, at the start of any phase, the equipped model has a 2+ invulnerable save until the phase ends.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Tome of True Names",
+        "ruleId": "en_cjfrdhkb",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:tome of true names:fight",
+        "name": "Tome of True Names",
+        "text": "Once per battle, at the start of any phase, the equipped model has a 2+ invulnerable save until the phase ends.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Tome of True Names",
+        "ruleId": "en_cjfrdhkb",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "umbralefic crystal": [
+      {
+        "id": "enhancement:umbralefic crystal",
+        "name": "Umbralefic Crystal",
+        "text": "(Once per battle, per army) While the equipped model's unit is unengaged, you can pull it out of the fight in your Command phase. If it is on the battlefield, it goes into Strategic Reserves; either way, it has Deep Strike until your next Shooting phase begins, and in your next Movement phase it must arrive with an ingress move, your first turn included.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Umbralefic Crystal",
+        "ruleId": "en_wwdbphjg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "arcane thralls": [
+      {
+        "id": "enhancement:arcane thralls:standing",
+        "name": "Arcane Thralls",
+        "text": "Battle-shock tests for friendly Rubricae units within 9\" of the equipped model can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Arcane Thralls",
+        "ruleId": "en_c55jbcyj"
+      }
+    ],
+    "stave abominus": [
+      {
+        "id": "enhancement:stave abominus:standing",
+        "name": "Stave Abominus",
+        "text": "The equipped model's melee weapons have [SUSTAINED HITS D3] and [DEVASTATING WOUNDS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Stave Abominus",
+        "ruleId": "en_7vp3smbv"
+      }
+    ],
+    "occulus infernum": [
+      {
+        "id": "enhancement:occulus infernum",
+        "name": "Occulus Infernum",
+        "text": "In your Movement phase, when this unit starts or finishes its move, choose one friendly SEKHETAR ROBOTS unit within 6\" of it. Its ranged attacks improve their Ballistic Skill by 1 until the start of your next turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Occulus Infernum",
+        "ruleId": "en_ph5t73zt"
+      }
+    ],
+    "walking rampart": [
+      {
+        "id": "enhancement:walking rampart",
+        "name": "Walking Rampart",
+        "text": "Grants the model the following abilities:\n• Soul Bound: in your Movement phase, when this unit starts or finishes its move, choose one friendly SEKHETAR ROBOTS unit within 3\" of this model: that unit heals D3+1 wounds.\n• Kine-shielded Guardians: this model has Lone Operative while a friendly SEKHETAR ROBOTS unit is within 3\" of it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "lines": [
+          0,
+          1
+        ],
+        "enhancement": "Walking Rampart",
+        "ruleId": "en_7syxymkm"
+      }
+    ],
+    "unravelled fates": [
+      {
+        "id": "enhancement:unravelled fates",
+        "name": "Unravelled Fates",
+        "text": "In your Movement phase, when this unit starts or finishes its move, choose one friendly MUTANT unit within 6\" of this model that is battle-shocked: that unit stops being battle-shocked.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Unravelled Fates",
+        "ruleId": "en_72d6y67z"
+      }
+    ],
+    "thicket of bladed bone": [
+      {
+        "id": "upgrade:thicket of bladed bone:standing",
+        "name": "Thicket of Bladed Bone",
+        "text": "This unit's melee attacks have:\n• +1 Armour Penetration.\n• [CLEAVE 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Thicket of Bladed Bone",
+        "ruleId": "up_d95hb3fr"
+      }
+    ],
+    "biomechanical mutation": [
+      {
+        "id": "enhancement:biomechanical mutation",
+        "name": "Biomechanical Mutation",
+        "text": "In your Command phase, pick one friendly Thousand Sons Vehicle within 6\" of the equipped model: it regains up to D3 lost wounds.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Biomechanical Mutation",
+        "ruleId": "en_q897s9rr"
+      }
+    ],
+    "diamond of distortion": [
+      {
+        "id": "enhancement:diamond of distortion:standing",
+        "name": "Diamond of Distortion",
+        "text": "While the equipped model is leading a unit, attacks targeting that unit have -1 to their Hit rolls.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Diamond of Distortion",
+        "ruleId": "en_s5w4jd6x"
+      },
+      {
+        "id": "enhancement:diamond of distortion:standing:fight",
+        "name": "Diamond of Distortion",
+        "text": "While the equipped model is leading a unit, attacks targeting that unit have -1 to their Hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Diamond of Distortion",
+        "ruleId": "en_s5w4jd6x"
+      }
+    ],
+    "foresight of the changer": [
+      {
+        "id": "enhancement:foresight of the changer",
+        "name": "Foresight of the Changer",
+        "text": "(Once per turn, per unit) When an enemy unit finishes a move 8\" or less from this unit during your opponent's Movement phase, this unit may move up to D3+1\" as a normal move, provided it is unengaged.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Foresight of the Changer"
+      }
+    ]
+  }
+}

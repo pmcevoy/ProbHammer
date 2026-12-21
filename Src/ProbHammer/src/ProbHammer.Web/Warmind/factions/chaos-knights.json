@@ -1,20 +1,24 @@
 {
   "id": "chaos-knights",
   "name": "Chaos Knights",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:10.911Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.546Z",
   "armyRules": [
     {
       "name": "Harbingers of Dread",
-      "description": "If CHAOS KNIGHTS is your Army Faction, each of your units with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and apply both numbered results below. A Dread ability, once chosen, stays active for the rest of the battle. No Dread ability can be taken twice; a duplicate (from random rolls) adds nothing."
+      "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle."
     },
     {
       "name": "Dread Abilities",
-      "description": "DEATHLY TERROR (AURA): The Leadership of models in enemy units within 9\" of this model is worsened by 1.\n\n1. DESPAIR (AURA): On top of Deathly Terror, the Leadership of models in enemy units within 9\" of this model is worsened by 1 more.\n\n2. DOOM: When this model attacks a Battle-shocked target, add 1 to the Wound roll.\n\n3. DARKNESS: Stealth applies to this model.\n\n4. DISMAY (AURA): When your opponent's Command phase reaches its Battle-shock step, each enemy unit within 9\" of this model that is below its Starting Strength must take a Battle-shock test.\n\n5. DELIRIUM (AURA): Whenever a Below Half-strength enemy unit within 9\" of this model fails a Battle-shock test, that unit takes D3 mortal wounds.\n\n6. DOMINION: Add 3\" to the range of this model's Aura abilities."
+      "description": "DEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
     },
     {
       "name": "Dreadblades",
       "description": "Provided every model in your army has the CHAOS keyword, either 1 TITANIC CHAOS KNIGHTS model or as many as 3 WAR DOG models may be included even though they lack the Faction keyword you picked for your army. Being your WARLORD is closed to them, as are Enhancements."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -23,7 +27,7 @@
       "rules": [
         {
           "name": "Annihilate The Unworthy",
-          "description": "Attacks by friendly KNIGHT TYRANT units against battle-shocked targets add 1 to their Hit rolls."
+          "description": "Your KNIGHT TYRANT units get +1 to their Hit rolls when they attack a unit below its Starting Strength."
         }
       ],
       "stratagems": [
@@ -80,7 +84,7 @@
       "rules": [
         {
           "name": "Masters of the Pack",
-          "description": "A Titanic Chaos Knights unit whose Aura ability affects friendly War Dogs benefits from that Aura itself while two or more friendly War Dog models are within its range."
+          "description": "A TITANIC CHAOS KNIGHTS unit from your army whose Aura ability affects friendly WAR DOG units benefits from that Aura itself while at least one friendly WAR DOG model is within its range.\nFor example, a KNIGHT DESECRATOR picked to shoot with a friendly WAR DOG model within 9\" of it is affected by its own Taskmaster ability, though it lacks the WAR DOG keyword, so it re-rolls Hit rolls of 1 for its ranged attacks."
         }
       ],
       "stratagems": [
@@ -96,16 +100,16 @@
         {
           "name": "Merciless Fusillade",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "As your Shooting phase starts, or as either player's Fight phase starts.",
-          "effect": "Choose one enemy unit that each of those Chaos Knights units could target. Until the phase ends, whenever one of those units is picked to shoot or fight while that enemy unit remains an eligible target, all of those attacks must go at that enemy unit alone, and they have [SUSTAINED HITS 1].",
+          "effect": "Name one enemy unit that all of those CHAOS KNIGHTS units could target. For the rest of the phase, [SUSTAINED HITS 1] applies to every attack those CHAOS KNIGHTS units make against it, whether they shoot or fight.",
           "target": "One Titanic Chaos Knights unit from your army, plus up to two friendly War Dog units, none of them picked yet this phase to shoot or fight.",
           "category": "Battle Tactic"
         },
         {
           "name": "Beasthide Manifestation",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, when an enemy unit picks its targets.",
           "effect": "Attacks targeting your unit have their Armour Penetration characteristic worsened by 1 until the attacking unit finishes making its attacks.",
           "target": "One Chaos Knights unit from your army, provided the attacking unit has targeted it with at least one attack.",
@@ -116,8 +120,8 @@
           "cost": 1,
           "turn": "your",
           "when": "Start of your Movement phase.",
-          "effect": "Until the phase ends, models and terrain features are no obstacle to models in those War Dog units making a Normal, Advance or Fall Back move: they can pass within Engagement Range of such models, though not end the move there, and every Desperate Escape test they take is passed automatically.",
-          "target": "One Titanic Chaos Knights unit from your army, plus up to three friendly War Dog units within 6\" of that Titanic Chaos Knights unit.",
+          "effect": "Those WAR DOG units have MOBILE.",
+          "target": "One TITANIC CHAOS KNIGHTS unit from your army, plus up to three of your WAR DOG units 9\" or less from it.",
           "category": "Battle Tactic"
         },
         {
@@ -143,9 +147,15 @@
         {
           "name": "Aspect of the Beast",
           "points": 30,
-          "text": "At the start of your Command phase, pick one Dread ability: it's active for the equipped model until the start of your next Command phase, on top of those active for your army.",
+          "text": "The equipped model has this ability:\nAspect of the Beast (Aura): Attacks by friendly WAR DOG units within 9\" of this unit can re-roll Wound rolls of 1.",
           "restrictedTo": [
             "chaos knights"
+          ],
+          "grants": [
+            {
+              "name": "Aspect of the Beast (Aura)",
+              "description": "Attacks by friendly WAR DOG units within 9\" of this unit can re-roll Wound rolls of 1."
+            }
           ]
         },
         {
@@ -186,7 +196,7 @@
       "rules": [
         {
           "name": "Marked Prey",
-          "description": "At the start of your Command phase, choose one unit in your opponent's army. Until the start of your next Command phase, attacks by your War Dog models against that unit have [SUSTAINED HITS 1] while it's visible to the attacker.\n\nKeywords\nFor an army using the Houndpack Lance Detachment:\n\n- Your army must have 3 or more War Dog units in it.\n- Your War Dog units have the Battleline keyword.\n- When mustering your army, pick 3 of your War Dog units: they have the Character keyword for the battle."
+          "description": "Each Command phase of yours, you can name one enemy unit as marked prey until the turn ends. Whenever one of your WAR DOGS units shoots or fights, its attacks against marked prey gain your choice of:\n◦ [LETHAL HITS].\n◦ [SUSTAINED HITS 1].\n\nKeywords\nWhile you use the Houndpack Lance Detachment:\n\n- At least 3 War Dog units must be in your army.\n- Your War Dog units are BATTLELINE.\n- As you muster your army, pick three of its WAR DOG units: for the whole battle, each of them gains the CHARACTER keyword along with the Strategic Commander army rule."
         }
       ],
       "stratagems": [
@@ -286,7 +296,7 @@
       "rules": [
         {
           "name": "Scenting Fear",
-          "description": "(Once per battle round, per army) In your Shooting phase, you may pick one visible enemy unit within 12\" of a friendly WAR DOG unit: its detection range is increased by 6\"."
+          "description": "Friendly WAR DOG units have this ability:\nScenting Fear: Each Shooting phase of yours, this unit can scent one visible enemy unit up to 24\" away; a scented unit's detection range grows by 3\"."
         }
       ],
       "stratagems": [
@@ -304,7 +314,7 @@
           "cost": 1,
           "turn": "your",
           "when": "Your Shooting phase, right after a friendly WAR DOG unit shoots.",
-          "effect": "Your unit stays eligible to start an action despite making those attacks.",
+          "effect": "Having shot does not stop your unit from starting an action.",
           "target": "That WAR DOG unit.",
           "category": "Hunting Warpack"
         },
@@ -470,7 +480,7 @@
         },
         {
           "name": "Blasphemous Engine",
-          "points": 35,
+          "points": 25,
           "text": "The equipped model gets +2 Wounds, and the Leadership test its unit takes for a Malefic Surge can be re-rolled.",
           "restrictedTo": [
             "chaos knights"
@@ -508,7 +518,7 @@
           "name": "Claimed for the Dark Gods",
           "cost": 1,
           "turn": "your",
-          "when": "Start of your Command phase.",
+          "when": "End of your Movement phase.",
           "effect": "Choose one of those objective markers: it stays yours, your Level of Control over it counting as 5 (or higher, if it already is), until a phase ends with your opponent's Level of Control over it above yours.",
           "target": "One CHAOS KNIGHTS CHARACTER unit from your army in range of one or more objective markers you control.",
           "category": "Epic Deed"
@@ -562,7 +572,7 @@
       "enhancements": [
         {
           "name": "Blade of Celerity",
-          "points": 35,
+          "points": 25,
           "text": "The equipped model's ranged weapons have [ASSAULT]; once per battle, in the Fight phase, its unit has Fights First until the end of the phase.",
           "restrictedTo": [
             "chaos knights"
@@ -570,7 +580,7 @@
         },
         {
           "name": "Blessing of the Dark Master",
-          "points": 20,
+          "points": 30,
           "text": "The equipped model has Stealth, and once per battle, just after a saving throw is made for it, you may set that attack's Damage to 0.",
           "restrictedTo": [
             "chaos knights"
@@ -616,7 +626,7 @@
       "rules": [
         {
           "name": "Paragons of Terror",
-          "description": "At the start of the first battle round, once the Dread abilities active for your army have been chosen, one more can be made active as well (this extra one is never randomly determined)."
+          "description": "Your army does not pick Dread abilities through the Harbingers of Dread army rule: instead, every Dread ability becomes active for your army as the first battle round starts."
         }
       ],
       "stratagems": [
@@ -678,8 +688,8 @@
       "enhancements": [
         {
           "name": "Malevolent Heraldry",
-          "points": 30,
-          "text": "While the equipped model is on the battlefield, one or both of the results you roll to find which Dread abilities are active can be re-rolled.",
+          "points": 20,
+          "text": "Enemy units within 9\" of the equipped model's unit have -1 Ld.",
           "restrictedTo": [
             "chaos knights"
           ]
@@ -731,7 +741,8 @@
         "Chaos",
         "Acastus",
         "Knight Asterius",
-        "Frame"
+        "Frame",
+        "Character"
       ],
       "factionKeywords": [
         "Chaos Knights"
@@ -819,7 +830,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise 2D6",
@@ -831,7 +842,15 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "A Class of Their Own",
+          "description": "No Enhancement can go on this unit unless another rule allows it."
         }
       ],
       "composition": {
@@ -923,7 +942,8 @@
         "Chaos",
         "Acastus",
         "Knight Porphyrion",
-        "Frame"
+        "Frame",
+        "Character"
       ],
       "factionKeywords": [
         "Chaos Knights"
@@ -1032,7 +1052,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise 2D6",
@@ -1040,7 +1060,15 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "A Class of Their Own",
+          "description": "No Enhancement can go on this unit unless another rule allows it."
         }
       ],
       "composition": {
@@ -1237,13 +1265,12 @@
           "name": "Acheron flame cannon",
           "kind": "ranged",
           "range": "18\"",
-          "a": "2D6",
+          "a": "D6+6",
           "skill": "N/A",
-          "s": "8",
-          "ap": "-1",
+          "s": "10",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Ignores Cover",
             "Torrent"
           ]
         },
@@ -1251,7 +1278,7 @@
           "name": "➤ Reaper chainfist - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -1262,7 +1289,7 @@
           "name": "➤ Reaper chainfist - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -1303,7 +1330,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6+2",
@@ -1311,7 +1338,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -1326,13 +1357,12 @@
                 "name": "Acheron flame cannon",
                 "kind": "ranged",
                 "range": "18\"",
-                "a": "2D6",
+                "a": "D6+6",
                 "skill": "N/A",
-                "s": "8",
-                "ap": "-1",
+                "s": "10",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Ignores Cover",
                   "Torrent"
                 ]
               },
@@ -1354,7 +1384,7 @@
                 "name": "➤ Reaper chainfist - strike",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -1365,7 +1395,7 @@
                 "name": "➤ Reaper chainfist - sweep",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -1516,7 +1546,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6+2",
@@ -1524,7 +1554,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -1669,14 +1703,15 @@
           "ap": "-2",
           "d": "2",
           "keywords": [
-            "Twin-linked"
+            "Twin-linked",
+            "Ignores Cover"
           ]
         },
         {
           "name": "➤ Tempest warblade - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -1687,7 +1722,7 @@
           "name": "➤ Tempest warblade - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -1714,7 +1749,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6+2",
@@ -1722,7 +1757,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -1743,14 +1782,15 @@
                 "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Twin-linked"
+                  "Twin-linked",
+                  "Ignores Cover"
                 ]
               },
               {
                 "name": "➤ Tempest warblade - strike",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -1761,7 +1801,7 @@
                 "name": "➤ Tempest warblade - sweep",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -1870,7 +1910,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6+2",
@@ -1878,7 +1918,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2077,7 +2121,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6",
@@ -2085,7 +2129,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2340,7 +2388,7 @@
         },
         {
           "name": "Grav-pinned",
-          "description": "In your Shooting phase, once this model's shooting is done, if a graviton crusher hit an enemy Infantry unit with one or more of those shots, that unit is grav-pinned until the end of your opponent's next turn. A grav-pinned unit has 2 subtracted from its Move characteristic and 2 subtracted from Advance rolls and Charge rolls made for it."
+          "description": "In your Shooting phase, once this model's shooting is done, if a graviton crusher hit an enemy INFANTRY unit with one or more of those shots, that unit is grav-pinned until the end of your opponent's next turn. A grav-pinned unit has 2 subtracted from its Move characteristic and 2 subtracted from Charge rolls made for it."
         },
         {
           "name": "Preysight (Aura)",
@@ -2352,7 +2400,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6",
@@ -2360,7 +2408,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2502,9 +2554,12 @@
         "Towering",
         "Frame",
         "Chaos",
-        "Chaos Reaver Titan"
+        "Chaos Reaver Titan",
+        "Titanicus Traitoris"
       ],
-      "factionKeywords": [],
+      "factionKeywords": [
+        "Titanicus Traitoris"
+      ],
       "statlines": [
         {
           "label": "Reaver Titan",
@@ -2642,7 +2697,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -2994,9 +3049,12 @@
         "Towering",
         "Frame",
         "Chaos",
-        "Chaos Warbringer Nemesis Titan"
+        "Chaos Warbringer Nemesis Titan",
+        "Titanicus Traitoris"
       ],
-      "factionKeywords": [],
+      "factionKeywords": [
+        "Titanicus Traitoris"
+      ],
       "statlines": [
         {
           "label": "Warbringer Nemesis Titan",
@@ -3149,7 +3207,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -3533,9 +3591,12 @@
         "Towering",
         "Frame",
         "Chaos",
-        "Chaos Warhound Titan"
+        "Chaos Warhound Titan",
+        "Titanicus Traitoris"
       ],
-      "factionKeywords": [],
+      "factionKeywords": [
+        "Titanicus Traitoris"
+      ],
       "statlines": [
         {
           "label": "Warhound Titan",
@@ -3650,7 +3711,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -3987,9 +4048,12 @@
         "Towering",
         "Frame",
         "Chaos",
-        "Chaos Warlord Titan"
+        "Chaos Warlord Titan",
+        "Titanicus Traitoris"
       ],
-      "factionKeywords": [],
+      "factionKeywords": [
+        "Titanicus Traitoris"
+      ],
       "statlines": [
         {
           "label": "Warlord Titan",
@@ -4188,7 +4252,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -4822,7 +4886,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6",
@@ -4830,7 +4894,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4968,7 +5036,7 @@
           "name": "➤ Reaper chainsword - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -4979,7 +5047,7 @@
           "name": "➤ Reaper chainsword - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -4990,7 +5058,7 @@
           "name": "➤ Warpstrike claw - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "20",
           "ap": "-3",
@@ -5001,7 +5069,7 @@
           "name": "➤ Warpstrike claw - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "8",
+          "a": "10",
           "skill": "3+",
           "s": "10",
           "ap": "-2",
@@ -5020,7 +5088,7 @@
         },
         {
           "name": "Obsessive Ruthlessness",
-          "description": "When this unit makes ranged attacks that target a MONSTER or VEHICLE unit, those attacks can ignore any or all modifiers to:\n• This unit's Ballistic Skill.\n• Their Hit rolls and Wound rolls."
+          "description": "When this unit attacks a MONSTER or VEHICLE unit, you choose which modifiers, if any, to apply to its Ballistic Skill, its Weapon Skill and the Hit and Wound rolls of those attacks."
         },
         {
           "name": "Damaged: 1-9 wounds remaining",
@@ -5028,7 +5096,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6",
@@ -5036,7 +5104,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5088,7 +5160,7 @@
                         "name": "➤ Reaper chainsword - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "14",
                         "ap": "-4",
@@ -5099,7 +5171,7 @@
                         "name": "➤ Reaper chainsword - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "12",
+                        "a": "15",
                         "skill": "3+",
                         "s": "9",
                         "ap": "-3",
@@ -5115,7 +5187,7 @@
                         "name": "➤ Warpstrike claw - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-3",
@@ -5126,7 +5198,7 @@
                         "name": "➤ Warpstrike claw - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "8",
+                        "a": "10",
                         "skill": "3+",
                         "s": "10",
                         "ap": "-2",
@@ -5286,7 +5358,7 @@
           "name": "➤ Reaper chainsword - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -5297,7 +5369,7 @@
           "name": "➤ Reaper chainsword - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -5322,7 +5394,7 @@
           "name": "➤ Warpstrike claw - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "20",
           "ap": "-3",
@@ -5333,7 +5405,7 @@
           "name": "➤ Warpstrike claw - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "8",
+          "a": "10",
           "skill": "3+",
           "s": "10",
           "ap": "-2",
@@ -5373,7 +5445,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6",
@@ -5381,7 +5453,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5416,7 +5492,7 @@
                         "name": "➤ Reaper chainsword - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "14",
                         "ap": "-4",
@@ -5427,7 +5503,7 @@
                         "name": "➤ Reaper chainsword - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "12",
+                        "a": "15",
                         "skill": "3+",
                         "s": "9",
                         "ap": "-3",
@@ -5530,7 +5606,7 @@
                         "name": "➤ Warpstrike claw - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-3",
@@ -5541,7 +5617,7 @@
                         "name": "➤ Warpstrike claw - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "8",
+                        "a": "10",
                         "skill": "3+",
                         "s": "10",
                         "ap": "-2",
@@ -5864,7 +5940,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6",
@@ -5872,7 +5948,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5999,10 +6079,9 @@
           "a": "D6+6",
           "skill": "N/A",
           "s": "8",
-          "ap": "-1",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Ignores Cover",
             "Torrent"
           ]
         },
@@ -6010,7 +6089,7 @@
           "name": "➤ Fellbore - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-3",
@@ -6026,7 +6105,7 @@
           "range": "Melee",
           "a": "10",
           "skill": "3+",
-          "s": "9",
+          "s": "10",
           "ap": "-2",
           "d": "2",
           "keywords": []
@@ -6034,10 +6113,10 @@
         {
           "name": "Terrorpulse missiles",
           "kind": "ranged",
-          "range": "36\"",
+          "range": "18\"",
           "a": "D6+6",
           "skill": "3+",
-          "s": "8",
+          "s": "10",
           "ap": "-2",
           "d": "2",
           "keywords": [
@@ -6064,7 +6143,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6",
@@ -6072,7 +6151,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -6090,20 +6173,19 @@
                 "a": "D6+6",
                 "skill": "N/A",
                 "s": "8",
-                "ap": "-1",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Ignores Cover",
                   "Torrent"
                 ]
               },
               {
                 "name": "Terrorpulse missiles",
                 "kind": "ranged",
-                "range": "36\"",
+                "range": "18\"",
                 "a": "D6+6",
                 "skill": "3+",
-                "s": "8",
+                "s": "10",
                 "ap": "-2",
                 "d": "2",
                 "keywords": [
@@ -6114,7 +6196,7 @@
                 "name": "➤ Fellbore - strike",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-3",
@@ -6130,7 +6212,7 @@
                 "range": "Melee",
                 "a": "10",
                 "skill": "3+",
-                "s": "9",
+                "s": "10",
                 "ap": "-2",
                 "d": "2",
                 "keywords": []
@@ -6250,7 +6332,7 @@
           "range": "36\"",
           "a": "D6+3",
           "skill": "3+",
-          "s": "8",
+          "s": "9",
           "ap": "-3",
           "d": "2",
           "keywords": [
@@ -6263,7 +6345,7 @@
           "range": "36\"",
           "a": "D6+3",
           "skill": "3+",
-          "s": "9",
+          "s": "10",
           "ap": "-4",
           "d": "3",
           "keywords": [
@@ -6275,13 +6357,12 @@
           "name": "Darkflame cannon",
           "kind": "ranged",
           "range": "18\"",
-          "a": "3D6",
+          "a": "D6+6",
           "skill": "N/A",
-          "s": "8",
-          "ap": "-1",
+          "s": "10",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Ignores Cover",
             "Torrent"
           ]
         },
@@ -6303,7 +6384,7 @@
       "abilities": [
         {
           "name": "Infernal Aegis (Aura)",
-          "description": "A friendly War Dog model within 6\" of this model has the Benefit of Cover."
+          "description": "Each of your WAR DOG units has Feel No Pain 6+ while it is within 6\" of this unit."
         },
         {
           "name": "Bastion of Corruption",
@@ -6319,7 +6400,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D6+2",
@@ -6327,7 +6408,11 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -6391,7 +6476,7 @@
                         "range": "36\"",
                         "a": "D6+3",
                         "skill": "3+",
-                        "s": "8",
+                        "s": "9",
                         "ap": "-3",
                         "d": "2",
                         "keywords": [
@@ -6404,7 +6489,7 @@
                         "range": "36\"",
                         "a": "D6+3",
                         "skill": "3+",
-                        "s": "9",
+                        "s": "10",
                         "ap": "-4",
                         "d": "3",
                         "keywords": [
@@ -6421,13 +6506,12 @@
                         "name": "Darkflame cannon",
                         "kind": "ranged",
                         "range": "18\"",
-                        "a": "3D6",
+                        "a": "D6+6",
                         "skill": "N/A",
-                        "s": "8",
-                        "ap": "-1",
+                        "s": "10",
+                        "ap": "-2",
                         "d": "2",
                         "keywords": [
-                          "Ignores Cover",
                           "Torrent"
                         ]
                       },
@@ -6503,7 +6587,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "attachTo": []
@@ -6612,7 +6696,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D3",
@@ -6812,7 +6896,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D3",
@@ -7011,7 +7095,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D3",
@@ -7215,7 +7299,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D3",
@@ -7449,7 +7533,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D3",
@@ -7998,7 +8082,7 @@
         },
         {
           "name": "Harbingers of Dread",
-          "description": "If Chaos Knights is your Army Faction, each of your models with this ability gains whichever Dread abilities your army has active. Deathly Terror is active for the whole battle. At the start of the first, the third and the fifth battle rounds, you may either pick one more Dread ability yourself, or roll two D6 and take the two abilities below whose numbers (1-6) you rolled.\nA Dread ability, once chosen, stays active until the end of the battle. No Dread ability can be chosen more than once; a duplicate (from a random roll) adds nothing.\nN/A - Deathly Terror (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by 1.\n1 - Despair (Aura)\nModels in an enemy unit within 9\" of this model have their Leadership characteristic worsened by a further 1, on top of Deathly Terror.\n2 - Doom\nEach time this model makes an attack, add 1 to the Wound roll if the target is Battle-shocked.\n3 - Darkness\nStealth applies to this model.\n4 - Dismay (Aura)\nDuring the Battle-shock step of your opponent's Command phase, a Battle-shock test is due from each enemy unit within 9\" of this model that stands below its Starting Strength.\n5 - Delirium (Aura)\nWhile it is Below Half-strength and within 9\" of this model, an enemy unit suffers D3 mortal wounds each time it fails a Battle-shock test.\n6 - Dominion\nThis model's Aura abilities reach 3\" further."
+          "description": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.\n\nDEATHLY TERROR: Enemy units within 9\" of this unit worsen their models' Leadership by 1.\n\n1. DESPAIR: In each of your Command phases, you may force a Battle-shock test on one enemy unit that is no more than 12\" from any of your CHARACTER units with this ability.\n\n2. DOOM: This unit's attacks against Battle-shocked targets add 1 to their Wound rolls.\n\n3. DARKNESS: In your opponent's Shooting phase, your CHAOS KNIGHTS units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot.\n\n4. DISMAY (AURA): Enemy units within 9\" of this model that are below their Starting Strength each take a Battle-shock test when your opponent's Command phase reaches its Battle-shock step.\n\n5. DELIRIUM (AURA): Each failed Battle-shock test costs an enemy unit D3 mortal wounds while it is within 9\" of this model.\n\n6. DOMINION: This model's Aura abilities reach 3\" further."
         },
         {
           "name": "Deadly Demise D3",

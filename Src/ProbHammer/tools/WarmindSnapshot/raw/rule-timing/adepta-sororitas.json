@@ -1,0 +1,1693 @@
+{
+  "armyRules": [],
+  "detachments": {
+    "Champions of Faith": [
+      {
+        "id": "detachment:righteous purpose",
+        "name": "Righteous Purpose",
+        "text": "Choose up to 3 of your Adepta Sororitas units in your Command phase (embarked units count). Those units are Righteous until your next Command phase starts, and while Righteous:\n• Their models get +1\" Move.\n• Their models' Leadership improves by 1.\n• Paragon Warsuits, Celestian Sacresants, Celestian Insidiants and Battle Sisters Squad models in them carry weapons with 1 better Weapon Skill and Ballistic Skill.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "ruleId": "dr_8bdsnbbj"
+      }
+    ],
+    "Chorus of Condemnation": [
+      {
+        "id": "detachment:angelic judgement",
+        "name": "Angelic Judgement",
+        "text": "Friendly ADEPTA SORORITAS INFANTRY FLY units gain the following ability: Condemnatory Psalms: In your Shooting phase, this unit may mark one enemy unit as condemned, provided it is visible and no more than 12\" away:\n◦ A condemned unit's detection range grows by 3\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "allKeywords": [
+            "Infantry",
+            "Fly"
+          ]
+        },
+        "ruleId": "dr_ngpyzc49"
+      }
+    ],
+    "Penitent Host": [
+      {
+        "id": "detachment:desperate for redemption",
+        "name": "Desperate for Redemption",
+        "text": "At the start of your Command phase, you may make one of the Vows of Atonement below active for your army until your next Command phase begins; no Vow can be chosen more than once per battle.\n\nThe Path of the Penitent: Your PENITENT models have +3\" Move.\n\nAbsolution in Battle: When one of your units that made a Charge move this turn is chosen to fight, the melee weapons its PENITENT models carry have +1 Attacks and +1 Strength until the end of the phase.\n\nDeath Before Disgrace: When one of your PENITENT models is destroyed by a melee attack and has not yet fought this phase, roll a D6. On a 2+ it stays in play for now and fights after the attacking unit finishes its attacks, then it is removed from play.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "ruleId": "dr_473fsbpg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          },
+          "army": "battle"
+        }
+      }
+    ],
+    "Sanctuary Guardians": [
+      {
+        "id": "detachment:blessed believers",
+        "name": "Blessed Believers",
+        "text": "• Melee attacks aimed at friendly SANCTUARY GUARDIANS units take -1 to their hit rolls.\n• In a Combat Patrol battle, 1 Miracle dice discarded during your Command phase gains you 1 CP.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "lines": [
+          1
+        ]
+      }
+    ]
+  },
+  "units": {
+    "aestred thurga and agathae dolan": [
+      {
+        "id": "unit:aestred thurga and agathae dolan:auto tapestry of the emperor s judgement:standing",
+        "name": "Auto-Tapestry of the Emperor's Judgement",
+        "text": "While this unit leads a unit and still includes its Aestred Thurga model, models in the led unit have [DEVASTATING WOUNDS] on their weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aestred Thurga and Agathae Dolan",
+        "ruleId": "ab_vdjnznmk"
+      },
+      {
+        "id": "unit:aestred thurga and agathae dolan:auto tapestry of the emperor s judgement:standing:fight",
+        "name": "Auto-Tapestry of the Emperor's Judgement",
+        "text": "While this unit leads a unit and still includes its Aestred Thurga model, models in the led unit have [DEVASTATING WOUNDS] on their weapons.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aestred Thurga and Agathae Dolan",
+        "ruleId": "ab_vdjnznmk"
+      },
+      {
+        "id": "unit:aestred thurga and agathae dolan:recount the deeds of the saints:kill",
+        "name": "Recount the Deeds of the Saints",
+        "text": "With an Agathae Dolan model in this unit while it leads a unit, 1 Miracle dice is yours whenever that unit makes an attack that destroys an enemy unit, and D3 Miracle dice are yours when the Agathae Dolan model is itself destroyed.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aestred Thurga and Agathae Dolan",
+        "ruleId": "ab_bdm3pq57"
+      },
+      {
+        "id": "unit:aestred thurga and agathae dolan:recount the deeds of the saints:kill:fight",
+        "name": "Recount the Deeds of the Saints",
+        "text": "With an Agathae Dolan model in this unit while it leads a unit, 1 Miracle dice is yours whenever that unit makes an attack that destroys an enemy unit, and D3 Miracle dice are yours when the Agathae Dolan model is itself destroyed.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aestred Thurga and Agathae Dolan",
+        "ruleId": "ab_bdm3pq57"
+      }
+    ],
+    "arco flagellants": [
+      {
+        "id": "unit:arco flagellants:extremis trigger word",
+        "name": "Extremis Trigger Word",
+        "text": "Whenever this unit is picked to fight, you may invoke its extremis trigger word. Doing so gives the arco-flails its models carry the HAZARDOUS ability and an Attacks characteristic of 6 until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Arco-Flagellants",
+        "ruleId": "ab_pgg8t2y8"
+      }
+    ],
+    "battle sanctum": [
+      {
+        "id": "unit:battle sanctum:consecrated ground:standing",
+        "name": "Consecrated Ground",
+        "text": "Every part of this FORTIFICATION must be within 1\" of another part when it is set up. Friendly ADEPTA SORORITAS INFANTRY models may be set up on the floor sections of this FORTIFICATION and may end any kind of move there. Each phase, one extra Act of Faith is allowed for any ADEPTA SORORITAS unit of yours within 1\" of this FORTIFICATION.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Battle Sanctum",
+        "ruleId": "ab_ks4bx2q9"
+      },
+      {
+        "id": "unit:battle sanctum:holy cover:standing",
+        "name": "Holy Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Battle Sanctum",
+        "ruleId": "ab_xshbq2jx"
+      }
+    ],
+    "battle sisters squad": [
+      {
+        "id": "unit:battle sisters squad:defenders of the faith",
+        "name": "Defenders of the Faith",
+        "text": "If this unit is in range of an objective marker that you control as your Command phase ends, you keep that marker even with none of your models in range of it, and it stays yours until your opponent takes it over when a turn starts or ends.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Battle Sisters Squad",
+        "ruleId": "ab_bz7k3p2b"
+      },
+      {
+        "id": "unit:battle sisters squad:simulacrum imperialis",
+        "name": "Simulacrum Imperialis",
+        "text": "When your Command phase ends, roll one D6 per objective marker you control where one or more of your units with this ability are in range: every 4+ gives you 1 Miracle dice with that value.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Battle Sisters Squad",
+        "ruleId": "ab_kmypnrgn"
+      }
+    ],
+    "canoness": [
+      {
+        "id": "unit:canoness:the emperor s grace",
+        "name": "The Emperor's Grace",
+        "text": "Once per battle, this model may activate this ability as any phase starts; if it does, it gains a 2+ invulnerable save that lasts until the end of that phase.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Canoness",
+        "ruleId": "ab_fdy772rv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:the emperor s grace:movement",
+        "name": "The Emperor's Grace",
+        "text": "Once per battle, this model may activate this ability as any phase starts; if it does, it gains a 2+ invulnerable save that lasts until the end of that phase.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Canoness",
+        "ruleId": "ab_fdy772rv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:the emperor s grace:shooting",
+        "name": "The Emperor's Grace",
+        "text": "Once per battle, this model may activate this ability as any phase starts; if it does, it gains a 2+ invulnerable save that lasts until the end of that phase.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Canoness",
+        "ruleId": "ab_fdy772rv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:the emperor s grace:charge",
+        "name": "The Emperor's Grace",
+        "text": "Once per battle, this model may activate this ability as any phase starts; if it does, it gains a 2+ invulnerable save that lasts until the end of that phase.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Canoness",
+        "ruleId": "ab_fdy772rv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:the emperor s grace:fight",
+        "name": "The Emperor's Grace",
+        "text": "Once per battle, this model may activate this ability as any phase starts; if it does, it gains a 2+ invulnerable save that lasts until the end of that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Canoness",
+        "ruleId": "ab_fdy772rv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:rod of office:standing",
+        "name": "Rod of Office",
+        "text": "Models in the equipped model's unit re-roll a Hit roll of 1 each time they make an attack of any kind.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canoness",
+        "battlegear": "Rod of Office",
+        "ruleId": "ab_vndkw68r"
+      },
+      {
+        "id": "unit:canoness:rod of office:standing:fight",
+        "name": "Rod of Office",
+        "text": "Models in the equipped model's unit re-roll a Hit roll of 1 each time they make an attack of any kind.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness",
+        "battlegear": "Rod of Office",
+        "ruleId": "ab_vndkw68r"
+      },
+      {
+        "id": "unit:canoness:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canoness:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "canoness with jump pack": [
+      {
+        "id": "unit:canoness with jump pack:divine deliverance",
+        "name": "Divine Deliverance",
+        "text": "Once per battle, as the Fight phase starts, this model may use this ability: for the rest of the phase its melee weapons have +3 Attacks and [DEVASTATING WOUNDS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Canoness with Jump Pack",
+        "ruleId": "ab_gjq3xt9w",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:canoness with jump pack:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness with Jump Pack",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canoness with jump pack:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness with Jump Pack",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canoness with jump pack:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness with Jump Pack",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canoness with jump pack:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness with Jump Pack",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canoness with jump pack:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoness with Jump Pack",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "castigator": [
+      {
+        "id": "unit:castigator:rites of castigation",
+        "name": "Rites of Castigation",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. Until the turn ends, whenever a friendly Adepta Sororitas unit makes a ranged attack targeting the chosen unit, improve the Armour Penetration characteristic of that attack by 1. Each enemy unit can be chosen for this ability only once per turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Castigator",
+        "ruleId": "ab_kkndvdk9"
+      }
+    ],
+    "celestian insidiants": [
+      {
+        "id": "unit:celestian insidiants:rituale nullificatus:standing",
+        "name": "Rituale Nullificatus",
+        "text": "Every model in this unit has the Feel No Pain 4+ ability against mortal wounds and Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Celestian Insidiants",
+        "ruleId": "ab_hn578bnz"
+      },
+      {
+        "id": "unit:celestian insidiants:virtue of intolerance:standing",
+        "name": "Virtue of Intolerance",
+        "text": "When the battle begins, name one unit in your opponent's army as this unit's quarry. Whenever a model in this unit attacks its quarry, you can re-roll the Hit roll, and the attack has [Precision]. This also applies while this unit is embarked in a Transport.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Celestian Insidiants",
+        "ruleId": "ab_6dvvr7dd"
+      },
+      {
+        "id": "unit:celestian insidiants:virtue of intolerance:standing:fight",
+        "name": "Virtue of Intolerance",
+        "text": "When the battle begins, name one unit in your opponent's army as this unit's quarry. Whenever a model in this unit attacks its quarry, you can re-roll the Hit roll, and the attack has [Precision]. This also applies while this unit is embarked in a Transport.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Celestian Insidiants",
+        "ruleId": "ab_6dvvr7dd"
+      },
+      {
+        "id": "unit:celestian insidiants:simulacrum imperialis",
+        "name": "Simulacrum Imperialis",
+        "text": "When your Command phase ends, roll one D6 per objective marker you control where one or more of your units with this ability are in range: every 4+ gives you 1 Miracle dice with that value.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Celestian Insidiants",
+        "ruleId": "ab_kmypnrgn"
+      }
+    ],
+    "celestian sacresant aveline": [
+      {
+        "id": "unit:celestian sacresant aveline:instrument of the emperor s wrath",
+        "name": "Instrument of the Emperor's Wrath",
+        "text": "Once per battle, when a Fight phase starts, this model's melee weapons can gain +3 Attacks and [DEVASTATING WOUNDS] for that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Celestian Sacresant Aveline",
+        "ruleId": "ab_rf9tct83",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:celestian sacresant aveline:daemonbreaker:standing",
+        "name": "Daemonbreaker",
+        "text": "Each time this model makes an attack targeting a DAEMON unit, you can re-roll the Hit roll and the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Celestian Sacresant Aveline",
+        "ruleId": "ab_hkr8wpbk"
+      },
+      {
+        "id": "unit:celestian sacresant aveline:daemonbreaker:standing:fight",
+        "name": "Daemonbreaker",
+        "text": "Each time this model makes an attack targeting a DAEMON unit, you can re-roll the Hit roll and the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Celestian Sacresant Aveline",
+        "ruleId": "ab_hkr8wpbk"
+      },
+      {
+        "id": "unit:celestian sacresant aveline:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Celestian Sacresant Aveline",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "celestian sacresants": [
+      {
+        "id": "unit:celestian sacresants:sworn protectors:defence",
+        "name": "Sworn Protectors",
+        "text": "While an Adepta Sororitas Character leads this unit, each time it is targeted by an attack, that attack subtracts 1 from its Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Celestian Sacresants",
+        "ruleId": "ab_tvtkzrrn"
+      },
+      {
+        "id": "unit:celestian sacresants:sworn protectors:defence:fight",
+        "name": "Sworn Protectors",
+        "text": "While an Adepta Sororitas Character leads this unit, each time it is targeted by an attack, that attack subtracts 1 from its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Celestian Sacresants",
+        "ruleId": "ab_tvtkzrrn"
+      }
+    ],
+    "crusaders": [
+      {
+        "id": "unit:crusaders:spiritual fortitude:standing",
+        "name": "Spiritual Fortitude",
+        "text": "Every model in this unit has the Feel No Pain 4+ ability against mortal wounds and Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Crusaders",
+        "ruleId": "ab_9mnn7fx8"
+      }
+    ],
+    "daemonifuge": [
+      {
+        "id": "unit:daemonifuge:holy judgement",
+        "name": "Holy Judgement",
+        "text": "As your Shooting phase begins, this unit's Ephrael Stern model can pick out one enemy unit within 12\" that is visible to it; that unit must take a Battle-shock test, with 2 taken off the result for a Chaos unit, and a failed test costs it 3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemonifuge",
+        "ruleId": "ab_3w8nhpc6"
+      },
+      {
+        "id": "unit:daemonifuge:mysterious saviours",
+        "name": "Mysterious Saviours",
+        "text": "The Heroic Intervention Stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemonifuge",
+        "ruleId": "ab_gkw45tg3"
+      },
+      {
+        "id": "unit:daemonifuge:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Daemonifuge",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "death cult assassins": [
+      {
+        "id": "unit:death cult assassins:death cult:standing",
+        "name": "Death Cult",
+        "text": "Whenever a model in this unit attacks a CHARACTER unit, it may re-roll its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Death Cult Assassins",
+        "ruleId": "ab_pr7g5z93"
+      },
+      {
+        "id": "unit:death cult assassins:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Death Cult Assassins",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "dialogus": [
+      {
+        "id": "unit:dialogus:laud hailer",
+        "name": "Laud Hailer",
+        "text": "Once per battle, as any phase starts, one Battle-shocked friendly Adepta Sororitas unit within 12\" of this model can be picked; it is Battle-shocked no longer.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dialogus",
+        "ruleId": "ab_q67k24gv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "dogmata": [
+      {
+        "id": "unit:dogmata:executioner of heretics aura:standing",
+        "name": "Executioner of Heretics (Aura)",
+        "text": "Enemy units within 6\" of this model have their models' Leadership characteristic worsened by 1.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Dogmata",
+        "ruleId": "ab_xs88fjz6"
+      }
+    ],
+    "dominion squad": [
+      {
+        "id": "unit:dominion squad:righteous awareness",
+        "name": "Righteous Awareness",
+        "text": "If an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit can respond with a Normal move, moving up to D6\", provided no enemy unit is within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Dominion Squad",
+        "ruleId": "ab_dpfgyf8d"
+      },
+      {
+        "id": "unit:dominion squad:simulacrum imperialis",
+        "name": "Simulacrum Imperialis",
+        "text": "When your Command phase ends, roll one D6 per objective marker you control where one or more of your units with this ability are in range: every 4+ gives you 1 Miracle dice with that value.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Dominion Squad",
+        "ruleId": "ab_kmypnrgn"
+      }
+    ],
+    "exorcist": [
+      {
+        "id": "unit:exorcist:devastating refrain",
+        "name": "Devastating Refrain",
+        "text": "After this model shoots in your Shooting phase, any enemy unit hit by an Indirect Fire weapon in one or more of those attacks must take a Battle-shock test. And whenever such an attack destroys an enemy model with Deadly Demise, that model's Deadly Demise deals its mortal wounds when the D6 shows 5+ instead of only on a 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Exorcist",
+        "ruleId": "ab_r4dkcn3c"
+      }
+    ],
+    "hospitaller": [
+      {
+        "id": "unit:hospitaller:sacred healing:standing",
+        "name": "Sacred Healing",
+        "text": "While this model leads a unit, that unit can get back 1 destroyed model in your Command phase, or up to D3+1 destroyed models instead if you discard 1 Miracle dice first; Character models are never returned this way.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hospitaller",
+        "ruleId": "ab_yxg2w7np"
+      }
+    ],
+    "immolator": [
+      {
+        "id": "unit:immolator:purge and cleanse",
+        "name": "Purge and Cleanse",
+        "text": "In your Shooting phase, once this model has shot, pick one enemy unit that took a hit from at least one of those attacks: it cannot have the Benefit of Cover until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Immolator",
+        "ruleId": "ab_yrkk3jwj"
+      }
+    ],
+    "intranzia fraye": [
+      {
+        "id": "unit:intranzia fraye:righteous denunciation",
+        "name": "Righteous Denunciation",
+        "text": "As the Fight phase begins, a Battle-shock test must be taken by every enemy unit within 6\" of this model, with 1 taken off the result.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Intranzia Fraye",
+        "ruleId": "ab_vj476z5b"
+      },
+      {
+        "id": "unit:intranzia fraye:judged for execution",
+        "name": "Judged for Execution",
+        "text": "When your Movement phase ends, you can choose one enemy unit that this model can see within 18\". Until your next Command phase starts, attacks made by friendly Adepta Sororitas units have [LETHAL HITS] against that unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Intranzia Fraye",
+        "ruleId": "ab_f3j639yj"
+      }
+    ],
+    "junith eruita": [
+      {
+        "id": "unit:junith eruita:the pulpit of saint holline s basilica:defence",
+        "name": "The Pulpit of Saint Holline’s Basilica",
+        "text": "• This unit has the Stealth ability.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Junith Eruita",
+        "ruleId": "ab_kr92g6wp"
+      },
+      {
+        "id": "unit:junith eruita:the pulpit of saint holline s basilica:defence:fight",
+        "name": "The Pulpit of Saint Holline’s Basilica",
+        "text": "• This unit has the Stealth ability.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Junith Eruita",
+        "ruleId": "ab_kr92g6wp"
+      },
+      {
+        "id": "unit:junith eruita:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Junith Eruita",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:junith eruita:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Junith Eruita",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:junith eruita:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Junith Eruita",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:junith eruita:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Junith Eruita",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:junith eruita:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Junith Eruita",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "ministorum priest": [
+      {
+        "id": "unit:ministorum priest:righteous smiting:standing",
+        "name": "Righteous Smiting",
+        "text": "While this model leads a unit, every time a model of that unit makes a melee attack, add 1 to its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ministorum Priest",
+        "ruleId": "ab_5g942bnz"
+      },
+      {
+        "id": "unit:ministorum priest:zealot",
+        "name": "Zealot",
+        "text": "Once per battle, during the Fight phase, this model may call on this ability: its melee weapons get 3 added to their Strength and Attacks characteristics until the end of that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ministorum Priest",
+        "ruleId": "ab_ymjnwks8",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "mortifiers": [
+      {
+        "id": "unit:mortifiers:anguish of the unredeemed:standing",
+        "name": "Anguish of the Unredeemed",
+        "text": "If a model in this unit that has not yet fought this phase is destroyed by a melee attack, roll one D6 each time: on a 2+, leave it on the battlefield to fight once the attacking unit is done, and only then remove it from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mortifiers",
+        "ruleId": "ab_rdppkhqd"
+      }
+    ],
+    "morvenn vahl": [
+      {
+        "id": "unit:morvenn vahl:abbess sanctorum:standing",
+        "name": "Abbess Sanctorum",
+        "text": "While this model leads a unit, attacks made by that unit's models can re-roll the Hit roll and the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Morvenn Vahl",
+        "ruleId": "ab_gkxyb4fx"
+      },
+      {
+        "id": "unit:morvenn vahl:abbess sanctorum:standing:fight",
+        "name": "Abbess Sanctorum",
+        "text": "While this model leads a unit, attacks made by that unit's models can re-roll the Hit roll and the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Morvenn Vahl",
+        "ruleId": "ab_gkxyb4fx"
+      },
+      {
+        "id": "unit:morvenn vahl:righteous repugnance",
+        "name": "Righteous Repugnance",
+        "text": "Whenever this model's unit is picked to shoot or fight, you may discard 1 Miracle dice from your pool; if you do, add 3 to the Attacks characteristic of the Lance of Illumination and Fidelis until the end of the phase. Each time this model destroys an enemy unit, add 1 Miracle dice to your Miracle dice pool.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Morvenn Vahl",
+        "ruleId": "ab_krn53h29"
+      },
+      {
+        "id": "unit:morvenn vahl:righteous repugnance:fight",
+        "name": "Righteous Repugnance",
+        "text": "Whenever this model's unit is picked to shoot or fight, you may discard 1 Miracle dice from your pool; if you do, add 3 to the Attacks characteristic of the Lance of Illumination and Fidelis until the end of the phase. Each time this model destroys an enemy unit, add 1 Miracle dice to your Miracle dice pool.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Morvenn Vahl",
+        "ruleId": "ab_krn53h29"
+      }
+    ],
+    "palatine": [
+      {
+        "id": "unit:palatine:fury of the righteous:standing",
+        "name": "Fury of the Righteous",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Palatine",
+        "ruleId": "ab_bzsmwp64"
+      },
+      {
+        "id": "unit:palatine:fury of the righteous:standing:fight",
+        "name": "Fury of the Righteous",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Palatine",
+        "ruleId": "ab_bzsmwp64"
+      },
+      {
+        "id": "unit:palatine:rapturous blows",
+        "name": "Rapturous Blows",
+        "text": "Whenever this model's unit is chosen to fight, you may discard 1 Miracle dice. If you do, until the end of the phase, every melee attack by this model that wounds also deals 1 mortal wound to the target on top of any normal damage.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Palatine",
+        "ruleId": "ab_2rgbp9v8"
+      }
+    ],
+    "paragon warsuits": [
+      {
+        "id": "unit:paragon warsuits:righteous paragons:standing",
+        "name": "Righteous Paragons",
+        "text": "Attacks made by this unit's models against a MONSTER or VEHICLE unit get +1 to the Hit roll and +1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Paragon Warsuits",
+        "ruleId": "ab_7c8cnqxw"
+      },
+      {
+        "id": "unit:paragon warsuits:righteous paragons:standing:fight",
+        "name": "Righteous Paragons",
+        "text": "Attacks made by this unit's models against a MONSTER or VEHICLE unit get +1 to the Hit roll and +1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Paragon Warsuits",
+        "ruleId": "ab_7c8cnqxw"
+      }
+    ],
+    "penitent engines": [
+      {
+        "id": "unit:penitent engines:endless suffering",
+        "name": "Endless Suffering",
+        "text": "Even in a turn in which it Advanced, this unit is eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Penitent Engines",
+        "ruleId": "ab_kmtbwvnq"
+      }
+    ],
+    "repentia squad": [
+      {
+        "id": "unit:repentia squad:overseer of redemption:standing",
+        "name": "Overseer of Redemption",
+        "text": "Sisters Repentia models in this unit can re-roll the Hit roll and the Wound roll each time they make a melee attack, provided the unit contains a Repentia Superior model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Repentia Squad",
+        "ruleId": "ab_3637nhw2"
+      }
+    ],
+    "repressor": [
+      {
+        "id": "unit:repressor:emergency combat embarkation",
+        "name": "Emergency Combat Embarkation",
+        "text": "Once per turn, when an enemy unit has declared a charge in your opponent’s Charge phase and has not yet made its Charge move, one ADEPTA SORORITAS unit from your army that it chose as a target may embark within this TRANSPORT, as long as no enemy unit is within its Engagement Range and all of its models are within 3\" of this TRANSPORT.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Repressor",
+        "ruleId": "ab_66s2jqwv",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "retributor squad": [
+      {
+        "id": "unit:retributor squad:storm of retribution",
+        "name": "Storm of Retribution",
+        "text": "Ranged attacks by this unit's models re-roll every Hit roll of 1 and every Wound roll of 1. Should their target be an enemy unit that destroyed at least one of your Adepta Sororitas units earlier in the battle, those attacks also get +1 to the Hit roll and +1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Retributor Squad",
+        "ruleId": "ab_fvfr7cs7"
+      }
+    ],
+    "saint celestine": [
+      {
+        "id": "unit:saint celestine:healing tears",
+        "name": "Healing Tears",
+        "text": "During your Command phase, while a Celestine model is in this unit, 1 destroyed Geminae Superia model may return to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Saint Celestine",
+        "ruleId": "ab_g8dvh43r"
+      },
+      {
+        "id": "unit:saint celestine:miraculous intervention:standing",
+        "name": "Miraculous Intervention",
+        "text": "When this unit's Celestine model is destroyed for the first time, roll one D6 for it at the end of the phase. A 2+ puts that Celestine model back on the battlefield with its full wounds, as near to where it was destroyed as it can be, and outside the Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Saint Celestine",
+        "ruleId": "ab_c25z783v"
+      },
+      {
+        "id": "unit:saint celestine:miraculous intervention:standing:fight",
+        "name": "Miraculous Intervention",
+        "text": "When this unit's Celestine model is destroyed for the first time, roll one D6 for it at the end of the phase. A 2+ puts that Celestine model back on the battlefield with its full wounds, as near to where it was destroyed as it can be, and outside the Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Saint Celestine",
+        "ruleId": "ab_c25z783v"
+      }
+    ],
+    "sanctifiers": [
+      {
+        "id": "unit:sanctifiers:ministorum sermon:standing",
+        "name": "Ministorum Sermon",
+        "text": "While this unit includes a Ministorum Priest, models in it have [SUSTAINED HITS 1] on their melee weapons.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sanctifiers",
+        "ruleId": "ab_mjqdwdpy"
+      },
+      {
+        "id": "unit:sanctifiers:salvationist medikit",
+        "name": "Salvationist Medikit",
+        "text": "While the equipped model is on the battlefield, this unit can get back up to D3 destroyed models (excluding Character models) in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sanctifiers",
+        "ruleId": "ab_shq94tpt"
+      },
+      {
+        "id": "unit:sanctifiers:simulacrum imperialis",
+        "name": "Simulacrum Imperialis",
+        "text": "When your Command phase ends, roll one D6 per objective marker you control where one or more of your units with this ability are in range: every 4+ gives you 1 Miracle dice with that value.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Sanctifiers",
+        "ruleId": "ab_kmypnrgn"
+      }
+    ],
+    "seraphim squad": [
+      {
+        "id": "unit:seraphim squad:angelic ascent",
+        "name": "Angelic Ascent",
+        "text": "In your Shooting phase, once this unit has shot, and provided no enemy unit is within its Engagement Range, it may make a Normal move of up to 6\"; if it does, it cannot declare a charge until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Seraphim Squad",
+        "ruleId": "ab_pcxk5x8x"
+      }
+    ],
+    "sisters novitiate squad": [
+      {
+        "id": "unit:sisters novitiate squad:impetuous fervour:standing",
+        "name": "Impetuous Fervour",
+        "text": "This unit's attacks:\n• Can re-roll every Hit roll of 1.\n• Or: can re-roll the whole Hit roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sisters Novitiate Squad",
+        "ruleId": "ab_qyxzgvg2"
+      },
+      {
+        "id": "unit:sisters novitiate squad:impetuous fervour:standing:fight",
+        "name": "Impetuous Fervour",
+        "text": "This unit's attacks:\n• Can re-roll every Hit roll of 1.\n• Or: can re-roll the whole Hit roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sisters Novitiate Squad",
+        "ruleId": "ab_qyxzgvg2"
+      },
+      {
+        "id": "unit:sisters novitiate squad:sacred banner:standing",
+        "name": "Sacred Banner",
+        "text": "The equipped model's unit may re-roll its Advance and Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sisters Novitiate Squad",
+        "ruleId": "ab_s25m8dtk"
+      },
+      {
+        "id": "unit:sisters novitiate squad:sacred banner:standing:charge",
+        "name": "Sacred Banner",
+        "text": "The equipped model's unit may re-roll its Advance and Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sisters Novitiate Squad",
+        "ruleId": "ab_s25m8dtk"
+      },
+      {
+        "id": "unit:sisters novitiate squad:simulacrum imperialis",
+        "name": "Simulacrum Imperialis",
+        "text": "When your Command phase ends, roll one D6 per objective marker you control where one or more of your units with this ability are in range: every 4+ gives you 1 Miracle dice with that value.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Sisters Novitiate Squad",
+        "ruleId": "ab_kmypnrgn"
+      }
+    ],
+    "sororitas rhino": [
+      {
+        "id": "unit:sororitas rhino:self repair",
+        "name": "Self Repair",
+        "text": "At the start of your Command phase, 1 lost wound comes back to this model.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Sororitas Rhino",
+        "ruleId": "ab_d7v37m9n"
+      }
+    ],
+    "triumph of saint katherine": [
+      {
+        "id": "unit:triumph of saint katherine:relics of the matriarchs",
+        "name": "Relics of the Matriarchs",
+        "text": "As each battle round starts, choose up to two Relics of the Matriarchs abilities for this model; it keeps them until the next battle round starts.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Triumph of Saint Katherine",
+        "ruleId": "ab_nbdb4gc7"
+      },
+      {
+        "id": "unit:triumph of saint katherine:the fiery heart aura:standing",
+        "name": "The Fiery Heart (Aura)",
+        "text": "While a friendly Adepta Sororitas unit is within 6\" of this model, 2\" is added to the Move characteristic of that unit, and you add 1 to Advance rolls and Charge rolls made for it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Triumph of Saint Katherine",
+        "ruleId": "ab_m8xn6dvz"
+      },
+      {
+        "id": "unit:triumph of saint katherine:the fiery heart aura:standing:charge",
+        "name": "The Fiery Heart (Aura)",
+        "text": "While a friendly Adepta Sororitas unit is within 6\" of this model, 2\" is added to the Move characteristic of that unit, and you add 1 to Advance rolls and Charge rolls made for it.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Triumph of Saint Katherine",
+        "ruleId": "ab_m8xn6dvz"
+      },
+      {
+        "id": "unit:triumph of saint katherine:censer of the sacred rose aura:standing",
+        "name": "Censer of the Sacred Rose (Aura)",
+        "text": "While a friendly Adepta Sororitas unit is within 6\" of this model, it can re-roll the Battle-shock tests it has to take.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Triumph of Saint Katherine",
+        "ruleId": "ab_dysbqtzq"
+      },
+      {
+        "id": "unit:triumph of saint katherine:simulacrum of the argent shroud aura:standing",
+        "name": "Simulacrum of the Argent Shroud (Aura)",
+        "text": "Ranged attacks made by a friendly Adepta Sororitas unit within 6\" of this model can re-roll every Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Triumph of Saint Katherine",
+        "ruleId": "ab_7zn5gszs"
+      },
+      {
+        "id": "unit:triumph of saint katherine:petals of the bloody rose aura:standing",
+        "name": "Petals of the Bloody Rose (Aura)",
+        "text": "Melee attacks made by a friendly Adepta Sororitas unit within 6\" of this model improve their Armour Penetration by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Triumph of Saint Katherine",
+        "ruleId": "ab_9f8hxkwj"
+      },
+      {
+        "id": "unit:triumph of saint katherine:solemn procession",
+        "name": "Solemn Procession",
+        "text": "Each time 1 Miracle dice comes to you at the start of your turn, the D6 for it is not rolled while this model is on the battlefield: that Miracle dice simply has a value of 6.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Triumph of Saint Katherine",
+        "ruleId": "ab_j7zfxtk2"
+      }
+    ],
+    "zephyrim squad": [
+      {
+        "id": "unit:zephyrim squad:embodied prophecy",
+        "name": "Embodied Prophecy",
+        "text": "Whenever this unit is selected to fight, pick one of the following to give the melee weapons its models carry until the end of the phase:\n• Sustained Hits 1\n• Lethal Hits\nShould this unit have made a Charge move this turn, instead give those weapons both abilities above until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Zephyrim Squad",
+        "ruleId": "ab_bfjz8846"
+      },
+      {
+        "id": "unit:zephyrim squad:sacred banner:standing",
+        "name": "Sacred Banner",
+        "text": "The equipped model's unit may re-roll its Advance and Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Zephyrim Squad",
+        "battlegear": "Sacred Banner",
+        "ruleId": "ab_v2q3mtyd"
+      },
+      {
+        "id": "unit:zephyrim squad:sacred banner:standing:charge",
+        "name": "Sacred Banner",
+        "text": "The equipped model's unit may re-roll its Advance and Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Zephyrim Squad",
+        "battlegear": "Sacred Banner",
+        "ruleId": "ab_v2q3mtyd"
+      }
+    ],
+    "sanctuary canoness adalya": [
+      {
+        "id": "unit:sanctuary canoness adalya:null rod:standing",
+        "name": "Null Rod",
+        "text": "Feel No Pain 4+ protects this unit against Psychic attacks and against mortal wounds.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sanctuary Canoness Adalya"
+      },
+      {
+        "id": "unit:sanctuary canoness adalya:divine guidance once per turn per unit:standing",
+        "name": "Divine Guidance (Once per turn per unit)",
+        "text": "Use this ability as a friendly SANCTUARY GUARDIANS unit is chosen to make its attacks, and that unit can re-roll its hit rolls for them.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sanctuary Canoness Adalya"
+      },
+      {
+        "id": "unit:sanctuary canoness adalya:divine guidance once per turn per unit:standing:fight",
+        "name": "Divine Guidance (Once per turn per unit)",
+        "text": "Use this ability as a friendly SANCTUARY GUARDIANS unit is chosen to make its attacks, and that unit can re-roll its hit rolls for them.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sanctuary Canoness Adalya"
+      }
+    ],
+    "sanctuary guardians arco flagellants": [
+      {
+        "id": "unit:sanctuary guardians arco flagellants:extremis trigger word",
+        "name": "Extremis Trigger Word",
+        "text": "You can use this ability as this unit is picked to fight. Until it has fought:\n• Its arco-flails have 6 A.\n• Its melee attacks have [HAZARDOUS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sanctuary Guardians Arco-Flagellants"
+      }
+    ],
+    "sanctuary guardians battle sisters squad": [
+      {
+        "id": "unit:sanctuary guardians battle sisters squad:defenders of the faith:standing",
+        "name": "Defenders of the Faith",
+        "text": "An objective this unit controls when your Command phase ends becomes secured.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Sanctuary Guardians Battle Sisters Squad"
+      },
+      {
+        "id": "unit:sanctuary guardians battle sisters squad:simulacrum imperialis",
+        "name": "Simulacrum Imperialis",
+        "text": "When your Command phase ends, roll one D6 for every objective you control that a friendly unit with this ability is in range of:\n• On a 4+, gain 1 Miracle dice, its value the number rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Sanctuary Guardians Battle Sisters Squad"
+      }
+    ],
+    "sanctuary guardians celestian sacresants": [
+      {
+        "id": "unit:sanctuary guardians celestian sacresants:sworn protectors:defence",
+        "name": "Sworn Protectors",
+        "text": "While this unit includes an ADEPTA SORORITAS CHARACTER, enemy attacks against it have -1 to wound rolls.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sanctuary Guardians Celestian Sacresants"
+      },
+      {
+        "id": "unit:sanctuary guardians celestian sacresants:sworn protectors:defence:fight",
+        "name": "Sworn Protectors",
+        "text": "While this unit includes an ADEPTA SORORITAS CHARACTER, enemy attacks against it have -1 to wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sanctuary Guardians Celestian Sacresants"
+      }
+    ]
+  },
+  "enhancements": {
+    "blade of saint ellynor": [
+      {
+        "id": "enhancement:blade of saint ellynor:kill",
+        "name": "Blade of Saint Ellynor",
+        "text": "The equipped model's melee weapons get +1 Strength and Armour Penetration and gain [PRECISION]; when it fights, if it destroys an enemy model with its attacks, you gain 1 Miracle die, no more than 1 for that fight.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Blade of Saint Ellynor",
+        "ruleId": "en_nd2tyr96"
+      }
+    ],
+    "divine aspect": [
+      {
+        "id": "enhancement:divine aspect",
+        "name": "Divine Aspect",
+        "text": "In your Movement phase, pick one enemy unit that the equipped model has within 12\": it must take a Battle-shock test, and you gain 1 Miracle die should it fail.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Divine Aspect",
+        "ruleId": "en_9w4zsj3x"
+      }
+    ],
+    "litanies of faith": [
+      {
+        "id": "enhancement:litanies of faith",
+        "name": "Litanies of Faith",
+        "text": "Test the equipped model's Leadership at the start of your Command phase: gain 1 Miracle die if it passes. It works only while the equipped model is on the battlefield.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Litanies of Faith",
+        "ruleId": "en_962xpxv9"
+      }
+    ],
+    "fire and fury": [
+      {
+        "id": "enhancement:fire and fury:standing",
+        "name": "Fire and Fury",
+        "text": "While the equipped model leads a unit, the unit's Torrent weapons get +1 Attacks and its other ranged weapons gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Fire and Fury",
+        "ruleId": "en_2n2f97rj"
+      }
+    ],
+    "manual of saint griselda": [
+      {
+        "id": "enhancement:manual of saint griselda",
+        "name": "Manual of Saint Griselda",
+        "text": "At the start of your Command phase, you may discard as many as 2 Miracle dice, gaining one new die whose value is their total (6 at most).",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Manual of Saint Griselda",
+        "ruleId": "en_m5h7kd7n"
+      }
+    ],
+    "mark of devotion": [
+      {
+        "id": "enhancement:mark of devotion:standing",
+        "name": "Mark of Devotion",
+        "text": "The equipped model's melee weapons get +1 Attacks, or +2 Attacks and +1 Damage instead while its unit is Righteous.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Mark of Devotion",
+        "ruleId": "en_sxt27q8r"
+      }
+    ],
+    "clarion of urgency": [
+      {
+        "id": "enhancement:clarion of urgency",
+        "name": "Clarion of Urgency",
+        "text": "At the end of your opponent's Fight phase, this unit can go into Strategic Reserves, provided it is unengaged.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Clarion of Urgency",
+        "ruleId": "en_3vsvtw3v"
+      }
+    ],
+    "chaplet of sacrifice": [
+      {
+        "id": "enhancement:chaplet of sacrifice",
+        "name": "Chaplet of Sacrifice",
+        "text": "If the equipped model is on the battlefield at the end of your Command phase, 1 Miracle die can be re-rolled and returned to your pool showing its new value. If the equipped model's unit is below its Starting Strength, up to 3 Miracle dice can be re-rolled this way instead.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "prompt": "choice",
+        "enhancement": "Chaplet of Sacrifice",
+        "ruleId": "en_fxfg64qd"
+      }
+    ],
+    "mantle of ophelia": [
+      {
+        "id": "enhancement:mantle of ophelia:standing",
+        "name": "Mantle of Ophelia",
+        "text": "Attacks allocated to the equipped model have their Damage changed to 1.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Mantle of Ophelia",
+        "ruleId": "en_v444jhfz"
+      },
+      {
+        "id": "enhancement:mantle of ophelia:standing:fight",
+        "name": "Mantle of Ophelia",
+        "text": "Attacks allocated to the equipped model have their Damage changed to 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Mantle of Ophelia",
+        "ruleId": "en_v444jhfz"
+      }
+    ],
+    "through suffering strength": [
+      {
+        "id": "enhancement:through suffering strength:standing",
+        "name": "Through Suffering, Strength",
+        "text": "The equipped model's melee weapons get +1 Attacks, Strength and Damage (+2 instead once it has lost any wounds).",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Through Suffering, Strength",
+        "ruleId": "en_4g45k478"
+      }
+    ],
+    "verse of holy piety": [
+      {
+        "id": "enhancement:verse of holy piety",
+        "name": "Verse of Holy Piety",
+        "text": "Once per battle, at the start of a battle round, choose one Vow of Atonement (one already chosen this battle is allowed): until the next battle round begins, the equipped model's unit has that Vow active, on top of whatever Vow your army has active.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Verse of Holy Piety",
+        "ruleId": "en_xwpdw7dc",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "hagiomnifex": [
+      {
+        "id": "upgrade:hagiomnifex",
+        "name": "Hagiomnifex",
+        "text": "(Once per turn, per unit) At the start of a phase, this ability can be used to pick one of the following:\n• Rite of Revelation: while this unit shoots, enemy units count as having +6\" detection range.\n• Sermon of Intolerance: battle-shock rolls for this unit always pass.\n• Catechism of Raging Fervour: this unit gets +1\" Move.\n• Psalm of Righteous Smiting: this unit's attacks get +1 Strength.\n• Chorus of Repudiation: attacks targeting this unit with Strength greater than its Toughness suffer -1 to their Wound rolls.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "upgrade": "Hagiomnifex",
+        "ruleId": "up_r985wq2b",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "upgrade:hagiomnifex:movement",
+        "name": "Hagiomnifex",
+        "text": "(Once per turn, per unit) At the start of a phase, this ability can be used to pick one of the following:\n• Rite of Revelation: while this unit shoots, enemy units count as having +6\" detection range.\n• Sermon of Intolerance: battle-shock rolls for this unit always pass.\n• Catechism of Raging Fervour: this unit gets +1\" Move.\n• Psalm of Righteous Smiting: this unit's attacks get +1 Strength.\n• Chorus of Repudiation: attacks targeting this unit with Strength greater than its Toughness suffer -1 to their Wound rolls.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "upgrade": "Hagiomnifex",
+        "ruleId": "up_r985wq2b",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "upgrade:hagiomnifex:shooting",
+        "name": "Hagiomnifex",
+        "text": "(Once per turn, per unit) At the start of a phase, this ability can be used to pick one of the following:\n• Rite of Revelation: while this unit shoots, enemy units count as having +6\" detection range.\n• Sermon of Intolerance: battle-shock rolls for this unit always pass.\n• Catechism of Raging Fervour: this unit gets +1\" Move.\n• Psalm of Righteous Smiting: this unit's attacks get +1 Strength.\n• Chorus of Repudiation: attacks targeting this unit with Strength greater than its Toughness suffer -1 to their Wound rolls.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "upgrade": "Hagiomnifex",
+        "ruleId": "up_r985wq2b",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "upgrade:hagiomnifex:charge",
+        "name": "Hagiomnifex",
+        "text": "(Once per turn, per unit) At the start of a phase, this ability can be used to pick one of the following:\n• Rite of Revelation: while this unit shoots, enemy units count as having +6\" detection range.\n• Sermon of Intolerance: battle-shock rolls for this unit always pass.\n• Catechism of Raging Fervour: this unit gets +1\" Move.\n• Psalm of Righteous Smiting: this unit's attacks get +1 Strength.\n• Chorus of Repudiation: attacks targeting this unit with Strength greater than its Toughness suffer -1 to their Wound rolls.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "upgrade": "Hagiomnifex",
+        "ruleId": "up_r985wq2b",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "upgrade:hagiomnifex:fight",
+        "name": "Hagiomnifex",
+        "text": "(Once per turn, per unit) At the start of a phase, this ability can be used to pick one of the following:\n• Rite of Revelation: while this unit shoots, enemy units count as having +6\" detection range.\n• Sermon of Intolerance: battle-shock rolls for this unit always pass.\n• Catechism of Raging Fervour: this unit gets +1\" Move.\n• Psalm of Righteous Smiting: this unit's attacks get +1 Strength.\n• Chorus of Repudiation: attacks targeting this unit with Strength greater than its Toughness suffer -1 to their Wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "upgrade": "Hagiomnifex",
+        "ruleId": "up_r985wq2b",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "righteous fervour": [
+      {
+        "id": "enhancement:righteous fervour:standing",
+        "name": "Righteous Fervour",
+        "text": "• The bearer's melee attacks gain +1 D.\n• Melee attacks made by its unit gain +1 to wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Righteous Fervour"
+      }
+    ],
+    "divine miracle": [
+      {
+        "id": "enhancement:divine miracle",
+        "name": "Divine Miracle",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins to restore D3+2 lost wounds to this unit.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Divine Miracle"
+      },
+      {
+        "id": "enhancement:divine miracle:movement",
+        "name": "Divine Miracle",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins to restore D3+2 lost wounds to this unit.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Divine Miracle"
+      },
+      {
+        "id": "enhancement:divine miracle:shooting",
+        "name": "Divine Miracle",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins to restore D3+2 lost wounds to this unit.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Divine Miracle"
+      },
+      {
+        "id": "enhancement:divine miracle:charge",
+        "name": "Divine Miracle",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins to restore D3+2 lost wounds to this unit.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Divine Miracle"
+      },
+      {
+        "id": "enhancement:divine miracle:fight",
+        "name": "Divine Miracle",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins to restore D3+2 lost wounds to this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Divine Miracle"
+      }
+    ]
+  }
+}

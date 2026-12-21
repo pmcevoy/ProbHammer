@@ -39,7 +39,7 @@ public class WarmindRosterMapperTests
     {
         var roster = Map(DecemberTemplars);
 
-        roster.PointsSpent.Should().Be(1550);
+        roster.PointsSpent.Should().Be(1535);
         roster.PointsLimit.Should().Be(2000);
         roster.BattleSize.Should().Be("Strike Force");
         roster.ForceDisposition.Should().Be("Take and Hold");

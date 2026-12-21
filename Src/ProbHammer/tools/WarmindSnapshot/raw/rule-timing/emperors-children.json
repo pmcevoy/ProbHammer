@@ -1,0 +1,1025 @@
+{
+  "armyRules": [
+    {
+      "id": "army:thrill seekers",
+      "name": "Thrill Seekers",
+      "text": "If EMPEROR'S CHILDREN is your Army Faction, this unit may shoot and declare a charge even in a turn in which it Advanced or Fell Back, but it can never target:\n• a unit that was in Engagement Range of it as the turn began;\n• a unit another unit already charged or attacked this phase.",
+      "phase": "shooting",
+      "turn": "your",
+      "source": "army",
+      "ruleId": "ar_9k7nb9jh"
+    },
+    {
+      "id": "army:thrill seekers:charge",
+      "name": "Thrill Seekers",
+      "text": "If EMPEROR'S CHILDREN is your Army Faction, this unit may shoot and declare a charge even in a turn in which it Advanced or Fell Back, but it can never target:\n• a unit that was in Engagement Range of it as the turn began;\n• a unit another unit already charged or attacked this phase.",
+      "phase": "charge",
+      "turn": "your",
+      "source": "army",
+      "ruleId": "ar_9k7nb9jh"
+    }
+  ],
+  "detachments": {
+    "Coterie of the Conceited": [
+      {
+        "id": "detachment:pledges to the dark prince",
+        "name": "Pledges to the Dark Prince",
+        "text": "At the start of each battle round, you must pledge Slaanesh a count of the enemy units you will destroy in this battle round, provided your Warlord is on the battlefield. When the round ends, if the enemy units destroyed numbered at least your pledge, you gain that many Pact points; if not, you gain no Pact points and your Warlord suffers D3 mortal wounds.\n\nYour Emperor's Children units gain every bonus below that your total Pact points has reached (they stack):\n\n1+: this unit's models' attacks re-roll Hit rolls of 1.\n3+: this unit's models' attacks re-roll Wound rolls of 1.\n5+: melee weapons carried by this unit's models have [LETHAL HITS] and [SUSTAINED HITS 1].\n7+: this unit's models' attacks score Critical Hits on unmodified Hit rolls of 5+.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "excludeKeywords": [
+            "Legions of Excess"
+          ]
+        },
+        "ruleId": "dr_79rj9hj8"
+      }
+    ],
+    "Court of the Phoenician": [
+      {
+        "id": "detachment:sensational performance",
+        "name": "Sensational Performance",
+        "text": "Your Emperor's Children units have the following ability:\nSensational Performance: when this unit is picked to fight after making a Charge move this turn, it may use this ability. Until the end of the phase:\n- No unit it was within Engagement Range of when the turn began can be its target.\n- No unit that another unit has attacked this phase can be its target.\n- Its melee weapons improve their Strength and Armour Penetration by 1.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "excludeKeywords": [
+            "Legions of Excess"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_kftd8c7b"
+      }
+    ],
+    "Peerless Bladesmen": [
+      {
+        "id": "detachment:exquisite swordsmanship",
+        "name": "Exquisite Swordsmanship",
+        "text": "When one of your Emperor's Children units that made a Charge move this turn is picked to fight, choose one ability below; melee weapons carried by its models have it while those attacks resolve:\n- [LETHAL HITS]\n- [SUSTAINED HITS 1]",
+        "phase": "fight",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "excludeKeywords": [
+            "Legions of Excess"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_rt9jby8s"
+      }
+    ]
+  },
+  "units": {
+    "chaos land raider": [
+      {
+        "id": "unit:chaos land raider:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Land Raider",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "chaos rhino": [
+      {
+        "id": "unit:chaos rhino:assault vehicle",
+        "name": "Assault Vehicle",
+        "text": "A unit can disembark from this Vehicle even after it has Advanced; it then counts as having made a Normal move that phase, cannot declare a charge that turn, and otherwise acts normally.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Rhino",
+        "ruleId": "ab_bc9342vf"
+      }
+    ],
+    "chaos spawn": [
+      {
+        "id": "unit:chaos spawn:scuttling horrors",
+        "name": "Scuttling Horrors",
+        "text": "During your opponent's Movement phase, an enemy unit finishing a move within 8\" of this unit lets this unit make a Normal move of up to 6\", unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Chaos Spawn",
+        "ruleId": "ab_pmm2z47v"
+      }
+    ],
+    "chaos terminators": [
+      {
+        "id": "unit:chaos terminators:lethal obsession",
+        "name": "Lethal Obsession",
+        "text": "Once this unit has shot in your Shooting phase, this ability may be used: pick one enemy unit that those ranged attacks hit, and for the rest of the turn, when this unit declares a charge:\n• Its Charge roll can be re-rolled.\n• Its Charge move must end within Engagement Range of that enemy unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Terminators",
+        "ruleId": "ab_nzsymg5g"
+      }
+    ],
+    "daemon prince of slaanesh": [
+      {
+        "id": "unit:daemon prince of slaanesh:excessive vigour aura:standing",
+        "name": "Excessive Vigour (Aura)",
+        "text": "While one or more friendly Slaanesh units are within 6\" of this model, any one of them that made a Charge move this turn improves the Armour Penetration characteristic of its melee weapons by 1.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemon Prince of Slaanesh",
+        "ruleId": "ab_fvnnm5hh"
+      },
+      {
+        "id": "unit:daemon prince of slaanesh:ecstatic death:standing",
+        "name": "Ecstatic Death",
+        "text": "If a melee attack destroys this model before it has fought this phase, roll one D6: a 2+ keeps it in play long enough to fight once the attacking unit is done attacking, after which it is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Slaanesh",
+        "ruleId": "ab_zdzhzt6p"
+      }
+    ],
+    "daemon prince of slaanesh with wings": [
+      {
+        "id": "unit:daemon prince of slaanesh with wings:daemonic destruction",
+        "name": "Daemonic Destruction",
+        "text": "Whenever this model finishes a Charge move, pick one enemy unit within Engagement Range of it and roll one D6 per wound this model has remaining: every 4+ costs that unit 1 mortal wound (6 at most).",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemon Prince of Slaanesh with Wings",
+        "ruleId": "ab_bvbzwvvk"
+      },
+      {
+        "id": "unit:daemon prince of slaanesh with wings:stimulated by pain:defence",
+        "name": "Stimulated by Pain",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Daemon Prince of Slaanesh with Wings",
+        "ruleId": "ab_bmd2dt46"
+      },
+      {
+        "id": "unit:daemon prince of slaanesh with wings:stimulated by pain:defence:fight",
+        "name": "Stimulated by Pain",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Slaanesh with Wings",
+        "ruleId": "ab_bmd2dt46"
+      }
+    ],
+    "daemonettes": [
+      {
+        "id": "unit:daemonettes:horrifying beauty",
+        "name": "Horrifying Beauty",
+        "text": "At the start of the Fight phase, every enemy unit within Engagement Range of one or more of your units that have this ability must take a Battle-shock test, with 1 subtracted from the result if that unit is Below Half-strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemonettes",
+        "ruleId": "ab_fxfgyctw"
+      },
+      {
+        "id": "unit:daemonettes:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemonettes",
+        "battlegear": "Instrument of Chaos",
+        "ruleId": "ab_vv2fsjcp"
+      }
+    ],
+    "defiler": [
+      {
+        "id": "unit:defiler:scuttling walker:standing",
+        "name": "Scuttling Walker",
+        "text": "Each time this unit makes a Normal, Advance or Fall Back move, it may pass through models (other than Titanic models) and terrain features, entering the Engagement Range of enemy models on the way but not finishing inside it, and every Desperate Escape test it takes is passed automatically.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Defiler",
+        "ruleId": "ab_bcfbqv8b"
+      },
+      {
+        "id": "unit:defiler:revel in desecration:standing",
+        "name": "Revel in Desecration",
+        "text": "This model's attacks against an enemy unit that is not Below Half-strength get +1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Defiler",
+        "ruleId": "ab_c8vw9qtq"
+      },
+      {
+        "id": "unit:defiler:revel in desecration:standing:fight",
+        "name": "Revel in Desecration",
+        "text": "This model's attacks against an enemy unit that is not Below Half-strength get +1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Defiler",
+        "ruleId": "ab_c8vw9qtq"
+      }
+    ],
+    "fiends": [
+      {
+        "id": "unit:fiends:soporific musk",
+        "name": "Soporific Musk",
+        "text": "Whenever an enemy unit that is not a Monster or Vehicle Falls Back while within Engagement Range of one or more of your units with this ability, each of its models must take a Desperate Escape test, and if that enemy unit is also Battle-shocked, each of those tests has 1 subtracted from it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fiends",
+        "ruleId": "ab_9zyht556"
+      }
+    ],
+    "flawless blades": [
+      {
+        "id": "unit:flawless blades:daemonic patrons:standing",
+        "name": "Daemonic Patrons",
+        "text": "Each time this unit is picked to fight, it can call on its daemonic patrons. If it does, until the phase ends, its models' attacks score a Critical Wound on an unmodified Wound roll of 3+. When the Fight phase ends, if this unit called on its patrons this phase and its attacks destroyed no enemy models this phase, one of its models is destroyed.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Flawless Blades",
+        "ruleId": "ab_657ky332"
+      }
+    ],
+    "fulgrim": [
+      {
+        "id": "unit:fulgrim:daemonic poisons",
+        "name": "Daemonic Poisons",
+        "text": "In your Shooting phase and the Fight phase, once this model's attacks are resolved, pick one enemy unit hit by at least one of those attacks: it is poisoned for the rest of the battle. At the start of each player's Command phase, roll one D6 per poisoned enemy unit on the battlefield: a 4+ means that unit suffers D3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fulgrim",
+        "ruleId": "ab_bbn9x6jv"
+      },
+      {
+        "id": "unit:fulgrim:daemonic poisons:fight",
+        "name": "Daemonic Poisons",
+        "text": "In your Shooting phase and the Fight phase, once this model's attacks are resolved, pick one enemy unit hit by at least one of those attacks: it is poisoned for the rest of the battle. At the start of each player's Command phase, roll one D6 per poisoned enemy unit on the battlefield: a 4+ means that unit suffers D3 mortal wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fulgrim",
+        "ruleId": "ab_bbn9x6jv"
+      },
+      {
+        "id": "unit:fulgrim:daemon primarch of slaanesh",
+        "name": "Daemon Primarch of Slaanesh",
+        "text": "At the start of your opponent's Command phase, pick one of the abilities listed under Daemon Primarch of Slaanesh, and that ability is this model's until your opponent's next Command phase starts.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Fulgrim",
+        "ruleId": "ab_s2cm6d6y"
+      },
+      {
+        "id": "unit:fulgrim:beguiling form:defence",
+        "name": "Beguiling Form",
+        "text": "Subtract 1 from the Hit roll of each attack against this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fulgrim",
+        "ruleId": "ab_7pb5nhc4"
+      },
+      {
+        "id": "unit:fulgrim:beguiling form:defence:fight",
+        "name": "Beguiling Form",
+        "text": "Subtract 1 from the Hit roll of each attack against this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fulgrim",
+        "ruleId": "ab_7pb5nhc4"
+      },
+      {
+        "id": "unit:fulgrim:daemonic speed",
+        "name": "Daemonic Speed",
+        "text": "This model has the Fights First ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fulgrim",
+        "ruleId": "ab_d4hnzwgn"
+      },
+      {
+        "id": "unit:fulgrim:enthralling hypnosis aura:standing",
+        "name": "Enthralling Hypnosis (Aura)",
+        "text": "Each time an enemy unit within 6\" of this model is picked to Fall Back, it takes a Leadership test first, and on a failure it has to Remain Stationary this phase instead.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fulgrim",
+        "ruleId": "ab_jf297jf3"
+      }
+    ],
+    "heldrake": [
+      {
+        "id": "unit:heldrake:airborne predator",
+        "name": "Airborne Predator",
+        "text": "Whenever this model finishes a Normal move, you can pick one enemy unit it moved over on the way and roll two D6, with 1 added to each result if that unit can FLY: every 4+ costs that unit D3 mortal wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Heldrake",
+        "ruleId": "ab_j8xbqj5k"
+      }
+    ],
+    "infractors": [
+      {
+        "id": "unit:infractors:excessive assault",
+        "name": "Excessive Assault",
+        "text": "Whenever a model in this unit makes a melee attack that targets an enemy unit, re-roll any Wound roll of 1, or if that unit is within range of an objective marker, then you can re-roll the Wound roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Infractors",
+        "ruleId": "ab_chpw65db"
+      }
+    ],
+    "keeper of secrets": [
+      {
+        "id": "unit:keeper of secrets:daemon lord of slaanesh aura:standing",
+        "name": "Daemon Lord of Slaanesh (Aura)",
+        "text": "Melee attacks made by a friendly Legions of Excess unit within 6\" of this model improve their Armour Penetration by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Keeper of Secrets",
+        "ruleId": "ab_95gyjbwf"
+      },
+      {
+        "id": "unit:keeper of secrets:mesmerising form:defence",
+        "name": "Mesmerising Form",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Keeper of Secrets",
+        "ruleId": "ab_zf2rtx3d"
+      },
+      {
+        "id": "unit:keeper of secrets:mesmerising form:defence:fight",
+        "name": "Mesmerising Form",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Keeper of Secrets",
+        "ruleId": "ab_zf2rtx3d"
+      }
+    ],
+    "lord exultant": [
+      {
+        "id": "unit:lord exultant:perfectionists:standing",
+        "name": "Perfectionists",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord Exultant",
+        "ruleId": "ab_4f8cwvch"
+      },
+      {
+        "id": "unit:lord exultant:perfectionists:standing:fight",
+        "name": "Perfectionists",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord Exultant",
+        "ruleId": "ab_4f8cwvch"
+      },
+      {
+        "id": "unit:lord exultant:euphoric strikes",
+        "name": "Euphoric Strikes",
+        "text": "At the start of the Fight phase, once per battle, this model can unleash its euphoric strikes. If it does, add 3 to the Attacks characteristic of its melee weapons and improve their Armour Penetration characteristic by 1 until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Lord Exultant",
+        "ruleId": "ab_9nzgf3rh",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "lord kakophonist": [
+      {
+        "id": "unit:lord kakophonist:obsessive annunciation:standing",
+        "name": "Obsessive Annunciation",
+        "text": "While this model leads a unit, that unit's ranged weapons gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord Kakophonist",
+        "ruleId": "ab_pd5trzb7"
+      },
+      {
+        "id": "unit:lord kakophonist:doom siren",
+        "name": "Doom Siren",
+        "text": "In your Shooting phase, once this model's unit has shot, pick one enemy Infantry unit hit by at least one of those attacks, then roll three D6: every 4+ costs that unit 1 mortal wound, and should this ability inflict one or more mortal wounds on it, a Battle-shock test is due from it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord Kakophonist",
+        "ruleId": "ab_fh68xyc9"
+      }
+    ],
+    "lucius the eternal": [
+      {
+        "id": "unit:lucius the eternal:duellist s hubris",
+        "name": "Duellist’s Hubris",
+        "text": "At the start of the Fight phase, if it is not leading a unit at that point, this model has the Fights First ability until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Lucius the Eternal",
+        "ruleId": "ab_ckyzb8pw"
+      },
+      {
+        "id": "unit:lucius the eternal:a challenge worthy of skill:standing",
+        "name": "A Challenge Worthy of Skill",
+        "text": "Against a Character, Monster or Walker unit, this model's attacks can re-roll the Hit roll and the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lucius the Eternal",
+        "ruleId": "ab_hcmg7yx6"
+      },
+      {
+        "id": "unit:lucius the eternal:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Lucius the Eternal",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "maulerfiend": [
+      {
+        "id": "unit:maulerfiend:glutton for punishment:standing",
+        "name": "Glutton for Punishment",
+        "text": "Each time this model makes an attack while below its Starting Strength, add 1 to the Hit roll; while it is Below Half-strength as well, also add 1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Maulerfiend",
+        "ruleId": "ab_dy7mbgqz"
+      },
+      {
+        "id": "unit:maulerfiend:glutton for punishment:standing:fight",
+        "name": "Glutton for Punishment",
+        "text": "Each time this model makes an attack while below its Starting Strength, add 1 to the Hit roll; while it is Below Half-strength as well, also add 1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Maulerfiend",
+        "ruleId": "ab_dy7mbgqz"
+      }
+    ],
+    "noise marines": [
+      {
+        "id": "unit:noise marines:terrifying crescendo",
+        "name": "Terrifying Crescendo",
+        "text": "Once this unit's shooting in your Shooting phase is done, pick one enemy unit that one or more of its shots hit. Until the start of your next Shooting phase, Battle-shock tests and Leadership tests taken for that unit have 1 subtracted from them.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Noise Marines",
+        "ruleId": "ab_kngnqh36"
+      }
+    ],
+    "seekers": [
+      {
+        "id": "unit:seekers:unholy speed:standing",
+        "name": "Unholy Speed",
+        "text": "This unit's Advance rolls and Charge rolls can be re-rolled.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Seekers",
+        "ruleId": "ab_5t6y3tcb"
+      },
+      {
+        "id": "unit:seekers:unholy speed:standing:charge",
+        "name": "Unholy Speed",
+        "text": "This unit's Advance rolls and Charge rolls can be re-rolled.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Seekers",
+        "ruleId": "ab_5t6y3tcb"
+      },
+      {
+        "id": "unit:seekers:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Seekers",
+        "battlegear": "Instrument of Chaos",
+        "ruleId": "ab_vv2fsjcp"
+      }
+    ],
+    "shalaxi helbane": [
+      {
+        "id": "unit:shalaxi helbane:no prey can evade:standing",
+        "name": "No Prey Can Evade",
+        "text": "This model may re-roll its Advance rolls and its Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shalaxi Helbane",
+        "ruleId": "ab_vnsbv33b"
+      },
+      {
+        "id": "unit:shalaxi helbane:no prey can evade:standing:charge",
+        "name": "No Prey Can Evade",
+        "text": "This model may re-roll its Advance rolls and its Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shalaxi Helbane",
+        "ruleId": "ab_vnsbv33b"
+      },
+      {
+        "id": "unit:shalaxi helbane:monarch of the hunt",
+        "name": "Monarch of the Hunt",
+        "text": "At the start of the first battle round, pick one enemy unit as this model's quarry. Each time this model makes a melee attack targeting its quarry, you can re-roll its Hit roll and its Wound roll. Whenever the quarry is destroyed, pick one new enemy unit as this model's quarry.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Shalaxi Helbane",
+        "ruleId": "ab_7tw75mk6"
+      }
+    ],
+    "sorcerer": [
+      {
+        "id": "unit:sorcerer:warped interference psychic:defence",
+        "name": "Warped Interference (Psychic)",
+        "text": "While this model leads a unit, models in that unit have the Benefit of Cover against each ranged attack that targets it.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sorcerer",
+        "ruleId": "ab_rs9rvxz4"
+      },
+      {
+        "id": "unit:sorcerer:wracking agonies psychic",
+        "name": "Wracking Agonies (Psychic)",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one INFANTRY unit that one or more of its Agonising Energies attacks hit: that unit is wracked with agonies until the start of your next turn; a unit wracked with agonies has 2\" taken off its Move characteristic, and Charge rolls made for it are 2 lower.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sorcerer",
+        "ruleId": "ab_2y3523sz"
+      }
+    ],
+    "tormentors": [
+      {
+        "id": "unit:tormentors:objective defiled",
+        "name": "Objective Defiled",
+        "text": "At the end of your Command phase, an objective marker you control that this unit is within range of stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Tormentors",
+        "ruleId": "ab_72tjx2vt"
+      }
+    ],
+    "callous blades flawless blades": [
+      {
+        "id": "unit:callous blades flawless blades:daemonic patrons",
+        "name": "Daemonic Patrons",
+        "text": "You can use this ability as this unit is picked to fight. If you do:\n• An unmodified wound roll of 3+ is a critical wound for its melee attacks.\n• After it has fought, one of its models is destroyed unless those attacks destroyed an enemy model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Callous Blades Flawless Blades"
+      }
+    ],
+    "callous blades infractors": [
+      {
+        "id": "unit:callous blades infractors:icon of excess",
+        "name": "Icon of Excess",
+        "text": "At the end of your Shooting phase, and at the end of the Fight phase, this unit rolls for leadership if it destroyed any enemy unit in that phase:\n• If the roll succeeds, you gain 1 CP.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Callous Blades Infractors"
+      },
+      {
+        "id": "unit:callous blades infractors:icon of excess:fight",
+        "name": "Icon of Excess",
+        "text": "At the end of your Shooting phase, and at the end of the Fight phase, this unit rolls for leadership if it destroyed any enemy unit in that phase:\n• If the roll succeeds, you gain 1 CP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Callous Blades Infractors"
+      },
+      {
+        "id": "unit:callous blades infractors:excessive assault",
+        "name": "Excessive Assault",
+        "text": "This unit's melee attacks:\n• May re-roll every wound roll of 1.\n• Or: May re-roll any wound roll if their target is in range of an objective.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Callous Blades Infractors"
+      }
+    ],
+    "lord kaphrael of the callous blades": [
+      {
+        "id": "unit:lord kaphrael of the callous blades:peerless killer:standing",
+        "name": "Peerless Killer",
+        "text": "Attacks by this unit gain [LETHAL HITS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord Kaphrael of the Callous Blades"
+      }
+    ]
+  },
+  "enhancements": {
+    "empyric suffusion": [
+      {
+        "id": "enhancement:empyric suffusion:standing",
+        "name": "Empyric Suffusion",
+        "text": "Using the Heroic Intervention Stratagem on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Empyric Suffusion",
+        "ruleId": "en_wpcsb625"
+      }
+    ],
+    "possessed blade": [
+      {
+        "id": "enhancement:possessed blade:standing",
+        "name": "Possessed Blade",
+        "text": "At the start of the battle, pick one of the equipped model's melee weapons: it gets +1 Attacks. Whenever the equipped model fights, you may also give that weapon +1 Damage plus [DEVASTATING WOUNDS] and [HAZARDOUS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Possessed Blade",
+        "ruleId": "en_fxvv7pjn"
+      }
+    ],
+    "warp walker": [
+      {
+        "id": "enhancement:warp walker:standing",
+        "name": "Warp Walker",
+        "text": "The equipped model's unit skips its Advance roll and instead gets +6\" Move, and can move through enemy models (though it can't end within Engagement Range).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Warp Walker",
+        "ruleId": "en_cfnkrxf6"
+      }
+    ],
+    "pledge of eternal servitude": [
+      {
+        "id": "enhancement:pledge of eternal servitude:standing",
+        "name": "Pledge of Eternal Servitude",
+        "text": "When the equipped model is destroyed for the first time, it takes a Leadership test, and if it passes, it returns close by with D6 wounds remaining, outside Engagement Range.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Pledge of Eternal Servitude",
+        "ruleId": "en_phg63d5r"
+      }
+    ],
+    "pledge of mortal pain": [
+      {
+        "id": "enhancement:pledge of mortal pain",
+        "name": "Pledge of Mortal Pain",
+        "text": "At the start of your Shooting phase, choose one enemy unit that is visible to the equipped model and within 12\": that unit must take a Leadership test, with -2 if it is Battle-shocked, and failing it means 3 mortal wounds for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Pledge of Mortal Pain",
+        "ruleId": "en_pqq4dty4"
+      }
+    ],
+    "pledge of unholy fortune": [
+      {
+        "id": "enhancement:pledge of unholy fortune",
+        "name": "Pledge of Unholy Fortune",
+        "text": "Once per turn, just after a saving throw, Wound roll or Hit roll for a model in the equipped model's unit, if the equipped model is not Battle-shocked you may treat that roll as an unmodified 6.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Pledge of Unholy Fortune",
+        "ruleId": "en_db4cv423",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "soulstain made manifest": [
+      {
+        "id": "enhancement:soulstain made manifest",
+        "name": "Soulstain Made Manifest",
+        "text": "At the start of the Fight phase, you may pick one enemy unit within Engagement Range of the equipped model: it takes a Battle-shock test at -1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Soulstain Made Manifest",
+        "ruleId": "en_pjbywdhs"
+      }
+    ],
+    "spiritsliver": [
+      {
+        "id": "enhancement:spiritsliver:standing",
+        "name": "Spiritsliver",
+        "text": "The equipped model's melee weapons get +1 Strength and Attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Spiritsliver",
+        "ruleId": "en_q7pv5g3j"
+      }
+    ],
+    "cacophonic accompaniment": [
+      {
+        "id": "enhancement:cacophonic accompaniment:standing",
+        "name": "Cacophonic Accompaniment",
+        "text": "Grants the model Deep Strike.\n• This unit's ranged attacks have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Cacophonic Accompaniment",
+        "ruleId": "en_c9x9vdp2"
+      }
+    ],
+    "frenzied ferocity": [
+      {
+        "id": "upgrade:frenzied ferocity:standing",
+        "name": "Frenzied Ferocity",
+        "text": "This unit's attacks gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Frenzied Ferocity",
+        "ruleId": "up_nzgvh4rg"
+      },
+      {
+        "id": "upgrade:frenzied ferocity:standing:fight",
+        "name": "Frenzied Ferocity",
+        "text": "This unit's attacks gain [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Frenzied Ferocity",
+        "ruleId": "up_nzgvh4rg"
+      }
+    ],
+    "euphoric crown": [
+      {
+        "id": "enhancement:euphoric crown:standing",
+        "name": "Euphoric Crown",
+        "text": "This model's melee attacks get +1 Strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Euphoric Crown",
+        "ruleId": "en_krqrf7nd"
+      }
+    ],
+    "howling plate": [
+      {
+        "id": "enhancement:howling plate:standing",
+        "name": "Howling Plate",
+        "text": "This unit's ranged attacks get +1 Armour Penetration.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Howling Plate",
+        "ruleId": "en_z48v69ht"
+      }
+    ],
+    "blinding speed": [
+      {
+        "id": "enhancement:blinding speed",
+        "name": "Blinding Speed",
+        "text": "Once per battle, at the start of the Fight phase, models in the equipped model's unit have Fights First until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Blinding Speed",
+        "ruleId": "en_p64b3byy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "distortion": [
+      {
+        "id": "enhancement:distortion:standing",
+        "name": "Distortion",
+        "text": "The equipped model's melee weapons get +1 Attacks and Damage.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Distortion",
+        "ruleId": "en_73h2ddb6"
+      }
+    ],
+    "faultless opportunist": [
+      {
+        "id": "enhancement:faultless opportunist",
+        "name": "Faultless Opportunist",
+        "text": "The Heroic Intervention Stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Faultless Opportunist",
+        "ruleId": "en_k4ypzfhf"
+      }
+    ],
+    "rise to the challenge": [
+      {
+        "id": "enhancement:rise to the challenge:standing",
+        "name": "Rise to the Challenge",
+        "text": "Once per battle, at the end of the Fight phase, if three or more enemy models are within Engagement Range of the equipped model, it fights again (choosing one Exquisite Swordsmanship ability for those attacks).",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Rise to the Challenge",
+        "ruleId": "en_q4pvwgy6",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "accomplished tactician": [
+      {
+        "id": "enhancement:accomplished tactician",
+        "name": "Accomplished Tactician",
+        "text": "Once per turn, right after an enemy unit shoots in your opponent's Shooting phase, choose one friendly Emperor's Children unit that one or more of those attacks hit and that is within 9\" of the equipped model, and one friendly Transport it can embark within and is wholly within 6\" of; the unit embarks within that Transport.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Accomplished Tactician",
+        "ruleId": "en_9nh9q6j3",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "spearhead striker": [
+      {
+        "id": "enhancement:spearhead striker:standing",
+        "name": "Spearhead Striker",
+        "text": "After the equipped model's unit disembarks, Charge rolls made for it can be re-rolled, and enemies cannot use Fire Overwatch on it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Spearhead Striker",
+        "ruleId": "en_g9v3r3gh"
+      },
+      {
+        "id": "enhancement:spearhead striker:standing:charge",
+        "name": "Spearhead Striker",
+        "text": "After the equipped model's unit disembarks, Charge rolls made for it can be re-rolled, and enemies cannot use Fire Overwatch on it.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Spearhead Striker",
+        "ruleId": "en_g9v3r3gh"
+      }
+    ],
+    "sublime prescience": [
+      {
+        "id": "enhancement:sublime prescience:standing",
+        "name": "Sublime Prescience",
+        "text": "Once per turn, in your Movement phase, a friendly Emperor's Children Transport waiting in Strategic Reserves can arrive as though the battle round were one higher than it is.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Sublime Prescience",
+        "ruleId": "en_jtzpjhng",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "eager to prove": [
+      {
+        "id": "enhancement:eager to prove:standing",
+        "name": "Eager to Prove",
+        "text": "Charge rolls for the equipped model's unit can be re-rolled, and while it's the Favoured Champions, it gets +2\" Move.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Eager to Prove",
+        "ruleId": "en_5m539r6n"
+      }
+    ],
+    "proud and vainglorious": [
+      {
+        "id": "enhancement:proud and vainglorious:standing",
+        "name": "Proud and Vainglorious",
+        "text": "Battle-shock and Leadership tests for the equipped model's unit can be re-rolled, and while it's the Favoured Champions, it gets +1 Objective Control.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Proud and Vainglorious",
+        "ruleId": "en_b2xfkgf7"
+      }
+    ],
+    "repulsed by weakness": [
+      {
+        "id": "enhancement:repulsed by weakness:standing",
+        "name": "Repulsed by Weakness",
+        "text": "When an enemy unit that is not a Monster or Vehicle Falls Back from Engagement Range of the equipped model's unit, it takes Desperate Escape tests, at -1 if the equipped model's unit is your Favoured Champions.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Repulsed by Weakness",
+        "ruleId": "en_grj4d4tq"
+      }
+    ],
+    "slayer of champions": [
+      {
+        "id": "enhancement:slayer of champions:standing",
+        "name": "Slayer of Champions",
+        "text": "The equipped model's melee weapons have [PRECISION], and its attacks against Character units improve their Strength and Armour Penetration by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Slayer of Champions",
+        "ruleId": "en_xrrrydwf"
+      }
+    ],
+    "invigorating agonies": [
+      {
+        "id": "enhancement:invigorating agonies",
+        "name": "Invigorating Agonies",
+        "text": "(Once per battle, per army) After an enemy unit's attacks hit this unit in the Shooting phase of your opponent's turn, this ability lets this unit surge up to D3+1\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Invigorating Agonies"
+      }
+    ],
+    "martial perfection": [
+      {
+        "id": "enhancement:martial perfection",
+        "name": "Martial Perfection",
+        "text": "(Once per battle, per army) This ability can be used in the Fight phase as this unit becomes an enemy unit's target: those attacks get -1 to hit rolls against it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Martial Perfection"
+      }
+    ]
+  }
+}

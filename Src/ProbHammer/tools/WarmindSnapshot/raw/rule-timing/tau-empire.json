@@ -1,0 +1,2230 @@
+{
+  "armyRules": [
+    {
+      "id": "army:for the greater good",
+      "name": "For The Greater Good",
+      "text": "If T'au Empire is your Army Faction, units with this ability can be declared Observer units at the start of your Shooting phase.\n\nDuring that phase, each of your Observer units that is eligible to shoot but hasn't yet been picked to shoot (Fortifications and Battle-shocked units can't do this) may mark one visible enemy unit as its Spotted unit for the rest of the phase. A given enemy unit can only be Spotted once per phase.\n\nYour units with this ability (other than the Observers themselves) count as Guided units whenever they target a Spotted unit.\n\nFor the rest of the phase, attacks made by Guided models against a Spotted unit improve their Ballistic Skill by 1, and if the Observer that Spotted the target has the Markerlight keyword, those attacks also gain [IGNORES COVER].",
+      "phase": "shooting",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "prompt": "choice",
+      "ruleId": "ar_ycrbry7k"
+    }
+  ],
+  "detachments": {
+    "Auxiliary Cadre": [
+      {
+        "id": "detachment:integrated command structure",
+        "name": "Integrated Command Structure",
+        "text": "Every friendly Kroot and Vespid Stingwings unit has this ability:\n\nHarnessed Alien Instincts: Each Shooting phase of yours, this unit can prey-mark one visible enemy unit up to 24\" away; a prey-marked unit's detection range grows by 3\".\n\nEvery friendly Ghostkeel Battlesuit, Pathfinder Team and Stealth Battlesuits unit has this ability:\n\nLocalised Stealth Projectors (Aura): Shooting does not reveal your Kroot or Vespid Stingwings units while they are within 9\" of this unit; they stay hidden after making those attacks.\n\nIt counts as an AUXILIARIES detachment: your army can take no other detachment with that tag.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Kroot",
+            "Vespid Stingwings"
+          ]
+        },
+        "lines": [
+          0,
+          2
+        ],
+        "ruleId": "dr_jvqsqdq2"
+      }
+    ],
+    "Kauyon": [
+      {
+        "id": "detachment:patient hunter",
+        "name": "Patient Hunter",
+        "text": "In battle rounds three, four and five, ranged weapons carried by your T'au Empire models gain [SUSTAINED HITS 1]. In those same rounds, when a model in a Guided unit (see For the Greater Good) makes a ranged attack against a Spotted unit, you can choose to ignore any or all modifiers to the attack's Ballistic Skill and/or to its Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "ruleId": "dr_sdqgs5sv"
+      }
+    ],
+    "Sudden Dawn Cadre": [
+      {
+        "id": "detachment:co ordinated eradication",
+        "name": "Co-ordinated Eradication",
+        "text": "(Once per battle, per army) As a friendly unit with the SUDDEN DAWN CADRE keyword is chosen to shoot, this ability lets you pick one enemy unit. For the rest of the battle, attacks that friendly SUDDEN DAWN CADRE units make against it have +1 AP.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment"
+      }
+    ]
+  },
+  "units": {
+    "aun shi": [
+      {
+        "id": "unit:aun shi:martial warrior",
+        "name": "Martial Warrior",
+        "text": "Whenever this model is selected to fight, choose one of the Martial Warrior stances (see left) to be in effect while those attacks are resolved.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aun'shi",
+        "ruleId": "ab_qx7g97fb"
+      }
+    ],
+    "aun va": [
+      {
+        "id": "unit:aun va:duality shield:standing",
+        "name": "Duality Shield",
+        "text": "Once per battle, whenever an attack targets this unit, it can use this ability: every model in this unit then has a 2+ invulnerable save until the end of that phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Aun'va",
+        "ruleId": "ab_8jqd8zr5",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:aun va:duality shield:standing:fight",
+        "name": "Duality Shield",
+        "text": "Once per battle, whenever an attack targets this unit, it can use this ability: every model in this unit then has a 2+ invulnerable save until the end of that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aun'va",
+        "ruleId": "ab_8jqd8zr5",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:aun va:paradox of duality:defence",
+        "name": "Paradox of Duality",
+        "text": "Each time an attack targets this unit, subtract 1 from both the Hit roll and the Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Aun'va",
+        "ruleId": "ab_zms5psmx"
+      },
+      {
+        "id": "unit:aun va:paradox of duality:defence:fight",
+        "name": "Paradox of Duality",
+        "text": "Each time an attack targets this unit, subtract 1 from both the Hit roll and the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aun'va",
+        "ruleId": "ab_zms5psmx"
+      },
+      {
+        "id": "unit:aun va:supreme loyalty aura:standing",
+        "name": "Supreme Loyalty (Aura)",
+        "text": "While a friendly T’AU EMPIRE unit is within 6\" of this unit, add 1 to each Battle-shock or Leadership test taken for that unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aun'va",
+        "ruleId": "ab_vtyv9v3p"
+      },
+      {
+        "id": "unit:aun va:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Aun'va",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "barracuda": [
+      {
+        "id": "unit:barracuda:agile dogfighter:defence",
+        "name": "Agile Dogfighter",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Barracuda",
+        "ruleId": "ab_b8cf5kz4"
+      },
+      {
+        "id": "unit:barracuda:agile dogfighter:defence:fight",
+        "name": "Agile Dogfighter",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Barracuda",
+        "ruleId": "ab_b8cf5kz4"
+      }
+    ],
+    "breacher team": [
+      {
+        "id": "unit:breacher team:breach and clear",
+        "name": "Breach and Clear",
+        "text": "Ranged attacks made by this unit's models against an enemy unit within range of an objective marker can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Breacher Team",
+        "ruleId": "ab_7dm5p595"
+      },
+      {
+        "id": "unit:breacher team:ds8 support turret",
+        "name": "DS8 Support Turret",
+        "text": "If this unit Remains Stationary in your Movement phase, its Shas'ui model carries the support turret weapon until the start of your next turn. (Place a token beside the unit as a reminder.)",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Breacher Team",
+        "ruleId": "ab_rwhbytzn"
+      },
+      {
+        "id": "unit:breacher team:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Breacher Team",
+        "battlegear": "Marker drone",
+        "ruleId": "ab_7jw5z5m6"
+      }
+    ],
+    "broadside battlesuits": [
+      {
+        "id": "unit:broadside battlesuits:weapon support system",
+        "name": "Weapon Support System",
+        "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Broadside Battlesuits",
+        "battlegear": "weapon support system",
+        "ruleId": "ab_9f2pns4z"
+      },
+      {
+        "id": "unit:broadside battlesuits:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Broadside Battlesuits",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "cadre fireblade": [
+      {
+        "id": "unit:cadre fireblade:volley fire:standing",
+        "name": "Volley Fire",
+        "text": "While this model leads a unit, ranged weapons equipped by models in it add 1 to the Attacks characteristic.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cadre Fireblade",
+        "ruleId": "ab_kzghmcsx"
+      },
+      {
+        "id": "unit:cadre fireblade:crack shot:standing",
+        "name": "Crack Shot",
+        "text": "Whenever a ranged attack by this model scores a Critical Wound, its Armour Penetration characteristic becomes -3.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cadre Fireblade",
+        "ruleId": "ab_vhy4wwd2"
+      },
+      {
+        "id": "unit:cadre fireblade:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cadre Fireblade",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "commander farsight": [
+      {
+        "id": "unit:commander farsight:way of the short blade:standing",
+        "name": "Way of the Short Blade",
+        "text": "While this model leads a unit, attacks made by that unit's models against an enemy unit within 9\" get +1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander Farsight",
+        "ruleId": "ab_8dpkxwc9"
+      },
+      {
+        "id": "unit:commander farsight:way of the short blade:standing:fight",
+        "name": "Way of the Short Blade",
+        "text": "While this model leads a unit, attacks made by that unit's models against an enemy unit within 9\" get +1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commander Farsight",
+        "ruleId": "ab_8dpkxwc9"
+      },
+      {
+        "id": "unit:commander farsight:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commander Farsight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:commander farsight:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commander Farsight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:commander farsight:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commander Farsight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:commander farsight:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commander Farsight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:commander farsight:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commander Farsight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "commander in coldstar battlesuit": [
+      {
+        "id": "unit:commander in coldstar battlesuit:coldstar commander:standing",
+        "name": "Coldstar Commander",
+        "text": "While this model leads a unit, each model in that unit has a Move characteristic of 12\" and that unit's ranged weapons gain the [ASSAULT] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Coldstar Battlesuit",
+        "ruleId": "ab_wrv4hxtv"
+      },
+      {
+        "id": "unit:commander in coldstar battlesuit:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Coldstar Battlesuit",
+        "battlegear": "battlesuit support system",
+        "ruleId": "ab_hk877xxr"
+      },
+      {
+        "id": "unit:commander in coldstar battlesuit:weapon support system",
+        "name": "Weapon Support System",
+        "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Coldstar Battlesuit",
+        "battlegear": "weapon support system",
+        "ruleId": "ab_9f2pns4z"
+      },
+      {
+        "id": "unit:commander in coldstar battlesuit:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Coldstar Battlesuit",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "commander in crisis battlesuit": [
+      {
+        "id": "unit:commander in crisis battlesuit:crisis commander:standing",
+        "name": "Crisis Commander",
+        "text": "While this model leads a unit, ranged attacks made by that unit's models can re-roll every Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Crisis Battlesuit",
+        "ruleId": "ab_wjk2mpr8"
+      },
+      {
+        "id": "unit:commander in crisis battlesuit:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Crisis Battlesuit",
+        "battlegear": "Battlesuit Support System",
+        "ruleId": "ab_d643qcqy"
+      },
+      {
+        "id": "unit:commander in crisis battlesuit:weapon support system",
+        "name": "Weapon Support System",
+        "text": "Ranged attacks made by this unit's models can ignore any or all modifiers to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Crisis Battlesuit",
+        "battlegear": "Weapon Support System",
+        "ruleId": "ab_mhq6x9mb"
+      },
+      {
+        "id": "unit:commander in crisis battlesuit:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Crisis Battlesuit",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "commander in enforcer battlesuit": [
+      {
+        "id": "unit:commander in enforcer battlesuit:enforcer commander:defence",
+        "name": "Enforcer Commander",
+        "text": "While this model leads a unit, worsen by 1 the Armour Penetration characteristic of each ranged attack that targets it.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Commander in Enforcer Battlesuit",
+        "ruleId": "ab_twgvj56h"
+      },
+      {
+        "id": "unit:commander in enforcer battlesuit:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Enforcer Battlesuit",
+        "battlegear": "battlesuit support system",
+        "ruleId": "ab_hk877xxr"
+      },
+      {
+        "id": "unit:commander in enforcer battlesuit:weapon support system",
+        "name": "Weapon Support System",
+        "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Enforcer Battlesuit",
+        "battlegear": "weapon support system",
+        "ruleId": "ab_9f2pns4z"
+      },
+      {
+        "id": "unit:commander in enforcer battlesuit:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander in Enforcer Battlesuit",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "commander shadowsun": [
+      {
+        "id": "unit:commander shadowsun:agile combatant:standing",
+        "name": "Agile Combatant",
+        "text": "In a turn when this model Fell Back, it is still eligible to shoot.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander Shadowsun",
+        "ruleId": "ab_wckp68bz"
+      },
+      {
+        "id": "unit:commander shadowsun:agile combatant:standing:shooting",
+        "name": "Agile Combatant",
+        "text": "In a turn when this model Fell Back, it is still eligible to shoot.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander Shadowsun",
+        "ruleId": "ab_wckp68bz"
+      },
+      {
+        "id": "unit:commander shadowsun:hero of the empire aura:standing",
+        "name": "Hero of the Empire (Aura)",
+        "text": "Ranged attacks made by a friendly T’au Empire unit within 6\" of this model can re-roll every Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander Shadowsun",
+        "ruleId": "ab_kpf23gxd"
+      },
+      {
+        "id": "unit:commander shadowsun:advanced guardian drone:standing",
+        "name": "Advanced Guardian Drone",
+        "text": "Each time a ranged attack targets the equipped model, subtract 1 from the Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Commander Shadowsun",
+        "ruleId": "ab_w7csjy9r"
+      },
+      {
+        "id": "unit:commander shadowsun:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Commander Shadowsun",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:commander shadowsun:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Commander Shadowsun",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "crisis battlesuits": [
+      {
+        "id": "unit:crisis battlesuits:turbo jets:standing",
+        "name": "Turbo-jets",
+        "text": "Whenever this unit Advances, no Advance roll is made for it; instead, until the end of the phase, the Move characteristic of models in this unit is raised by 6\".",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Battlesuits",
+        "ruleId": "ab_4zm69x9m"
+      },
+      {
+        "id": "unit:crisis battlesuits:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Battlesuits",
+        "battlegear": "Battlesuit Support System",
+        "ruleId": "ab_d643qcqy"
+      },
+      {
+        "id": "unit:crisis battlesuits:weapon support system",
+        "name": "Weapon Support System",
+        "text": "Ranged attacks made by this unit's models can ignore any or all modifiers to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Battlesuits",
+        "battlegear": "Weapon Support System",
+        "ruleId": "ab_mhq6x9mb"
+      },
+      {
+        "id": "unit:crisis battlesuits:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Battlesuits",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "crisis fireknife battlesuits": [
+      {
+        "id": "unit:crisis fireknife battlesuits:fireknife",
+        "name": "Fireknife",
+        "text": "Ranged attacks made by this unit's models can re-roll every Hit roll of 1, or if the target is at its Starting Strength, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Fireknife Battlesuits",
+        "ruleId": "ab_5k8nkysq"
+      },
+      {
+        "id": "unit:crisis fireknife battlesuits:weapon support system",
+        "name": "Weapon Support System",
+        "text": "Ranged attacks made by this unit's models can ignore any or all modifiers to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Fireknife Battlesuits",
+        "ruleId": "ab_mhq6x9mb"
+      },
+      {
+        "id": "unit:crisis fireknife battlesuits:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Fireknife Battlesuits",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "crisis starscythe battlesuits": [
+      {
+        "id": "unit:crisis starscythe battlesuits:starscythe:standing",
+        "name": "Starscythe",
+        "text": "Each time a model in this unit makes a ranged attack (excluding attacks targeting MONSTERS and VEHICLES), improve the Armour Penetration characteristic of that attack by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Starscythe Battlesuits",
+        "ruleId": "ab_b6zd4f84"
+      },
+      {
+        "id": "unit:crisis starscythe battlesuits:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "In a turn in which it Fell Back, this unit remains eligible to shoot.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Starscythe Battlesuits",
+        "ruleId": "ab_7rpg2x7w"
+      },
+      {
+        "id": "unit:crisis starscythe battlesuits:battlesuit support system:standing:shooting",
+        "name": "Battlesuit Support System",
+        "text": "In a turn in which it Fell Back, this unit remains eligible to shoot.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Starscythe Battlesuits",
+        "ruleId": "ab_7rpg2x7w"
+      },
+      {
+        "id": "unit:crisis starscythe battlesuits:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Starscythe Battlesuits",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "crisis sunforge battlesuits": [
+      {
+        "id": "unit:crisis sunforge battlesuits:sunforge",
+        "name": "Sunforge",
+        "text": "Each time a model in this unit makes a ranged attack targeting a Monster or Vehicle unit, you can re-roll the Wound roll and the Damage roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Sunforge Battlesuits",
+        "ruleId": "ab_7yy6w9sb"
+      },
+      {
+        "id": "unit:crisis sunforge battlesuits:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crisis Sunforge Battlesuits",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "darkstrider": [
+      {
+        "id": "unit:darkstrider:structural analyser:standing",
+        "name": "Structural Analyser",
+        "text": "While this model leads a unit, each time a model in it makes a ranged attack, add 1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Darkstrider",
+        "ruleId": "ab_zp7ypdm2"
+      },
+      {
+        "id": "unit:darkstrider:jammer array",
+        "name": "Jammer Array",
+        "text": "Enemy units coming in from Reserves must be set up more than 12\" away from this model when they arrive on the battlefield.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Darkstrider",
+        "ruleId": "ab_pn7fwt74"
+      }
+    ],
+    "devilfish": [
+      {
+        "id": "unit:devilfish:rapid deployment",
+        "name": "Rapid Deployment",
+        "text": "Units may disembark from this TRANSPORT once it has Advanced; a unit that does counts as having made a Normal move in that phase and cannot declare a charge that turn, but is otherwise free to act for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Devilfish",
+        "ruleId": "ab_ctjp5hgd"
+      }
+    ],
+    "drone sentry turret": [
+      {
+        "id": "unit:drone sentry turret:reinforced cover:standing",
+        "name": "Reinforced Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Drone Sentry Turret",
+        "ruleId": "ab_xhcxvyyx"
+      },
+      {
+        "id": "unit:drone sentry turret:sentinel protocols",
+        "name": "Sentinel Protocols",
+        "text": "If the Fire Overwatch Stratagem is used on this FORTIFICATION, it scores a hit on each unmodified Hit roll of 5+.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Drone Sentry Turret",
+        "ruleId": "ab_hgghgp6y"
+      }
+    ],
+    "ethereal": [
+      {
+        "id": "unit:ethereal:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ethereal",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "firesight team": [
+      {
+        "id": "unit:firesight team:precise targeting:standing",
+        "name": "Precise Targeting",
+        "text": "Each time a model in this unit makes an attack targeting a Spotted unit, you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Firesight Team",
+        "ruleId": "ab_p2mvvk9t"
+      },
+      {
+        "id": "unit:firesight team:precise targeting:standing:fight",
+        "name": "Precise Targeting",
+        "text": "Each time a model in this unit makes an attack targeting a Spotted unit, you can re-roll the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Firesight Team",
+        "ruleId": "ab_p2mvvk9t"
+      },
+      {
+        "id": "unit:firesight team:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Firesight Team",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:firesight team:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Firesight Team",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "ghostkeel battlesuit": [
+      {
+        "id": "unit:ghostkeel battlesuit:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model loses the Smoke keyword, and stays eligible to shoot even in a turn when it Fell Back.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ghostkeel Battlesuit",
+        "battlegear": "Battlesuit Support System",
+        "ruleId": "ab_sdym7fpp"
+      },
+      {
+        "id": "unit:ghostkeel battlesuit:battlesuit support system:standing:shooting",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model loses the Smoke keyword, and stays eligible to shoot even in a turn when it Fell Back.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ghostkeel Battlesuit",
+        "battlegear": "Battlesuit Support System",
+        "ruleId": "ab_sdym7fpp"
+      },
+      {
+        "id": "unit:ghostkeel battlesuit:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ghostkeel Battlesuit",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:ghostkeel battlesuit:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ghostkeel Battlesuit",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "great knarloc": [
+      {
+        "id": "unit:great knarloc:loping stride:standing",
+        "name": "Loping Stride",
+        "text": "Whenever this model Advances, no Advance roll is made for it; instead, its Move characteristic is raised by 6\" until the end of the phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Great Knarloc",
+        "ruleId": "ab_wqps62ps"
+      },
+      {
+        "id": "unit:great knarloc:baggage harness aura:standing",
+        "name": "Baggage Harness (Aura)",
+        "text": "Each friendly KROOT unit within 3\" of the equipped model has [SUSTAINED HITS 1] on its ranged weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Great Knarloc",
+        "ruleId": "ab_h4zjxj32"
+      },
+      {
+        "id": "unit:great knarloc:hooked",
+        "name": "Hooked",
+        "text": "Once this model's Kroot bolt thrower scores a hit on a Monster or Vehicle unit, for the rest of the turn a charge by this model that targets that unit gets 2 added to its Charge rolls, and no enemy unit can shoot at this model with the Fire Overwatch Stratagem.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Great Knarloc",
+        "ruleId": "ab_9rhr4jmv"
+      }
+    ],
+    "hammerhead gunship": [
+      {
+        "id": "unit:hammerhead gunship:armour hunter:standing",
+        "name": "Armour Hunter",
+        "text": "Each time this model makes an attack targeting a MONSTER or VEHICLE, add 1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hammerhead Gunship",
+        "ruleId": "ab_xm6w35n9"
+      },
+      {
+        "id": "unit:hammerhead gunship:armour hunter:standing:fight",
+        "name": "Armour Hunter",
+        "text": "Each time this model makes an attack targeting a MONSTER or VEHICLE, add 1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hammerhead Gunship",
+        "ruleId": "ab_xm6w35n9"
+      },
+      {
+        "id": "unit:hammerhead gunship:targeting array",
+        "name": "Targeting Array",
+        "text": "Whenever this model is picked to shoot, one Hit roll or one Wound roll can be re-rolled for those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hammerhead Gunship",
+        "ruleId": "ab_k4qfjbbc"
+      }
+    ],
+    "heavy gun drones": [
+      {
+        "id": "unit:heavy gun drones:drone escort",
+        "name": "Drone Escort",
+        "text": "Once per turn, in your opponent's Shooting phase, when an attack picks a friendly T'AU EMPIRE unit within 6\" of this unit as its target, one of your units with this ability may use it. When it does, the unit using this ability waits for that enemy unit to finish its attacks, then may shoot as if it were your Shooting phase, at that enemy unit alone (and only while it is an eligible target).",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Heavy Gun Drones",
+        "ruleId": "ab_x3xk9mgc",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "knarloc riders": [
+      {
+        "id": "unit:knarloc riders:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Knarloc Riders",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:knarloc riders:thunderous pounce:standing",
+        "name": "Thunderous Pounce",
+        "text": "Whenever this unit ends a Charge move, its models' Knarloc beak and talons have [LANCE] until the end of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knarloc Riders",
+        "ruleId": "ab_h2mvghzk"
+      }
+    ],
+    "kroot carnivores": [
+      {
+        "id": "unit:kroot carnivores:fieldcraft",
+        "name": "Fieldcraft",
+        "text": "If this unit is in range of an objective marker that you control as your Command phase ends, you keep that marker even with none of your models in range of it, and it stays yours until your opponent takes it over when a turn starts or ends.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Kroot Carnivores",
+        "ruleId": "ab_ckgzkj6g"
+      },
+      {
+        "id": "unit:kroot carnivores:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot Carnivores",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "kroot farstalkers": [
+      {
+        "id": "unit:kroot farstalkers:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot Farstalkers",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:kroot farstalkers:bounty hunters:standing",
+        "name": "Bounty Hunters",
+        "text": "When the battle begins, choose one unit from your opponent's army. Attacks made by this unit's models against that unit have [LETHAL HITS] and [PRECISION].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kroot Farstalkers",
+        "ruleId": "ab_z25359pp"
+      },
+      {
+        "id": "unit:kroot farstalkers:bounty hunters:standing:fight",
+        "name": "Bounty Hunters",
+        "text": "When the battle begins, choose one unit from your opponent's army. Attacks made by this unit's models against that unit have [LETHAL HITS] and [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kroot Farstalkers",
+        "ruleId": "ab_z25359pp"
+      },
+      {
+        "id": "unit:kroot farstalkers:pech ra:standing",
+        "name": "Pech’ra",
+        "text": "The equipped model's unit has [IGNORES COVER] on its ranged weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kroot Farstalkers",
+        "battlegear": "Pech’ra",
+        "ruleId": "ab_47h3sfrt"
+      }
+    ],
+    "kroot flesh shaper": [
+      {
+        "id": "unit:kroot flesh shaper:rites of feasting:kill",
+        "name": "Rites of Feasting",
+        "text": "The Feel No Pain 6+ ability belongs to every model in a unit this model leads. Once that unit destroys an enemy unit in the Fight phase, its models have Feel No Pain 5+ instead for the rest of the battle.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kroot Flesh Shaper",
+        "ruleId": "ab_6rt4d49p"
+      },
+      {
+        "id": "unit:kroot flesh shaper:ritual butchery:standing",
+        "name": "Ritual Butchery",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [SUSTAINED HITS 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kroot Flesh Shaper",
+        "ruleId": "ab_s8x52jy9"
+      },
+      {
+        "id": "unit:kroot flesh shaper:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot Flesh Shaper",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "kroot hounds": [
+      {
+        "id": "unit:kroot hounds:loping pounce",
+        "name": "Loping Pounce",
+        "text": "At the start of your Command phase, if one or more friendly KROOT INFANTRY units are within 6\" of this unit, then until the end of the turn it is free to declare a charge in a turn when it Advanced.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kroot Hounds",
+        "ruleId": "ab_nbsd4y97"
+      },
+      {
+        "id": "unit:kroot hounds:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot Hounds",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "kroot lone spear": [
+      {
+        "id": "unit:kroot lone spear:fire and fade",
+        "name": "Fire and Fade",
+        "text": "In your Shooting phase, once this model has shot, it may make a Normal move of up to 6\" if it is not within Engagement Range of one or more enemy units; a model that does so is not eligible to declare a charge until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kroot Lone-Spear",
+        "ruleId": "ab_k5nytncd"
+      },
+      {
+        "id": "unit:kroot lone spear:advanced scouting",
+        "name": "Advanced Scouting",
+        "text": "Each time this model makes a ranged attack that hits an enemy unit, other KROOT models from your army can re-roll the Hit roll each time they attack that enemy unit until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kroot Lone-Spear",
+        "ruleId": "ab_4tb3z9tz"
+      },
+      {
+        "id": "unit:kroot lone spear:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot Lone-Spear",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:kroot lone spear:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot Lone-Spear",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "kroot trail shaper": [
+      {
+        "id": "unit:kroot trail shaper:kroot ambush",
+        "name": "Kroot Ambush",
+        "text": "Once both players have deployed, this model's unit and one other friendly KROOT unit can be redeployed; either of them can go into Strategic Reserves this way, however many units are in Strategic Reserves already.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kroot Trail Shaper",
+        "ruleId": "ab_mzktdrcq"
+      },
+      {
+        "id": "unit:kroot trail shaper:trail finding",
+        "name": "Trail Finding",
+        "text": "If an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit can respond with a Normal move, moving up to D6\", provided no enemy unit is within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot Trail Shaper",
+        "ruleId": "ab_hd22rm7x"
+      },
+      {
+        "id": "unit:kroot trail shaper:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot Trail Shaper",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "kroot war shaper": [
+      {
+        "id": "unit:kroot war shaper:root of honour",
+        "name": "Root of Honour",
+        "text": "Once per battle, at the start of any phase, one friendly KROOT unit within 12\" of this model that is Battle-shocked can be chosen: it is no longer Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kroot War Shaper",
+        "ruleId": "ab_vxtrpr73",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kroot war shaper:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kroot War Shaper",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:kroot war shaper:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kroot War Shaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kroot war shaper:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kroot War Shaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kroot war shaper:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kroot War Shaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kroot war shaper:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kroot War Shaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kroot war shaper:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kroot War Shaper",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "krootox rampagers": [
+      {
+        "id": "unit:krootox rampagers:kroot linebreakers",
+        "name": "Kroot Linebreakers",
+        "text": "Whenever this unit ends a Charge move, pick one enemy unit within Engagement Range of it and roll one D6 for every model in this unit that is within Engagement Range of that enemy unit; each 4+ deals that enemy unit D3 mortal wounds. Should those mortal wounds destroy one or more enemy models, that enemy unit takes a Battle-shock test.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Krootox Rampagers",
+        "ruleId": "ab_4nh39cfj"
+      }
+    ],
+    "krootox riders": [
+      {
+        "id": "unit:krootox riders:kroot packmates",
+        "name": "Kroot Packmates",
+        "text": "Once per turn, in your opponent's Shooting phase, as soon as an enemy unit picks one of your KROOT INFANTRY units that is 6\" or less from this unit as the target of an attack, one of your units with this ability may respond: once the enemy unit has made all its attacks, the responding unit shoots as if it were your Shooting phase, targeting only that enemy unit (which must be an eligible target).",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Krootox Riders",
+        "ruleId": "ab_fpchp3j2",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "longstrike": [
+      {
+        "id": "unit:longstrike:armour hunter:standing",
+        "name": "Armour Hunter",
+        "text": "Each time this model makes an attack targeting a MONSTER or VEHICLE, add 1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Longstrike",
+        "ruleId": "ab_xm6w35n9"
+      },
+      {
+        "id": "unit:longstrike:armour hunter:standing:fight",
+        "name": "Armour Hunter",
+        "text": "Each time this model makes an attack targeting a MONSTER or VEHICLE, add 1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Longstrike",
+        "ruleId": "ab_xm6w35n9"
+      },
+      {
+        "id": "unit:longstrike:targeting array",
+        "name": "Targeting Array",
+        "text": "Whenever this model is picked to shoot, one Hit roll or one Wound roll can be re-rolled for those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Longstrike",
+        "ruleId": "ab_k4qfjbbc"
+      },
+      {
+        "id": "unit:longstrike:xv02 pilot battlesuit",
+        "name": "XV02 Pilot Battlesuit",
+        "text": "In your Command phase, you can pick one friendly HAMMERHEAD GUNSHIP unit within 12\" of this model: that unit's ranged weapons have [LETHAL HITS] until the start of your next Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Longstrike",
+        "ruleId": "ab_nyjx2k87"
+      }
+    ],
+    "manta": [
+      {
+        "id": "unit:manta:aggressive deployment",
+        "name": "Aggressive Deployment",
+        "text": "In your Shooting phase, as soon as this model is done shooting, you can mark one enemy unit that it hit with one or more of those attacks. Until the end of the phase, whenever a friendly model that disembarked from this TRANSPORT during this turn makes an attack targeting that unit, you can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Manta",
+        "ruleId": "ab_tm76h8k4"
+      }
+    ],
+    "orca dropship": [
+      {
+        "id": "unit:orca dropship:jet pack insertion:standing",
+        "name": "Jet Pack Insertion",
+        "text": "At the end of your opponent's Movement phase, units embarked within this TRANSPORT may disembark from it, one or more of them, provided every model in each unit that does has the Deep Strike ability.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Orca Dropship",
+        "ruleId": "ab_phytb293"
+      }
+    ],
+    "pathfinder team": [
+      {
+        "id": "unit:pathfinder team:target uploaded:standing",
+        "name": "Target Uploaded",
+        "text": "Whenever a model in this unit makes an attack targeting their Spotted unit, that attack has the [IGNORES COVER] ability and you improve its Ballistic Skill characteristic by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pathfinder Team",
+        "ruleId": "ab_n4xxqy7g"
+      },
+      {
+        "id": "unit:pathfinder team:target uploaded:standing:fight",
+        "name": "Target Uploaded",
+        "text": "Whenever a model in this unit makes an attack targeting their Spotted unit, that attack has the [IGNORES COVER] ability and you improve its Ballistic Skill characteristic by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Pathfinder Team",
+        "ruleId": "ab_n4xxqy7g"
+      },
+      {
+        "id": "unit:pathfinder team:grav inhibitor drone:standing",
+        "name": "Grav-inhibitor Drone",
+        "text": "Each time an enemy unit declares a charge that targets the equipped model's unit, subtract 2 from the Charge roll; this does not stack with any other negative modifier to that Charge roll.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pathfinder Team",
+        "battlegear": "Grav-inhibitor Drone",
+        "ruleId": "ab_v7hh4cmq"
+      },
+      {
+        "id": "unit:pathfinder team:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pathfinder Team",
+        "battlegear": "Marker drone",
+        "ruleId": "ab_7jw5z5m6"
+      }
+    ],
+    "piranhas": [
+      {
+        "id": "unit:piranhas:drone harassment tactics",
+        "name": "Drone Harassment Tactics",
+        "text": "At the end of your Movement phase, one enemy unit within 12\" of this unit is picked to take a Battle-shock test.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Piranhas",
+        "ruleId": "ab_77dm4vnz"
+      }
+    ],
+    "r varna battlesuit": [
+      {
+        "id": "unit:r varna battlesuit:nova shielding",
+        "name": "Nova Shielding",
+        "text": "Once per battle, when a ranged attack picks this model as its target, it can use this ability. If it does, then until the end of the phase, you subtract 1 from the Wound roll of each attack targeting this model with a Strength higher than this model's Toughness.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "R'varna Battlesuit",
+        "ruleId": "ab_dmtg76yf",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:r varna battlesuit:weapon support system",
+        "name": "Weapon Support System",
+        "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "R'varna Battlesuit",
+        "ruleId": "ab_sbpqw78n"
+      },
+      {
+        "id": "unit:r varna battlesuit:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "R'varna Battlesuit",
+        "ruleId": "ab_d643qcqy"
+      }
+    ],
+    "razorshark strike fighter": [
+      {
+        "id": "unit:razorshark strike fighter:ground strike fighter:standing",
+        "name": "Ground Strike Fighter",
+        "text": "Each time this model makes a ranged attack targeting an enemy unit that cannot FLY, add 1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Razorshark Strike Fighter",
+        "ruleId": "ab_8xty22fw"
+      }
+    ],
+    "remora stealth drones": [
+      {
+        "id": "unit:remora stealth drones:aerial disengagement",
+        "name": "Aerial Disengagement",
+        "text": "In your opponent's Movement phase, whenever a Normal, Advance or Fall Back move leaves an enemy unit within 8\" of this unit, this unit can respond with a Normal move of up to 6\", so long as its Engagement Range holds no enemy unit.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Remora Stealth Drones",
+        "ruleId": "ab_rx9dbsg5"
+      },
+      {
+        "id": "unit:remora stealth drones:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Remora Stealth Drones",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "remote sensor tower": [
+      {
+        "id": "unit:remote sensor tower:reinforced cover:standing",
+        "name": "Reinforced Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Remote Sensor Tower",
+        "ruleId": "ab_xhcxvyyx"
+      }
+    ],
+    "riptide battlesuit": [
+      {
+        "id": "unit:riptide battlesuit:nova charge",
+        "name": "Nova Charge",
+        "text": "Once per battle, when this unit is picked to shoot in your Shooting phase, choose one of this model's ranged weapons: it has the [DEVASTATING WOUNDS] ability until the end of that phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Riptide Battlesuit",
+        "ruleId": "ab_nnp9685r",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:riptide battlesuit:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Riptide Battlesuit",
+        "ruleId": "ab_d643qcqy"
+      },
+      {
+        "id": "unit:riptide battlesuit:weapon support system",
+        "name": "Weapon Support System",
+        "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Riptide Battlesuit",
+        "ruleId": "ab_sbpqw78n"
+      }
+    ],
+    "shas o r alai": [
+      {
+        "id": "unit:shas o r alai:assassin:standing",
+        "name": "Assassin",
+        "text": "Each time this model makes an attack targeting a Character unit, you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shas'O R'alai",
+        "ruleId": "ab_4sp9qxqy"
+      },
+      {
+        "id": "unit:shas o r alai:assassin:standing:fight",
+        "name": "Assassin",
+        "text": "Each time this model makes an attack targeting a Character unit, you can re-roll the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Shas'O R'alai",
+        "ruleId": "ab_4sp9qxqy"
+      },
+      {
+        "id": "unit:shas o r alai:blacklight marker drones",
+        "name": "Blacklight Marker Drones",
+        "text": "Twice per battle, while this unit is an Observer unit, ranged attacks its Guided unit makes against its Spotted unit re-roll every Wound roll of 1 until the end of the phase (track with two tokens, removing one each use).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shas'O R'alai",
+        "ruleId": "ab_3zkrv2dq"
+      }
+    ],
+    "sky ray gunship": [
+      {
+        "id": "unit:sky ray gunship:velocity tracker:standing",
+        "name": "Velocity Tracker",
+        "text": "Each time this model makes an attack with a ranged weapon targeting a unit that can FLY, you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sky Ray Gunship",
+        "ruleId": "ab_kf9t2gpb"
+      },
+      {
+        "id": "unit:sky ray gunship:velocity tracker:standing:fight",
+        "name": "Velocity Tracker",
+        "text": "Each time this model makes an attack with a ranged weapon targeting a unit that can FLY, you can re-roll the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sky Ray Gunship",
+        "ruleId": "ab_kf9t2gpb"
+      },
+      {
+        "id": "unit:sky ray gunship:targeting array",
+        "name": "Targeting Array",
+        "text": "Whenever this model is picked to shoot, one Hit roll or one Wound roll can be re-rolled for those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sky Ray Gunship",
+        "ruleId": "ab_k4qfjbbc"
+      }
+    ],
+    "stealth battlesuits": [
+      {
+        "id": "unit:stealth battlesuits:forward observers",
+        "name": "Forward Observers",
+        "text": "When this unit is the Observer unit, the Guided unit's ranged attacks against the Spotted unit re-roll every Hit roll of 1 and every Wound roll of 1 for the rest of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stealth Battlesuits",
+        "ruleId": "ab_btzv3v6c"
+      },
+      {
+        "id": "unit:stealth battlesuits:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Stealth Battlesuits",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:stealth battlesuits:homing beacon:standing",
+        "name": "Homing Beacon",
+        "text": "Once per battle, the Rapid Ingress Stratagem may be used for 0CP, its target set up within 3\" of the equipped model's unit and more than 8\" from every enemy unit. (Tip: a Homing Beacon token beside this unit marks it; remove the token once used.)",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Stealth Battlesuits",
+        "battlegear": "homing beacon",
+        "ruleId": "ab_j5qvntd7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:stealth battlesuits:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stealth Battlesuits",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "stormsurge": [
+      {
+        "id": "unit:stormsurge:heavy walker:standing",
+        "name": "Heavy Walker",
+        "text": "Whenever this model makes a Normal, Advance or Fall Back move, models (excluding TITANIC models) and terrain features no taller than 4\" do not block it: it can move over them as though nothing were there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormsurge",
+        "ruleId": "ab_qfhz2nth"
+      },
+      {
+        "id": "unit:stormsurge:support system",
+        "name": "Support System",
+        "text": "This model's ranged attacks can ignore any or all modifiers to their Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormsurge",
+        "ruleId": "ab_76z2qddw"
+      },
+      {
+        "id": "unit:stormsurge:titan killer",
+        "name": "Titan-killer",
+        "text": "Each time this model makes a ranged attack targeting a TITANIC or TOWERING unit, you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormsurge",
+        "ruleId": "ab_hqhcsmrj"
+      }
+    ],
+    "strike team": [
+      {
+        "id": "unit:strike team:suppression volley",
+        "name": "Suppression Volley",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy INFANTRY unit that one or more of those attacks hit: it is suppressed until the start of your next turn, for as long as this unit is on the battlefield. A suppressed unit subtracts 1 from the Hit roll whenever a model in it makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Strike Team",
+        "ruleId": "ab_mbr54dmx"
+      },
+      {
+        "id": "unit:strike team:ds8 support turret",
+        "name": "DS8 Support Turret",
+        "text": "If this unit Remains Stationary in your Movement phase, its Shas'ui model carries the support turret weapon until the start of your next turn. (Place a token beside the unit as a reminder.)",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Strike Team",
+        "ruleId": "ab_rwhbytzn"
+      },
+      {
+        "id": "unit:strike team:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Strike Team",
+        "battlegear": "Marker drone",
+        "ruleId": "ab_7jw5z5m6"
+      }
+    ],
+    "sun shark bomber": [
+      {
+        "id": "unit:sun shark bomber:pulse bombs",
+        "name": "Pulse Bombs",
+        "text": "At the end of your opponent's Fight phase, choose one enemy unit within 24\" that this unit can see (excluding Lone Operative units), then roll six D6: each 4+ inflicts 1 mortal wound on that unit.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Sun Shark Bomber",
+        "ruleId": "ab_44v2tf7k"
+      }
+    ],
+    "ta unar supremacy armour": [
+      {
+        "id": "unit:ta unar supremacy armour:coordinated strike:standing",
+        "name": "Coordinated Strike",
+        "text": "While this model is Guided, it re-rolls every Hit roll of 1 against its Spotted unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ta'unar Supremacy Armour",
+        "ruleId": "ab_hvyqn4nf"
+      },
+      {
+        "id": "unit:ta unar supremacy armour:coordinated strike:standing:fight",
+        "name": "Coordinated Strike",
+        "text": "While this model is Guided, it re-rolls every Hit roll of 1 against its Spotted unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ta'unar Supremacy Armour",
+        "ruleId": "ab_hvyqn4nf"
+      }
+    ],
+    "the twin lance": [
+      {
+        "id": "unit:the twin lance:neocapacitor shields",
+        "name": "Neocapacitor Shields",
+        "text": "As your opponent's Charge phase starts, you may pick one enemy unit this unit can see within 12\" (excluding Monster and Vehicle units): it takes a Battle-shock test, and its Charge rolls have 1 subtracted for the rest of the turn.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "The Twin Lance",
+        "ruleId": "ab_2w56xx6g"
+      },
+      {
+        "id": "unit:the twin lance:exemplars of mont ka:standing",
+        "name": "Exemplars of Mont’ka",
+        "text": "Ranged attacks made by this unit's models against the closest eligible target have [SUSTAINED HITS 1] and [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "The Twin Lance",
+        "ruleId": "ab_dqv2gd63"
+      },
+      {
+        "id": "unit:the twin lance:retro thrusters",
+        "name": "Retro-thrusters",
+        "text": "At the end of the Fight phase, this unit may make either a Normal move of up to 6\" or a Fall Back move, provided it was eligible to fight this phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "The Twin Lance",
+        "ruleId": "ab_3k3xcrpx"
+      }
+    ],
+    "tidewall droneport": [
+      {
+        "id": "unit:tidewall droneport:droneport:standing",
+        "name": "Droneport",
+        "text": "Each time this FORTIFICATION shoots, its drone defenders weapon fires at each enemy unit this FORTIFICATION could pick as an eligible target, targeting and resolving its attacks against all of them.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tidewall Droneport",
+        "ruleId": "ab_brchtq25"
+      },
+      {
+        "id": "unit:tidewall droneport:tidewall cover:standing",
+        "name": "Tidewall Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tidewall Droneport",
+        "ruleId": "ab_6cnf32xw"
+      }
+    ],
+    "tidewall gunrig": [
+      {
+        "id": "unit:tidewall gunrig:tidewall cover:standing",
+        "name": "Tidewall Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tidewall Gunrig",
+        "ruleId": "ab_6cnf32xw"
+      }
+    ],
+    "tidewall shieldline": [
+      {
+        "id": "unit:tidewall shieldline:tidewall cover:standing",
+        "name": "Tidewall Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tidewall Shieldline",
+        "ruleId": "ab_6cnf32xw"
+      }
+    ],
+    "tiger shark": [
+      {
+        "id": "unit:tiger shark:strafing run",
+        "name": "Strafing Run",
+        "text": "In your Shooting phase, once this model has shot, pick one enemy unit that cannot FLY and that one or more of those attacks hit; it has to take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tiger Shark",
+        "ruleId": "ab_bmy9hrns"
+      }
+    ],
+    "vespid stingwings": [
+      {
+        "id": "unit:vespid stingwings:airborne agility:standing",
+        "name": "Airborne Agility",
+        "text": "At the end of your opponent’s turn, this unit can leave the battlefield for Strategic Reserves, provided it is not within Engagement Range of any enemy units.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Vespid Stingwings",
+        "ruleId": "ab_dhtnjngg"
+      },
+      {
+        "id": "unit:vespid stingwings:oversight drone",
+        "name": "Oversight Drone",
+        "text": "Once per battle, when the equipped model's unit is picked to shoot, until the end of the phase, this unit's ranged weapons have the [IGNORES COVER] ability (track with a token, removing it once used).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vespid Stingwings",
+        "battlegear": "Oversight Drone",
+        "ruleId": "ab_7j2vqp53",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "xv9 hazard battlesuits": [
+      {
+        "id": "unit:xv9 hazard battlesuits:photon casters:standing",
+        "name": "Photon Casters",
+        "text": "In your Shooting phase, once this unit has shot, an enemy Infantry unit that one or more of those attacks hit is stunned until the end of your opponent's next turn. A stunned unit has 2 subtracted from its Move characteristic and 2 subtracted from Advance rolls and from Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Xv9 Hazard Battlesuits",
+        "ruleId": "ab_6prwkzsd"
+      },
+      {
+        "id": "unit:xv9 hazard battlesuits:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Xv9 Hazard Battlesuits",
+        "battlegear": "Battlesuit Support System",
+        "ruleId": "ab_d643qcqy"
+      },
+      {
+        "id": "unit:xv9 hazard battlesuits:weapon support system",
+        "name": "Weapon Support System",
+        "text": "Ranged attacks made by this unit's models can ignore any or all modifiers to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Xv9 Hazard Battlesuits",
+        "battlegear": "Weapon Support System",
+        "ruleId": "ab_mhq6x9mb"
+      },
+      {
+        "id": "unit:xv9 hazard battlesuits:marker drone:standing",
+        "name": "Marker Drone",
+        "text": "The Markerlight keyword is added to the equipped model's unit, which can be an Observer unit for another unit even after Advancing that turn. When it is an Observer (For the Greater Good) and marks a Spotted unit, attacks made by your Guided units against that target ignore cover, and still get the +1 Ballistic Skill any Observer gives.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Xv9 Hazard Battlesuits",
+        "battlegear": "marker drone",
+        "ruleId": "ab_gwm2chb2"
+      }
+    ],
+    "y vahra battlesuit": [
+      {
+        "id": "unit:y vahra battlesuit:nova burst",
+        "name": "Nova Burst",
+        "text": "Once per battle, as this model starts a Normal, Advance or Fall Back move, its Move can become 18\" for the rest of the phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Y'vahra Battlesuit",
+        "ruleId": "ab_bk986h4g",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:y vahra battlesuit:weapon support system",
+        "name": "Weapon Support System",
+        "text": "The equipped model may ignore any or all Hit roll modifiers on its ranged attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Y'vahra Battlesuit",
+        "ruleId": "ab_sbpqw78n"
+      },
+      {
+        "id": "unit:y vahra battlesuit:battlesuit support system:standing",
+        "name": "Battlesuit Support System",
+        "text": "The equipped model's unit stays eligible to shoot even in a turn when it Fell Back, though its ranged attacks must then come from models equipped with this wargear and no others.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Y'vahra Battlesuit",
+        "ruleId": "ab_d643qcqy"
+      }
+    ],
+    "commander cloudspear": [
+      {
+        "id": "unit:commander cloudspear:superior weapon support system:standing",
+        "name": "Superior Weapon Support System",
+        "text": "This model's ranged attacks may disregard any modifier to their BS or hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commander Cloudspear"
+      }
+    ],
+    "sudden dawn cadre breacher team": [
+      {
+        "id": "unit:sudden dawn cadre breacher team:breach and clear",
+        "name": "Breach and Clear",
+        "text": "Against a unit in range of an objective, this unit may re-roll wound rolls for its ranged attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sudden Dawn Cadre Breacher Team"
+      }
+    ],
+    "sudden dawn cadre devilfish": [
+      {
+        "id": "unit:sudden dawn cadre devilfish:rapid disembark:standing",
+        "name": "Rapid Disembark",
+        "text": "Units disembarking from this model in rapid disembark or tactical disembark mode use a set-up distance of 6\".",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sudden Dawn Cadre Devilfish"
+      }
+    ],
+    "sudden dawn cadre pathfinder team": [
+      {
+        "id": "unit:sudden dawn cadre pathfinder team:grav inhibitor drone:standing",
+        "name": "Grav-inhibitor Drone",
+        "text": "Any enemy unit declaring a charge against this unit makes that charge roll at -2.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sudden Dawn Cadre Pathfinder Team"
+      },
+      {
+        "id": "unit:sudden dawn cadre pathfinder team:target uploaded:standing",
+        "name": "Target Uploaded",
+        "text": "Against the unit it has Spotted, this unit's attacks gain +1 BS and [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sudden Dawn Cadre Pathfinder Team"
+      },
+      {
+        "id": "unit:sudden dawn cadre pathfinder team:target uploaded:standing:fight",
+        "name": "Target Uploaded",
+        "text": "Against the unit it has Spotted, this unit's attacks gain +1 BS and [IGNORES COVER].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sudden Dawn Cadre Pathfinder Team"
+      }
+    ]
+  },
+  "enhancements": {
+    "unmasking suite": [
+      {
+        "id": "upgrade:unmasking suite",
+        "name": "Unmasking Suite",
+        "text": "When this unit is picked to shoot, you may choose one enemy unit within 24\": its detection range is increased by 9\" until this unit has finished shooting.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Unmasking Suite",
+        "ruleId": "up_v6zvkjqr"
+      }
+    ],
+    "admired leader": [
+      {
+        "id": "enhancement:admired leader",
+        "name": "Admired Leader",
+        "text": "In your Command phase, you may choose one KROOT/VESPID STINGWINGS unit within 12\" of this model: it gets +1 Leadership and +1 Objective Control until the start of your next Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Admired Leader",
+        "ruleId": "en_zw6fqmj4"
+      }
+    ],
+    "student of kauyon": [
+      {
+        "id": "enhancement:student of kauyon",
+        "name": "Student of Kauyon",
+        "text": "During the Declare Battle Formations step, you may pick up to three friendly KROOT CARNIVORES/FARSTALKERS units: they have Deep Strike.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Student of Kauyon",
+        "ruleId": "en_tt6j7mm3"
+      }
+    ],
+    "precision of the patient hunter": [
+      {
+        "id": "enhancement:precision of the patient hunter:standing",
+        "name": "Precision of the Patient Hunter",
+        "text": "Add 1 to Hit rolls for the equipped model's ranged attacks; from the third battle round onwards, its ranged attacks also add 1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Precision of the Patient Hunter",
+        "ruleId": "en_fmm435zg"
+      }
+    ],
+    "solid image projection unit": [
+      {
+        "id": "enhancement:solid image projection unit",
+        "name": "Solid-image Projection Unit",
+        "text": "Once both players have finished deploying, pick up to three of your T'au Empire units and set them up again (they can be placed into Strategic Reserves even if that would exceed the usual limit).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Solid-image Projection Unit",
+        "ruleId": "en_psqjz2q7"
+      }
+    ],
+    "through unity devastation": [
+      {
+        "id": "enhancement:through unity devastation:standing",
+        "name": "Through Unity, Devastation",
+        "text": "While the equipped model leads a unit that is acting as an Observer, models in the Guided unit gain [LETHAL HITS] on their ranged weapons when attacking that Observer's Spotted unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Through Unity, Devastation",
+        "ruleId": "en_78j78zfw"
+      }
+    ],
+    "borthrod gland": [
+      {
+        "id": "enhancement:borthrod gland:standing",
+        "name": "Borthrod Gland",
+        "text": "While the equipped model leads a unit, that unit's melee attacks score Critical Hits on unmodified Hit rolls of 5+.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Borthrod Gland",
+        "ruleId": "en_qknpfpkz"
+      }
+    ],
+    "kroothawk flock": [
+      {
+        "id": "enhancement:kroothawk flock:standing",
+        "name": "Kroothawk Flock",
+        "text": "Ranged weapons equipped by models in the equipped model's unit have [IGNORES COVER]. Enemy units arriving as Reinforcements cannot be set up within 12\" of the equipped model.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Kroothawk Flock",
+        "ruleId": "en_g7gggt4k"
+      }
+    ],
+    "nomadic hunter": [
+      {
+        "id": "enhancement:nomadic hunter:standing",
+        "name": "Nomadic Hunter",
+        "text": "While the equipped model leads a unit, its models get +3\" Move and their ranged weapons have [ASSAULT].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Nomadic Hunter",
+        "ruleId": "en_dxrrbhpn"
+      }
+    ],
+    "coordinated exploitation": [
+      {
+        "id": "enhancement:coordinated exploitation:standing",
+        "name": "Coordinated Exploitation",
+        "text": "While the equipped model leads a unit that is acting as an Observer, models in the Guided unit gain [SUSTAINED HITS 1] on their ranged weapons when attacking that Observer's Spotted unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Coordinated Exploitation",
+        "ruleId": "en_frffky3b"
+      }
+    ],
+    "strategic conqueror": [
+      {
+        "id": "enhancement:strategic conqueror",
+        "name": "Strategic Conqueror",
+        "text": "When the first battle round begins, choose one objective marker. While the equipped model is on the battlefield, friendly T'au Empire models within range of that marker get +1 Objective Control.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Strategic Conqueror",
+        "ruleId": "en_grfw9j8q"
+      }
+    ],
+    "internal grenade racks": [
+      {
+        "id": "enhancement:internal grenade racks",
+        "name": "Internal Grenade Racks",
+        "text": "The equipped model has the Grenades keyword. Whenever it ends a Normal move, pick one enemy unit it moved across and roll six D6 for it: that unit suffers 1 mortal wound for every 4+.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Internal Grenade Racks",
+        "ruleId": "en_ydfdsfw4"
+      }
+    ],
+    "prototype weapon system": [
+      {
+        "id": "enhancement:prototype weapon system",
+        "name": "Prototype Weapon System",
+        "text": "Whenever the equipped model is picked to shoot, choose [LETHAL HITS] or [SUSTAINED HITS 1], and its ranged weapons have that ability while they make those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Prototype Weapon System",
+        "ruleId": "en_byhm23vs"
+      }
+    ],
+    "starflare ignition system": [
+      {
+        "id": "enhancement:starflare ignition system:standing",
+        "name": "Starflare Ignition System",
+        "text": "At the end of your opponent's turn, the equipped model's unit may be taken off the battlefield and placed into Strategic Reserves, so long as it is not within Engagement Range of any enemies.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Starflare Ignition System",
+        "ruleId": "en_txsphy8f"
+      }
+    ],
+    "earth caste modifications": [
+      {
+        "id": "enhancement:earth caste modifications",
+        "name": "Earth Caste Modifications",
+        "text": "• After this unit shoots, you can pick one enemy unit those attacks hit: it is suppressed until your next turn starts.\n  ◦ A suppressed unit gets -1 to hit rolls with its attacks.\n• An ingress move lets this unit be set up anywhere more than 6\" horizontally away from every enemy unit, rather than more than 8\"; a unit placed that close cannot declare a charge for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "lines": [
+          2
+        ],
+        "enhancement": "Earth Caste Modifications"
+      },
+      {
+        "id": "enhancement:earth caste modifications:shooting",
+        "name": "Earth Caste Modifications",
+        "text": "• After this unit shoots, you can pick one enemy unit those attacks hit: it is suppressed until your next turn starts.\n  ◦ A suppressed unit gets -1 to hit rolls with its attacks.\n• An ingress move lets this unit be set up anywhere more than 6\" horizontally away from every enemy unit, rather than more than 8\"; a unit placed that close cannot declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "lines": [
+          0,
+          1
+        ],
+        "enhancement": "Earth Caste Modifications"
+      }
+    ],
+    "proximity scanners": [
+      {
+        "id": "enhancement:proximity scanners:standing",
+        "name": "Proximity Scanners",
+        "text": "A friendly unit that disembarks from this unit gets +1 A on its pulse blasters and pulse carbines.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Proximity Scanners"
+      }
+    ]
+  }
+}

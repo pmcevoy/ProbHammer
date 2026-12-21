@@ -1,0 +1,1732 @@
+{
+  "armyRules": [],
+  "detachments": {
+    "Imperialis Fleet": [
+      {
+        "id": "detachment:at all costs",
+        "name": "At All Costs",
+        "text": "At the start of your Command phase, pick one of these to apply:\n\nEliminate At All Costs\nPick one enemy unit that is on the battlefield. Until the start of your next Command phase, your Agents of the Imperium models add 1 to the Hit roll of each attack they make against it.\n\nAcquire At All Costs\nPick one objective marker. Until the start of your next Command phase, each of your Agents of the Imperium units within range of it has its models' Leadership and Objective Control improved by 1, and those models have a 5+ invulnerable save.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "ruleId": "dr_42nntsgq"
+      }
+    ],
+    "Ordo Xenos, Alien Hunters": [
+      {
+        "id": "detachment:deathwatch mission tactics",
+        "name": "Deathwatch Mission Tactics",
+        "text": "At the start of your Command phase, pick one Mission Tactic: it applies to all Deathwatch units until your next Command phase, and each can only be picked once per battle. Furor Tactics: weapons have [SUSTAINED HITS 1]. Malleus Tactics: weapons have [LETHAL HITS]. Purgatus Tactics: attacks gain [PRECISION] on a Critical Wound.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Deathwatch"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_tvv7dks3",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          },
+          "army": "battle"
+        }
+      }
+    ],
+    "Inquisitor's Hand": [
+      {
+        "id": "detachment:marked for death",
+        "name": "Marked for Death",
+        "text": "You can pick one enemy unit in your Command phase. Attacks that friendly INQUISITOR'S HAND units make against it have:\n• [IGNORES COVER].\n• [LETHAL HITS].\n• [PRECISION].",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment"
+      }
+    ]
+  },
+  "units": {
+    "aquila kill team": [
+      {
+        "id": "unit:aquila kill team:death to the alien:standing",
+        "name": "Death to the Alien",
+        "text": "This unit's models re-roll a Hit roll of 1 on each attack they make, and whenever they target a unit with neither the Imperium nor the Chaos keyword, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aquila Kill Team",
+        "ruleId": "ab_z4vcxwfr"
+      },
+      {
+        "id": "unit:aquila kill team:death to the alien:standing:fight",
+        "name": "Death to the Alien",
+        "text": "This unit's models re-roll a Hit roll of 1 on each attack they make, and whenever they target a unit with neither the Imperium nor the Chaos keyword, they can re-roll the Hit roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aquila Kill Team",
+        "ruleId": "ab_z4vcxwfr"
+      }
+    ],
+    "callidus assassin": [
+      {
+        "id": "unit:callidus assassin:acrobatic escape",
+        "name": "Acrobatic Escape",
+        "text": "• At the end of the Fight phase, if one or more enemy units are within this unit's Engagement Range, it may make a D6\" Fall Back move.\n• At the end of your opponent's turn, with every enemy unit more than 3\" from this unit, this ability can be used; if it is:\n◦ This unit goes into Strategic Reserves.\n◦ In your next Movement phase, even in your first turn, it must make an ingress move.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Callidus Assassin",
+        "lines": [
+          0
+        ],
+        "ruleId": "ab_fgvbpd34"
+      },
+      {
+        "id": "unit:callidus assassin:acrobatic escape:end",
+        "name": "Acrobatic Escape",
+        "text": "• At the end of the Fight phase, if one or more enemy units are within this unit's Engagement Range, it may make a D6\" Fall Back move.\n• At the end of your opponent's turn, with every enemy unit more than 3\" from this unit, this ability can be used; if it is:\n◦ This unit goes into Strategic Reserves.\n◦ In your next Movement phase, even in your first turn, it must make an ingress move.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Callidus Assassin",
+        "lines": [
+          1,
+          2,
+          3
+        ],
+        "ruleId": "ab_fgvbpd34"
+      },
+      {
+        "id": "unit:callidus assassin:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Callidus Assassin",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "corvus blackstar": [
+      {
+        "id": "unit:corvus blackstar:blackstar cluster launcher",
+        "name": "Blackstar Cluster Launcher",
+        "text": "When this model has ended a Normal move in your Movement phase, you can pick up to one enemy unit it passed over on the way and roll six D6; that unit suffers 1 mortal wound for each 4+.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corvus Blackstar",
+        "ruleId": "ab_hw94f6bc"
+      },
+      {
+        "id": "unit:corvus blackstar:auspex array:standing",
+        "name": "Auspex Array",
+        "text": "The [IGNORES COVER] ability is on every ranged weapon equipped by models in this unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corvus Blackstar",
+        "ruleId": "ab_f984v4c6"
+      },
+      {
+        "id": "unit:corvus blackstar:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Corvus Blackstar",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "culexus assassin": [
+      {
+        "id": "unit:culexus assassin:abomination:standing",
+        "name": "Abomination",
+        "text": "Against Psychic Attacks, this model has the Feel No Pain 2+ ability.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Culexus Assassin",
+        "ruleId": "ab_j3b2pz3q"
+      },
+      {
+        "id": "unit:culexus assassin:soulless horror",
+        "name": "Soulless Horror",
+        "text": "Once per battle, at the start of any Command phase, this model may use this ability: every enemy unit within 9\" of it must take a Battle-shock test, subtracting 1 from the result, or 2 instead if that unit is a PSYKER.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Culexus Assassin",
+        "ruleId": "ab_2tt8psd6",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:culexus assassin:etheric emergence",
+        "name": "Etheric Emergence",
+        "text": "In your Movement phase, as this model is set up through the Deep Strike ability, it may perform an etheric emergence: it is then placed anywhere on the battlefield with every enemy unit more than 6\" away horizontally, and until the end of the turn it cannot declare a charge.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Culexus Assassin",
+        "ruleId": "ab_bx6q8vhz"
+      },
+      {
+        "id": "unit:culexus assassin:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Culexus Assassin",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:culexus assassin:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Culexus Assassin",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:culexus assassin:psychic assassin:standing",
+        "name": "Psychic Assassin",
+        "text": "Whenever this weapon targets a PSYKER unit, its Attacks characteristic is 6 until those attacks have been resolved.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Culexus Assassin",
+        "ruleId": "ab_5rgm9c4b"
+      },
+      {
+        "id": "unit:culexus assassin:psychic assassin:standing:fight",
+        "name": "Psychic Assassin",
+        "text": "Whenever this weapon targets a PSYKER unit, its Attacks characteristic is 6 until those attacks have been resolved.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Culexus Assassin",
+        "ruleId": "ab_5rgm9c4b"
+      }
+    ],
+    "damned legionnaires": [
+      {
+        "id": "unit:damned legionnaires:grim spectres",
+        "name": "Grim Spectres",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit that one or more of those attacks hit: it must take a Battle-shock test with 1 subtracted from the result.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Damned Legionnaires",
+        "ruleId": "ab_n69rtd2h"
+      }
+    ],
+    "deathwatch kill team": [
+      {
+        "id": "unit:deathwatch kill team:death to the alien:standing",
+        "name": "Death to the Alien",
+        "text": "This unit's models re-roll a Hit roll of 1 on each attack they make, and whenever they target a unit with neither the Imperium nor the Chaos keyword, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deathwatch Kill Team",
+        "ruleId": "ab_z4vcxwfr"
+      },
+      {
+        "id": "unit:deathwatch kill team:death to the alien:standing:fight",
+        "name": "Death to the Alien",
+        "text": "This unit's models re-roll a Hit roll of 1 on each attack they make, and whenever they target a unit with neither the Imperium nor the Chaos keyword, they can re-roll the Hit roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Deathwatch Kill Team",
+        "ruleId": "ab_z4vcxwfr"
+      }
+    ],
+    "deathwatch terminator squad": [
+      {
+        "id": "unit:deathwatch terminator squad:terminatus assault",
+        "name": "Terminatus Assault",
+        "text": "Whenever this unit finishes a Charge move, every enemy unit within Engagement Range of it must take a Battle-shock test.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deathwatch Terminator Squad",
+        "ruleId": "ab_pqf74bcm"
+      },
+      {
+        "id": "unit:deathwatch terminator squad:teleport homer",
+        "name": "Teleport Homer",
+        "text": "As the battle starts, one Teleport Homer token may be placed for this unit anywhere on the battlefield outside your opponent's deployment zone. With the token down, the Rapid Ingress Stratagem can be used on this unit once per battle for 0CP, on condition that, in resolving it, the unit is set up within 3\" of the token and more than 8\" from every enemy model. The token is then removed.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deathwatch Terminator Squad",
+        "ruleId": "ab_z2t4jrkz",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "eversor assassin": [
+      {
+        "id": "unit:eversor assassin:frenzon",
+        "name": "Frenzon",
+        "text": "Advancing in a turn does not stop this model from being eligible to shoot and to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Eversor Assassin",
+        "ruleId": "ab_rd7x47k7"
+      },
+      {
+        "id": "unit:eversor assassin:overkill",
+        "name": "Overkill",
+        "text": "Once per battle, in your Movement phase, this model can use this ability just before a Normal move: until the end of the turn, it then adds 6\" to its Move characteristic and 3 to the Attacks characteristic of its melee weapons.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Eversor Assassin",
+        "ruleId": "ab_5xhycp9w",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:eversor assassin:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Eversor Assassin",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "exaction squad": [
+      {
+        "id": "unit:exaction squad:imperial law:standing",
+        "name": "Imperial Law",
+        "text": "When the battle begins, choose one unit from your opponent's army. Attacks made by this unit's models against that unit have [LETHAL HITS] and [PRECISION].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Exaction Squad",
+        "ruleId": "ab_kq8mc9y5"
+      },
+      {
+        "id": "unit:exaction squad:imperial law:standing:fight",
+        "name": "Imperial Law",
+        "text": "When the battle begins, choose one unit from your opponent's army. Attacks made by this unit's models against that unit have [LETHAL HITS] and [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Exaction Squad",
+        "ruleId": "ab_kq8mc9y5"
+      },
+      {
+        "id": "unit:exaction squad:arbites medi kit",
+        "name": "Arbites Medi-Kit",
+        "text": "At the start of your Command phase, while the equipped model's unit is below its Starting Strength, as many as D3 of its destroyed Exaction Vigilants can be returned to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Exaction Squad",
+        "battlegear": "Arbites medi-kit",
+        "ruleId": "ab_gtxpj2s2"
+      },
+      {
+        "id": "unit:exaction squad:soulguilt scanner:standing",
+        "name": "Soulguilt Scanner",
+        "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Exaction Squad",
+        "battlegear": "Soulguilt scanner",
+        "ruleId": "ab_tqf7s83n"
+      },
+      {
+        "id": "unit:exaction squad:nuncio aquila",
+        "name": "Nuncio Aquila",
+        "text": "Once per battle, at the start of any Command phase, you can pick one objective marker within 6\" of the equipped model: every enemy unit (excluding Monsters and Vehicles) within range of it must take a Battle-shock test. No objective marker can be the target of this ability more than once per turn. (Track with a Nuncio-aquila token, removing it once this ability is used.)",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Exaction Squad",
+        "battlegear": "nuncio aquila",
+        "ruleId": "ab_fz8nzgcg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "fortis kill team": [
+      {
+        "id": "unit:fortis kill team:fortis doctrines:standing",
+        "name": "Fortis Doctrines",
+        "text": "Attacks made by this unit's models against a unit that is Below Half-strength get +1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fortis Kill Team",
+        "ruleId": "ab_pqnwrs2c"
+      },
+      {
+        "id": "unit:fortis kill team:fortis doctrines:standing:fight",
+        "name": "Fortis Doctrines",
+        "text": "Attacks made by this unit's models against a unit that is Below Half-strength get +1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fortis Kill Team",
+        "ruleId": "ab_pqnwrs2c"
+      }
+    ],
+    "grey knights terminator squad": [
+      {
+        "id": "unit:grey knights terminator squad:rites of teleportation",
+        "name": "Rites of Teleportation",
+        "text": "An INQUISITOR unit attached to this unit during the Declare Battle Formations step has the Deep Strike ability on all its models.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grey Knights Terminator Squad",
+        "ruleId": "ab_347csgjv"
+      },
+      {
+        "id": "unit:grey knights terminator squad:hammerhand psychic:standing",
+        "name": "Hammerhand (Psychic)",
+        "text": "Each time this unit makes a Charge move, melee weapons its models carry have the [LETHAL HITS] ability until the end of the turn.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grey Knights Terminator Squad",
+        "ruleId": "ab_qzcvh3ww"
+      },
+      {
+        "id": "unit:grey knights terminator squad:narthecium",
+        "name": "Narthecium",
+        "text": "In your Command phase, you can return one destroyed model (excluding CHARACTERS) to the unit of the equipped model.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grey Knights Terminator Squad",
+        "battlegear": "Narthecium",
+        "ruleId": "ab_f9vyv7hq"
+      }
+    ],
+    "imperial navy breachers": [
+      {
+        "id": "unit:imperial navy breachers:breaching team:standing",
+        "name": "Breaching Team",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Imperial Navy Breachers",
+        "ruleId": "ab_zx5cbj74"
+      },
+      {
+        "id": "unit:imperial navy breachers:breaching team:standing:fight",
+        "name": "Breaching Team",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Imperial Navy Breachers",
+        "ruleId": "ab_zx5cbj74"
+      },
+      {
+        "id": "unit:imperial navy breachers:gheistskull:standing",
+        "name": "Gheistskull",
+        "text": "Once per battle, when the Grenade Stratagem targets this unit, you can instead pick one enemy unit visible to this unit and within 18\" of it, so long as that unit is not within Engagement Range of any of your units, rather than one within 8\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Imperial Navy Breachers",
+        "ruleId": "ab_bhp2f9ws",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:imperial navy breachers:cat unit:standing",
+        "name": "CAT Unit",
+        "text": "Once per battle, when this unit is selected to shoot, ranged weapons equipped by it gain the [Ignores Cover] ability until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Imperial Navy Breachers",
+        "ruleId": "ab_9ppq9hsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "imperial rhino": [
+      {
+        "id": "unit:imperial rhino:self repair",
+        "name": "Self-repair",
+        "text": "At the start of your Command phase, 1 lost wound comes back to this model.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Imperial Rhino",
+        "ruleId": "ab_vj368cmh"
+      }
+    ],
+    "indomitor kill team": [
+      {
+        "id": "unit:indomitor kill team:indomitor doctrines:standing",
+        "name": "Indomitor Doctrines",
+        "text": "Whenever a model in this unit makes an attack while the unit is below its Starting Strength, you add 1 to the Hit roll; if the unit is also Below Half-strength, you add 1 to the Wound roll as well.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Indomitor Kill Team",
+        "ruleId": "ab_q6xwxyw3"
+      },
+      {
+        "id": "unit:indomitor kill team:indomitor doctrines:standing:fight",
+        "name": "Indomitor Doctrines",
+        "text": "Whenever a model in this unit makes an attack while the unit is below its Starting Strength, you add 1 to the Hit roll; if the unit is also Below Half-strength, you add 1 to the Wound roll as well.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Indomitor Kill Team",
+        "ruleId": "ab_q6xwxyw3"
+      }
+    ],
+    "inquisitor": [
+      {
+        "id": "unit:inquisitor:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:inquisitor:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:inquisitor:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:inquisitor:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:inquisitor:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "inquisitor coteaz": [
+      {
+        "id": "unit:inquisitor coteaz:malefic wardings psychic:standing",
+        "name": "Malefic Wardings (Psychic)",
+        "text": "While this model leads a unit, every model in it has a 6+ invulnerable save, improved to 4+ against attacks made by DAEMON models and against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Inquisitor Coteaz",
+        "ruleId": "ab_ydczztt6"
+      },
+      {
+        "id": "unit:inquisitor coteaz:malefic wardings psychic:standing:fight",
+        "name": "Malefic Wardings (Psychic)",
+        "text": "While this model leads a unit, every model in it has a 6+ invulnerable save, improved to 4+ against attacks made by DAEMON models and against Psychic Attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Coteaz",
+        "ruleId": "ab_ydczztt6"
+      },
+      {
+        "id": "unit:inquisitor coteaz:glovodan psyber eagle",
+        "name": "Glovodan Psyber-eagle",
+        "text": "In your Command phase, pick one enemy unit within 18\" of the equipped model: it cannot have the Benefit of Cover until the start of your next Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor Coteaz",
+        "ruleId": "ab_kd7238y3"
+      },
+      {
+        "id": "unit:inquisitor coteaz:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Coteaz",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:inquisitor coteaz:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Coteaz",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:inquisitor coteaz:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Coteaz",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:inquisitor coteaz:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Coteaz",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:inquisitor coteaz:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Coteaz",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "inquisitor draxus": [
+      {
+        "id": "unit:inquisitor draxus:xenos hunter:standing",
+        "name": "Xenos Hunter",
+        "text": "While this model leads a unit, attacks made by that unit's models get +1 to the Hit roll if the enemy unit they target lacks both the IMPERIUM and CHAOS keywords.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor Draxus",
+        "ruleId": "ab_xkzddtby"
+      },
+      {
+        "id": "unit:inquisitor draxus:xenos hunter:standing:fight",
+        "name": "Xenos Hunter",
+        "text": "While this model leads a unit, attacks made by that unit's models get +1 to the Hit roll if the enemy unit they target lacks both the IMPERIUM and CHAOS keywords.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Draxus",
+        "ruleId": "ab_xkzddtby"
+      },
+      {
+        "id": "unit:inquisitor draxus:psychic veil psychic",
+        "name": "Psychic Veil (Psychic)",
+        "text": "In your Command phase, this PSYKER can use this ability: roll one D6. A 1 deals this PSYKER’s unit D3 mortal wounds; a 2+ means that, until the start of your next Command phase, this PSYKER’s unit can be the target of a ranged attack only from an attacking model within 18\".",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor Draxus",
+        "ruleId": "ab_5d4b6jwz"
+      }
+    ],
+    "inquisitor eisenhorn": [
+      {
+        "id": "unit:inquisitor eisenhorn:malus codicium:standing",
+        "name": "Malus Codicium",
+        "text": "While this model leads a unit, every Daemonhost in that unit has the Attacks characteristic of its melee weapons doubled.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Eisenhorn",
+        "ruleId": "ab_6ynskhq4"
+      },
+      {
+        "id": "unit:inquisitor eisenhorn:dominate will psychic",
+        "name": "Dominate Will (Psychic)",
+        "text": "At the start of your opponent's Shooting phase, pick one enemy INFANTRY unit visible to and within 12\" of this model, then roll one D6. A 1 costs this model D3 mortal wounds. A 2-5 means that, until the end of the phase, each attack a model in that unit makes subtracts 1 from the Hit roll. A 6 means that unit is not eligible to shoot until the end of the phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Inquisitor Eisenhorn",
+        "ruleId": "ab_4w3cfx5m"
+      }
+    ],
+    "inquisitor greyfax": [
+      {
+        "id": "unit:inquisitor greyfax:psyoculum:standing",
+        "name": "Psyoculum",
+        "text": "While this model leads a unit, that unit's ranged weapons gain the [ANTI-PSYKER 4+] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor Greyfax",
+        "ruleId": "ab_wf48vzzw"
+      },
+      {
+        "id": "unit:inquisitor greyfax:no mercy:standing",
+        "name": "No Mercy",
+        "text": "While this model leads a unit, attacks made by that unit's models get +1 to the Hit roll against a unit that is Below Half-strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor Greyfax",
+        "ruleId": "ab_2dmr5qcc"
+      },
+      {
+        "id": "unit:inquisitor greyfax:no mercy:standing:fight",
+        "name": "No Mercy",
+        "text": "While this model leads a unit, attacks made by that unit's models get +1 to the Hit roll against a unit that is Below Half-strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Greyfax",
+        "ruleId": "ab_2dmr5qcc"
+      }
+    ],
+    "inquisitor karamazov": [
+      {
+        "id": "unit:inquisitor karamazov:throne of judgement aura:standing",
+        "name": "Throne of Judgement (Aura)",
+        "text": "A friendly unit within 6\" of this model has its models' Leadership characteristic improved by 1; an enemy unit within 6\" of this model has its models' Leadership characteristic worsened by 1.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Inquisitor Karamazov",
+        "ruleId": "ab_kq5mj6g4"
+      }
+    ],
+    "inquisitor kroyle": [
+      {
+        "id": "unit:inquisitor kroyle:on my signal fire",
+        "name": "On My Signal, Fire!",
+        "text": "Once this unit has shot, you can pick one enemy unit those attacks hit: until the end of the phase, whenever an Agents of the Imperium or Imperium Infantry Battleline model of yours attacks that unit, you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor Kroyle",
+        "ruleId": "ab_k42q4ztc"
+      },
+      {
+        "id": "unit:inquisitor kroyle:tox cycler:standing",
+        "name": "Tox‑cycler",
+        "text": "In your Shooting phase, once this unit has shot, if this model hit with its Jindarii tox-cycler, that weapon adds 2 to its Strength and Damage characteristics for the rest of the battle (with its Damage characteristic capped at 6).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor Kroyle",
+        "ruleId": "ab_bx7mtjd9"
+      },
+      {
+        "id": "unit:inquisitor kroyle:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Inquisitor Kroyle",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "inquisitor ostromandeus": [
+      {
+        "id": "unit:inquisitor ostromandeus:ward against the malefic arts:defence",
+        "name": "Ward Against the Malefic Arts",
+        "text": "While this model leads a unit, Psychic Attacks that target that unit get -1 to the Hit roll and -1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Inquisitor Ostromandeus",
+        "ruleId": "ab_4nzjs45v"
+      },
+      {
+        "id": "unit:inquisitor ostromandeus:ward against the malefic arts:defence:fight",
+        "name": "Ward Against the Malefic Arts",
+        "text": "While this model leads a unit, Psychic Attacks that target that unit get -1 to the Hit roll and -1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor Ostromandeus",
+        "ruleId": "ab_4nzjs45v"
+      },
+      {
+        "id": "unit:inquisitor ostromandeus:vox skull",
+        "name": "Vox-skull",
+        "text": "Once per battle, as any phase begins, the bearer can single out an enemy unit within 12\" of it (not a Monster or Vehicle), which then takes a Battle-shock test. On a fail, that unit loses the Benefit of Cover until your next turn is over. (Keep a vox-skull token by the unit until this ability is used.)",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor Ostromandeus",
+        "ruleId": "ab_jszh9z6k",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "inquisitorial agents": [
+      {
+        "id": "unit:inquisitorial agents:loyal henchmen:defence",
+        "name": "Loyal Henchmen",
+        "text": "While an INQUISITOR model leads this unit, subtract 1 from the Wound roll of each attack that targets this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Inquisitorial Agents",
+        "ruleId": "ab_436vsb3g"
+      },
+      {
+        "id": "unit:inquisitorial agents:loyal henchmen:defence:fight",
+        "name": "Loyal Henchmen",
+        "text": "While an INQUISITOR model leads this unit, subtract 1 from the Wound roll of each attack that targets this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitorial Agents",
+        "ruleId": "ab_436vsb3g"
+      },
+      {
+        "id": "unit:inquisitorial agents:tome skull",
+        "name": "Tome-skull",
+        "text": "Once per battle for each Tome-skull in this unit's equipment, at the start of any phase you can pick either one other friendly AGENTS OF THE IMPERIUM unit within 6\" of this unit that is Battle-shocked, or one enemy unit within 6\" of this unit: a friendly pick stops being Battle-shocked; an enemy pick must take a Battle-shock test.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitorial Agents",
+        "battlegear": "Tome-skull",
+        "ruleId": "ab_n9knz44s",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "inquisitorial chimera": [
+      {
+        "id": "unit:inquisitorial chimera:rapid deployment",
+        "name": "Rapid Deployment",
+        "text": "Even after this Transport has Advanced, units may disembark from it; each unit that does so has made a Normal move that phase and cannot declare a charge that turn, but can act as usual otherwise.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitorial Chimera",
+        "ruleId": "ab_z35d7kqw"
+      }
+    ],
+    "janus draik": [
+      {
+        "id": "unit:janus draik:warrant of trade",
+        "name": "Warrant of Trade",
+        "text": "When at least one unit with this ability is in your army: once both players have deployed, pick up to D3 of your Imperium Battleline units and redeploy them; they can go into Strategic Reserves this way, however many units are in Strategic Reserves already.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Janus Draik",
+        "ruleId": "ab_rc8hzksh"
+      }
+    ],
+    "jokaero weaponsmith": [
+      {
+        "id": "unit:jokaero weaponsmith:inconceivable augmentation:standing",
+        "name": "Inconceivable Augmentation",
+        "text": "While this model leads a unit, that unit's ranged weapons gain the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Jokaero Weaponsmith",
+        "ruleId": "ab_s6tf5qnc"
+      }
+    ],
+    "kill team cassius": [
+      {
+        "id": "unit:kill team cassius:catechism of death:standing",
+        "name": "Catechism of Death",
+        "text": "While this unit includes Chaplain Cassius, melee weapons equipped by models in it gain the [DEVASTATING WOUNDS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kill Team Cassius",
+        "ruleId": "ab_6gckcgpm"
+      },
+      {
+        "id": "unit:kill team cassius:unflinching",
+        "name": "Unflinching",
+        "text": "This unit can re-roll its Battle-shock tests.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kill Team Cassius",
+        "ruleId": "ab_yr9qnsq3"
+      },
+      {
+        "id": "unit:kill team cassius:psychic hood:standing",
+        "name": "Psychic Hood",
+        "text": "Models in the equipped model's unit have the Feel No Pain 4+ ability against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kill Team Cassius",
+        "ruleId": "ab_jw9r9w4r"
+      }
+    ],
+    "ministorum priest": [
+      {
+        "id": "unit:ministorum priest:zealot",
+        "name": "Zealot",
+        "text": "Once per battle, during the Fight phase, this model may call on this ability: its melee weapons get 3 added to their Strength and Attacks characteristics until the end of that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ministorum Priest",
+        "ruleId": "ab_ymjnwks8",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:ministorum priest:holy hatred:standing",
+        "name": "Holy Hatred",
+        "text": "While this model leads a unit, that unit's melee weapons gain the [SUSTAINED HITS 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ministorum Priest",
+        "ruleId": "ab_96zhs5fz"
+      }
+    ],
+    "navigator": [
+      {
+        "id": "unit:navigator:third eye psychic",
+        "name": "Third Eye (Psychic)",
+        "text": "At the start of your Shooting phase, pick one enemy unit visible to this model and within 12\" of it: it must take a Battle-shock test, with 2 subtracted from the result for an INFANTRY unit; a failed test means it suffers 3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Navigator",
+        "ruleId": "ab_4thcv68r"
+      },
+      {
+        "id": "unit:navigator:gaze into the empyrean psychic",
+        "name": "Gaze into the Empyrean (Psychic)",
+        "text": "Enemy Reinforcements arriving on the battlefield must be set up more than 12\" away from this model.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Navigator",
+        "ruleId": "ab_yzd7kkvz"
+      }
+    ],
+    "neyam shai murad": [
+      {
+        "id": "unit:neyam shai murad:warrant of trade",
+        "name": "Warrant of Trade",
+        "text": "When at least one unit with this ability is in your army: once both players have deployed, pick up to D3 of your Imperium Battleline units and redeploy them; they can go into Strategic Reserves this way, however many units are in Strategic Reserves already.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Neyam Shai Murad",
+        "ruleId": "ab_rc8hzksh"
+      }
+    ],
+    "proteus kill team": [
+      {
+        "id": "unit:proteus kill team:proteus doctrines:standing",
+        "name": "Proteus Doctrines",
+        "text": "Attacks made by this unit's models against a unit that is not Below Half-strength get +1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Proteus Kill Team",
+        "ruleId": "ab_2d2xp2fd"
+      },
+      {
+        "id": "unit:proteus kill team:proteus doctrines:standing:fight",
+        "name": "Proteus Doctrines",
+        "text": "Attacks made by this unit's models against a unit that is not Below Half-strength get +1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Proteus Kill Team",
+        "ruleId": "ab_2d2xp2fd"
+      }
+    ],
+    "rogue trader entourage": [
+      {
+        "id": "unit:rogue trader entourage:warrant of trade",
+        "name": "Warrant of Trade",
+        "text": "When at least one model with this ability is in your army: once both players have deployed, pick up to D3 of your IMPERIUM BATTLELINE units and redeploy them; they can go into Strategic Reserves this way, however many units are in Strategic Reserves already.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rogue Trader Entourage",
+        "ruleId": "ab_2ws98tgj"
+      },
+      {
+        "id": "unit:rogue trader entourage:healing serum",
+        "name": "Healing Serum",
+        "text": "At the start of your Command phase, while the equipped model's unit is below its Starting Strength, as many as D3 of its destroyed models (excluding CHARACTERS) can be returned to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Rogue Trader Entourage",
+        "ruleId": "ab_dzvdhbr6"
+      }
+    ],
+    "sanctifiers": [
+      {
+        "id": "unit:sanctifiers:ministorum sermon:standing",
+        "name": "Ministorum Sermon",
+        "text": "Melee attacks by this unit's models add 1 to their Wound roll while a Ministorum Priest is in the unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sanctifiers",
+        "ruleId": "ab_3n4226jy"
+      },
+      {
+        "id": "unit:sanctifiers:cherub",
+        "name": "Cherub",
+        "text": "Once per battle, the Command Re-roll Stratagem costs 0CP when used on this unit, and it can be used on this unit even if another unit has already been its target this phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sanctifiers",
+        "ruleId": "ab_zv3hzwpb",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sanctifiers:salvationist medikit",
+        "name": "Salvationist Medikit",
+        "text": "While the equipped model is on the battlefield, this unit can get back up to D3 destroyed models (excluding Character models) in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sanctifiers",
+        "ruleId": "ab_shq94tpt"
+      }
+    ],
+    "sisters of battle immolator": [
+      {
+        "id": "unit:sisters of battle immolator:purge and cleanse",
+        "name": "Purge and Cleanse",
+        "text": "Each time this model has shot, one enemy unit that one or more of its shots hit can be picked: it cannot have the Benefit of Cover until the end of that phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sisters of Battle Immolator",
+        "ruleId": "ab_mpfyq5m6"
+      }
+    ],
+    "sisters of battle squad": [
+      {
+        "id": "unit:sisters of battle squad:defenders of the faith",
+        "name": "Defenders of the Faith",
+        "text": "If this unit is within range of an objective marker you control when your Command phase ends, you keep control of that marker, models in range or not, until a turn starts or ends with your opponent in control of it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Sisters of Battle Squad",
+        "ruleId": "ab_pqff65s9"
+      },
+      {
+        "id": "unit:sisters of battle squad:incensor cherub",
+        "name": "Incensor Cherub",
+        "text": "Once per battle, you can use the Command Re-roll Stratagem for 0CP on this unit, and that is allowed even when that Stratagem has been used on another unit this phase already.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sisters of Battle Squad",
+        "ruleId": "ab_gwgkqvnr",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "spectrus kill team": [
+      {
+        "id": "unit:spectrus kill team:spectrus doctrines:standing",
+        "name": "Spectrus Doctrines",
+        "text": "At the end of your opponent's turn, this unit can leave the battlefield for Strategic Reserves, provided it is more than 6\" away from all enemy units.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Spectrus Kill Team",
+        "ruleId": "ab_sy5qzkyy"
+      }
+    ],
+    "subductor squad": [
+      {
+        "id": "unit:subductor squad:dedication to duty:standing",
+        "name": "Dedication to Duty",
+        "text": "Whenever a melee attack destroys a model in this unit before that model has fought this phase, roll one D6, and on a 4+ it stays in play to fight once the attacking model's unit has made all its attacks, and only then is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Subductor Squad",
+        "ruleId": "ab_h692zz2s"
+      },
+      {
+        "id": "unit:subductor squad:nuncio aquila",
+        "name": "Nuncio Aquila",
+        "text": "Once per battle, at the start of any Command phase, you can pick one objective marker within 6\" of the equipped model: every enemy unit (excluding Monsters and Vehicles) within range of it must take a Battle-shock test. No objective marker can be the target of this ability more than once per turn. (Track with a Nuncio-aquila token, removing it once this ability is used.)",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Subductor Squad",
+        "battlegear": "nuncio aquila",
+        "ruleId": "ab_fz8nzgcg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "ur 025": [
+      {
+        "id": "unit:ur 025:self repair",
+        "name": "Self Repair",
+        "text": "At the start of your Command phase, 1 lost wound comes back to this model.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "UR-025",
+        "ruleId": "ab_d7v37m9n"
+      },
+      {
+        "id": "unit:ur 025:evade and survive",
+        "name": "Evade and Survive",
+        "text": "In your opponent's Movement phase, as soon as an enemy unit within 8\" of this model finishes a Normal, Advance or Fall Back move, this model can make a Normal move, provided no enemy unit is within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "UR-025",
+        "ruleId": "ab_wfqppgpb"
+      },
+      {
+        "id": "unit:ur 025:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "UR-025",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "veteran bike squad": [
+      {
+        "id": "unit:veteran bike squad:turbo boost:standing",
+        "name": "Turbo-boost",
+        "text": "Whenever this unit Advances, no Advance roll is made for it; instead, until the end of the phase, the Move characteristic of models in this unit is raised by 6\".",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Veteran Bike Squad",
+        "ruleId": "ab_h6fwzjxf"
+      }
+    ],
+    "vigilant squad": [
+      {
+        "id": "unit:vigilant squad:merciless judgement:standing",
+        "name": "Merciless Judgement",
+        "text": "Each time a model in this unit makes a ranged attack targeting a unit that is Below Half-strength, add 1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vigilant Squad",
+        "ruleId": "ab_3dtrjgpt"
+      },
+      {
+        "id": "unit:vigilant squad:nuncio aquila",
+        "name": "Nuncio Aquila",
+        "text": "Once per battle, at the start of any Command phase, you can pick one objective marker within 6\" of the equipped model: every enemy unit (excluding Monsters and Vehicles) within range of it must take a Battle-shock test. No objective marker can be the target of this ability more than once per turn. (Track with a Nuncio-aquila token, removing it once this ability is used.)",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Vigilant Squad",
+        "battlegear": "nuncio aquila",
+        "ruleId": "ab_fz8nzgcg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "vindicare assassin": [
+      {
+        "id": "unit:vindicare assassin:shieldbreaker:standing",
+        "name": "Shieldbreaker",
+        "text": "Once per battle, as this model picks the targets of its exitus rifle, it may load a shieldbreaker round. If it does, until the end of the phase, whenever this model attacks with that rifle, add 1 to the Wound roll, and every successful Wound roll is a Critical Wound.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vindicare Assassin",
+        "ruleId": "ab_fsk4m5x2",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:vindicare assassin:deadshot:standing",
+        "name": "Deadshot",
+        "text": "From this unit being selected to shoot until it has shot:\n• No enemy unit has the Lone Operative ability.\n• A hidden enemy unit has +15\" detection range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vindicare Assassin",
+        "ruleId": "ab_tqbcnm42"
+      },
+      {
+        "id": "unit:vindicare assassin:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Vindicare Assassin",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:vindicare assassin:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Vindicare Assassin",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "voidsmen at arms": [
+      {
+        "id": "unit:voidsmen at arms:masters of close confines:standing",
+        "name": "Masters of Close Confines",
+        "text": "Ranged attacks made by this unit's models against the closest eligible target have [LETHAL HITS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Voidsmen-At-Arms",
+        "ruleId": "ab_59bbhk52"
+      }
+    ],
+    "watch captain artemis": [
+      {
+        "id": "unit:watch captain artemis:tactical instinct:standing",
+        "name": "Tactical Instinct",
+        "text": "The attacks of this unit have [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Watch Captain Artemis",
+        "ruleId": "ab_xz87xst9"
+      },
+      {
+        "id": "unit:watch captain artemis:tactical instinct:standing:fight",
+        "name": "Tactical Instinct",
+        "text": "The attacks of this unit have [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Watch Captain Artemis",
+        "ruleId": "ab_xz87xst9"
+      },
+      {
+        "id": "unit:watch captain artemis:unstoppable champion:standing",
+        "name": "Unstoppable Champion",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield with 3 wounds remaining, placed as near as it can be to where it fell and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Watch Captain Artemis",
+        "ruleId": "ab_mnpmjhyp"
+      },
+      {
+        "id": "unit:watch captain artemis:unstoppable champion:standing:fight",
+        "name": "Unstoppable Champion",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield with 3 wounds remaining, placed as near as it can be to where it fell and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Watch Captain Artemis",
+        "ruleId": "ab_mnpmjhyp"
+      }
+    ],
+    "watch master": [
+      {
+        "id": "unit:watch master:strategic acumen",
+        "name": "Strategic Acumen",
+        "text": "You can use this ability in your Command phase: pick one combat doctrine, and this unit has it active until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Watch Master",
+        "ruleId": "ab_hgm28btq"
+      },
+      {
+        "id": "unit:watch master:purgatus quarry",
+        "name": "Purgatus Quarry",
+        "text": "When the first battle round starts, pick one enemy unit as this unit's hunted quarry; whenever it is destroyed, pick one new enemy unit to replace it. Whenever a model in this unit attacks its hunted quarry, you can re-roll every Wound roll of 1.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Watch Master",
+        "ruleId": "ab_8bsywv9c"
+      },
+      {
+        "id": "unit:watch master:watch master:standing",
+        "name": "Watch Master",
+        "text": "Each time this model makes an attack targeting a CHARACTER unit, you can re-roll a Hit roll of 1 and a Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Watch Master",
+        "ruleId": "ab_jbtxxkgx"
+      },
+      {
+        "id": "unit:watch master:watch master:standing:fight",
+        "name": "Watch Master",
+        "text": "Each time this model makes an attack targeting a CHARACTER unit, you can re-roll a Hit roll of 1 and a Wound roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Watch Master",
+        "ruleId": "ab_jbtxxkgx"
+      }
+    ],
+    "inquisitor s hand eversor assassin": [
+      {
+        "id": "unit:inquisitor s hand eversor assassin:overkill once per battle per unit",
+        "name": "Overkill (Once per battle per unit)",
+        "text": "Use this ability as this unit is chosen to attack: its melee attacks then have -4 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor's Hand Eversor Assassin"
+      }
+    ],
+    "inquisitor s hand inquisitorial agents": [
+      {
+        "id": "unit:inquisitor s hand inquisitorial agents:tome skull once per battle per unit",
+        "name": "Tome Skull (Once per battle per unit)",
+        "text": "As any phase begins, you can pick one friendly AGENTS OF THE IMPERIUM unit that is battle-shocked and 6\" or less from this unit, and it stops being battle-shocked; or pick one enemy unit 6\" or less from this unit, and it must take a battle-shock roll.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor's Hand Inquisitorial Agents"
+      },
+      {
+        "id": "unit:inquisitor s hand inquisitorial agents:loyal to the cause:defence",
+        "name": "Loyal To The Cause",
+        "text": "Attacks by enemy units get -1 to wound rolls against this unit while it is in range of an objective.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Inquisitor's Hand Inquisitorial Agents"
+      },
+      {
+        "id": "unit:inquisitor s hand inquisitorial agents:loyal to the cause:defence:fight",
+        "name": "Loyal To The Cause",
+        "text": "Attacks by enemy units get -1 to wound rolls against this unit while it is in range of an objective.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Inquisitor's Hand Inquisitorial Agents"
+      }
+    ],
+    "inquisitor s hand vigilant squad": [
+      {
+        "id": "unit:inquisitor s hand vigilant squad:merciless judgement:standing",
+        "name": "Merciless Judgement",
+        "text": "Ranged attacks this unit makes against a unit below half-strength get +1 to wound rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inquisitor's Hand Vigilant Squad"
+      },
+      {
+        "id": "unit:inquisitor s hand vigilant squad:nuncio aquila",
+        "name": "Nuncio-Aquila",
+        "text": "As the Command phase begins, you can use this ability to pick one objective that is 6\" or less from this model and that this ability has not picked yet this turn. Every enemy unit in range of it, other than MONSTER/VEHICLE units, must take a battle-shock roll.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Inquisitor's Hand Vigilant Squad"
+      }
+    ],
+    "preacher teguen": [
+      {
+        "id": "unit:preacher teguen:zealot once per battle per unit",
+        "name": "Zealot (Once per battle per unit)",
+        "text": "Use this ability as this unit is picked to fight: this model's melee attacks then have +3 A and S.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Preacher Teguen"
+      },
+      {
+        "id": "unit:preacher teguen:holy hatred:standing",
+        "name": "Holy Hatred",
+        "text": "While it is an Attached unit, this unit has [SUSTAINED HITS 1] on its melee attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Preacher Teguen"
+      }
+    ]
+  },
+  "enhancements": {
+    "combat landers": [
+      {
+        "id": "enhancement:combat landers",
+        "name": "Combat Landers",
+        "text": "During the Declare Battle Formations step, pick up to three Voidfarers units: they gain Deep Strike.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Combat Landers",
+        "ruleId": "en_55w2yh7f"
+      }
+    ],
+    "digital weapons": [
+      {
+        "id": "enhancement:digital weapons:standing",
+        "name": "Digital Weapons",
+        "text": "Roll three D6 whenever the equipped model is picked to fight: for every 4+, one enemy unit within its Engagement Range suffers 1 mortal wound, and those mortal wounds are allocated as if they had [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Digital Weapons",
+        "ruleId": "en_dm446k87"
+      }
+    ],
+    "ignis judicium": [
+      {
+        "id": "enhancement:ignis judicium:standing",
+        "name": "Ignis Judicium",
+        "text": "The equipped model's ranged weapons have [DEVASTATING WOUNDS], [MELTA 1] and [PRECISION].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Ignis Judicium",
+        "ruleId": "en_y4sgzmyx"
+      }
+    ],
+    "liber heresius": [
+      {
+        "id": "enhancement:liber heresius",
+        "name": "Liber Heresius",
+        "text": "When both players have finished deploying, choose up to three Agents of the Imperium units and set them up anew (Strategic Reserves are allowed, whatever the usual limit).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Liber Heresius",
+        "ruleId": "en_phvc2d5s"
+      }
+    ],
+    "no escape": [
+      {
+        "id": "enhancement:no escape:standing",
+        "name": "No Escape",
+        "text": "When an enemy unit within 6\" of the equipped model Falls Back, it first takes a Leadership test, and on a failure it has to Remain Stationary instead.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "No Escape",
+        "ruleId": "en_b88r2pns"
+      }
+    ],
+    "daemon slayer": [
+      {
+        "id": "enhancement:daemon slayer:standing",
+        "name": "Daemon Slayer",
+        "text": "The equipped model's melee weapons get +1 Attacks and gain [ANTI-DAEMON 3+].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Daemon Slayer",
+        "ruleId": "en_tztht7jt"
+      }
+    ],
+    "gift of the prescient": [
+      {
+        "id": "enhancement:gift of the prescient:standing",
+        "name": "Gift of the Prescient",
+        "text": "Once per battle, a GREY KNIGHTS TERMINATOR SQUAD can be the target of the Rapid Ingress Stratagem for 0CP, and it then arrives more than 6\" away from enemy models. It works only while the equipped model is on the battlefield.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Gift of the Prescient",
+        "ruleId": "en_s8qrtrc6",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "amulet of auto chastisement": [
+      {
+        "id": "enhancement:amulet of auto chastisement:standing",
+        "name": "Amulet of Auto-chastisement",
+        "text": "At the start of your opponent's Shooting phase, pick an enemy Vehicle within 12\" (Titanic excluded); it takes a Leadership test: pass, and its Hit rolls suffer -1; fail, and it can't shoot this phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Amulet of Auto-chastisement",
+        "ruleId": "en_sdp9xxnp"
+      }
+    ],
+    "beacon angelis": [
+      {
+        "id": "enhancement:beacon angelis",
+        "name": "Beacon Angelis",
+        "text": "Models in the equipped model's unit have Deep Strike, and the Rapid Ingress Stratagem can target that unit for 0CP.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Beacon Angelis",
+        "ruleId": "en_56dypvt5"
+      }
+    ],
+    "universal anathema": [
+      {
+        "id": "enhancement:universal anathema:standing",
+        "name": "Universal Anathema",
+        "text": "Melee weapons carried by the equipped model have [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Universal Anathema",
+        "ruleId": "en_h58r74pd"
+      }
+    ],
+    "decoy targets": [
+      {
+        "id": "enhancement:decoy targets",
+        "name": "Decoy Targets",
+        "text": "Twice per battle, but never twice in one battle round, the bearer can trade places with a decoy during your Movement phase: choose another friendly Infantry model on the battlefield that is not within Engagement Range and destroy it (rules that react to a model being destroyed do not trigger), then put this model back on the battlefield as near as it can go to the spot the decoy held, not within Engagement Range.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Decoy Targets",
+        "ruleId": "en_72snp75z"
+      }
+    ],
+    "introneural biotech": [
+      {
+        "id": "enhancement:introneural biotech",
+        "name": "Introneural Biotech",
+        "text": "The Heroic Intervention Stratagem can target this unit regardless of any other uses of it this phase. When it does:\n• That use costs 1CP less.\n• That use doesn't stop other units being targeted with it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Introneural Biotech",
+        "ruleId": "en_s7nnn6xm"
+      }
+    ],
+    "killer reflexes": [
+      {
+        "id": "enhancement:killer reflexes:standing",
+        "name": "Killer Reflexes",
+        "text": "If this model is destroyed in the Fight phase before its unit has been picked to fight that phase, roll one D6. On a 2+, leave the model on the battlefield; it is removed once its unit has fought or as the phase ends, whichever happens first.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Killer Reflexes"
+      },
+      {
+        "id": "enhancement:killer reflexes:standing:fight",
+        "name": "Killer Reflexes",
+        "text": "If this model is destroyed in the Fight phase before its unit has been picked to fight that phase, roll one D6. On a 2+, leave the model on the battlefield; it is removed once its unit has fought or as the phase ends, whichever happens first.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Killer Reflexes"
+      }
+    ],
+    "sanctic slayers": [
+      {
+        "id": "enhancement:sanctic slayers:standing",
+        "name": "Sanctic Slayers",
+        "text": "(Once per turn, per unit) Use this ability as a friendly INQUISITOR'S HAND unit is chosen to attack: until those attacks are done, any of them aimed at a unit whose T is at least the attack's S get +1 to wound rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Sanctic Slayers"
+      },
+      {
+        "id": "enhancement:sanctic slayers:standing:fight",
+        "name": "Sanctic Slayers",
+        "text": "(Once per turn, per unit) Use this ability as a friendly INQUISITOR'S HAND unit is chosen to attack: until those attacks are done, any of them aimed at a unit whose T is at least the attack's S get +1 to wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Sanctic Slayers"
+      }
+    ]
+  }
+}

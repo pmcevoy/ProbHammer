@@ -1,12 +1,16 @@
 {
   "id": "grey-knights",
   "name": "Grey Knights",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.446Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.061Z",
   "armyRules": [
     {
       "name": "Gate of Infinity",
       "description": "With GREY KNIGHTS as your Army Faction, when your opponent's Fight phase ends you may pick some of your units on the battlefield, provided no enemy unit is within Engagement Range of any of their models and each model in them has this ability. How many depends on the battle size:\n• Incursion: 2 units at most\n• Strike Force: 3 units at most\n• Onslaught: 4 units at most\nThose units go into Strategic Reserves, and in your next Movement phase (your first turn included) each can make an ingress move."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -699,7 +703,7 @@
         {
           "name": "Sanctified Kill Zone",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit re-roll Wound rolls of 1, or, if your unit is a Purifier Squad unit, can re-roll the Wound roll instead.",
           "target": "One Grey Knights unit from your army that is wholly within your army's Hallowed Ground, not yet picked this phase to shoot or fight.",
@@ -1425,7 +1429,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 60
         }
       ],
       "attachTo": [
@@ -1633,7 +1637,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 95
+          "points": 85
         }
       ],
       "attachTo": [
@@ -2373,6 +2377,10 @@
         {
           "name": "Foresight (Psychic)",
           "description": "Each time this model makes an attack targeting a Character unit, you can re-roll the Hit roll."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2548,10 +2556,6 @@
           "description": "This model can lead any one of these units:\n• Brotherhood Terminator Squad\n• Paladin Squad"
         },
         {
-          "name": "Warrior Strategist",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Gate of Infinity",
           "description": "With GREY KNIGHTS as your Army Faction, when your opponent's Fight phase ends you may pick some of your units on the battlefield, provided no enemy unit is within Engagement Range of any of their models and each model in them has this ability. How many depends on the battle size:\n• Incursion: 2 units at most\n• Strike Force: 3 units at most\n• Onslaught: 4 units at most\nThose units go into Strategic Reserves, and in your next Movement phase (your first turn included) each can make an ingress move."
         },
@@ -2562,6 +2566,14 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -2872,10 +2884,6 @@
           "description": "Whenever this model attacks with 1-4 wounds remaining, subtract 1 from the Hit roll."
         },
         {
-          "name": "Warrior Strategist",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Gate of Infinity",
           "description": "With GREY KNIGHTS as your Army Faction, when your opponent's Fight phase ends you may pick some of your units on the battlefield, provided no enemy unit is within Engagement Range of any of their models and each model in them has this ability. How many depends on the battle size:\n• Incursion: 2 units at most\n• Strike Force: 3 units at most\n• Onslaught: 4 units at most\nThose units go into Strategic Reserves, and in your next Movement phase (your first turn included) each can make an ingress move."
         },
@@ -2890,6 +2898,14 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -3225,6 +3241,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -3284,7 +3304,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 130
+          "points": 120
         }
       ],
       "attachTo": [
@@ -5969,7 +5989,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 205
+          "points": 195
         }
       ],
       "attachTo": []
@@ -6423,11 +6443,11 @@
         },
         {
           "models": 8,
-          "points": 385
+          "points": 370
         },
         {
           "models": 10,
-          "points": 490
+          "points": 460
         }
       ],
       "attachTo": []
@@ -7303,7 +7323,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 80
         }
       ],
       "attachTo": []
@@ -7484,7 +7504,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "attachTo": []

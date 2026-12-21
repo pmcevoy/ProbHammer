@@ -1,0 +1,42 @@
+{
+  "Hallowed Conclave": [
+    {
+      "label": "Duty Before All",
+      "ruleName": "Duty Before All",
+      "auto": true,
+      "appliesTo": {
+        "keywords": [
+          "Terminator"
+        ]
+      },
+      "waivesFallBack": true,
+      "specs": []
+    }
+  ],
+  "Sanctic Spearhead": [
+    {
+      "label": "Mailed Fist",
+      "ruleName": "Mailed Fist",
+      "phases": [
+        "shooting"
+      ],
+      "appliesTo": {
+        "keywords": [
+          "Vehicle"
+        ]
+      },
+      "specs": [
+        {
+          "side": "attack",
+          "scopeKind": "ranged",
+          "addKeywords": [
+            "Assault"
+          ],
+          "assumes": [
+            "Mailed Fist: the unit Advanced this turn (skipping its roll for +6\" Move); its ranged weapons have [ASSAULT]"
+          ]
+        }
+      ]
+    }
+  ]
+}

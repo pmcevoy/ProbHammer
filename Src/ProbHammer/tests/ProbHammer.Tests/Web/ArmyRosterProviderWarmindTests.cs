@@ -19,7 +19,7 @@ public class ArmyRosterProviderWarmindTests(WebApplicationFactory<Program> facto
         var result = provider.Build(new WarmindArmyImport(WarmindTestData.DecemberTemplarsCode));
 
         result.Roster.Units.OfType<AttachedUnit>().Should().HaveCount(3);
-        result.Roster.PointsSpent.Should().Be(1550);
+        result.Roster.PointsSpent.Should().Be(1535);
         result.Glossary.TryResolve("Faith-Fuelled Resolve").Should().NotBeNull();
         result.Glossary.TryResolve("SUSTAINED HITS 1").Should().NotBeNull();
     }

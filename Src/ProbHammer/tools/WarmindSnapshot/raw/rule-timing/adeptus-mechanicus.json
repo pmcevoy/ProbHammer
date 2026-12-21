@@ -1,0 +1,1429 @@
+{
+  "armyRules": [
+    {
+      "id": "army:doctrina imperatives",
+      "name": "Doctrina Imperatives",
+      "text": "When a battle round begins, you may choose one of the Doctrina Imperatives below. It stays active for your army until the round ends, and every one of your units with the Doctrina Imperatives ability gains the listed effects.",
+      "phase": "round-start",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "ruleId": "ar_29kq8yb8"
+    }
+  ],
+  "detachments": {
+    "Cohort Acquisitus": [
+      {
+        "id": "detachment:noospheric recon",
+        "name": "Noospheric Recon",
+        "text": "• Friendly PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/SERBERYS SULPHURHOUNDS units have RECON AUGURY.\n• Friendly RECON AUGURY units gain the following ability: Enhanced Augurs: In your Shooting phase, this unit may mark one enemy unit as analysed, provided it is visible and no more than 12\" away:\n◦ An analysed unit's detection range grows by 3\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Pteraxii"
+          ],
+          "units": [
+            "Sicarian Infiltrators",
+            "Skitarii Rangers",
+            "Serberys Raiders",
+            "Serberys Sulphurhounds"
+          ]
+        },
+        "ruleId": "dr_js348h5g"
+      }
+    ],
+    "Data-Psalm Conclave": [
+      {
+        "id": "detachment:benediction of the omnissiah",
+        "name": "Benediction of the Omnissiah",
+        "text": "When the first battle round begins, pick one of the Benedictions of the Omnissiah below; it stays active for your Cult Mechanicus units for the whole battle:\n\nPanegyric Procession:\n\nRanged attacks by your Cult Mechanicus models against units within half range improve their Armour Penetration by 1.\n\nCitation in Savagery:\n\nWhen one of your Cult Mechanicus units that made a Charge move this turn is picked to fight, melee weapons carried by its models get +1 Strength and +1 Attacks until the end of the phase.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Cult Mechanicus"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_dpwhqzbs"
+      }
+    ],
+    "Explorator Maniple": [
+      {
+        "id": "detachment:acquisition at any cost",
+        "name": "Acquisition at Any Cost",
+        "text": "At the start of your Command phase, choose an objective marker as your Acquisition objective marker until your next Command phase. Your ADEPTUS MECHANICUS models re-roll every Wound roll of 1 when their unit, or the unit they attack, is within range of it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "ruleId": "dr_cc877gyv"
+      }
+    ],
+    "Haloscreed Battle Clade": [
+      {
+        "id": "detachment:noospheric transference",
+        "name": "Noospheric Transference",
+        "text": "In your Command phase, pick one or more of your Adeptus Mechanicus units (embarked units included); the battle size sets the maximum:\n• Incursion: 1 unit\n• Strike Force: 2 units\n• Onslaught: 3 units\nThose units gain the Halo Override keyword until the start of your next Command phase. Then pick one Override ability below; until the start of your next Command phase, your Halo Override units have it:\n• Electromotive Energisation: this unit's models get +2\" Move.\n• Microactuator Bracing: this unit's models get +1 Toughness.\n• Predation Protocols: this unit may declare a charge in a turn in which it Advanced.\n• Muted Servomotors: this unit's models have Stealth.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "ruleId": "dr_qgxd4xdc"
+      }
+    ],
+    "Lords of the Forge": [
+      {
+        "id": "detachment:war form mantles",
+        "name": "War-Form Mantles",
+        "text": "Friendly TECH-PRIEST models have:\n• A 4+ invulnerable save.\n• Feel No Pain 5+.\nFriendly TECH-PRIEST models also have the following ability: Baffling Data Screed: In your Shooting phase, when this unit is picked to shoot and isn't battle-shocked, you may use this ability; roll a D6:\n◦ On a 2+, pick one enemy VEHICLE unit within 12\"; it makes a battle-shock roll at -1. A unit can't be picked for this more than once per turn.\n◦ Or: on a 2+, those ranged attacks don't stop this unit from being hidden.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Tech-Priest"
+          ]
+        },
+        "ruleId": "dr_vbp9myfh"
+      }
+    ],
+    "Luminen Auto-Choir": [
+      {
+        "id": "detachment:cyber static canticles",
+        "name": "Cyber-Static Canticles",
+        "text": "• Ranged attacks by friendly CORPUSCARII units have [LETHAL HITS].\n• A friendly FULGURITE unit heals D3 wounds once it has fought.\nYour army can include only one DATA-PSALM detachment, and this is one.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Electro-Priests"
+          ]
+        },
+        "prompt": "reminder",
+        "ruleId": "dr_jyyvrxbx"
+      }
+    ],
+    "Rad-Zone Corps": [
+      {
+        "id": "detachment:rad bombardment",
+        "name": "Rad-bombardment",
+        "text": "BOMBARDMENT\nAs the first battle round begins, your opponent chooses, unit by unit, whether each of their units inside their deployment zone stands firm or takes cover; you then roll a D6 for every such unit:\n• Standing firm: a 3+ inflicts D3 mortal wounds on it.\n• Taking cover: it is Battle-shocked, and a 5+ inflicts D3 mortal wounds on it.\n-\nFALLOUT\nAt the start of your Command phase in battle rounds two through five, every enemy unit inside your opponent's deployment zone has a D6 rolled for it: on a 3+ it suffers 1 mortal wound and must take a Battle-shock test.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "prompt": "reminder",
+        "ruleId": "dr_35hxs5hz"
+      },
+      {
+        "id": "detachment:rad bombardment:command",
+        "name": "Rad-bombardment",
+        "text": "BOMBARDMENT\nAs the first battle round begins, your opponent chooses, unit by unit, whether each of their units inside their deployment zone stands firm or takes cover; you then roll a D6 for every such unit:\n• Standing firm: a 3+ inflicts D3 mortal wounds on it.\n• Taking cover: it is Battle-shocked, and a 5+ inflicts D3 mortal wounds on it.\n-\nFALLOUT\nAt the start of your Command phase in battle rounds two through five, every enemy unit inside your opponent's deployment zone has a D6 rolled for it: on a 3+ it suffers 1 mortal wound and must take a Battle-shock test.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "prompt": "reminder",
+        "ruleId": "dr_35hxs5hz"
+      }
+    ],
+    "Purge Corps Deltic-9": [
+      {
+        "id": "detachment:imperative overload",
+        "name": "Imperative Overload",
+        "text": "As each battle round begins, you can pick one friendly PURGE CORPS DELTIC-9 unit; until that battle round ends, it has the abilities of both Doctrina Imperatives.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start"
+      }
+    ]
+  },
+  "units": {
+    "archaeopter fusilave": [
+      {
+        "id": "unit:archaeopter fusilave:bomb rack",
+        "name": "Bomb Rack",
+        "text": "At the end of your opponent's Fight phase, choose one enemy unit within 24\" of this unit (excluding Lone Operative units) that it can see, and roll six D6: that enemy unit suffers 1 mortal wound for each 4+.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Archaeopter Fusilave",
+        "ruleId": "ab_z732h7n7"
+      }
+    ],
+    "archaeopter stratoraptor": [
+      {
+        "id": "unit:archaeopter stratoraptor:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "This model's ranged attacks get +1 to the Hit roll against an enemy unit (excluding units that can Fly).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Archaeopter Stratoraptor",
+        "ruleId": "ab_6wnvqfrt"
+      }
+    ],
+    "archaeopter transvector": [
+      {
+        "id": "unit:archaeopter transvector:aerial deployment:standing",
+        "name": "Aerial Deployment",
+        "text": "This unit may perform an ingress move as early as your first Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Archaeopter Transvector",
+        "ruleId": "ab_ysc64z47"
+      }
+    ],
+    "belisarius cawl": [
+      {
+        "id": "unit:belisarius cawl:canticles of the omnissiah",
+        "name": "Canticles of the Omnissiah",
+        "text": "As your Command phase starts, pick one ability from the Canticles of the Omnissiah section; this model has it until your next Command phase starts.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Belisarius Cawl",
+        "ruleId": "ab_3zc8m7tk"
+      },
+      {
+        "id": "unit:belisarius cawl:self repair mechanisms",
+        "name": "Self-repair Mechanisms",
+        "text": "At the start of your Command phase, up to D3 lost wounds come back to this model.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Belisarius Cawl",
+        "ruleId": "ab_mc4k4dz6"
+      },
+      {
+        "id": "unit:belisarius cawl:invocation of machine vengeance",
+        "name": "Invocation of Machine Vengeance",
+        "text": "When your Command phase starts, choose one unit in your opponent's army as your Machine Vengeance target until your next Command phase starts; attacks by models in friendly Adeptus Mechanicus units against that enemy unit can have their Hit rolls re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Belisarius Cawl",
+        "ruleId": "ab_2rqm2zw2"
+      },
+      {
+        "id": "unit:belisarius cawl:mantra of discipline",
+        "name": "Mantra of Discipline",
+        "text": "This model has the BATTLELINE keyword and this ability: Binharic Courage (Aura): Each friendly ADEPTUS MECHANICUS unit within 6\" of this model adds 1 to the Objective Control characteristic of its models and adds 1 to each Battle-shock or Leadership test it takes.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Belisarius Cawl",
+        "ruleId": "ab_cx62n4yv"
+      }
+    ],
+    "corpuscarii electro priests": [
+      {
+        "id": "unit:corpuscarii electro priests:electro shock",
+        "name": "Electro-shock",
+        "text": "Once this unit has shot in your Shooting phase, pick one enemy unit (excluding Monsters and Vehicles) that one or more of those attacks hit: it is shocked until the end of your opponent's next turn. A shocked unit has its Move characteristic cut by 2\" and its Advance and Charge rolls cut by 2.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corpuscarii Electro-Priests",
+        "ruleId": "ab_vxygbh5y"
+      }
+    ],
+    "cybernetica datasmith": [
+      {
+        "id": "unit:cybernetica datasmith:battle protocols",
+        "name": "Battle Protocols",
+        "text": "While this model leads a Kastelan Robots unit at the start of the battle, that unit enters the Aegis Protocol. In your Command phase, while this model leads a Kastelan Robots unit, you can put that unit into one of the protocols below; once in a protocol, a unit stays in it until it enters a different one.\n• Protector Protocol: Kastelan Robot models in that unit add 2 to the Attacks characteristic of their ranged weapons.\n• Conqueror Protocol: Kastelan Robot models in that unit add 2 to the Attacks characteristic of their melee weapons.\n• Aegis Protocol: Kastelan Robot models in that unit have their Toughness characteristic increased by 1.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cybernetica Datasmith",
+        "ruleId": "ab_nzgsmjyj"
+      }
+    ],
+    "fulgurite electro priests": [
+      {
+        "id": "unit:fulgurite electro priests:electro infusion:defence",
+        "name": "Electro-Infusion",
+        "text": "While a Character model leads this unit, subtract 1 from the Wound roll for every attack that targets this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fulgurite Electro-Priests",
+        "ruleId": "ab_cmb2gjpb"
+      },
+      {
+        "id": "unit:fulgurite electro priests:electro infusion:defence:fight",
+        "name": "Electro-Infusion",
+        "text": "While a Character model leads this unit, subtract 1 from the Wound roll for every attack that targets this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fulgurite Electro-Priests",
+        "ruleId": "ab_cmb2gjpb"
+      }
+    ],
+    "hastarii exterminators": [
+      {
+        "id": "unit:hastarii exterminators:broad spectrum targeting augurs:standing",
+        "name": "Broad‑spectrum Targeting Augurs",
+        "text": "Attacks made by this unit's models with an eradication caster against a unit (excluding Monster and Vehicle units) gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hastarii Exterminators",
+        "ruleId": "ab_fm7kpswd"
+      },
+      {
+        "id": "unit:hastarii exterminators:broad spectrum targeting augurs:standing:fight",
+        "name": "Broad‑spectrum Targeting Augurs",
+        "text": "Attacks made by this unit's models with an eradication caster against a unit (excluding Monster and Vehicle units) gain [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hastarii Exterminators",
+        "ruleId": "ab_fm7kpswd"
+      }
+    ],
+    "hastarii fusiliers": [
+      {
+        "id": "unit:hastarii fusiliers:monocular targeting helms:standing",
+        "name": "Monocular Targeting Helms",
+        "text": "Attacks this unit makes with a neutron fusil, when targeting a Monster or Vehicle unit, have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hastarii Fusiliers",
+        "ruleId": "ab_568529sx"
+      }
+    ],
+    "ironstrider ballistarii": [
+      {
+        "id": "unit:ironstrider ballistarii:elevated strider",
+        "name": "Elevated Strider",
+        "text": "In a turn in which it Fell Back or Advanced, this unit is still eligible to shoot, and you can re-roll any Desperate Escape test taken for a model in it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ironstrider Ballistarii",
+        "ruleId": "ab_gxrn2zh2"
+      }
+    ],
+    "kastelan robots": [
+      {
+        "id": "unit:kastelan robots:repulsor grid:standing",
+        "name": "Repulsor Grid",
+        "text": "Each time an unmodified saving throw of 6 is made for a ranged attack allocated to a Kastelan Robot model from this unit, the attacking unit suffers 1 mortal wound once its attacks are done.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kastelan Robots",
+        "ruleId": "ab_7g2ggyws"
+      }
+    ],
+    "kataphron breachers": [
+      {
+        "id": "unit:kataphron breachers:breaching command:standing",
+        "name": "Breaching Command",
+        "text": "This unit's attacks can re-roll every Hit roll of 1, or the whole Hit roll while a friendly Adeptus Mechanicus Battleline unit is 6\" or less from this unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kataphron Breachers",
+        "ruleId": "ab_mjsdtqkf"
+      },
+      {
+        "id": "unit:kataphron breachers:breaching command:standing:fight",
+        "name": "Breaching Command",
+        "text": "This unit's attacks can re-roll every Hit roll of 1, or the whole Hit roll while a friendly Adeptus Mechanicus Battleline unit is 6\" or less from this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kataphron Breachers",
+        "ruleId": "ab_mjsdtqkf"
+      }
+    ],
+    "kataphron destroyers": [
+      {
+        "id": "unit:kataphron destroyers:sentinel directives:standing",
+        "name": "Sentinel Directives",
+        "text": "When this unit is the target of the Fire Overwatch Stratagem, unmodified Hit rolls of 5+ score hits while resolving it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kataphron Destroyers",
+        "ruleId": "ab_pjp85s58"
+      },
+      {
+        "id": "unit:kataphron destroyers:sentinel directives:standing:charge",
+        "name": "Sentinel Directives",
+        "text": "When this unit is the target of the Fire Overwatch Stratagem, unmodified Hit rolls of 5+ score hits while resolving it.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kataphron Destroyers",
+        "ruleId": "ab_pjp85s58"
+      }
+    ],
+    "onager dunecrawler": [
+      {
+        "id": "unit:onager dunecrawler:emanatus force field aura:standing",
+        "name": "Emanatus Force Field (Aura)",
+        "text": "Each friendly Adeptus Mechanicus Battleline model wholly within 6\" of this model has a 4+ invulnerable save against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Onager Dunecrawler",
+        "ruleId": "ab_mr88jshd"
+      },
+      {
+        "id": "unit:onager dunecrawler:scuttling walker:standing",
+        "name": "Scuttling Walker",
+        "text": "Whenever this model makes a Normal, Advance or Fall Back move, friendly Monster and Vehicle models get in its way no more than terrain does: it can move through them and through any terrain feature section no higher than 4\".",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Onager Dunecrawler",
+        "ruleId": "ab_rfhzx25z"
+      }
+    ],
+    "pteraxii skystalkers": [
+      {
+        "id": "unit:pteraxii skystalkers:ride the thermals",
+        "name": "Ride the Thermals",
+        "text": "In your Shooting phase, once this unit has shot, and provided no enemy unit is within its Engagement Range, it can make one of these moves:\n• A Normal move of up to 6\".\n• A Normal move of up to 12\", ending with every model in this unit wholly within 6\" of at least one friendly Adeptus Mechanicus Battleline unit.\nWhichever it does, this unit cannot declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pteraxii Skystalkers",
+        "ruleId": "ab_j6r42j3g"
+      }
+    ],
+    "pteraxii sterylizors": [
+      {
+        "id": "unit:pteraxii sterylizors:searing conflagration:standing",
+        "name": "Searing Conflagration",
+        "text": "A Wound roll of 1 is re-rolled for attacks by this unit's models with a phosphor torch against an enemy unit within range of an objective marker; with one or more friendly Adeptus Mechanicus Battleline units also within 6\" of this unit, the Wound roll may be re-rolled whatever it shows.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pteraxii Sterylizors",
+        "ruleId": "ab_bp9ptsc6"
+      }
+    ],
+    "secutarii hoplites": [
+      {
+        "id": "unit:secutarii hoplites:titan guard",
+        "name": "Titan Guard",
+        "text": "The Heroic Intervention Stratagem can target this unit for 0CP, even if another unit was already its target this phase. When it does, if one or more friendly Adeptus Titanicus units are on the battlefield, the resulting Charge roll is yours to re-roll.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Secutarii Hoplites",
+        "ruleId": "ab_7pqvtzx9"
+      },
+      {
+        "id": "unit:secutarii hoplites:omnispex:standing",
+        "name": "Omnispex",
+        "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Secutarii Hoplites",
+        "battlegear": "Omnispex",
+        "ruleId": "ab_h6p6j63g"
+      }
+    ],
+    "secutarii peltasts": [
+      {
+        "id": "unit:secutarii peltasts:blind barrage",
+        "name": "Blind Barrage",
+        "text": "Once this unit has fired in your Shooting phase, pick one enemy Infantry unit that one or more of those attacks hit: for as long as this unit remains on the battlefield, it is blinded until the start of your next turn. A blinded unit's models must subtract 1 from the Hit roll for every attack they make.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Secutarii Peltasts",
+        "ruleId": "ab_md2ymcc3"
+      },
+      {
+        "id": "unit:secutarii peltasts:omnispex:standing",
+        "name": "Omnispex",
+        "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Secutarii Peltasts",
+        "battlegear": "Omnispex",
+        "ruleId": "ab_h6p6j63g"
+      }
+    ],
+    "serberys raiders": [
+      {
+        "id": "unit:serberys raiders:tactica obliqua",
+        "name": "Tactica Obliqua",
+        "text": "When an enemy unit finishes a move within 8\" of this unit in your opponent's Movement phase, this unit may make one of these moves, provided no enemy unit is within its Engagement Range:\n• A Normal move of up to D6\".\n• A Normal move of up to 6\", ending with all of this unit's models wholly within 6\" of at least one friendly Adeptus Mechanicus Battleline unit.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Serberys Raiders",
+        "ruleId": "ab_mkj9f6zb"
+      }
+    ],
+    "serberys sulphurhounds": [
+      {
+        "id": "unit:serberys sulphurhounds:line breakers",
+        "name": "Line-breakers",
+        "text": "When this unit finishes a Charge move, pick one enemy unit in its Engagement Range, then roll a D6 for each of this unit's models within Engagement Range of that enemy unit. Add 2 to every roll if this unit began its Charge move within 6\" of at least one friendly Adeptus Mechanicus Battleline unit. Every 4+ deals 1 mortal wound to that enemy unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Serberys Sulphurhounds",
+        "ruleId": "ab_nm58v5bf"
+      }
+    ],
+    "servitor battleclade": [
+      {
+        "id": "unit:servitor battleclade:network override",
+        "name": "Network Override",
+        "text": "If this unit has one or more Tech-Priest models:\n• Advancing does not stop it performing an Action that turn.\n• Starting an Action does not stop it being eligible to shoot that turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Servitor Battleclade",
+        "lines": [
+          0,
+          1
+        ],
+        "ruleId": "ab_jbpxvjm2"
+      },
+      {
+        "id": "unit:servitor battleclade:network override:shooting",
+        "name": "Network Override",
+        "text": "If this unit has one or more Tech-Priest models:\n• Advancing does not stop it performing an Action that turn.\n• Starting an Action does not stop it being eligible to shoot that turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Servitor Battleclade",
+        "ruleId": "ab_jbpxvjm2"
+      }
+    ],
+    "sicarian infiltrators": [
+      {
+        "id": "unit:sicarian infiltrators:neurostatic interference aura:standing",
+        "name": "Neurostatic Interference (Aura)",
+        "text": "Any Battle-shock or Leadership test taken for an enemy unit within 6\" of this unit has 1 subtracted from it; 2 is subtracted instead while one or more friendly Adeptus Mechanicus Battleline units are within 6\" of this unit.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sicarian Infiltrators",
+        "ruleId": "ab_4rnyx4z8"
+      },
+      {
+        "id": "unit:sicarian infiltrators:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sicarian Infiltrators",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:sicarian infiltrators:voices in the code",
+        "name": "Voices in the Code",
+        "text": "At the start of the Fight phase, a Battle-shock test is taken by every enemy unit that is within Engagement Range of one or more units that have this ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Sicarian Infiltrators",
+        "ruleId": "ab_57xm76k2"
+      }
+    ],
+    "sicarian ruststalkers": [
+      {
+        "id": "unit:sicarian ruststalkers:optimised gait:standing",
+        "name": "Optimised Gait",
+        "text": "This unit adds 1 to its Advance rolls and Charge rolls, or 2 instead while it is within 6\" of one or more friendly Adeptus Mechanicus Battleline units.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sicarian Ruststalkers",
+        "ruleId": "ab_jb8rmmdb"
+      },
+      {
+        "id": "unit:sicarian ruststalkers:optimised gait:standing:charge",
+        "name": "Optimised Gait",
+        "text": "This unit adds 1 to its Advance rolls and Charge rolls, or 2 instead while it is within 6\" of one or more friendly Adeptus Mechanicus Battleline units.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sicarian Ruststalkers",
+        "ruleId": "ab_jb8rmmdb"
+      },
+      {
+        "id": "unit:sicarian ruststalkers:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sicarian Ruststalkers",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "skitarii marshal": [
+      {
+        "id": "unit:skitarii marshal:control edict:standing",
+        "name": "Control Edict",
+        "text": "While this model leads a unit, you can re-roll the Hit roll each time a model in that unit makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skitarii Marshal",
+        "ruleId": "ab_k9kghh3f"
+      },
+      {
+        "id": "unit:skitarii marshal:control edict:standing:fight",
+        "name": "Control Edict",
+        "text": "While this model leads a unit, you can re-roll the Hit roll each time a model in that unit makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skitarii Marshal",
+        "ruleId": "ab_k9kghh3f"
+      },
+      {
+        "id": "unit:skitarii marshal:servo skull uplink",
+        "name": "Servo-skull Uplink",
+        "text": "Once per battle, at the start of any phase, one Battle-shocked friendly Skitarii unit of your choice within 6\" of this model stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skitarii Marshal",
+        "ruleId": "ab_sny5tvrb",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "skitarii rangers": [
+      {
+        "id": "unit:skitarii rangers:objective scouted",
+        "name": "Objective Scouted",
+        "text": "If this unit is in range of an objective marker that you control as your Command phase ends, you keep that marker even with none of your models in range of it, and it stays yours until your opponent takes it over when a turn starts or ends.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Skitarii Rangers",
+        "ruleId": "ab_6x26wc5r"
+      },
+      {
+        "id": "unit:skitarii rangers:omnispex:standing",
+        "name": "Omnispex",
+        "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skitarii Rangers",
+        "battlegear": "Omnispex",
+        "ruleId": "ab_h6p6j63g"
+      }
+    ],
+    "skitarii vanguard": [
+      {
+        "id": "unit:skitarii vanguard:omnispex:standing",
+        "name": "Omnispex",
+        "text": "Ranged weapons carried by models in the equipped model's unit have the [IGNORES COVER] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skitarii Vanguard",
+        "battlegear": "Omnispex",
+        "ruleId": "ab_h6p6j63g"
+      }
+    ],
+    "skorpius disintegrator": [
+      {
+        "id": "unit:skorpius disintegrator:blistering salvoes:standing",
+        "name": "Blistering Salvoes",
+        "text": "Attacks made by this model with a belleros energy cannon against an Infantry unit get +1 to the Hit roll. Attacks made by this model with a ferrumite cannon against a Monster or Vehicle unit get +1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skorpius Disintegrator",
+        "ruleId": "ab_33q329d3"
+      }
+    ],
+    "skorpius dunerider": [
+      {
+        "id": "unit:skorpius dunerider:fire support",
+        "name": "Fire Support",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. For the rest of the phase, whenever a friendly unit that disembarked from this TRANSPORT during this turn makes an attack targeting that unit, it can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skorpius Dunerider",
+        "ruleId": "ab_vvmdsxc9"
+      }
+    ],
+    "sydonian dragoons with radium jezzails": [
+      {
+        "id": "unit:sydonian dragoons with radium jezzails:focused hunters:standing",
+        "name": "Focused Hunters",
+        "text": "At the start of the battle, choose one unit in your opponent's army; for the rest of the battle, you can re-roll the Hit roll each time a model in this unit makes an attack targeting that unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sydonian Dragoons with Radium Jezzails",
+        "ruleId": "ab_4hrsm8fq"
+      },
+      {
+        "id": "unit:sydonian dragoons with radium jezzails:focused hunters:standing:fight",
+        "name": "Focused Hunters",
+        "text": "At the start of the battle, choose one unit in your opponent's army; for the rest of the battle, you can re-roll the Hit roll each time a model in this unit makes an attack targeting that unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sydonian Dragoons with Radium Jezzails",
+        "ruleId": "ab_4hrsm8fq"
+      },
+      {
+        "id": "unit:sydonian dragoons with radium jezzails:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sydonian Dragoons with Radium Jezzails",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "sydonian dragoons with taser lances": [
+      {
+        "id": "unit:sydonian dragoons with taser lances:dynamic efficiency",
+        "name": "Dynamic Efficiency",
+        "text": "This unit can still declare a charge in a turn when it Advanced or Fell Back; any Desperate Escape test a model of its takes, you can re-roll.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sydonian Dragoons with Taser Lances",
+        "ruleId": "ab_h9kzjvr5"
+      },
+      {
+        "id": "unit:sydonian dragoons with taser lances:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sydonian Dragoons with Taser Lances",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "sydonian skatros": [
+      {
+        "id": "unit:sydonian skatros:dread snipers",
+        "name": "Dread Snipers",
+        "text": "After this model shoots in your Shooting phase, one enemy unit that one or more of its attacks struck takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sydonian Skatros",
+        "ruleId": "ab_n9rdfs4w"
+      },
+      {
+        "id": "unit:sydonian skatros:achillan eye:standing",
+        "name": "Achillan Eye",
+        "text": "Wound rolls can be re-rolled for this model's attacks with a radium jezzail against an Infantry unit. Wound rolls can be re-rolled for this model's attacks with a Skatros transuranic arquebus against a Monster or Vehicle unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sydonian Skatros",
+        "ruleId": "ab_4757wdps"
+      },
+      {
+        "id": "unit:sydonian skatros:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sydonian Skatros",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:sydonian skatros:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sydonian Skatros",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "tech priest dominus": [
+      {
+        "id": "unit:tech priest dominus:data spike",
+        "name": "Data-spike",
+        "text": "At the start of the Fight phase, you can roll one D6 against one enemy Vehicle unit within Engagement Range of this model's unit. On a 4+, the Vehicle unit suffers D6 mortal wounds, and its models' melee weapons have their Weapon Skill characteristic worsened by 1 until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Tech-Priest Dominus",
+        "ruleId": "ab_ygztc8rc"
+      }
+    ],
+    "tech priest enginseer": [
+      {
+        "id": "unit:tech priest enginseer:omnissiah s blessing",
+        "name": "Omnissiah's Blessing",
+        "text": "In your Command phase, pick one friendly Adeptus Mechanicus model within 3\" of this model: up to D3 of its lost wounds come back and, if it is a Vehicle model, it has the Feel No Pain 5+ ability until the start of your next Command phase. No model can be picked for this ability more than once per Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tech-Priest Enginseer",
+        "ruleId": "ab_83nzsy2m"
+      }
+    ],
+    "tech priest manipulus": [
+      {
+        "id": "unit:tech priest manipulus:galvanic field:standing",
+        "name": "Galvanic Field",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tech-Priest Manipulus",
+        "ruleId": "ab_vt5q8k4c"
+      },
+      {
+        "id": "unit:tech priest manipulus:galvanic field:standing:fight",
+        "name": "Galvanic Field",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tech-Priest Manipulus",
+        "ruleId": "ab_vt5q8k4c"
+      },
+      {
+        "id": "unit:tech priest manipulus:defend the divine work",
+        "name": "Defend the Divine Work",
+        "text": "Once per battle, at the start of any phase, this ability can be used. If it is, every model in this model's unit has a 4+ invulnerable save until the end of the phase.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Tech-Priest Manipulus",
+        "ruleId": "ab_by3nw9mm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:tech priest manipulus:defend the divine work:movement",
+        "name": "Defend the Divine Work",
+        "text": "Once per battle, at the start of any phase, this ability can be used. If it is, every model in this model's unit has a 4+ invulnerable save until the end of the phase.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Tech-Priest Manipulus",
+        "ruleId": "ab_by3nw9mm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:tech priest manipulus:defend the divine work:shooting",
+        "name": "Defend the Divine Work",
+        "text": "Once per battle, at the start of any phase, this ability can be used. If it is, every model in this model's unit has a 4+ invulnerable save until the end of the phase.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Tech-Priest Manipulus",
+        "ruleId": "ab_by3nw9mm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:tech priest manipulus:defend the divine work:charge",
+        "name": "Defend the Divine Work",
+        "text": "Once per battle, at the start of any phase, this ability can be used. If it is, every model in this model's unit has a 4+ invulnerable save until the end of the phase.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Tech-Priest Manipulus",
+        "ruleId": "ab_by3nw9mm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:tech priest manipulus:defend the divine work:fight",
+        "name": "Defend the Divine Work",
+        "text": "Once per battle, at the start of any phase, this ability can be used. If it is, every model in this model's unit has a 4+ invulnerable save until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Tech-Priest Manipulus",
+        "ruleId": "ab_by3nw9mm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "technoarcheologist": [
+      {
+        "id": "unit:technoarcheologist:cogitative instincts",
+        "name": "Cogitative Instincts",
+        "text": "Enemy Reinforcements arriving on the battlefield must be set up more than 12\" horizontally away from this model.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Technoarcheologist",
+        "ruleId": "ab_5hh53g55"
+      }
+    ],
+    "terrax pattern termite": [
+      {
+        "id": "unit:terrax pattern termite:termite assault",
+        "name": "Termite Assault",
+        "text": "This model begins the battle in Reserves, and neither it nor any unit embarked within it counts against a limit on how many Reserves units an army may start the battle with. Whatever the mission rules say, it may arrive in the Reinforcements step of your first Movement phase, your second or your third. Units embarked within it may disembark once it is on the battlefield; if they do, they are set up more than 9\" from all enemy models.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Terrax-Pattern Termite",
+        "ruleId": "ab_rs8ds5wv"
+      }
+    ],
+    "thulia ghuld": [
+      {
+        "id": "unit:thulia ghuld:secutor of olympus",
+        "name": "Secutor of Olympus",
+        "text": "At the start of your Shooting phase, one enemy Vehicle unit of your choice within 12\" of this model has one D6 rolled against it: a 2+ means it suffers D3+1 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Thulia Ghuld",
+        "ruleId": "ab_s3w6tsr7"
+      },
+      {
+        "id": "unit:thulia ghuld:rod of the war forge",
+        "name": "Rod of the War Forge",
+        "text": "During your Command phase, this model takes one ability of your choice from the Icon of War list that follows, keeping it until your next Command phase starts.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Thulia Ghuld",
+        "ruleId": "ab_8v99r94b"
+      },
+      {
+        "id": "unit:thulia ghuld:fanatical devotion",
+        "name": "Fanatical Devotion",
+        "text": "Choose a friendly Skitarii or THULIA GHULD unit 6\" or less from this model. Until your next Command phase starts, an Advance no longer stops that unit from shooting or declaring a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Thulia Ghuld",
+        "ruleId": "ab_76k38zp4"
+      },
+      {
+        "id": "unit:thulia ghuld:adaptive tactics",
+        "name": "Adaptive Tactics",
+        "text": "Choose a friendly Skitarii or THULIA GHULD unit 6\" or less from this model. Until your next Command phase starts, a Fall Back move no longer stops that unit from shooting or declaring a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Thulia Ghuld",
+        "ruleId": "ab_yp43kqwc"
+      }
+    ],
+    "manipulus skand": [
+      {
+        "id": "unit:manipulus skand:defend the divine work once per battle per unit",
+        "name": "Defend the Divine Work (Once per battle, per unit)",
+        "text": "Use this ability as a phase begins to give this unit a 4+ InSv for the rest of that phase.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Manipulus Skand"
+      },
+      {
+        "id": "unit:manipulus skand:defend the divine work once per battle per unit:movement",
+        "name": "Defend the Divine Work (Once per battle, per unit)",
+        "text": "Use this ability as a phase begins to give this unit a 4+ InSv for the rest of that phase.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Manipulus Skand"
+      },
+      {
+        "id": "unit:manipulus skand:defend the divine work once per battle per unit:shooting",
+        "name": "Defend the Divine Work (Once per battle, per unit)",
+        "text": "Use this ability as a phase begins to give this unit a 4+ InSv for the rest of that phase.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Manipulus Skand"
+      },
+      {
+        "id": "unit:manipulus skand:defend the divine work once per battle per unit:charge",
+        "name": "Defend the Divine Work (Once per battle, per unit)",
+        "text": "Use this ability as a phase begins to give this unit a 4+ InSv for the rest of that phase.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Manipulus Skand"
+      },
+      {
+        "id": "unit:manipulus skand:defend the divine work once per battle per unit:fight",
+        "name": "Defend the Divine Work (Once per battle, per unit)",
+        "text": "Use this ability as a phase begins to give this unit a 4+ InSv for the rest of that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Manipulus Skand"
+      },
+      {
+        "id": "unit:manipulus skand:mechanical guidance once per turn per unit:standing",
+        "name": "Mechanical Guidance (Once per turn, per unit)",
+        "text": "Use this ability as a friendly PURGE CORPS DELTIC-9 unit is chosen to attack, if this model can see it or is within 12\" of it: that unit can re-roll its wound rolls for those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Manipulus Skand"
+      },
+      {
+        "id": "unit:manipulus skand:mechanical guidance once per turn per unit:standing:fight",
+        "name": "Mechanical Guidance (Once per turn, per unit)",
+        "text": "Use this ability as a friendly PURGE CORPS DELTIC-9 unit is chosen to attack, if this model can see it or is within 12\" of it: that unit can re-roll its wound rolls for those attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Manipulus Skand"
+      }
+    ],
+    "purge corps serberys sulphurhounds": [
+      {
+        "id": "unit:purge corps serberys sulphurhounds:pinning fire",
+        "name": "Pinning Fire",
+        "text": "After this unit has shot in your Shooting phase, you can pick one enemy unit those attacks hit; it is pinned until your next turn starts:\n• A pinned unit has -2\" M and -2 to its charge rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Purge Corps Serberys Sulphurhounds"
+      }
+    ],
+    "purge corps skitarii vanguard": [
+      {
+        "id": "unit:purge corps skitarii vanguard:omnispex:standing",
+        "name": "Omnispex",
+        "text": "Ranged attacks by this unit have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Purge Corps Skitarii Vanguard"
+      }
+    ]
+  },
+  "enhancements": {
+    "arch negator": [
+      {
+        "id": "enhancement:arch negator:standing",
+        "name": "Arch-negator",
+        "text": "Ranged weapons carried by the equipped model gain [ANTI-VEHICLE 4+].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Arch-negator",
+        "ruleId": "en_ghyqxsk6"
+      }
+    ],
+    "lord of machines": [
+      {
+        "id": "enhancement:lord of machines",
+        "name": "Lord of Machines",
+        "text": "Once per turn, at the start of your opponent's Shooting phase, pick an enemy Vehicle no more than 12\" away to take a Leadership test: on a pass, its attacks suffer -1 to Hit, and on a fail, it can't shoot this phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Lord of Machines",
+        "ruleId": "en_8bg3bs8x",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "data blessed autosermon": [
+      {
+        "id": "enhancement:data blessed autosermon",
+        "name": "Data-blessed Autosermon",
+        "text": "Once per battle, at the start of your Command phase, you may activate your other Benediction of the Omnissiah, passed over when the battle began, so that both stay active until you reach your next Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Data-blessed Autosermon",
+        "ruleId": "en_xw3gqfn7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "mantle of the gnosticarch": [
+      {
+        "id": "enhancement:mantle of the gnosticarch:standing",
+        "name": "Mantle of the Gnosticarch",
+        "text": "Attacks allocated to the equipped model have their Damage changed to 1.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Mantle of the Gnosticarch",
+        "ruleId": "en_pyfqcxwb"
+      },
+      {
+        "id": "enhancement:mantle of the gnosticarch:standing:fight",
+        "name": "Mantle of the Gnosticarch",
+        "text": "Attacks allocated to the equipped model have their Damage changed to 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Mantle of the Gnosticarch",
+        "ruleId": "en_pyfqcxwb"
+      }
+    ],
+    "mechanicus locum": [
+      {
+        "id": "enhancement:mechanicus locum:standing",
+        "name": "Mechanicus Locum",
+        "text": "The equipped model's Leadership is 6+. Once per battle, at the start of any phase, one Battle-shocked friendly Cult Mechanicus unit within 12\" of it stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Mechanicus Locum",
+        "ruleId": "en_b662p7jh",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:mechanicus locum:standing:movement",
+        "name": "Mechanicus Locum",
+        "text": "The equipped model's Leadership is 6+. Once per battle, at the start of any phase, one Battle-shocked friendly Cult Mechanicus unit within 12\" of it stops being Battle-shocked.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Mechanicus Locum",
+        "ruleId": "en_b662p7jh",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:mechanicus locum:standing:shooting",
+        "name": "Mechanicus Locum",
+        "text": "The equipped model's Leadership is 6+. Once per battle, at the start of any phase, one Battle-shocked friendly Cult Mechanicus unit within 12\" of it stops being Battle-shocked.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Mechanicus Locum",
+        "ruleId": "en_b662p7jh",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:mechanicus locum:standing:charge",
+        "name": "Mechanicus Locum",
+        "text": "The equipped model's Leadership is 6+. Once per battle, at the start of any phase, one Battle-shocked friendly Cult Mechanicus unit within 12\" of it stops being Battle-shocked.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Mechanicus Locum",
+        "ruleId": "en_b662p7jh",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:mechanicus locum:standing:fight",
+        "name": "Mechanicus Locum",
+        "text": "The equipped model's Leadership is 6+. Once per battle, at the start of any phase, one Battle-shocked friendly Cult Mechanicus unit within 12\" of it stops being Battle-shocked.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Mechanicus Locum",
+        "ruleId": "en_b662p7jh",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "temporcopia": [
+      {
+        "id": "enhancement:temporcopia",
+        "name": "Temporcopia",
+        "text": "The equipped model's unit has Fights First.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Temporcopia",
+        "ruleId": "en_9yrdqbdn"
+      }
+    ],
+    "belicosa class capacitor vanes": [
+      {
+        "id": "enhancement:belicosa class capacitor vanes:standing",
+        "name": "Belicosa-class Capacitor Vanes",
+        "text": "Ranged weapons carried by the equipped model's unit get +6\" Range and +1 Strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Belicosa-class Capacitor Vanes",
+        "ruleId": "en_nj6kqwg3"
+      }
+    ],
+    "omnissiah s fury": [
+      {
+        "id": "enhancement:omnissiah s fury:standing",
+        "name": "Omnissiah's Fury",
+        "text": "The equipped model's melee weapons get +2 Attacks and improve their Armour Penetration and Damage by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Omnissiah's Fury",
+        "ruleId": "en_jjnkww9m"
+      }
+    ],
+    "inloaded lethality": [
+      {
+        "id": "enhancement:inloaded lethality:standing",
+        "name": "Inloaded Lethality",
+        "text": "The equipped model's melee weapons get +3 Attacks and +1 Damage.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Inloaded Lethality",
+        "ruleId": "en_ts58sp6h"
+      }
+    ],
+    "sanctified ordnance": [
+      {
+        "id": "enhancement:sanctified ordnance:standing",
+        "name": "Sanctified Ordnance",
+        "text": "Ranged weapons carried by the equipped model's unit get +6\" Range, and Hazardous tests taken for the unit can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Sanctified Ordnance",
+        "ruleId": "en_fxz4vpn4"
+      }
+    ],
+    "tl 4 9": [
+      {
+        "id": "enhancement:tl 4 9:standing",
+        "name": "TL-4ø9",
+        "text": "The TL-4ø9 is added to the equipped model's wargear: a ranged weapon with [DEVASTATING WOUNDS] and [HAZARDOUS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "TL-4ø9",
+        "ruleId": "en_p7shyxxh"
+      }
+    ],
+    "autoclavic denunciation": [
+      {
+        "id": "enhancement:autoclavic denunciation:standing",
+        "name": "Autoclavic Denunciation",
+        "text": "Ranged weapons carried by the equipped model have [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Autoclavic Denunciation",
+        "ruleId": "en_wckxntfn"
+      }
+    ],
+    "peerless eradicator": [
+      {
+        "id": "enhancement:peerless eradicator:standing",
+        "name": "Peerless Eradicator",
+        "text": "While the equipped model leads a unit, ranged weapons carried by its models gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Peerless Eradicator",
+        "ruleId": "en_xj7dg5v8"
+      }
+    ],
+    "battle sphere uplink": [
+      {
+        "id": "enhancement:battle sphere uplink",
+        "name": "Battle-sphere Uplink",
+        "text": "After shooting in your Shooting phase, the equipped model's unit may make a Normal move of up to 6\" so long as it isn't in Engagement Range at the time, and then can't charge this turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Battle-sphere Uplink",
+        "ruleId": "en_gfyzx98f"
+      }
+    ],
+    "cantic thrallnet": [
+      {
+        "id": "enhancement:cantic thrallnet",
+        "name": "Cantic Thrallnet",
+        "text": "At the start of each battle round, pick a friendly Skitarii unit within 12\": the Conqueror and the Protector Imperatives are both active for it until the next round.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Cantic Thrallnet",
+        "ruleId": "en_hdycyzj6"
+      }
+    ],
+    "veiled hunter": [
+      {
+        "id": "enhancement:veiled hunter",
+        "name": "Veiled Hunter",
+        "text": "Once both players have deployed, pick up to three Skitarii Infantry units and set them up again (they can go into Strategic Reserves even beyond the usual limit).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Veiled Hunter",
+        "ruleId": "en_pr5hvm8b"
+      }
+    ],
+    "miniaturised autosimulacra": [
+      {
+        "id": "enhancement:miniaturised autosimulacra",
+        "name": "Miniaturised Autosimulacra",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the PURGE CORPS DELTIC-9 keyword, and it regains D3+2 lost wounds.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Miniaturised Autosimulacra"
+      },
+      {
+        "id": "enhancement:miniaturised autosimulacra:movement",
+        "name": "Miniaturised Autosimulacra",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the PURGE CORPS DELTIC-9 keyword, and it regains D3+2 lost wounds.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Miniaturised Autosimulacra"
+      },
+      {
+        "id": "enhancement:miniaturised autosimulacra:shooting",
+        "name": "Miniaturised Autosimulacra",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the PURGE CORPS DELTIC-9 keyword, and it regains D3+2 lost wounds.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Miniaturised Autosimulacra"
+      },
+      {
+        "id": "enhancement:miniaturised autosimulacra:charge",
+        "name": "Miniaturised Autosimulacra",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the PURGE CORPS DELTIC-9 keyword, and it regains D3+2 lost wounds.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Miniaturised Autosimulacra"
+      },
+      {
+        "id": "enhancement:miniaturised autosimulacra:fight",
+        "name": "Miniaturised Autosimulacra",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the PURGE CORPS DELTIC-9 keyword, and it regains D3+2 lost wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Miniaturised Autosimulacra"
+      }
+    ],
+    "empowered mechanisms": [
+      {
+        "id": "enhancement:empowered mechanisms",
+        "name": "Empowered Mechanisms",
+        "text": "• Ranged attacks made by this unit gain [ANTI-INFANTRY 4+].\n• When rolling to find a weapon's A, this unit can re-roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Empowered Mechanisms"
+      }
+    ]
+  }
+}

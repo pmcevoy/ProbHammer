@@ -1,0 +1,992 @@
+{
+  "armyRules": [],
+  "detachments": {
+    "Freeblade Company": [
+      {
+        "id": "detachment:knights of legend",
+        "name": "Knights of Legend",
+        "text": "Your Imperial Knights models have Feel No Pain 6+, and each of them regains 1 lost wound at the start of your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "excludeKeywords": [
+            "Adeptus Titanicus"
+          ]
+        },
+        "prompt": "reminder",
+        "ruleId": "dr_sbdznckk"
+      }
+    ],
+    "Gate Warden Lance": [
+      {
+        "id": "detachment:dauntless defenders",
+        "name": "Dauntless Defenders",
+        "text": "When the first battle round starts, choose two objective markers as your foundations and put a circular 40mm foundation marker on each. The line between both foundation markers (any part of one to any part of the other) is your defensive line; a unit is on it while that line crosses any part of a base (or hull, for a model without a base) of one of its models.\n\nAn Imperial Knights unit from your army on your defensive line has this ability:\n\nAgainst the Horde: When a model in this unit attacks a visible enemy unit, any or all modifiers to the Hit roll can be ignored, and the weapons of models in this unit have [SUSTAINED HITS 1].\n\nIf one of your foundations leaves the battlefield (removed by a Primary Mission rule, say), choose a replacement objective marker as soon as it goes.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "excludeKeywords": [
+            "Adeptus Titanicus"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_w48s6n6m"
+      }
+    ],
+    "Questor Forgepact": [
+      {
+        "id": "detachment:cogbound alliance",
+        "name": "Cogbound Alliance",
+        "text": "Every friendly IMPERIAL KNIGHTS model has this ability:\n\nAssisted Targeting (Aura): A friendly ADEPTUS MECHANICUS unit within 6\" of this model makes its ranged attacks with +1 Ballistic Skill and [HEAVY].\n\nEvery friendly TECH-PRIEST model has this ability:\n\nSacristan Pledge: Once per Command phase of yours, this model may pick one friendly IMPERIAL KNIGHTS model within 3\" that no Sacristan Pledge has picked this phase; that model heals D3 wounds.\n\nMechanicus Allies: VANGUARD, RANGERS, MARSHAL, TECH-PRIEST MANIPULUS and TECH-PRIEST DOMINUS units may be included in your army, to a combined points value of at most 500.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Tech-Priest"
+          ]
+        },
+        "prompt": "reminder",
+        "lines": [
+          4,
+          6
+        ],
+        "ruleId": "dr_7sg3nwcb"
+      }
+    ],
+    "Questoris Companions": [
+      {
+        "id": "detachment:heroes of legend",
+        "name": "Heroes of Legend",
+        "text": "At the start of your turn, if your current Oath is fulfilled, determine a new Oath, but never with a Deed or Quality you've already used (a random roll that duplicates one is swapped for an unused choice instead). If every Deed and Quality has been used, no further Oath is determined.\n\nQualities from fulfilled Oaths keep applying to all your models with the Code Chivalric ability. Completing the Deed of an additional Oath grants 1CP instead, however its Deed or Quality was chosen.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "prompt": "choice",
+        "ruleId": "dr_nvbdz663"
+      }
+    ],
+    "Spearhead-At-Arms": [
+      {
+        "id": "detachment:knightly teachings",
+        "name": "Knightly Teachings",
+        "text": "When one of your models uses its Bondsman ability, if no other model of yours has used that Bondsman ability this turn, you may pick up to three friendly Armiger models (rather than one) within 12\", or within 15\" while your army is Honoured (models already affected by a Bondsman ability still can't be picked). They're affected by that Bondsman ability until the start of your next Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Armiger"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_xbbvb8p2"
+      }
+    ]
+  },
+  "units": {
+    "acastus knight asterius": [
+      {
+        "id": "unit:acastus knight asterius:sunderer of fortresses:standing",
+        "name": "Sunderer of Fortresses",
+        "text": "Each time this model makes an attack targeting a Vehicle, improve the Strength and Damage characteristics of that attack by 1; against a Fortification, improve them by 2 instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Acastus Knight Asterius",
+        "ruleId": "ab_58ch2d9z"
+      },
+      {
+        "id": "unit:acastus knight asterius:sunderer of fortresses:standing:fight",
+        "name": "Sunderer of Fortresses",
+        "text": "Each time this model makes an attack targeting a Vehicle, improve the Strength and Damage characteristics of that attack by 1; against a Fortification, improve them by 2 instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Acastus Knight Asterius",
+        "ruleId": "ab_58ch2d9z"
+      },
+      {
+        "id": "unit:acastus knight asterius:conversion:standing",
+        "name": "Conversion",
+        "text": "Each time this weapon targets a unit more than 24\" from the equipped model, an unmodified successful Hit roll of 4+ counts as a Critical Hit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Acastus Knight Asterius",
+        "ruleId": "ab_ks2qggdf"
+      }
+    ],
+    "acastus knight porphyrion": [
+      {
+        "id": "unit:acastus knight porphyrion:bastion of firepower:standing",
+        "name": "Bastion of Firepower",
+        "text": "Whenever this model Remains Stationary, ranged weapons equipped by it have the [LETHAL HITS] ability until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Acastus Knight Porphyrion",
+        "ruleId": "ab_mmnbbs6y"
+      }
+    ],
+    "armiger helverin": [
+      {
+        "id": "unit:armiger helverin:suppression protocols",
+        "name": "Suppression Protocols",
+        "text": "In your Shooting phase, when this model has finished shooting, choose one enemy unit (excluding Monsters and Vehicles) that its Armiger autocannon hit. It is suppressed until the start of your next turn. A suppressed unit subtracts 1 from the Hit roll of each attack its models make.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Armiger Helverin",
+        "ruleId": "ab_c32tg89n"
+      }
+    ],
+    "armiger moirax": [
+      {
+        "id": "unit:armiger moirax:protection protocols",
+        "name": "Protection Protocols",
+        "text": "The Heroic Intervention Stratagem can target this unit regardless of any other uses of it this phase. When it does:\n• That use costs 1CP less.\n• That use doesn't stop other units being targeted with it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Armiger Moirax",
+        "ruleId": "ab_fhb9cm3v"
+      },
+      {
+        "id": "unit:armiger moirax:conversion:standing",
+        "name": "Conversion",
+        "text": "An unmodified Hit roll of 4+ counts as a Critical Hit each time this weapon attacks an enemy unit more than 12\" away.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Armiger Moirax",
+        "ruleId": "ab_4pggkbrx"
+      }
+    ],
+    "armiger warglaive": [
+      {
+        "id": "unit:armiger warglaive:impetuous glory:standing",
+        "name": "Impetuous Glory",
+        "text": "Whenever this model makes a Charge move, until the end of the turn, its reaper chain-cleaver - strike profile adds 1 to its Attacks characteristic and its reaper chain-cleaver - sweep profile adds 2 to it.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Armiger Warglaive",
+        "ruleId": "ab_hnmhsmhk"
+      }
+    ],
+    "canis rex": [
+      {
+        "id": "unit:canis rex:chainbreaker",
+        "name": "Chainbreaker",
+        "text": "Once per battle, at the start of any phase, you can choose one friendly Imperium unit within 12\" of this model that is Battle-shocked: it stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canis Rex",
+        "ruleId": "ab_gdybpfgp",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:canis rex:using sir hekhtur:standing",
+        "name": "Using Sir Hekhtur",
+        "text": "When the Canis Rex model is destroyed, Sir Hekhtur makes an Emergency Disembarkation, as a model leaving a destroyed Transport would. Of your Stratagems, only Core Stratagems can target Sir Hekhtur. Canis Rex does not count as destroyed, or as having left the battlefield, until Sir Hekhtur is destroyed as well.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canis Rex",
+        "ruleId": "ab_8vtpg9n9"
+      },
+      {
+        "id": "unit:canis rex:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canis Rex",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canis rex:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canis Rex",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canis rex:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canis Rex",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canis rex:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canis Rex",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:canis rex:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canis Rex",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "cerastus knight acheron": [
+      {
+        "id": "unit:cerastus knight acheron:searing flames",
+        "name": "Searing Flames",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit that an Acheron flame cannon hit with one or more of those shots: until the end of the phase, it cannot have the Benefit of Cover.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerastus Knight Acheron",
+        "ruleId": "ab_dk82szsy"
+      },
+      {
+        "id": "unit:cerastus knight acheron:acheron s duty bondsman",
+        "name": "Acheron's Duty (Bondsman)",
+        "text": "As the Fight phase starts, a model under this ability's effect makes every enemy unit with one or more units with this ability within its Engagement Range face a Battle-shock test, with 1 subtracted from the result.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Cerastus Knight Acheron",
+        "prompt": "reminder",
+        "ruleId": "ab_ftygkf4w"
+      }
+    ],
+    "cerastus knight atrapos": [
+      {
+        "id": "unit:cerastus knight atrapos:macro extinction protocols:standing",
+        "name": "Macro-extinction Protocols",
+        "text": "Against a MONSTER or VEHICLE target, this model's attacks get +1 to the Hit roll, and if that target is TITANIC or TOWERING, they get +1 to the Wound roll as well.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerastus Knight Atrapos",
+        "ruleId": "ab_kgyxtq7z"
+      },
+      {
+        "id": "unit:cerastus knight atrapos:macro extinction protocols:standing:fight",
+        "name": "Macro-extinction Protocols",
+        "text": "Against a MONSTER or VEHICLE target, this model's attacks get +1 to the Hit roll, and if that target is TITANIC or TOWERING, they get +1 to the Wound roll as well.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Cerastus Knight Atrapos",
+        "ruleId": "ab_kgyxtq7z"
+      },
+      {
+        "id": "unit:cerastus knight atrapos:atrapos duty bondsman:standing",
+        "name": "Atrapos' Duty (Bondsman)",
+        "text": "A model affected by this ability may re-roll the Hit roll and the Wound roll of its attacks against a Titanic or Towering model.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerastus Knight Atrapos",
+        "ruleId": "ab_t5x2nk8k"
+      },
+      {
+        "id": "unit:cerastus knight atrapos:atrapos duty bondsman:standing:fight",
+        "name": "Atrapos' Duty (Bondsman)",
+        "text": "A model affected by this ability may re-roll the Hit roll and the Wound roll of its attacks against a Titanic or Towering model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Cerastus Knight Atrapos",
+        "ruleId": "ab_t5x2nk8k"
+      }
+    ],
+    "cerastus knight castigator": [
+      {
+        "id": "unit:cerastus knight castigator:storm of bolts",
+        "name": "Storm of Bolts",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit (excluding Monsters and Vehicles) that one or more of its shots hit: that enemy unit is suppressed until the start of your next turn, for as long as this model is on the battlefield. A suppressed unit's models subtract 1 from the Hit roll of each attack they make.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerastus Knight Castigator",
+        "ruleId": "ab_mngjsgsd"
+      },
+      {
+        "id": "unit:cerastus knight castigator:castigator s duty bondsman:standing",
+        "name": "Castigator's Duty (Bondsman)",
+        "text": "Every model affected by this ability has ranged weapons with [SUSTAINED HITS 1] and 1 better Armour Penetration.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerastus Knight Castigator",
+        "ruleId": "ab_2zyh8q6b"
+      }
+    ],
+    "cerastus knight lancer": [
+      {
+        "id": "unit:cerastus knight lancer:shock charge:standing",
+        "name": "Shock Charge",
+        "text": "You can use the Tank Shock Stratagem for 0CP on this model, and that is allowed even when that Stratagem has been used on another unit this phase already.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerastus Knight Lancer",
+        "ruleId": "ab_7ng5tpv9"
+      },
+      {
+        "id": "unit:cerastus knight lancer:lancer s duty bondsman:standing",
+        "name": "Lancer's Duty (Bondsman)",
+        "text": "Advancing does not stop a model affected by this ability declaring a charge that turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerastus Knight Lancer",
+        "ruleId": "ab_w43q7cdq"
+      },
+      {
+        "id": "unit:cerastus knight lancer:lancer s duty bondsman:standing:charge",
+        "name": "Lancer's Duty (Bondsman)",
+        "text": "Advancing does not stop a model affected by this ability declaring a charge that turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerastus Knight Lancer",
+        "ruleId": "ab_w43q7cdq"
+      }
+    ],
+    "knight castellan": [
+      {
+        "id": "unit:knight castellan:titan hunter",
+        "name": "Titan Hunter",
+        "text": "Each time this model makes a ranged attack that is allocated to a Vehicle or Monster model, that attack's Damage roll can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Castellan",
+        "ruleId": "ab_xgtm8856"
+      }
+    ],
+    "knight crusader": [
+      {
+        "id": "unit:knight crusader:punishing salvoes:standing",
+        "name": "Punishing Salvoes",
+        "text": "In your Movement phase, if this model Remains Stationary, ranged weapons equipped by it have the [SUSTAINED HITS 1] ability until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Crusader",
+        "ruleId": "ab_n6ths3hg"
+      },
+      {
+        "id": "unit:knight crusader:crusader s duty bondsman:standing",
+        "name": "Crusader's Duty (Bondsman)",
+        "text": "Ranged attacks by a model affected by this ability add 1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Crusader",
+        "ruleId": "ab_m8w4wfqy"
+      }
+    ],
+    "knight defender": [
+      {
+        "id": "unit:knight defender:selfless protector:standing",
+        "name": "Selfless Protector",
+        "text": "Each time this Knight Defender model is what keeps an Imperial Knights model from your army from being fully visible to all the models of an attacking unit, that model gets a 4+ invulnerable save and the Benefit of Cover against the ranged attack allocated to it.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Knight Defender",
+        "ruleId": "ab_cg937hcz"
+      },
+      {
+        "id": "unit:knight defender:conversion:standing",
+        "name": "Conversion",
+        "text": "Each time this weapon targets a unit more than 18\" from the equipped model, an unmodified successful Hit roll of 4+ counts as a Critical Hit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Defender",
+        "ruleId": "ab_m8m9bwtm"
+      },
+      {
+        "id": "unit:knight defender:defender s duty bondsman:defence",
+        "name": "Defender's Duty (Bondsman)",
+        "text": "Whenever an attack is allocated to a model affected by this ability, subtract 1 from the Damage characteristic of that attack.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Knight Defender",
+        "ruleId": "ab_9tjnsnjs"
+      },
+      {
+        "id": "unit:knight defender:defender s duty bondsman:defence:fight",
+        "name": "Defender's Duty (Bondsman)",
+        "text": "Whenever an attack is allocated to a model affected by this ability, subtract 1 from the Damage characteristic of that attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Defender",
+        "ruleId": "ab_9tjnsnjs"
+      }
+    ],
+    "knight destrier": [
+      {
+        "id": "unit:knight destrier:thundercharge:standing",
+        "name": "Thundercharge",
+        "text": "While this model has both a bellatus reaper chainsword and a thundershock spear, its melee weapons add 2 to their Attacks characteristic.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Destrier",
+        "ruleId": "ab_pf5yyjwz"
+      },
+      {
+        "id": "unit:knight destrier:ram jets",
+        "name": "Ram Jets",
+        "text": "Whenever this unit is picked to make a Normal or an Advance move, this model's Move characteristic goes up by D3\" until the end of the phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Destrier",
+        "ruleId": "ab_2n83jmjv"
+      },
+      {
+        "id": "unit:knight destrier:saturation fire:standing",
+        "name": "Saturation Fire",
+        "text": "This model's ranged attacks have [IGNORES COVER] against any unit within range of one or more objective markers.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Destrier",
+        "ruleId": "ab_xh5hy4yq"
+      }
+    ],
+    "knight errant": [
+      {
+        "id": "unit:knight errant:aggressive assault:standing",
+        "name": "Aggressive Assault",
+        "text": "Each time this model makes a ranged attack targeting the closest eligible target, add 1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Errant",
+        "ruleId": "ab_g9t47g4b"
+      },
+      {
+        "id": "unit:knight errant:errant s duty bondsman:standing",
+        "name": "Errant's Duty (Bondsman)",
+        "text": "A model affected by this ability may re-roll its Advance rolls, and its ranged weapons have [ASSAULT].",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Errant",
+        "ruleId": "ab_dqbbrd6d"
+      },
+      {
+        "id": "unit:knight errant:errant s duty bondsman:standing:shooting",
+        "name": "Errant's Duty (Bondsman)",
+        "text": "A model affected by this ability may re-roll its Advance rolls, and its ranged weapons have [ASSAULT].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Errant",
+        "ruleId": "ab_dqbbrd6d"
+      }
+    ],
+    "knight gallant": [
+      {
+        "id": "unit:knight gallant:martial pride:standing",
+        "name": "Martial Pride",
+        "text": "Whenever this unit Consolidates, its models can move 3\" further, so long as the unit's move can end within Engagement Range of one or more enemy units.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Gallant",
+        "ruleId": "ab_g7jkyh2g"
+      },
+      {
+        "id": "unit:knight gallant:gallant s duty bondsman",
+        "name": "Gallant's Duty (Bondsman)",
+        "text": "A model affected by this ability may re-roll its Charge rolls and the Hit rolls of its melee attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Gallant",
+        "ruleId": "ab_kgpf667f"
+      }
+    ],
+    "knight paladin": [
+      {
+        "id": "unit:knight paladin:seasoned noble:standing",
+        "name": "Seasoned Noble",
+        "text": "Ranged attacks made by this model against the closest eligible target improve their Armour Penetration by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Paladin",
+        "ruleId": "ab_73mt24jf"
+      },
+      {
+        "id": "unit:knight paladin:paladin s duty bondsman:standing",
+        "name": "Paladin's Duty (Bondsman)",
+        "text": "The weapons of a model affected by this ability have [LETHAL HITS], and its melee weapons have [LANCE] as well.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Paladin",
+        "ruleId": "ab_kxt62hvc"
+      }
+    ],
+    "knight preceptor": [
+      {
+        "id": "unit:knight preceptor:exemplar of the code:standing",
+        "name": "Exemplar of the Code",
+        "text": "At the start of the battle, this model marks one unit from your opponent's army as its quarry, and whenever that quarry is destroyed, you can mark another in its place. Whenever this model attacks its quarry, you can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Preceptor",
+        "ruleId": "ab_jxn55bcn"
+      },
+      {
+        "id": "unit:knight preceptor:exemplar of the code:standing:fight",
+        "name": "Exemplar of the Code",
+        "text": "At the start of the battle, this model marks one unit from your opponent's army as its quarry, and whenever that quarry is destroyed, you can mark another in its place. Whenever this model attacks its quarry, you can re-roll the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Preceptor",
+        "ruleId": "ab_jxn55bcn"
+      }
+    ],
+    "knight valiant": [
+      {
+        "id": "unit:knight valiant:thundershock",
+        "name": "Thundershock",
+        "text": "In your Shooting phase, each time you choose a target for the thundercoil harpoon of this model, roll one D6 each for the target unit and the other enemy units within 6\" of it: on a 4+, arcing energies strike the unit rolled for. When this model has finished making its attacks against the target unit, every unit arcing energies struck suffers D3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Valiant",
+        "ruleId": "ab_thz48d3m"
+      }
+    ],
+    "knight warden": [
+      {
+        "id": "unit:knight warden:thin their ranks:standing",
+        "name": "Thin Their Ranks",
+        "text": "Against an enemy unit (excluding Monsters and Vehicles), this model's ranged attacks have [DEVASTATING WOUNDS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Warden",
+        "ruleId": "ab_9fw2mxwy"
+      },
+      {
+        "id": "unit:knight warden:warden s duty bondsman:standing",
+        "name": "Warden's Duty (Bondsman)",
+        "text": "The weapons of a model affected by this ability have [SUSTAINED HITS 1], and its ranged weapons have [IGNORES COVER] as well.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Warden",
+        "ruleId": "ab_jmc25sjs"
+      }
+    ],
+    "questoris knight magaera": [
+      {
+        "id": "unit:questoris knight magaera:repair auto simulacra",
+        "name": "Repair Auto-simulacra",
+        "text": "At the end of each of your Command phases, up to D3 of this model's lost wounds come back.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Questoris Knight Magaera",
+        "ruleId": "ab_9xqqsys5"
+      },
+      {
+        "id": "unit:questoris knight magaera:magaera s duty bondsman:standing",
+        "name": "Magaera's Duty (Bondsman)",
+        "text": "Ranged attacks by a model affected by this ability against the closest eligible target have their Strength and Armour Penetration improved by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Questoris Knight Magaera",
+        "ruleId": "ab_kykp5fxm"
+      }
+    ],
+    "questoris knight styrix": [
+      {
+        "id": "unit:questoris knight styrix:grav pinned:standing",
+        "name": "Grav-pinned",
+        "text": "In your Shooting phase, once this model's shooting is done, if a graviton crusher hit an enemy INFANTRY unit with one or more of those shots, that unit is grav-pinned until the end of your opponent's next turn. A grav-pinned unit has 2 subtracted from its Move characteristic and 2 subtracted from Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Questoris Knight Styrix",
+        "ruleId": "ab_7hggz3rr"
+      },
+      {
+        "id": "unit:questoris knight styrix:styrix s duty bondsman",
+        "name": "Styrix's Duty (Bondsman)",
+        "text": "Whenever a model affected by this ability is selected to shoot or fight, once all its attacks are resolved, pick one enemy unit that one or more of them hit: it takes a Battle-shock test with 1 subtracted.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Questoris Knight Styrix",
+        "ruleId": "ab_syvvw8dp"
+      },
+      {
+        "id": "unit:questoris knight styrix:styrix s duty bondsman:fight",
+        "name": "Styrix's Duty (Bondsman)",
+        "text": "Whenever a model affected by this ability is selected to shoot or fight, once all its attacks are resolved, pick one enemy unit that one or more of them hit: it takes a Battle-shock test with 1 subtracted.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Questoris Knight Styrix",
+        "ruleId": "ab_syvvw8dp"
+      }
+    ],
+    "reaver titan": [
+      {
+        "id": "unit:reaver titan:god machine",
+        "name": "God-machine",
+        "text": "In a turn in which it Fell Back, this model remains eligible to shoot and declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Reaver Titan",
+        "ruleId": "ab_97mxvnt9"
+      }
+    ],
+    "warbringer nemesis titan": [
+      {
+        "id": "unit:warbringer nemesis titan:titanic fire support",
+        "name": "Titanic Fire Support",
+        "text": "In your Shooting phase, once this model has shot, pick one enemy unit that one or more of those attacks hit. Until the end of the phase, whenever a friendly IMPERIUM model makes an attack that targets that unit, that attack's Armour Penetration characteristic is improved by 1 on a Critical Wound.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warbringer Nemesis Titan",
+        "ruleId": "ab_c4qtdq3r"
+      }
+    ],
+    "warhound titan": [
+      {
+        "id": "unit:warhound titan:flank speed:standing",
+        "name": "Flank Speed",
+        "text": "This model makes no Advance roll when it Advances; its Move characteristic is 8\" higher for the rest of the phase instead.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warhound Titan",
+        "ruleId": "ab_v7nzydpg"
+      }
+    ],
+    "warlord titan": [
+      {
+        "id": "unit:warlord titan:wrath of the omnissiah",
+        "name": "Wrath of the Omnissiah",
+        "text": "After this model shoots in your Shooting phase, one enemy unit that one or more of its attacks struck takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warlord Titan",
+        "ruleId": "ab_gkcxv6tc"
+      }
+    ]
+  },
+  "enhancements": {
+    "bringer of justice": [
+      {
+        "id": "enhancement:bringer of justice:standing",
+        "name": "Bringer of Justice",
+        "text": "The equipped model's melee weapons get +2 Attacks, and its melee attacks add 1 to their Hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Bringer of Justice",
+        "ruleId": "en_mgh8pjv8"
+      }
+    ],
+    "hunter s eye": [
+      {
+        "id": "enhancement:hunter s eye:standing",
+        "name": "Hunter's Eye",
+        "text": "Ranged weapons carried by the equipped model have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Hunter's Eye",
+        "ruleId": "en_5yhm772s"
+      }
+    ],
+    "mysterious guardian": [
+      {
+        "id": "enhancement:mysterious guardian",
+        "name": "Mysterious Guardian",
+        "text": "(Once per battle, per army) When your opponent's turn ends with the equipped model's unit unengaged, this Enhancement may be used:\n• The unit goes into Strategic Reserves.\n• Until your next Shooting phase starts, it has Deep Strike.\n• In your next Movement phase, even in your first turn, it must make an ingress move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Mysterious Guardian",
+        "ruleId": "en_bff8krrv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:mysterious guardian:end",
+        "name": "Mysterious Guardian",
+        "text": "(Once per battle, per army) When your opponent's turn ends with the equipped model's unit unengaged, this Enhancement may be used:\n• The unit goes into Strategic Reserves.\n• Until your next Shooting phase starts, it has Deep Strike.\n• In your next Movement phase, even in your first turn, it must make an ingress move.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Mysterious Guardian",
+        "ruleId": "en_bff8krrv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "augury halo": [
+      {
+        "id": "enhancement:augury halo:standing",
+        "name": "Augury Halo",
+        "text": "While the equipped model is on your defensive line, its ranged weapons have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Augury Halo",
+        "ruleId": "en_552d459t"
+      }
+    ],
+    "purgation s hand": [
+      {
+        "id": "enhancement:purgation s hand:standing",
+        "name": "Purgation's Hand",
+        "text": "While the equipped model is on your defensive line, its melee attacks re-roll Hit rolls of 1 and Wound rolls of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Purgation's Hand",
+        "ruleId": "en_dsnpykzk"
+      }
+    ],
+    "vengeful tread": [
+      {
+        "id": "enhancement:vengeful tread:standing",
+        "name": "Vengeful Tread",
+        "text": "Once per turn, the Tank Shock Stratagem can target the equipped model for 0CP.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Vengeful Tread",
+        "ruleId": "en_pz7jycj5",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "crushing condemnation": [
+      {
+        "id": "enhancement:crushing condemnation",
+        "name": "Crushing Condemnation",
+        "text": "When the equipped model is picked to fight, once its attacks are resolved, if they destroyed one or more enemy units it may use this Enhancement: the Enhancement becomes expended, then pick one enemy unit within 12\" of and visible to the equipped model that isn't within Engagement Range of any of your units, and roll six D6: each 4+ inflicts 1 mortal wound on that unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Crushing Condemnation",
+        "ruleId": "en_rsnqbtx3"
+      }
+    ],
+    "herald of triumph": [
+      {
+        "id": "enhancement:herald of triumph",
+        "name": "Herald of Triumph",
+        "text": "When the equipped model ends a Charge move, it may use this Enhancement: the Enhancement becomes expended, then every enemy unit within Engagement Range of it takes a Battle-shock test at -1.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Herald of Triumph",
+        "ruleId": "en_8d8r8thp"
+      }
+    ],
+    "pennant of silvered fury": [
+      {
+        "id": "enhancement:pennant of silvered fury",
+        "name": "Pennant of Silvered Fury",
+        "text": "When the equipped model is picked to fight, it may use this Enhancement: the Enhancement becomes expended, then its melee weapons have [SUSTAINED HITS 2] until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Pennant of Silvered Fury",
+        "ruleId": "en_8mrtv9gm"
+      }
+    ],
+    "wyrmslayer divination": [
+      {
+        "id": "enhancement:wyrmslayer divination",
+        "name": "Wyrmslayer Divination",
+        "text": "In your Shooting phase, when the equipped model is picked to shoot, it may use this Enhancement: the Enhancement becomes expended, then until the end of the phase its attacks against units that can Fly can re-roll their Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Wyrmslayer Divination",
+        "ruleId": "en_wrg7zjyp"
+      }
+    ],
+    "fables of nightmare": [
+      {
+        "id": "enhancement:fables of nightmare:standing",
+        "name": "Fables of Nightmare",
+        "text": "If the equipped model's Bondsman ability is affecting two or more Armiger models, their melee weapons have [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Fables of Nightmare",
+        "ruleId": "en_34p7pb8p"
+      }
+    ],
+    "ancestral overbleed": [
+      {
+        "id": "upgrade:ancestral overbleed:standing",
+        "name": "Ancestral Overbleed",
+        "text": "Using the Fire Overwatch or Heroic Intervention stratagem on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "upgrade": "Ancestral Overbleed",
+        "ruleId": "up_zp59fj8x"
+      },
+      {
+        "id": "upgrade:ancestral overbleed:standing:charge",
+        "name": "Ancestral Overbleed",
+        "text": "Using the Fire Overwatch or Heroic Intervention stratagem on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "upgrade": "Ancestral Overbleed",
+        "ruleId": "up_zp59fj8x"
+      }
+    ],
+    "bearer of the evanescent ion": [
+      {
+        "id": "enhancement:bearer of the evanescent ion:standing",
+        "name": "Bearer of the Evanescent Ion",
+        "text": "At the end of your Movement phase, one friendly Imperial Knights model within 12\" gains Stealth until your next Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Bearer of the Evanescent Ion",
+        "ruleId": "en_54fqkqjd"
+      }
+    ],
+    "bearer of the iron chalice": [
+      {
+        "id": "enhancement:bearer of the iron chalice",
+        "name": "Bearer of the Iron Chalice",
+        "text": "Each time your Movement phase ends, the bearer mends one friendly Imperial Knights model within 12\" of it, giving back up to D3 lost wounds (3 if your army is Honoured).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Bearer of the Iron Chalice",
+        "ruleId": "en_77dxprtd"
+      }
+    ],
+    "bearer of the judicant s helm": [
+      {
+        "id": "enhancement:bearer of the judicant s helm:standing",
+        "name": "Bearer of the Judicant's Helm",
+        "text": "At the start of your Shooting phase, one friendly Imperial Knights model within 12\" has [IGNORES COVER] on its ranged weapons this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Bearer of the Judicant's Helm",
+        "ruleId": "en_yw7sfryf"
+      }
+    ],
+    "bearer of the lancer s sigil": [
+      {
+        "id": "enhancement:bearer of the lancer s sigil:standing",
+        "name": "Bearer of the Lancer's Sigil",
+        "text": "At the start of your Charge phase, Charge rolls for one friendly Imperial Knights model within 12\" can be re-rolled this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Bearer of the Lancer's Sigil",
+        "ruleId": "en_8fs758xt"
+      }
+    ]
+  }
+}

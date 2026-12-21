@@ -1,0 +1,21 @@
+{
+  "drukhari": {
+    "Corsairs and Travelling Players": {
+      "factionId": "aeldari",
+      "label": "Corsairs and Travelling Players",
+      "caps": [
+        250,
+        250,
+        500,
+        750
+      ],
+      "units": [],
+      "keywords": [
+        "Harlequins",
+        "Anhrathe"
+      ],
+      "warlordFromOwnFaction": true,
+      "enhancementsBanned": true
+    }
+  }
+}

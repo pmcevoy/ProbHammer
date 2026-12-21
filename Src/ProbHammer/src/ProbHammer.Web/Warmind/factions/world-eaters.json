@@ -1,8 +1,8 @@
 {
   "id": "world-eaters",
   "name": "World Eaters",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.965Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.563Z",
   "armyRules": [
     {
       "name": "Blessings of Khorne",
@@ -15,6 +15,10 @@
     {
       "name": "Pact of Blood",
       "description": "When mustering your army, BLOOD LEGIONS can't be chosen as your Army Faction unless a rule specifically allows it."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -130,7 +134,7 @@
         {
           "name": "Apoplectic Clarity",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or either player's Fight phase, as a friendly DAEMON VEHICLE unit is chosen to attack.",
           "effect": "Your unit's attacks may ignore modifiers to:\n• Their BS.\n• Their WS.\n• Their Hit rolls and wound rolls.",
           "target": "That DAEMON VEHICLE unit.",
@@ -415,12 +419,6 @@
           "text": "When the Declare Battle Formations step begins, a Dedicated Transport carrying the equipped model has Scouts 9\".",
           "restrictedTo": [
             "world eaters"
-          ],
-          "grants": [
-            {
-              "name": "Scouts 9\"",
-              "description": "This works only if every model in the unit has it. As pre-battle abilities are resolved, you choose one: set the unit up from strategic reserves anywhere wholly within your deployment zone; or, with the unit wholly within your deployment zone, give it a scout move: up to 9\" as in the Movement phase, finishing more than 8\" horizontally from all enemy units; or give that scout move to a Dedicated Transport wholly within your deployment zone, if every model aboard it has this ability."
-            }
           ]
         },
         {
@@ -500,7 +498,7 @@
           "cost": 1,
           "turn": "your",
           "when": "Your Command phase.",
-          "effect": "Choose a friendly BLOOD LEGIONS unit 6\" or less from your unit. It gets back, at full wounds, either one destroyed MOUNTED model, D3 or fewer destroyed BEAST models, or D6 or fewer destroyed INFANTRY models. Restrictions: Destroyed CHARACTER models in Attached units cannot come back this way.",
+          "effect": "Choose a friendly BLOOD LEGIONS unit 6\" or less from your unit. It gets back, at full wounds, either one destroyed BLOODCRUSHERS model, D3 or fewer destroyed FLESH HOUNDS models, or D6 or fewer destroyed BLOODLETTERS models.",
           "target": "One WORLD EATERS unit from your army.",
           "category": "Strategic Ploy"
         },
@@ -816,6 +814,10 @@
         {
           "name": "Driven by Ultimate Rage (Aura)",
           "description": "Any friendly World Eaters unit standing within 6\" of this unit may, with its melee attacks:\n• Re-roll hit rolls of 1.\n• Re-roll wound rolls of 1."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -861,7 +863,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 330
+          "points": 350
         }
       ],
       "attachTo": []
@@ -1645,7 +1647,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 320
+          "points": 310
         }
       ],
       "attachTo": []
@@ -2899,7 +2901,7 @@
       "abilities": [
         {
           "name": "Meet Any Challenge",
-          "description": "In your opponent's Movement phase, whenever an enemy unit either is set up within 8\" of this model or ends a Normal, Advance or Fall Back move that close, whatever is embarked within this model may disembark."
+          "description": "The units this model carries can disembark in rapid disembark mode the moment an enemy unit finishes moving to within 8\" of it during your opponent's Movement phase."
         },
         {
           "name": "Blessings of Khorne",
@@ -3057,6 +3059,12 @@
         "optionMigrations": [
           {
             "from": [
+              "Armoured tracks"
+            ],
+            "to": []
+          },
+          {
+            "from": [
               "Combi-bolter#0"
             ],
             "to": [
@@ -3092,7 +3100,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 80
         }
       ],
       "attachTo": []
@@ -4158,16 +4166,20 @@
           "description": "Each time this model makes a Charge move, its hellforged weapons have the [DEVASTATING WOUNDS] ability until the end of the turn."
         },
         {
-          "name": "Direct the Slaughter",
-          "description": "Once per battle round, when a Stratagem targets a friendly World Eaters unit within 12\" of one of your models with this ability, that model can use this ability to make that use of the Stratagem cost 1CP less."
-        },
-        {
           "name": "Blessings of Khorne",
           "description": "If World Eaters is your Army Faction, you can make a Blessings of Khorne roll when the battle round starts: roll eight D6, and spend those dice to activate as many as two Blessings of Khorne. Every Blessing of Khorne states the dice results it needs (where it names a number, you need a double or a triple of that value or higher). No Blessing of Khorne can be activated more than once per battle round, and any dice left over from the roll are discarded. An activated Blessing of Khorne lasts until the end of the battle round and applies to every unit from your army that has this ability."
         },
         {
           "name": "Deadly Demise D3",
           "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -4222,7 +4234,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 200
+          "points": 180
         }
       ],
       "attachTo": []
@@ -4315,6 +4327,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4569,7 +4585,7 @@
         },
         {
           "name": "Unleash Wrath",
-          "description": "At the end of your opponent's Movement phase, you can pick one enemy unit set up on the battlefield within 12\" of this model during that phase; this model may then do either of these:\n• Shoot at that unit, so long as that unit is an eligible target.\n• Declare a charge targeting that unit (no Charge bonus for this model this turn, even if the charge succeeds)."
+          "description": "When your opponent's Movement phase ends, this model can answer one enemy unit that arrived within 12\" of it during that phase, in one of two ways:\n• It shoots that unit, provided the unit is an eligible target.\n• It declares a charge that must end engaged with that unit."
         },
         {
           "name": "Damaged: 1-6 wounds remaining",
@@ -5523,11 +5539,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 130
+          "points": 135
         },
         {
           "models": 6,
-          "points": 260
+          "points": 270
         }
       ],
       "attachTo": []
@@ -7119,7 +7135,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 150
         }
       ],
       "attachTo": []
@@ -7486,7 +7502,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -8317,7 +8333,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 175
+          "points": 155
         }
       ],
       "attachTo": []
@@ -9467,11 +9483,11 @@
       "pricing": [
         {
           "models": 10,
-          "points": 170
+          "points": 180
         },
         {
           "models": 20,
-          "points": 330
+          "points": 340
         }
       ],
       "attachTo": []
@@ -10603,7 +10619,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -11836,6 +11852,10 @@
         {
           "name": "Scouts 6\"",
           "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -12003,6 +12023,10 @@
         {
           "name": "Blessings of Khorne",
           "description": "If World Eaters is your Army Faction, you can make a Blessings of Khorne roll when the battle round starts: roll eight D6, and spend those dice to activate as many as two Blessings of Khorne. Every Blessing of Khorne states the dice results it needs (where it names a number, you need a double or a triple of that value or higher). No Blessing of Khorne can be activated more than once per battle round, and any dice left over from the roll are discarded. An activated Blessing of Khorne lasts until the end of the battle round and applies to every unit from your army that has this ability."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -12074,7 +12098,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 95
+          "points": 105
         }
       ],
       "attachTo": [
@@ -13923,6 +13947,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },

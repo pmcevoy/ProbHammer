@@ -1,8 +1,8 @@
 {
   "id": "chaos-space-marines",
   "name": "Chaos Space Marines",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.035Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.669Z",
   "armyRules": [
     {
       "name": "Dark Pacts",
@@ -11,6 +11,10 @@
     {
       "name": "Cult of the Dark Gods",
       "description": "If HERETIC ASTARTES is your Army Faction, these units may be included in your army, their Faction keywords swapped for HERETIC ASTARTES:\n• KHORNE BERZERKERS (see the World Eaters)\n• RUBRIC MARINES (see the Thousand Sons)\n• PLAGUE MARINES (see the Death Guard)\n• NOISE MARINES (see the Emperor's Children)\nThe battle size caps their combined points value:\n• Incursion: 250 pts at most\n• Strike Force: 500 pts at most\n• Onslaught: 750 pts at most"
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -187,7 +191,7 @@
         {
           "name": "Monstrous Visages",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, when an enemy unit picks its targets.",
           "effect": "Until the phase ends, attacks targeting your unit subtract 1 from their Hit rolls.",
           "target": "One Heretic Astartes Infantry unit from your army, provided the attacking unit has targeted it with at least one attack.",
@@ -302,7 +306,7 @@
         {
           "name": "Balefire Boon",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit improve their Armour Penetration characteristic by 1.",
           "target": "One Soul Forge unit from your army, not yet picked this phase to shoot or fight.",
@@ -311,7 +315,7 @@
         {
           "name": "Soul-tally Offering",
           "cost": 2,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit against a Character, Monster or Vehicle unit can re-roll their Wound rolls.",
           "target": "One Soul Forge unit from your army, not yet picked this phase to shoot or fight.",
@@ -439,7 +443,7 @@
           "name": "Scrambled Coordinates",
           "cost": 1,
           "turn": "opponent",
-          "when": "Your opponent’s Movement phase, as its Reinforcements step begins.",
+          "when": "Start of your opponent's Movement phase.",
           "effect": "Until the phase ends, enemy units arriving from Reserves must be set up more than 12\" horizontally away from your unit.",
           "target": "One HERETIC ASTARTES unit from your army.",
           "category": "Strategic Ploy"
@@ -483,7 +487,7 @@
         {
           "name": "Soul Link",
           "points": 5,
-          "text": "At the start of your Command phase, you may name one other Heretic Astartes Infantry Character in your army, not an Epic Hero: until your next Command phase begins, the equipped model swaps its datasheet abilities for that Character's and has the Psyker keyword.",
+          "text": "Once per battle for your whole army, as the first battle round starts, you can soul-link one other friendly HERETIC ASTARTES CHARACTER model for the rest of the battle. If the equipped model is destroyed while that soul-linked model is still on the battlefield, set the equipped model back up at the end of the phase as near as possible to where it fell, unengaged, with 3 wounds left; the soul-link then ends.",
           "restrictedTo": [
             "heretic astartes infantry"
           ]
@@ -713,7 +717,7 @@
           "cost": 1,
           "turn": "opponent",
           "when": "Start of your opponent's Charge phase.",
-          "effect": "Until the phase ends, any charge with your unit among its targets subtracts 2 from the Charge roll (other negative modifiers to that Charge roll do not stack with it).",
+          "effect": "Until the phase ends, any charge with your unit among its targets subtracts 1 from the Charge roll (other negative modifiers to that Charge roll do not stack with it).",
           "target": "One HERETIC ASTARTES unit from your army.",
           "category": "Strategic Ploy"
         }
@@ -935,7 +939,7 @@
         {
           "name": "Talons Sunk Deep",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit against units that are Battle-shocked and/or Below Half-strength improve their Armour Penetration characteristic by 1.",
           "target": "One Heretic Astartes Infantry unit from your army, not yet picked this phase to shoot or fight.",
@@ -944,7 +948,7 @@
         {
           "name": "Prey on the Weak",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit against units that are Battle-shocked and/or Below Half-strength can re-roll their Hit rolls.",
           "target": "One Heretic Astartes Infantry unit from your army, not yet picked this phase to shoot or fight.",
@@ -1267,7 +1271,7 @@
         {
           "name": "Never Outgunned",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Pick either [LETHAL HITS] or [SUSTAINED HITS 1]. Until the phase ends, the weapons your unit's models carry have whichever ability you picked.",
           "target": "One Heretic Astartes unit from your army just picked to shoot or fight.",
@@ -1276,7 +1280,7 @@
         {
           "name": "Vengeful Destruction",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, your unit's attacks against your Vendetta target add 1 to their Wound rolls.",
           "target": "One Heretic Astartes Infantry (Damned units excluded) or Heretic Astartes Mounted unit from your army, not yet picked this phase to shoot or fight.",
@@ -1567,7 +1571,7 @@
         {
           "name": "Empyric Dislocation",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, when an enemy unit picks its targets.",
           "effect": "Until the attacking unit has made its attacks, any attack targeting your unit has its Armour Penetration characteristic worsened by 1. Restrictions: Empyric Dislocation and Armour of Corruption cannot both be used on the same unit in the same phase.",
           "target": "One HERETIC ASTARTES unit from your army (excluding DAMNED units), provided the attacking unit has targeted it with at least one attack.",
@@ -1731,10 +1735,6 @@
           "description": "During your Command phase, pick one Warmaster ability (see left); this model has it until your next Command phase starts."
         },
         {
-          "name": "Dark Destiny",
-          "description": "Whenever a Dark Pact is made by this model's unit and the Leadership test that follows is passed on a 7+, you gain 1CP."
-        },
-        {
           "name": "Leader",
           "description": "This model can lead any one of these units:\n• Chaos Terminator Squad\n• Chosen"
         },
@@ -1765,6 +1765,14 @@
         {
           "name": "Lord of the Traitor Legions (Aura)",
           "description": "Battle-shock tests and Leadership tests for a friendly HERETIC ASTARTES unit (excluding DAMNED units) within 6\" of this model can be re-rolled."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -2632,8 +2640,8 @@
           "range": "24\"",
           "a": "1",
           "skill": "4+",
-          "s": "4",
-          "ap": "0",
+          "s": "5",
+          "ap": "-1",
           "d": "1",
           "keywords": [
             "Anti-Infantry 4+",
@@ -2893,8 +2901,8 @@
                         "range": "24\"",
                         "a": "1",
                         "skill": "4+",
-                        "s": "4",
-                        "ap": "0",
+                        "s": "5",
+                        "ap": "-1",
                         "d": "1",
                         "keywords": [
                           "Anti-Infantry 4+",
@@ -3034,7 +3042,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 80
+          "points": 75
         },
         {
           "models": 6,
@@ -3853,12 +3861,16 @@
           "description": "Once per battle, when the Fight phase starts, this model can use this ability: you then improve by 1 the Strength, Attacks, Armour Penetration and Damage characteristics of its melee weapons until the end of that phase."
         },
         {
-          "name": "Lord of Chaos",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Dark Pacts",
           "description": "If Heretic Astartes is your Army Faction, whenever a unit with this ability is picked to shoot or to fight, a Dark Pact is open to it. Should it do so, a Leadership test comes first, before any Dark Pact effect is resolved, and should that test be failed, that unit suffers D3 mortal wounds. Then, until the end of the phase, that unit's weapons gain one of these, your choice:\n• [LETHAL HITS]\n• [SUSTAINED HITS 1]"
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -4125,16 +4137,20 @@
           "description": "Halve the Damage characteristic of any attack allocated to this model."
         },
         {
-          "name": "Lord of Chaos",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Dark Pacts",
           "description": "If Heretic Astartes is your Army Faction, whenever a unit with this ability is picked to shoot or to fight, a Dark Pact is open to it. Should it do so, a Leadership test comes first, before any Dark Pact effect is resolved, and should that test be failed, that unit suffers D3 mortal wounds. Then, until the end of the phase, that unit's weapons gain one of these, your choice:\n• [LETHAL HITS]\n• [SUSTAINED HITS 1]"
         },
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -7398,16 +7414,20 @@
           "description": "While this model leads a unit, a model in it can move as far as 6\" instead of 3\" each time that unit makes a Pile In or a Consolidation move."
         },
         {
-          "name": "Lord of Chaos",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Dark Pacts",
           "description": "If Heretic Astartes is your Army Faction, whenever a unit with this ability is picked to shoot or to fight, a Dark Pact is open to it. Should it do so, a Leadership test comes first, before any Dark Pact effect is resolved, and should that test be failed, that unit suffers D3 mortal wounds. Then, until the end of the phase, that unit's weapons gain one of these, your choice:\n• [LETHAL HITS]\n• [SUSTAINED HITS 1]"
         },
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -7539,7 +7559,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 85
+          "points": 75
         }
       ],
       "attachTo": [
@@ -7835,7 +7855,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 130
         }
       ],
       "attachTo": []
@@ -8129,7 +8149,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 145
+          "points": 135
         }
       ],
       "attachTo": []
@@ -8376,6 +8396,12 @@
         "optionMigrations": [
           {
             "from": [
+              "Armoured tracks"
+            ],
+            "to": []
+          },
+          {
+            "from": [
               "Combi-bolter#0"
             ],
             "to": [
@@ -8411,7 +8437,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 65
+          "points": 75
         }
       ],
       "attachTo": []
@@ -9123,7 +9149,7 @@
         },
         {
           "models": 10,
-          "points": 370
+          "points": 390
         }
       ],
       "attachTo": []
@@ -9623,7 +9649,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 180
+          "points": 170
         }
       ],
       "attachTo": []
@@ -10132,11 +10158,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 140
+          "points": 130
         },
         {
           "models": 10,
-          "points": 280
+          "points": 260
         }
       ],
       "attachTo": []
@@ -11063,7 +11089,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 95
+          "points": 90
         }
       ],
       "attachTo": []
@@ -15458,7 +15484,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -15641,6 +15667,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -15702,7 +15732,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 95
+          "points": 85
         }
       ],
       "attachTo": [
@@ -16307,7 +16337,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 135
+          "points": 125
         }
       ],
       "attachTo": []
@@ -17034,7 +17064,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 175
+          "points": 155
         }
       ],
       "attachTo": []
@@ -17491,6 +17521,10 @@
         {
           "name": "Slaanesh",
           "description": "Add 2\" to its Move characteristic."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -17653,6 +17687,10 @@
         {
           "name": "Slaanesh",
           "description": "Add 2\" to its Move characteristic."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -17792,6 +17830,10 @@
         {
           "name": "Feel No Pain 5+",
           "description": "Each time this model is about to lose a wound, a roll of 5+ on one D6 means it keeps that wound."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -18393,11 +18435,11 @@
       "pricing": [
         {
           "models": 10,
-          "points": 170
+          "points": 180
         },
         {
           "models": 20,
-          "points": 330
+          "points": 340
         }
       ],
       "attachTo": []
@@ -19533,6 +19575,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -19701,7 +19747,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -21378,11 +21424,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 85
         },
         {
           "models": 10,
-          "points": 180
+          "points": 165
         }
       ],
       "attachTo": []
@@ -21939,6 +21985,10 @@
         {
           "name": "Invulnerable Save",
           "description": "This model has a 4+ invulnerable save."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -22203,7 +22253,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 65
         }
       ],
       "attachTo": [
@@ -22802,7 +22852,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 150
+          "points": 140
         }
       ],
       "attachTo": [
@@ -23879,7 +23929,7 @@
           "range": "Melee",
           "a": "3",
           "skill": "3+",
-          "s": "4",
+          "s": "5",
           "ap": "0",
           "d": "1",
           "keywords": []
@@ -24187,7 +24237,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "0",
                 "d": "1",
                 "keywords": []
@@ -24259,7 +24309,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "0",
                 "d": "1",
                 "keywords": []
@@ -24350,7 +24400,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "0",
                 "d": "1",
                 "keywords": []
@@ -24923,7 +24973,7 @@
       "pricing": [
         {
           "models": 6,
-          "points": 160
+          "points": 150
         }
       ],
       "attachTo": []
@@ -25089,7 +25139,7 @@
       "pricing": [
         {
           "models": 2,
-          "points": 160
+          "points": 150
         }
       ],
       "attachTo": []
@@ -25796,7 +25846,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 90
+          "points": 100
         },
         {
           "models": 7,
@@ -25804,7 +25854,7 @@
         },
         {
           "models": 10,
-          "points": 175
+          "points": 190
         }
       ],
       "attachTo": []
@@ -25934,7 +25984,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 130
+          "points": 120
         },
         {
           "models": 10,
@@ -26809,11 +26859,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 115
+          "points": 105
         },
         {
           "models": 10,
-          "points": 225
+          "points": 210
         }
       ],
       "attachTo": []
@@ -27163,11 +27213,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 120
+          "points": 110
         },
         {
           "models": 10,
-          "points": 220
+          "points": 200
         }
       ],
       "attachTo": []
@@ -27286,6 +27336,10 @@
         {
           "name": "Infiltrators",
           "description": "When every model in this unit has this ability, it can be set up during deployment wherever it is more than 8\" horizontally away from your opponent's deployment zone and from all enemy units."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -28204,6 +28258,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -29731,11 +29791,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 115
+          "points": 105
         },
         {
           "models": 10,
-          "points": 210
+          "points": 190
         }
       ],
       "attachTo": []
@@ -34934,6 +34994,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -35232,7 +35296,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 130
+          "points": 115
         },
         {
           "models": 10,

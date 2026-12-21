@@ -1,0 +1,1623 @@
+{
+  "armyRules": [
+    {
+      "id": "army:blessings of khorne",
+      "name": "Blessings of Khorne",
+      "text": "If World Eaters is your Army Faction, at the start of each battle round you may make a Blessings of Khorne roll: roll eight D6 and spend them to activate up to two Blessings of Khorne (each states the dice it needs). A given Blessing can be activated only once per battle round; unused dice are discarded. An activated Blessing applies to every unit in your army that has this ability until the battle round ends.",
+      "phase": "round-start",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "prompt": "choice",
+      "ruleId": "ar_3ymrvnnx",
+      "useLimits": {
+        "unit": {
+          "kind": "round",
+          "perArmy": false
+        },
+        "army": "round"
+      }
+    }
+  ],
+  "detachments": {
+    "Brazen Engines": [
+      {
+        "id": "detachment:rampaging terrors",
+        "name": "Rampaging Terrors",
+        "text": "Friendly DAEMON VEHICLE units gain the following ability: Terror of Khorne: when the Fight phase starts, you may pick one enemy unit this unit is engaged with: it makes a battle-shock roll at -1. No enemy unit can be picked for this more than once per phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "allKeywords": [
+            "Daemon",
+            "Vehicle"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_75474fsw"
+      }
+    ],
+    "Butchers of Khorne": [
+      {
+        "id": "detachment:adamantine avalanche",
+        "name": "Adamantine Avalanche",
+        "text": "At the start of the Fight phase, if any friendly TERMINATOR SQUAD unit is engaged, you make a Blessings of Khorne roll and activate one Blessing with the results: it's active for friendly TERMINATOR SQUAD units until the end of the phase, on top of any Blessings already active.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Terminator Squad"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_5zhqm28w"
+      }
+    ],
+    "Cult of Blood": [
+      {
+        "id": "detachment:idols of khorne",
+        "name": "Idols of Khorne",
+        "text": "At the start of your Command phase, you may pick one Idols of Khorne ability below: it's active until the start of your next Command phase and applies to all your World Eaters Titanic and World Eaters Monster units. Each Idol can only be picked once per battle.\n\nIdol of Infinite Rage (Aura)\nAttacks by friendly Jakhals and Goremongers units add 1 to their Hit and Wound rolls while their unit is within 6\" of this model (9\" if this model is Titanic).\n\nIdol of Burning Wrath (Aura)\nFriendly Jakhals and Goremongers units within 6\" of this model (9\" if Titanic) get +1\" Move and add 1 to their Advance and Charge rolls.\n\nIdol of Blessed Blood (Aura)\nModels in friendly Jakhals and Goremongers units have a 4+ invulnerable save while their unit is within 6\" of this model (9\" if Titanic).\n\nYour Jakhals and Goremongers units gain the Battleline keyword.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Monster",
+            "Titanic"
+          ],
+          "units": [
+            "Jakhals",
+            "Goremongers"
+          ],
+          "excludeKeywords": [
+            "Blood Legions"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_6zt5zsqk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          },
+          "army": "battle"
+        }
+      }
+    ],
+    "Khorne Daemonkin": [
+      {
+        "id": "detachment:blood tithe",
+        "name": "Blood Tithe",
+        "text": "Every enemy unit that one of your Blood Legions or World Eaters units destroys earns you 1 Blood Tithe point (BTP) on a D6 roll of 3+. BTP are spent when a Command phase starts: pay the cost shown to switch on one of these abilities until the battle ends.\n\nEnraged Abjuration [2BTP]\nYour Blood Legions and World Eaters models have Feel No Pain 5+ against Psychic Attacks and mortal wounds.\n\nDaemonic Rage [3BTP]\nMelee weapons of your Blood Legions units have [LANCE].\n\nBoon of Blood [4BTP]\nYour Blood Legions units gain a 4+ invulnerable save.\n\nMight of Khorne [5BTP]\nYour Blood Legions units gain the Blessings of Khorne ability.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "prompt": "choice",
+        "ruleId": "dr_h8zjrjkg"
+      }
+    ],
+    "Possessed Slaughterband": [
+      {
+        "id": "detachment:brazen fury",
+        "name": "Brazen Fury",
+        "text": "Every World Eaters Possessed unit of yours has this ability:\n\nBrazen Fury: Once an enemy unit has shot in your opponent's Shooting phase, should those attacks have destroyed a model in this unit, this unit may make a surge move of up to D6\"; a surge move made this way is a Brazen Fury move.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Possessed"
+          ]
+        },
+        "ruleId": "dr_6k36qsfp"
+      }
+    ],
+    "Vessels of Wrath": [
+      {
+        "id": "detachment:wrath of khorne",
+        "name": "Wrath of Khorne",
+        "text": "When a friendly WORLD EATERS CHARACTER unit (excluding EPIC HEROES) is picked to fight, its CHARACTER models' melee attacks can be given one of these:\n- [CLEAVE 1]\n- +1 AP",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Character"
+          ],
+          "excludeKeywords": [
+            "Epic Hero",
+            "Blood Legions"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_8yb3whfj"
+      }
+    ],
+    "Frenzied Reavers": [
+      {
+        "id": "detachment:berzerker charge",
+        "name": "Berzerker Charge",
+        "text": "• As a friendly FRENZIED REAVERS unit that made a charge move this turn is picked to fight, its melee attacks gain +1 S.\n• Combat Patrol battles only: the friendly units listed here begin in strategic reserves, arrive no earlier than the battle round given, and are then set up entirely inside your deployment zone.\n  ◦ DAEMON PRINCE: Battle round 2.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "detachment",
+        "lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "units": {
+    "angron": [
+      {
+        "id": "unit:angron:reborn in blood",
+        "name": "Reborn in Blood",
+        "text": "At the start of the battle round, when your Blessings of Khorne roll is made, if this model is destroyed, a triple 6 in that roll can be spent on this ability instead of switching on any Blessings of Khorne that battle round. If it is, this model is then no longer destroyed: in your next Movement phase, during the Reinforcements step, it is set up wherever you like on the battlefield through its Deep Strike ability, with 8 wounds remaining.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Angron",
+        "outlives": "unit",
+        "ruleId": "ab_dcvk9vyc"
+      },
+      {
+        "id": "unit:angron:wrathful presence",
+        "name": "Wrathful Presence",
+        "text": "At the start of the battle round, select one of the Wrathful Presence abilities; this model has it until the start of the next round.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Angron",
+        "ruleId": "ab_6934qdcf"
+      },
+      {
+        "id": "unit:angron:overwhelming wrath aura",
+        "name": "Overwhelming Wrath (Aura)",
+        "text": "An enemy unit within 6\" of this model that is selected to Fall Back has a Leadership test to take first; should it fail, the unit Remains Stationary this phase instead.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Angron",
+        "ruleId": "ab_z9jrhrwm"
+      },
+      {
+        "id": "unit:angron:driven by ultimate rage aura",
+        "name": "Driven by Ultimate Rage (Aura)",
+        "text": "Any friendly World Eaters unit standing within 6\" of this unit may, with its melee attacks:\n• Re-roll hit rolls of 1.\n• Re-roll wound rolls of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Angron",
+        "ruleId": "ab_2q4nshcm"
+      }
+    ],
+    "blood slaughterer": [
+      {
+        "id": "unit:blood slaughterer:scuttling gait:standing",
+        "name": "Scuttling Gait",
+        "text": "Whenever this unit Advances, no Advance roll is made for it; instead, until the end of the phase, the Move characteristic of models in this unit is raised by 6\".",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Blood Slaughterer",
+        "ruleId": "ab_f8j528hr"
+      },
+      {
+        "id": "unit:blood slaughterer:impaled:standing",
+        "name": "Impaled",
+        "text": "Whenever this weapon hits an enemy MONSTER or VEHICLE unit, Charge rolls made for the equipped model get +2 until the end of the turn when that unit is chosen as a target of its charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Blood Slaughterer",
+        "ruleId": "ab_ydyrcw5r"
+      }
+    ],
+    "bloodcrushers": [
+      {
+        "id": "unit:bloodcrushers:brass stampede",
+        "name": "Brass Stampede",
+        "text": "Each time this unit ends a Charge move, one enemy unit within Engagement Range of it is picked, and one D6 rolled per model in this unit: every 4+ costs that enemy unit D3 mortal wounds.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bloodcrushers",
+        "ruleId": "ab_rr6j4783"
+      },
+      {
+        "id": "unit:bloodcrushers:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bloodcrushers",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "bloodletters": [
+      {
+        "id": "unit:bloodletters:bane of cowards",
+        "name": "Bane of Cowards",
+        "text": "Whenever an enemy unit (excluding Monsters and Vehicles) Falls Back while in Engagement Range of one or more of your units that have this ability, every model in that enemy unit has to take a Desperate Escape test, and if that enemy unit is Battle-shocked, 1 is subtracted from each of those tests.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Bloodletters",
+        "ruleId": "ab_x8hz9tdv"
+      },
+      {
+        "id": "unit:bloodletters:instrument of chaos:standing",
+        "name": "Instrument of Chaos",
+        "text": "Add 1 to Charge rolls made for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bloodletters",
+        "battlegear": "instrument of Chaos",
+        "ruleId": "ab_sfsyqk8v"
+      }
+    ],
+    "bloodthirster": [
+      {
+        "id": "unit:bloodthirster:daemon lord of khorne aura:standing",
+        "name": "Daemon Lord of Khorne (Aura)",
+        "text": "Melee attacks made by a friendly Blood Legions unit within 6\" of this model add 1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Bloodthirster",
+        "ruleId": "ab_zx33h7dr"
+      },
+      {
+        "id": "unit:bloodthirster:relentless carnage",
+        "name": "Relentless Carnage",
+        "text": "At the end of the Fight phase, one enemy unit within Engagement Range of this model can be picked and eight D6 rolled: every 4+ costs that unit 1 mortal wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Bloodthirster",
+        "ruleId": "ab_3mkws92y"
+      }
+    ],
+    "cerberus": [
+      {
+        "id": "unit:cerberus:atomantic arc reactor:standing",
+        "name": "Atomantic Arc-reactor",
+        "text": "In your Shooting phase, if it Remained Stationary this turn, this unit's Cerberus neutron pulse array has the [LETHAL HITS] ability whenever this unit fires it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerberus",
+        "ruleId": "ab_7cfxd42y"
+      }
+    ],
+    "chaos land raider": [
+      {
+        "id": "unit:chaos land raider:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Land Raider",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "chaos predator annihilator": [
+      {
+        "id": "unit:chaos predator annihilator:blood hungry annihilator",
+        "name": "Blood-hungry Annihilator",
+        "text": "Ranged attacks this model makes against the closest eligible Monster or Vehicle target within 18\" can re-roll both their Wound roll and their Damage roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Predator Annihilator",
+        "ruleId": "ab_9t88w9zb"
+      }
+    ],
+    "chaos predator destructor": [
+      {
+        "id": "unit:chaos predator destructor:punishing suppression",
+        "name": "Punishing Suppression",
+        "text": "In your Shooting phase, once this model has shot, choose one enemy unit (excluding Monsters and Vehicles) hit by at least one of those attacks: that unit is suppressed until the start of your next turn. Each attack made by a model in a suppressed unit has 1 subtracted from its Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Predator Destructor",
+        "ruleId": "ab_qt37pq7x"
+      }
+    ],
+    "chaos rhino": [
+      {
+        "id": "unit:chaos rhino:meet any challenge",
+        "name": "Meet Any Challenge",
+        "text": "The units this model carries can disembark in rapid disembark mode the moment an enemy unit finishes moving to within 8\" of it during your opponent's Movement phase.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Chaos Rhino",
+        "ruleId": "ab_b73xjb4b"
+      }
+    ],
+    "chaos spawn": [
+      {
+        "id": "unit:chaos spawn:to slake its rage",
+        "name": "To Slake Its Rage",
+        "text": "Even in a turn in which it Advanced, this unit is eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Spawn",
+        "ruleId": "ab_8h57kn2p"
+      }
+    ],
+    "chaos terminators": [
+      {
+        "id": "unit:chaos terminators:bloody fury",
+        "name": "Bloody Fury",
+        "text": "• Ranged attacks this unit makes against the closest eligible target can re-roll their Hit rolls.\n• Once this unit declares a charge, this part of the ability may be used; if it is:\n◦ That Charge roll can be re-rolled.\n◦ The charge move must end engaged with the closest charge target.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Terminators",
+        "ruleId": "ab_rw8rqqjm"
+      }
+    ],
+    "chaos thunderhawk": [
+      {
+        "id": "unit:chaos thunderhawk:aerial assault",
+        "name": "Aerial Assault",
+        "text": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Thunderhawk",
+        "ruleId": "ab_6fvxzz5t"
+      },
+      {
+        "id": "unit:chaos thunderhawk:thunderhawk cluster bombs",
+        "name": "Thunderhawk Cluster Bombs",
+        "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Thunderhawk",
+        "battlegear": "Thunderhawk cluster bombs",
+        "ruleId": "ab_ntxpz9pw"
+      }
+    ],
+    "daemon prince of khorne": [
+      {
+        "id": "unit:daemon prince of khorne:devastating assault:standing",
+        "name": "Devastating Assault",
+        "text": "Each time this model makes a Charge move, its hellforged weapons have the [DEVASTATING WOUNDS] ability until the end of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemon Prince of Khorne",
+        "ruleId": "ab_5kqrtmgk"
+      },
+      {
+        "id": "unit:daemon prince of khorne:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Khorne",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of khorne:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Khorne",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of khorne:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Khorne",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of khorne:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Khorne",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:daemon prince of khorne:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Daemon Prince of Khorne",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "daemon prince of khorne with wings": [
+      {
+        "id": "unit:daemon prince of khorne with wings:bloodied terror",
+        "name": "Bloodied Terror",
+        "text": "At the start of the Fight phase, every enemy unit within Engagement Range of this model has to take a Battle-shock test, with 1 subtracted from the result for a unit that is Below Half-strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Daemon Prince of Khorne with Wings",
+        "ruleId": "ab_4ybqwctz"
+      },
+      {
+        "id": "unit:daemon prince of khorne with wings:swooping predator",
+        "name": "Swooping Predator",
+        "text": "Whenever this model ends a Normal or Advance move, you may choose one enemy unit it passed over on the way and roll six D6: that unit suffers 1 mortal wound for each 4+.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Daemon Prince of Khorne with Wings",
+        "ruleId": "ab_q6n44f42"
+      }
+    ],
+    "defiler": [
+      {
+        "id": "unit:defiler:scuttling walker:standing",
+        "name": "Scuttling Walker",
+        "text": "Each time this unit makes a Normal, Advance or Fall Back move, it may pass through models (other than Titanic models) and terrain features, entering the Engagement Range of enemy models on the way but not finishing inside it, and every Desperate Escape test it takes is passed automatically.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Defiler",
+        "ruleId": "ab_bcfbqv8b"
+      },
+      {
+        "id": "unit:defiler:unleash wrath",
+        "name": "Unleash Wrath",
+        "text": "When your opponent's Movement phase ends, this model can answer one enemy unit that arrived within 12\" of it during that phase, in one of two ways:\n• It shoots that unit, provided the unit is an eligible target.\n• It declares a charge that must end engaged with that unit.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Defiler",
+        "ruleId": "ab_m5t38qq3"
+      }
+    ],
+    "deredeo dreadnought": [
+      {
+        "id": "unit:deredeo dreadnought:deredeo strike",
+        "name": "Deredeo Strike",
+        "text": "Against a unit that is not Below Half-strength, Hit rolls for this model's ranged attacks can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deredeo Dreadnought",
+        "ruleId": "ab_sgzj6hxs"
+      }
+    ],
+    "eightbound": [
+      {
+        "id": "unit:eightbound:beacons of rage aura:standing",
+        "name": "Beacons of Rage (Aura)",
+        "text": "Melee attacks made by a friendly World Eaters unit within 6\" of this unit get +1 to the Hit roll against a unit (excluding Monsters and Vehicles), and +1 to the Wound roll too if that unit is Below Half-strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Eightbound",
+        "ruleId": "ab_pf99drs6"
+      }
+    ],
+    "exalted eightbound": [
+      {
+        "id": "unit:exalted eightbound:rend and tear:standing",
+        "name": "Rend and Tear",
+        "text": "Each time a model in this unit makes a melee attack targeting a Monster or Vehicle unit, improve the Damage characteristic of that attack by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Exalted Eightbound",
+        "ruleId": "ab_y2wk4895"
+      }
+    ],
+    "falchion": [
+      {
+        "id": "unit:falchion:titan killer:standing",
+        "name": "Titan-killer",
+        "text": "Ranged attacks made by this model with a twin Falchion volcano cannon against a MONSTER or VEHICLE unit have [DEVASTATING WOUNDS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Falchion",
+        "ruleId": "ab_zts6vfk7"
+      }
+    ],
+    "fellblade": [
+      {
+        "id": "unit:fellblade:rolling fortress:standing",
+        "name": "Rolling Fortress",
+        "text": "Whenever a ranged attack is allocated to a model from your army, that model has the Benefit of Cover against that attack if this Fellblade model stops it from being fully visible to each model of the attacking unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fellblade",
+        "ruleId": "ab_vtyrc2ds"
+      }
+    ],
+    "fire raptor gunship": [
+      {
+        "id": "unit:fire raptor gunship:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that cannot Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fire Raptor Gunship",
+        "ruleId": "ab_58tpq4xz"
+      }
+    ],
+    "flesh hounds": [
+      {
+        "id": "unit:flesh hounds:hunters from the warp:standing",
+        "name": "Hunters from the Warp",
+        "text": "At the end of your opponent’s turn, this unit can leave the battlefield for Strategic Reserves, provided it is not within Engagement Range of any enemy units.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Flesh Hounds",
+        "ruleId": "ab_22yt55xy"
+      },
+      {
+        "id": "unit:flesh hounds:collar of khorne:standing",
+        "name": "Collar of Khorne",
+        "text": "The equipped model gets Feel No Pain 3+, but only against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Flesh Hounds",
+        "ruleId": "ab_w6gmbsks"
+      }
+    ],
+    "forgefiend": [
+      {
+        "id": "unit:forgefiend:furious onslaught",
+        "name": "Furious Onslaught",
+        "text": "Each time this model makes a ranged attack targeting the closest eligible target within 18\", you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Forgefiend",
+        "ruleId": "ab_64w9tk22"
+      }
+    ],
+    "goremongers": [
+      {
+        "id": "unit:goremongers:loping speed",
+        "name": "Loping Speed",
+        "text": "When an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit may make a Normal move of up to D6\" unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Goremongers",
+        "ruleId": "ab_2qbnr3gp"
+      }
+    ],
+    "greater brass scorpion": [
+      {
+        "id": "unit:greater brass scorpion:runes of the blood god:standing",
+        "name": "Runes of the Blood God",
+        "text": "Against Psychic Attacks and mortal wounds, this model has Feel No Pain 4+.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Greater Brass Scorpion",
+        "ruleId": "ab_rxmbt4pj"
+      }
+    ],
+    "helbrute": [
+      {
+        "id": "unit:helbrute:frenzy",
+        "name": "Frenzy",
+        "text": "(Once per turn, per unit) In the Fight phase, once an enemy unit that targeted this unit has resolved its attacks, this ability may be used: this unit becomes eligible to fight (having already fought this phase notwithstanding) and is selected to fight next.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Helbrute",
+        "ruleId": "ab_5xrrt4xj",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:helbrute:devoted to destruction:standing",
+        "name": "Devoted to Destruction",
+        "text": "While this model carries 2 melee weapons besides its close combat weapon, those two weapons add 2 to their Attacks characteristic.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Helbrute",
+        "ruleId": "ab_87b3jpr4"
+      }
+    ],
+    "heldrake": [
+      {
+        "id": "unit:heldrake:airborne predator:standing",
+        "name": "Airborne Predator",
+        "text": "Each time this model makes an attack targeting a unit that can Fly, add 1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Heldrake",
+        "ruleId": "ab_94mk9gb3"
+      },
+      {
+        "id": "unit:heldrake:airborne predator:standing:fight",
+        "name": "Airborne Predator",
+        "text": "Each time this model makes an attack targeting a unit that can Fly, add 1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Heldrake",
+        "ruleId": "ab_94mk9gb3"
+      }
+    ],
+    "hell blade": [
+      {
+        "id": "unit:hell blade:interceptor:standing",
+        "name": "Interceptor",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hell Blade",
+        "ruleId": "ab_zvgz77jd"
+      }
+    ],
+    "hell talon": [
+      {
+        "id": "unit:hell talon:bomb rack",
+        "name": "Bomb Rack",
+        "text": "Whenever this model finishes a Normal move, you can pick one enemy unit it moved across on the way and roll six D6: every 3+ costs that unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hell Talon",
+        "ruleId": "ab_t8yq7jf8"
+      }
+    ],
+    "jakhals": [
+      {
+        "id": "unit:jakhals:objective ravaged",
+        "name": "Objective Ravaged",
+        "text": "At the end of your Command phase, an objective marker you control that this unit is within range of stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Jakhals",
+        "ruleId": "ab_p89k5jhf"
+      },
+      {
+        "id": "unit:jakhals:icon of khorne:kill",
+        "name": "Icon of Khorne",
+        "text": "While one or more Icons of Khorne are in the equipped model's unit, you gain 1 Bloodshed point each time that unit destroys an enemy unit. Each Blessings of Khorne roll you make then uses one extra D6 per Bloodshed point you hold, and those points are lost afterwards.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Jakhals",
+        "battlegear": "Icon of Khorne",
+        "ruleId": "ab_xf5wfm2t"
+      },
+      {
+        "id": "unit:jakhals:icon of khorne:kill:fight",
+        "name": "Icon of Khorne",
+        "text": "While one or more Icons of Khorne are in the equipped model's unit, you gain 1 Bloodshed point each time that unit destroys an enemy unit. Each Blessings of Khorne roll you make then uses one extra D6 per Bloodshed point you hold, and those points are lost afterwards.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Jakhals",
+        "battlegear": "Icon of Khorne",
+        "ruleId": "ab_xf5wfm2t"
+      }
+    ],
+    "kh rn the betrayer": [
+      {
+        "id": "unit:kh rn the betrayer:legendary killer:standing",
+        "name": "Legendary Killer",
+        "text": "While this model leads a unit, melee attacks made by that unit's models can re-roll every Hit roll of 1 and every Wound roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Khârn the Betrayer",
+        "ruleId": "ab_njqv9n4f"
+      },
+      {
+        "id": "unit:kh rn the betrayer:the betrayer",
+        "name": "The Betrayer",
+        "text": "When your Charge phase ends, this model must take a Leadership test if the unit it leads is not in Engagement Range of any enemy unit. Should the test fail, destroy one Bodyguard model of your choice from that unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Khârn the Betrayer",
+        "ruleId": "ab_j69mdyng"
+      },
+      {
+        "id": "unit:kh rn the betrayer:berzerker frenzy:standing",
+        "name": "Berzerker Frenzy",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase, and on a 2+ return it to the battlefield with 3 wounds remaining, as near as it can be to the spot where it fell and not within Engagement Range of any enemy units.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Khârn the Betrayer",
+        "ruleId": "ab_mfc3xkg5"
+      },
+      {
+        "id": "unit:kh rn the betrayer:berzerker frenzy:standing:fight",
+        "name": "Berzerker Frenzy",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase, and on a 2+ return it to the battlefield with 3 wounds remaining, as near as it can be to the spot where it fell and not within Engagement Range of any enemy units.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Khârn the Betrayer",
+        "ruleId": "ab_mfc3xkg5"
+      }
+    ],
+    "khorne berzerkers": [
+      {
+        "id": "unit:khorne berzerkers:blood surge",
+        "name": "Blood Surge",
+        "text": "Once an enemy unit has shot in your opponent's Shooting phase, this unit may make a surge move of up to D6+2\" if those attacks destroyed a model in it.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Khorne Berzerkers",
+        "ruleId": "ab_4nbp4wyy"
+      },
+      {
+        "id": "unit:khorne berzerkers:murderous charge:standing",
+        "name": "Murderous Charge",
+        "text": "Melee attacks by this unit have +1 Strength if it made a Charge move this turn.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Khorne Berzerkers",
+        "ruleId": "ab_6rqpkkrc"
+      },
+      {
+        "id": "unit:khorne berzerkers:icon of khorne:kill",
+        "name": "Icon of Khorne",
+        "text": "As long as the equipped model's unit includes one or more Icons of Khorne, it earns you 1 Bloodshed point each time it destroys an enemy unit. When you make a Blessings of Khorne roll, add one D6 to it for every Bloodshed point you have, then lose all your Bloodshed points.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Khorne Berzerkers",
+        "battlegear": "Icon of Khorne",
+        "ruleId": "ab_tnnhtgrd"
+      },
+      {
+        "id": "unit:khorne berzerkers:icon of khorne:kill:fight",
+        "name": "Icon of Khorne",
+        "text": "As long as the equipped model's unit includes one or more Icons of Khorne, it earns you 1 Bloodshed point each time it destroys an enemy unit. When you make a Blessings of Khorne roll, add one D6 to it for every Bloodshed point you have, then lose all your Bloodshed points.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Khorne Berzerkers",
+        "battlegear": "Icon of Khorne",
+        "ruleId": "ab_tnnhtgrd"
+      }
+    ],
+    "khorne lord of skulls": [
+      {
+        "id": "unit:khorne lord of skulls:idol of blessed blood",
+        "name": "Idol of Blessed Blood",
+        "text": "At the start of the battle round, with this unit on the battlefield, one additional D6 is added to your Blessings of Khorne roll.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Khorne Lord of Skulls",
+        "ruleId": "ab_nh7zq2jp"
+      },
+      {
+        "id": "unit:khorne lord of skulls:super heavy war engine:standing",
+        "name": "Super-heavy War Engine",
+        "text": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Khorne Lord of Skulls",
+        "ruleId": "ab_7rz9pdhm"
+      }
+    ],
+    "kratos": [
+      {
+        "id": "unit:kratos:line breaker:standing",
+        "name": "Line-breaker",
+        "text": "This model's Blast weapons may make ranged attacks against an enemy unit within Engagement Range of it, so long as no other friendly unit is within Engagement Range of that enemy unit, and its ranged attacks take no Hit roll penalty for having one or more enemy units within Engagement Range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kratos",
+        "ruleId": "ab_6pzcrks6"
+      }
+    ],
+    "kytan ravager": [
+      {
+        "id": "unit:kytan ravager:bloodlust",
+        "name": "Bloodlust",
+        "text": "Whenever this model makes a Charge move, its melee weapons have the [SUSTAINED HITS 1] ability until the end of the turn. On top of that, once per battle, this model can declare a charge even in a turn when it Advanced.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kytan Ravager",
+        "ruleId": "ab_mr2vpx7t",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "land raider achilles": [
+      {
+        "id": "unit:land raider achilles:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Achilles",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "land raider proteus": [
+      {
+        "id": "unit:land raider proteus:explorator augury web",
+        "name": "Explorator Augury Web",
+        "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from the equipped model, whose Transport Capacity is halved.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Proteus",
+        "battlegear": "Explorator Augury Web",
+        "ruleId": "ab_ft45pf5m"
+      },
+      {
+        "id": "unit:land raider proteus:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Proteus",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "leviathan dreadnought": [
+      {
+        "id": "unit:leviathan dreadnought:duty eternal:defence",
+        "name": "Duty Eternal",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leviathan Dreadnought",
+        "ruleId": "ab_zjffc8kg"
+      },
+      {
+        "id": "unit:leviathan dreadnought:duty eternal:defence:fight",
+        "name": "Duty Eternal",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Leviathan Dreadnought",
+        "ruleId": "ab_zjffc8kg"
+      }
+    ],
+    "lord invocatus": [
+      {
+        "id": "unit:lord invocatus:fire riders:standing",
+        "name": "Fire Riders",
+        "text": "While this model leads a unit, models in that unit have the Deep Strike ability, and they can move horizontally through models and terrain features whenever they make a Normal, Advance, Fall Back or Charge move. In a Normal, Advance or Fall Back move they can also pass within Engagement Range of enemy models, as long as they do not end the move there, and they automatically pass any Desperate Escape test.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord Invocatus",
+        "ruleId": "ab_xbgyd26h"
+      },
+      {
+        "id": "unit:lord invocatus:fire riders:standing:charge",
+        "name": "Fire Riders",
+        "text": "While this model leads a unit, models in that unit have the Deep Strike ability, and they can move horizontally through models and terrain features whenever they make a Normal, Advance, Fall Back or Charge move. In a Normal, Advance or Fall Back move they can also pass within Engagement Range of enemy models, as long as they do not end the move there, and they automatically pass any Desperate Escape test.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord Invocatus",
+        "ruleId": "ab_xbgyd26h"
+      },
+      {
+        "id": "unit:lord invocatus:bloody stampede",
+        "name": "Bloody Stampede",
+        "text": "Each time this model's unit ends a Charge move, pick one enemy unit within Engagement Range of this model and roll one D6: a 2-3 means that enemy unit suffers 1 mortal wound, a 4-5 means D3 mortal wounds, a 6 means D3+3 mortal wounds.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord Invocatus",
+        "ruleId": "ab_7qx98rks"
+      }
+    ],
+    "lord on juggernaut": [
+      {
+        "id": "unit:lord on juggernaut:aggressive advance:standing",
+        "name": "Aggressive Advance",
+        "text": "While this model leads a unit, models in that unit have a Move characteristic of 10\", and whenever any of them makes a Normal, Advance, Fall Back or Charge move, it can cross terrain features horizontally.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord on Juggernaut",
+        "ruleId": "ab_p28qn9n9"
+      },
+      {
+        "id": "unit:lord on juggernaut:aggressive advance:standing:charge",
+        "name": "Aggressive Advance",
+        "text": "While this model leads a unit, models in that unit have a Move characteristic of 10\", and whenever any of them makes a Normal, Advance, Fall Back or Charge move, it can cross terrain features horizontally.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord on Juggernaut",
+        "ruleId": "ab_p28qn9n9"
+      },
+      {
+        "id": "unit:lord on juggernaut:crush all who stand before us",
+        "name": "Crush All Who Stand Before Us",
+        "text": "You can use this ability whenever this model's unit is selected to fight: when working out which models in this unit are eligible to fight, any model within 3\" of one or more enemy models counts as eligible; when its attacks are resolved, such a model can target one such enemy unit, so long as it is within 3\" of the model and within Engagement Range of its unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord on Juggernaut",
+        "ruleId": "ab_vpswdchn"
+      }
+    ],
+    "master of executions": [
+      {
+        "id": "unit:master of executions:a worthy skull",
+        "name": "A Worthy Skull",
+        "text": "Each time this model makes a melee attack targeting a Character unit, you can re-roll the Hit roll and the Wound roll. Whenever a Character model is destroyed by this model's unit, you gain 1CP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Master of Executions",
+        "ruleId": "ab_hk6fnn3p"
+      },
+      {
+        "id": "unit:master of executions:forwards for blood:standing",
+        "name": "Forwards, For Blood!",
+        "text": "While this model leads a unit, Advance rolls for that unit can be re-rolled, and each time it makes a Blood Surge move, the D6 that sets how far its models move can be re-rolled.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Master of Executions",
+        "ruleId": "ab_hmff47nm"
+      }
+    ],
+    "mastodon": [
+      {
+        "id": "unit:mastodon:inviolable transport:standing",
+        "name": "Inviolable Transport",
+        "text": "Once per battle round, the Damage characteristic of one attack allocated to this model can be set to 0.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Mastodon",
+        "ruleId": "ab_k6z2h6zn",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:mastodon:inviolable transport:standing:fight",
+        "name": "Inviolable Transport",
+        "text": "Once per battle round, the Damage characteristic of one attack allocated to this model can be set to 0.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mastodon",
+        "ruleId": "ab_k6z2h6zn",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "maulerfiend": [
+      {
+        "id": "unit:maulerfiend:the scent of blood:standing",
+        "name": "The Scent of Blood",
+        "text": "When this unit declares a charge in the Charge phase:\n• With an enemy unit that is below its Starting Strength within 9\" of it, this unit adds +1 to its Charge rolls.\n• Or, with an enemy unit that is Below Half-strength within 9\" of it, this unit adds +2 to its Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Maulerfiend",
+        "ruleId": "ab_pc8mnjvm"
+      },
+      {
+        "id": "unit:maulerfiend:savage exaltation:standing",
+        "name": "Savage Exaltation",
+        "text": "Against an enemy unit below its Starting Strength, this model's melee attacks add 1 to the Hit roll; against one Below Half-strength, they add 1 to the Wound roll as well.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Maulerfiend",
+        "ruleId": "ab_9ydfy4jw"
+      }
+    ],
+    "rapier carrier": [
+      {
+        "id": "unit:rapier carrier:powerful volley:standing",
+        "name": "Powerful Volley",
+        "text": "In your Shooting phase, if this model Remained Stationary this turn, the [HEAVY] weapons of the models in this unit have [LETHAL HITS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rapier Carrier",
+        "ruleId": "ab_sn6nzp3j"
+      },
+      {
+        "id": "unit:rapier carrier:powerful volley:standing:fight",
+        "name": "Powerful Volley",
+        "text": "In your Shooting phase, if this model Remained Stationary this turn, the [HEAVY] weapons of the models in this unit have [LETHAL HITS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Rapier Carrier",
+        "ruleId": "ab_sn6nzp3j"
+      }
+    ],
+    "relic contemptor dreadnought": [
+      {
+        "id": "unit:relic contemptor dreadnought:even in death i serve:standing",
+        "name": "Even In Death I Serve",
+        "text": "When this model is destroyed for the first time, its Deadly Demise ability is not resolved; instead it is removed from play, and one D6 is rolled at the end of that phase: on a 2+, it returns to the battlefield with D6 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_gbq8q9vg"
+      },
+      {
+        "id": "unit:relic contemptor dreadnought:even in death i serve:standing:fight",
+        "name": "Even In Death I Serve",
+        "text": "When this model is destroyed for the first time, its Deadly Demise ability is not resolved; instead it is removed from play, and one D6 is rolled at the end of that phase: on a 2+, it returns to the battlefield with D6 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_gbq8q9vg"
+      },
+      {
+        "id": "unit:relic contemptor dreadnought:conversion:standing",
+        "name": "Conversion",
+        "text": "Unmodified successful Hit rolls of 4+ score a Critical Hit whenever an attack made with this weapon targets a unit that is more than 12\" from the equipped model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_x98z6m7k"
+      }
+    ],
+    "sicaran battle tank": [
+      {
+        "id": "unit:sicaran battle tank:armoured spearhead:standing",
+        "name": "Armoured Spearhead",
+        "text": "This model's attacks can re-roll every Hit roll of 1; if the enemy unit they target is within range of an objective marker that is not under your control, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sicaran Battle Tank",
+        "ruleId": "ab_4thwsj53"
+      },
+      {
+        "id": "unit:sicaran battle tank:armoured spearhead:standing:fight",
+        "name": "Armoured Spearhead",
+        "text": "This model's attacks can re-roll every Hit roll of 1; if the enemy unit they target is within range of an objective marker that is not under your control, they can re-roll the Hit roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sicaran Battle Tank",
+        "ruleId": "ab_4thwsj53"
+      }
+    ],
+    "sicaran venator": [
+      {
+        "id": "unit:sicaran venator:ferocious assault:standing",
+        "name": "Ferocious Assault",
+        "text": "This model's ranged attacks get +1 to the Hit roll against the closest eligible MONSTER or VEHICLE unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sicaran Venator",
+        "ruleId": "ab_4zt3fx73"
+      }
+    ],
+    "skarbrand": [
+      {
+        "id": "unit:skarbrand:rage embodied aura:standing",
+        "name": "Rage Embodied (Aura)",
+        "text": "Each friendly Blood Legions unit within 6\" of this model has +1 Attacks on the melee weapons its models carry.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skarbrand",
+        "ruleId": "ab_c74s7zny"
+      },
+      {
+        "id": "unit:skarbrand:murderlust",
+        "name": "Murderlust",
+        "text": "Even in a turn in which it Advanced, this unit is eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skarbrand",
+        "ruleId": "ab_gs5kb8sh"
+      }
+    ],
+    "slaughterbound": [
+      {
+        "id": "unit:slaughterbound:rage eternal:standing",
+        "name": "Rage Eternal",
+        "text": "Each of your Command phases, if this model is leading a unit, it can bring one destroyed Bodyguard model back to that unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Slaughterbound",
+        "ruleId": "ab_xqyj2sbc"
+      },
+      {
+        "id": "unit:slaughterbound:possessed lord",
+        "name": "Possessed Lord",
+        "text": "Once per battle, when a Fight phase starts, this model's melee weapons can gain +3 Attacks and [DEVASTATING WOUNDS] for that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Slaughterbound",
+        "ruleId": "ab_yzfkpddj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:slaughterbound:lord of the eightbound",
+        "name": "Lord of the Eightbound",
+        "text": "If this model was attached to a World Eaters Possessed unit during the Declare Battle Formations step, it gains the Deep Strike and Scouts 6\" abilities.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Slaughterbound",
+        "ruleId": "ab_ph37tvrt"
+      }
+    ],
+    "sokar pattern stormbird": [
+      {
+        "id": "unit:sokar pattern stormbird:aerial assault",
+        "name": "Aerial Assault",
+        "text": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sokar-Pattern Stormbird",
+        "ruleId": "ab_6fvxzz5t"
+      }
+    ],
+    "spartan": [
+      {
+        "id": "unit:spartan:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spartan",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "storm eagle gunship": [
+      {
+        "id": "unit:storm eagle gunship:armoured resilience:defence",
+        "name": "Armoured Resilience",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Storm Eagle Gunship",
+        "ruleId": "ab_9pf49ddf"
+      },
+      {
+        "id": "unit:storm eagle gunship:armoured resilience:defence:fight",
+        "name": "Armoured Resilience",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Storm Eagle Gunship",
+        "ruleId": "ab_9pf49ddf"
+      }
+    ],
+    "terrax pattern termite": [
+      {
+        "id": "unit:terrax pattern termite:termite assault",
+        "name": "Termite Assault",
+        "text": "This model begins the battle in Reserves, and neither it nor any unit embarked within it counts against a limit on how many Reserves units an army may start the battle with. Whatever the mission rules say, it may arrive in the Reinforcements step of your first Movement phase, your second or your third. Units embarked within it may disembark once it is on the battlefield; if they do, they are set up more than 9\" from all enemy models.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Terrax-Pattern Termite",
+        "ruleId": "ab_rs8ds5wv"
+      }
+    ],
+    "typhon": [
+      {
+        "id": "unit:typhon:sunderer of fortresses:standing",
+        "name": "Sunderer of Fortresses",
+        "text": "Whenever this model makes an attack targeting a VEHICLE, you improve the Strength and Damage characteristics of the attack by 1, or by 2 instead if the attack targets a FORTIFICATION unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Typhon",
+        "ruleId": "ab_zxtdygjw"
+      },
+      {
+        "id": "unit:typhon:sunderer of fortresses:standing:fight",
+        "name": "Sunderer of Fortresses",
+        "text": "Whenever this model makes an attack targeting a VEHICLE, you improve the Strength and Damage characteristics of the attack by 1, or by 2 instead if the attack targets a FORTIFICATION unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Typhon",
+        "ruleId": "ab_zxtdygjw"
+      }
+    ],
+    "whirlwind scorpius": [
+      {
+        "id": "unit:whirlwind scorpius:pinning bombardment",
+        "name": "Pinning Bombardment",
+        "text": "Once this model's shooting in your Shooting phase is done, if its Scorpius multi-launcher hit an enemy INFANTRY unit with one or more of those shots, that unit takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Whirlwind Scorpius",
+        "ruleId": "ab_7v3qth8p"
+      }
+    ],
+    "xiphon interceptor": [
+      {
+        "id": "unit:xiphon interceptor:interceptor:standing",
+        "name": "Interceptor",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Xiphon Interceptor",
+        "ruleId": "ab_zvgz77jd"
+      }
+    ],
+    "frenzied reavers jakhals": [
+      {
+        "id": "unit:frenzied reavers jakhals:icon of khorne:kill",
+        "name": "Icon of Khorne",
+        "text": "Each enemy unit destroyed by this unit earns you 1 Bloodshed Point. When you roll for Blessings of Khorne, add one extra D6 to the roll for every Bloodshed Point you hold, then lose all of your Bloodshed Points.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Frenzied Reavers Jakhals"
+      },
+      {
+        "id": "unit:frenzied reavers jakhals:icon of khorne:kill:fight",
+        "name": "Icon of Khorne",
+        "text": "Each enemy unit destroyed by this unit earns you 1 Bloodshed Point. When you roll for Blessings of Khorne, add one extra D6 to the roll for every Bloodshed Point you hold, then lose all of your Bloodshed Points.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Frenzied Reavers Jakhals"
+      },
+      {
+        "id": "unit:frenzied reavers jakhals:objective ravaged:standing",
+        "name": "Objective Ravaged",
+        "text": "An objective this unit controls when your Command phase ends becomes secured.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Frenzied Reavers Jakhals"
+      }
+    ],
+    "frenzied reavers khorne berzerkers": [
+      {
+        "id": "unit:frenzied reavers khorne berzerkers:icon of khorne:kill",
+        "name": "Icon of Khorne",
+        "text": "Each enemy unit destroyed by this unit earns you 1 Bloodshed Point. When you roll for Blessings of Khorne, add one extra D6 to the roll for every Bloodshed Point you hold, then lose all of your Bloodshed Points.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Frenzied Reavers Khorne Berzerkers"
+      },
+      {
+        "id": "unit:frenzied reavers khorne berzerkers:icon of khorne:kill:fight",
+        "name": "Icon of Khorne",
+        "text": "Each enemy unit destroyed by this unit earns you 1 Bloodshed Point. When you roll for Blessings of Khorne, add one extra D6 to the roll for every Bloodshed Point you hold, then lose all of your Bloodshed Points.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Frenzied Reavers Khorne Berzerkers"
+      },
+      {
+        "id": "unit:frenzied reavers khorne berzerkers:blood surge once per turn per unit",
+        "name": "Blood Surge (Once per turn, per unit)",
+        "text": "Once an enemy unit has shot in your opponent's Shooting phase, this unit may surge up to D6+2\" if it is unengaged and lost a model to those attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Frenzied Reavers Khorne Berzerkers"
+      }
+    ],
+    "frenzied reavers master of executions": [
+      {
+        "id": "unit:frenzied reavers master of executions:a worthy skull",
+        "name": "A Worthy Skull",
+        "text": "• Against a CHARACTER unit, this model can re-roll the hit rolls and the wound rolls of its melee attacks.\n• Gain 1CP each time this unit destroys a Character model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Frenzied Reavers Master of Executions"
+      }
+    ],
+    "vorrakh lord of the frenzied reavers": [
+      {
+        "id": "unit:vorrakh lord of the frenzied reavers:devastating assault:standing",
+        "name": "Devastating Assault",
+        "text": "This unit has [DEVASTATING WOUNDS] on its melee attacks for the rest of any turn in which it made a charge move.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Vorrakh, Lord of the Frenzied Reavers"
+      }
+    ]
+  },
+  "enhancements": {
+    "battle lust": [
+      {
+        "id": "enhancement:battle lust:standing",
+        "name": "Battle-lust",
+        "text": "Charge rolls for the equipped model's unit can be re-rolled, and while Unbridled Bloodlust is active, the unit adds 1 to its Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Battle-lust",
+        "ruleId": "en_h2b48h36"
+      }
+    ],
+    "berzerker glaive": [
+      {
+        "id": "enhancement:berzerker glaive:standing",
+        "name": "Berzerker Glaive",
+        "text": "The equipped model's melee weapons (Extra Attacks weapons excluded) get +1 Attacks and Damage.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Berzerker Glaive",
+        "ruleId": "en_62dvcwdd"
+      }
+    ],
+    "gore stained veterans": [
+      {
+        "id": "upgrade:gore stained veterans:standing",
+        "name": "Gore-stained Veterans",
+        "text": "This unit's melee attacks improve their Weapon Skill by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Gore-stained Veterans",
+        "ruleId": "up_c97yrmvr"
+      }
+    ],
+    "infernal infusion": [
+      {
+        "id": "enhancement:infernal infusion",
+        "name": "Infernal Infusion",
+        "text": "Once per battle, at the start of the Fight phase, the equipped model's unit has Fights First until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Infernal Infusion",
+        "ruleId": "en_8jf8s5yn",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "murderous onslaught": [
+      {
+        "id": "enhancement:murderous onslaught:standing",
+        "name": "Murderous Onslaught",
+        "text": "Once the equipped model's unit has disembarked from its Transport this turn, the Fire Overwatch Stratagem cannot be used against it by enemy units until the end of the turn.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Murderous Onslaught",
+        "ruleId": "en_9t3nytcq"
+      },
+      {
+        "id": "enhancement:murderous onslaught:standing:charge",
+        "name": "Murderous Onslaught",
+        "text": "Once the equipped model's unit has disembarked from its Transport this turn, the Fire Overwatch Stratagem cannot be used against it by enemy units until the end of the turn.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Murderous Onslaught",
+        "ruleId": "en_9t3nytcq"
+      }
+    ],
+    "unleash hell": [
+      {
+        "id": "enhancement:unleash hell:standing",
+        "name": "Unleash Hell",
+        "text": "At the start of your Shooting phase, choose a Vehicle within 6\" of the equipped model, or the Transport it is embarked within: once that Vehicle has shot, one enemy unit it hit becomes suppressed until your next turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Unleash Hell",
+        "ruleId": "en_92rymb7p"
+      }
+    ],
+    "blade of endless bloodshed": [
+      {
+        "id": "enhancement:blade of endless bloodshed:kill",
+        "name": "Blade of Endless Bloodshed",
+        "text": "The equipped model's melee weapons get +1 Attacks, Strength and Damage. Whenever its unit destroys an enemy unit in melee, 1 Blood Tithe point is yours with no roll to make.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Blade of Endless Bloodshed",
+        "ruleId": "en_5p478sw6"
+      }
+    ],
+    "disciple of khorne": [
+      {
+        "id": "enhancement:disciple of khorne",
+        "name": "Disciple of Khorne",
+        "text": "The equipped model has Deep Strike, carries the BLOOD LEGIONS Faction keyword in place of WORLD EATERS, and may be attached to a Bloodcrushers or Flesh Hounds unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Disciple of Khorne",
+        "ruleId": "en_6mbvff4k"
+      }
+    ],
+    "icon of war": [
+      {
+        "id": "enhancement:icon of war:standing",
+        "name": "Icon of War",
+        "text": "Friendly Blood Legions units within 6\" of the equipped model have the Blessings of Khorne ability, and while Might of Khorne is active, their Battle-shock tests can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Icon of War",
+        "ruleId": "en_fsdnw2pp"
+      }
+    ],
+    "archslaughterer": [
+      {
+        "id": "enhancement:archslaughterer",
+        "name": "Archslaughterer",
+        "text": "(Once per battle, per army) In your Command phase, you may use this ability: until the start of your next turn, this unit has the benefit of every Blessing of Khorne.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Archslaughterer",
+        "ruleId": "en_f5rdj2c2",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "gateways to glory": [
+      {
+        "id": "enhancement:gateways to glory:standing",
+        "name": "Gateways to Glory",
+        "text": "Grants the model:\n• MOBILE.\n• +1 to its Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Gateways to Glory",
+        "ruleId": "en_244pb644"
+      }
+    ],
+    "bane of the craven": [
+      {
+        "id": "enhancement:bane of the craven",
+        "name": "Bane of the Craven",
+        "text": "An enemy unit engaged with this unit that falls back:\n• Has to use desperate escape mode.\n• Makes its hazard rolls for that escape at -1 if it is battle-shocked.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Bane of the Craven"
+      }
+    ]
+  }
+}

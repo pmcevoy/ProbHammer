@@ -1,8 +1,8 @@
 {
   "id": "thousand-sons",
   "name": "Thousand Sons",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.866Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.467Z",
   "armyRules": [
     {
       "name": "Cabal of Sorcerers",
@@ -19,6 +19,10 @@
     {
       "name": "Pact of Sorcery",
       "description": "When mustering your army, SCINTILLATING LEGIONS can't be chosen as your Army Faction unless a rule specifically allows it."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -82,14 +86,14 @@
           "turn": "opponent",
           "when": "End of your opponent’s Fight phase.",
           "effect": "Those units leave the battlefield for Strategic Reserves.",
-          "target": "As many as two SCINTILLATING LEGIONS units of yours (MONSTERS excluded), or a single SCINTILLATING LEGIONS MONSTER unit of yours; whichever you choose must be more than 6\" horizontally from every enemy unit.",
+          "target": "As many as two SCINTILLATING LEGIONS units of yours (MONSTERS excluded), or a single SCINTILLATING LEGIONS MONSTER unit of yours; whichever you choose must be more than 3\" horizontally from every enemy unit.",
           "category": "Strategic Ploy"
         }
       ],
       "enhancements": [
         {
           "name": "Diabolic Savant",
-          "points": 20,
+          "points": 15,
           "text": "While the equipped model is within 6\" of a friendly Scintillating Legions unit, it adds 1 to the Psychic test whenever it Channels the Warp.",
           "restrictedTo": [
             "thousand sons infantry"
@@ -205,7 +209,7 @@
         },
         {
           "name": "Lord of Forbidden Lore",
-          "points": 20,
+          "points": 15,
           "text": "Rituals the equipped model manifests reach 6\" further.",
           "restrictedTo": [
             "thousand sons"
@@ -214,7 +218,7 @@
         {
           "name": "Umbralefic Crystal",
           "points": 30,
-          "text": "(Once per battle, per army) In your Command phase, this ability may be used while the equipped model and its unit are unengaged:\n• The unit goes into Strategic Reserves.\n• Until your next Shooting phase starts, it has the Deep Strike ability.\n• In your next Movement phase, even in your first turn, it must make an ingress move.",
+          "text": "(Once per battle, per army) While the equipped model's unit is unengaged, you can pull it out of the fight in your Command phase. If it is on the battlefield, it goes into Strategic Reserves; either way, it has Deep Strike until your next Shooting phase begins, and in your next Movement phase it must arrive with an ingress move, your first turn included.",
           "restrictedTo": [
             "thousand sons"
           ]
@@ -227,7 +231,7 @@
       "rules": [
         {
           "name": "Flow of Magic",
-          "description": "Parts of the battlefield count as your army's Flow of Magic:\n- Your deployment zone always does.\n- At the start of any phase in which you control at least half the objective markers in No Man's Land, No Man's Land does until the phase ends.\n- At the start of any phase in which you control at least half the objective markers in your opponent's deployment zone, that zone does until the phase ends.\n\nPsychic Attacks by your Thousand Sons models re-roll Wound rolls of 1, or add 1 to their Wound rolls instead while the model is wholly within your Flow of Magic."
+          "description": "Parts of the battlefield count as your army's Flow of Magic:\n- Your deployment zone always does.\n- At the start of any phase in which you control at least half the objective markers in No Man's Land, No Man's Land does until the phase ends.\n- At the start of any phase in which you control at least half the objective markers in your opponent's deployment zone, that zone does until the phase ends.\n\nPsychic Attacks by your Thousand Sons models re-roll Wound rolls of 1; while such a model, other than a Vehicle model, is wholly within your Flow of Magic, its Psychic Attacks add 1 to the Wound roll instead."
         }
       ],
       "stratagems": [
@@ -362,7 +366,7 @@
       "enhancements": [
         {
           "name": "Curse of Life",
-          "points": 20,
+          "points": 30,
           "text": "Healing this model gets from the Sorcerous Invigoration detachment rule can restore 3 more wounds.",
           "restrictedTo": [
             "infantry/mounted thousand sons psyker"
@@ -411,7 +415,7 @@
           "cost": 1,
           "turn": "your",
           "when": "Your Shooting phase.",
-          "effect": "Until the phase ends, the inferno combi-weapons, inferno bolt pistols, inferno combi-bolters and inferno boltguns equipped by your unit's models have [PSYCHIC] and a Strength characteristic of 5.",
+          "effect": "For the rest of the phase, every inferno combi-weapon, inferno bolt pistol, inferno combi-bolter and inferno boltgun your unit's models carry gains [PSYCHIC].",
           "target": "One THOUSAND SONS PSYKER unit from your army not yet picked to shoot this phase.",
           "category": "Wargear"
         },
@@ -470,7 +474,7 @@
         },
         {
           "name": "Stave Abominus",
-          "points": 20,
+          "points": 15,
           "text": "The equipped model's melee weapons have [SUSTAINED HITS D3] and [DEVASTATING WOUNDS].",
           "restrictedTo": [
             "thousand sons infantry"
@@ -541,7 +545,7 @@
       "rules": [
         {
           "name": "All-Seeing Mutant Hordes",
-          "description": "• Friendly TZAANGORS units gain the BATTLELINE keyword.\n• While a friendly MUTANT unit is shooting in your Shooting phase, enemy units have their detection range increased by 6\".\nThis detachment carries the MUTANT tag and can't be combined with another MUTANT detachment."
+          "description": "• Friendly TZAANGORS units gain the BATTLELINE keyword.\n• While a friendly MUTANT unit is shooting in your Shooting phase, enemy units have their detection range increased by 6\"."
         }
       ],
       "stratagems": [
@@ -899,6 +903,10 @@
         {
           "name": "Cabal of Sorcerers",
           "description": "If Thousand Sons is your Army Faction, at the start of your Shooting phase, one or more of your models that have this ability can attempt Rituals. For each attempt, select one such model that has not tried a Ritual yet this turn, and select one Ritual that none of your models has tried this turn; that model then takes a Psychic test, which goes like this:\n1. Roll 2D6.\n2. You may add one extra D6 to the roll (Channel the Warp). Should a double or a triple (one or more of them) come up during the test, that model's unit suffers D3 mortal wounds.\n3. Provided that model is not destroyed, add up every die rolled during the test to get the Psychic test result; a result at least equal to the Warp Charge value of the Ritual attempted means that model manifests the Ritual and its effects are resolved."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -958,7 +966,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 95
         }
       ],
       "attachTo": [
@@ -3083,6 +3091,12 @@
         "optionMigrations": [
           {
             "from": [
+              "Armoured tracks"
+            ],
+            "to": []
+          },
+          {
+            "from": [
               "Inferno combi-bolter#0"
             ],
             "to": [
@@ -3696,7 +3710,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 185
+          "points": 175
         }
       ],
       "attachTo": []
@@ -3799,7 +3813,7 @@
         },
         {
           "name": "Glamour of Tzeentch (Aura, Psychic)",
-          "description": "While a friendly Thousand Sons Infantry unit is within 6\" of this model, every model in that unit gains the Stealth ability."
+          "description": "Friendly THOUSAND SONS INFANTRY units within 6\" of this unit are shrouded:\n• As an enemy unit is picked to shoot, your shrouded units over 12\" from it gain Stealth until it has finished shooting."
         },
         {
           "name": "Cabal of Sorcerers",
@@ -3808,6 +3822,10 @@
         {
           "name": "Deadly Demise D3",
           "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -3881,7 +3899,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 185
         }
       ],
       "attachTo": []
@@ -3994,6 +4012,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4067,7 +4089,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 160
         }
       ],
       "attachTo": []
@@ -4256,7 +4278,7 @@
         },
         {
           "name": "Destroyer of Futures",
-          "description": "(Once per phase, per unit) The Counteroffensive stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase."
+          "description": "Using the Fire Overwatch or Counteroffensive Stratagem on this unit costs 1CP less."
         },
         {
           "name": "Damaged: 1-6 wounds remaining",
@@ -5053,6 +5075,10 @@
         {
           "name": "Cabal of Sorcerers",
           "description": "If Thousand Sons is your Army Faction, at the start of your Shooting phase, one or more of your models that have this ability can attempt Rituals. For each attempt, select one such model that has not tried a Ritual yet this turn, and select one Ritual that none of your models has tried this turn; that model then takes a Psychic test, which goes like this:\n1. Roll 2D6.\n2. You may add one extra D6 to the roll (Channel the Warp). Should a double or a triple (one or more of them) come up during the test, that model's unit suffers D3 mortal wounds.\n3. Provided that model is not destroyed, add up every die rolled during the test to get the Psychic test result; a result at least equal to the Warp Charge value of the Ritual attempted means that model manifests the Ritual and its effects are resolved."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5248,6 +5274,10 @@
         {
           "name": "Illusions of Tzeentch (Psychic)",
           "description": "While this model leads a unit, a ranged attack can target that unit only from an attacking model within 18\"."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5333,7 +5363,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 95
+          "points": 85
         }
       ],
       "attachTo": [
@@ -7476,7 +7506,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 110
+          "points": 100
         }
       ],
       "attachTo": []
@@ -7645,7 +7675,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 175
+          "points": 160
         }
       ],
       "attachTo": []
@@ -8170,7 +8200,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 100
         }
       ],
       "attachTo": [
@@ -8345,7 +8375,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 305
+          "points": 285
         }
       ],
       "attachTo": []
@@ -10386,7 +10416,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 320
+          "points": 310
         }
       ],
       "attachTo": []
@@ -10523,6 +10553,10 @@
         {
           "name": "Time Flux (Aura, Psychic)",
           "description": "Models in a friendly Thousand Sons unit within 6\" of this Psyker have a Move characteristic 2\" higher."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -10598,7 +10632,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 455
+          "points": 440
         }
       ],
       "attachTo": []
@@ -11644,7 +11678,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 115
+          "points": 105
         }
       ],
       "attachTo": []
@@ -12719,6 +12753,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -13076,11 +13116,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 115
+          "points": 105
         },
         {
           "models": 10,
-          "points": 210
+          "points": 190
         }
       ],
       "attachTo": []
@@ -13481,7 +13521,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 200
+          "points": 190
         },
         {
           "models": 10,
@@ -15009,7 +15049,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 100
+          "points": 95
         }
       ],
       "attachTo": [

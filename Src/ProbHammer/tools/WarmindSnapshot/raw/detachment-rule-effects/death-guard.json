@@ -1,0 +1,69 @@
+{
+  "Tallyband Summoners": [
+    {
+      "label": "Reverberant Rancidity: Afflicted Target",
+      "ruleName": "Reverberant Rancidity",
+      "appliesTo": {
+        "keywords": [
+          "Daemon"
+        ]
+      },
+      "specs": [
+        {
+          "side": "attack",
+          "targetToughnessDelta": -1,
+          "assumes": [
+            "Reverberant Rancidity: this Plague Legions unit is within 7 inches of a friendly Death Guard unit; the defender is within its Contagion Range (Afflicted)"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Reverberant Rancidity: Rattlejoint Ague",
+      "ruleName": "Reverberant Rancidity",
+      "exclusiveKey": "tallyband-plague",
+      "appliesTo": {
+        "keywords": [
+          "Daemon"
+        ]
+      },
+      "specs": [
+        {
+          "side": "attack",
+          "targetSaveMod": -1,
+          "assumes": [
+            "Rattlejoint Ague is the chosen Plague; the defender is Afflicted by this Plague Legions unit (within Contagion Range; unit within 7 inches of a friendly Death Guard unit)"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Reverberant Rancidity: Skullsquirm Blight",
+      "ruleName": "Reverberant Rancidity",
+      "exclusiveKey": "tallyband-plague",
+      "appliesTo": {
+        "keywords": [
+          "Daemon"
+        ]
+      },
+      "specs": [
+        {
+          "side": "defense",
+          "scopeKind": "melee",
+          "defHitMod": -1,
+          "assumes": [
+            "Skullsquirm Blight is the chosen Plague; the attacker is Afflicted by this Plague Legions unit (within Contagion Range; unit within 7 inches of a friendly Death Guard unit)"
+          ]
+        },
+        {
+          "side": "defense",
+          "scopeKind": "ranged",
+          "cover": true,
+          "assumes": [
+            "Skullsquirm Blight is the chosen Plague; the Afflicted attacker's ranged attacks concede the Benefit of Cover"
+          ]
+        }
+      ]
+    }
+  ]
+}

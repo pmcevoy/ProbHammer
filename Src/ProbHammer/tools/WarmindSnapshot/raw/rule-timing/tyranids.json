@@ -1,0 +1,1843 @@
+{
+  "armyRules": [
+    {
+      "id": "army:synapse",
+      "name": "Synapse",
+      "text": "If TYRANIDS is your Army Faction, a TYRANIDS unit of yours that is within 6\" of any friendly SYNAPSE model is within Synapse Range of that model, and so of your army. A unit within Synapse Range of your army:\n• Rolls 3D6 instead of 2D6 when it takes a Battle-shock test.\n• Has +1 Strength on its models' melee attacks.",
+      "phase": "command",
+      "turn": "your",
+      "source": "army",
+      "ruleId": "ar_t2w8ppkh"
+    },
+    {
+      "id": "army:shadow in the warp",
+      "name": "Shadow in the Warp",
+      "text": "If TYRANIDS is your Army Faction, once per battle, in either player's Command phase, you can call on the Shadow in the Warp as long as any of your units with this ability is on the battlefield. Then all enemy units on the battlefield must take a Battle-shock test, subtracting 1 if it's within 6\" of any of your SYNAPSE units.",
+      "phase": "command",
+      "turn": "either",
+      "source": "army",
+      "prompt": "choice",
+      "ruleId": "ar_56qh79cj",
+      "useLimits": {
+        "unit": {
+          "kind": "battle",
+          "perArmy": false
+        },
+        "army": "battle"
+      }
+    }
+  ],
+  "detachments": {
+    "Assimilation Swarm": [
+      {
+        "id": "detachment:feed the swarm",
+        "name": "Feed the Swarm",
+        "text": "In your Command phase, each of your Harvester units can Regenerate one friendly Tyranids unit within 6\" of it (a unit can only be regenerated once per phase). When a unit regenerates, do one of the following:\n\n- One of its models regains up to D3+1 lost wounds.\n- One destroyed Infantry model (Characters excluded) returns to it at full wounds, or up to 3 destroyed models, for an Endless Multitude unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Harvester"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_fnmg6znq"
+      }
+    ],
+    "Invasion Fleet": [
+      {
+        "id": "detachment:hyper adaptations",
+        "name": "Hyper-adaptations",
+        "text": "When the first battle round begins, pick one Hyper-adaptation below; it's active for your Tyranids units for the whole battle:\n\nSWARMING INSTINCTS\nAttacks by Tyranids models with this Hyper-adaptation against enemy Infantry and Swarm units have [SUSTAINED HITS 1].\n\nHYPER-AGGRESSION\nAttacks by Tyranids models with this Hyper-adaptation against enemy Monster and Vehicle units have [LETHAL HITS].\n\nHIVE PREDATORS\nAttacks by Tyranids models with this Hyper-adaptation against enemy Character units have [PRECISION] on Critical Hits.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "prompt": "choice",
+        "ruleId": "dr_7bxcn2g4"
+      }
+    ],
+    "Subterranean Assault": [
+      {
+        "id": "detachment:surprise assault",
+        "name": "Surprise Assault",
+        "text": "Attacks by your Tyranids models re-roll Hit rolls of 1.\n\nWhen one of your Burrower units arrives from Reserves and is set up on the battlefield, put a circular 40mm Tunnel Marker within 1\" of it, more than 3\" horizontally from every enemy unit.\n\nIn the Reinforcements step of your Movement phase, a unit arriving from Reserves may be set up wholly within 9\" of one of your Tunnel Markers, more than 6\" horizontally from any enemy units.\n\nAn enemy model (excluding Aircraft) that ends any move within 3\" of one of your Tunnel Markers removes that marker.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "ruleId": "dr_fqjzbn5h"
+      }
+    ],
+    "Synaptic Nexus": [
+      {
+        "id": "detachment:synaptic imperatives",
+        "name": "Synaptic Imperatives",
+        "text": "At the start of each battle round, you may pick one Synaptic Imperative below; until the end of the battle round it is active, and your Tyranids units benefit from it while they're within Synapse Range of your army. No Imperative can be picked more than once per battle.\n\n- Synaptic Augmentation: while it is within Synapse Range of your army, this unit's models have a 5+ invulnerable save.\n- Surging Vitality: while it is within Synapse Range of your army, this unit adds 1 to its Advance and Charge rolls.\n- Goaded to Slaughter: while it is within Synapse Range of your army, this unit's models' melee attacks add 1 to their Hit rolls.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "prompt": "choice",
+        "ruleId": "dr_8rx53kx7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          },
+          "army": "battle"
+        }
+      }
+    ],
+    "Talons of the Norn Queen": [
+      {
+        "id": "detachment:higher imperatives",
+        "name": "Higher Imperatives",
+        "text": "Each friendly NORN EMISSARY/NORN ASSIMILATOR unit gains this ability:\nProtean Purpose: (Once per battle, per unit) When your Command phase comes, this unit may choose its Singular Purpose again; the new choice takes the place of the old one.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "units": [
+            "Norn Emissary",
+            "Norn Assimilator"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_chqxd93g",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "Unending Swarm": [
+      {
+        "id": "detachment:insurmountable odds",
+        "name": "Insurmountable Odds",
+        "text": "When an enemy unit has shot in your opponent's Shooting phase, one of your Endless Multitude units that had a model destroyed by those attacks can make a surge move of up to D6\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Endless Multitude"
+          ]
+        },
+        "ruleId": "dr_p8z4wv28"
+      }
+    ],
+    "Vanguard Onslaught": [
+      {
+        "id": "detachment:questing tendrils",
+        "name": "Questing Tendrils",
+        "text": "Your Tyranids units can declare a charge in the same turn they Fell Back, and your Vanguard Invader units can declare one in the same turn they Advanced.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "ruleId": "dr_sw7d9jky"
+      }
+    ]
+  },
+  "units": {
+    "barbed hierodule": [
+      {
+        "id": "unit:barbed hierodule:overgrown barbs",
+        "name": "Overgrown Barbs",
+        "text": "In your Shooting phase, once this model has shot, pick one enemy unit (excluding Titanic units) that one or more of those attacks hit: it is suppressed until the start of your next turn, for as long as this model is on the battlefield. A suppressed unit subtracts 1 from the Hit roll whenever a model in it makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Barbed Hierodule",
+        "ruleId": "ab_s29cwtkx"
+      }
+    ],
+    "barbgaunts": [
+      {
+        "id": "unit:barbgaunts:disruption bombardment",
+        "name": "Disruption Bombardment",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy INFANTRY unit that one or more of those attacks hit: it is disrupted until the end of your opponent's next turn. A disrupted unit has 2 taken off its Move characteristic and 2 subtracted from Advance rolls and from Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Barbgaunts",
+        "ruleId": "ab_nk8qqs5r"
+      }
+    ],
+    "biovores": [
+      {
+        "id": "unit:biovores:seed spore mines",
+        "name": "Seed Spore Mines",
+        "text": "Once per turn, in your Shooting phase, when one unit with this ability is selected to shoot, it can use this ability instead of making any ranged attacks: one new SPORE MINES unit joins your army, set up anywhere on the battlefield wholly within 48\" of this unit and more than 8\" horizontally from all enemy units, and that SPORE MINES unit has 1 model for every model in this unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Biovores",
+        "ruleId": "ab_689fhhxr",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "broodlord": [
+      {
+        "id": "unit:broodlord:vicious insight:standing",
+        "name": "Vicious Insight",
+        "text": "While this model leads a unit, that unit's weapons gain the [DEVASTATING WOUNDS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Broodlord",
+        "ruleId": "ab_qzfykdft"
+      },
+      {
+        "id": "unit:broodlord:vicious insight:standing:fight",
+        "name": "Vicious Insight",
+        "text": "While this model leads a unit, that unit's weapons gain the [DEVASTATING WOUNDS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Broodlord",
+        "ruleId": "ab_qzfykdft"
+      },
+      {
+        "id": "unit:broodlord:hypnotic gaze psychic",
+        "name": "Hypnotic Gaze (Psychic)",
+        "text": "At the start of the Fight phase, this model picks one enemy unit within its Engagement Range. Until the end of the phase, you subtract 1 from the Hit roll whenever a model in that unit makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Broodlord",
+        "ruleId": "ab_ysb9ps64"
+      }
+    ],
+    "carnifexes": [
+      {
+        "id": "unit:carnifexes:blistering assault",
+        "name": "Blistering Assault",
+        "text": "Once an enemy unit has shot in your opponent's Shooting phase, should those attacks have cost a model in this unit a wound, a surge move of up to D6+2\" is open to this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Carnifexes",
+        "ruleId": "ab_gw777gzk"
+      }
+    ],
+    "deathleaper": [
+      {
+        "id": "unit:deathleaper:fear of the unseen aura:standing",
+        "name": "Fear of the Unseen (Aura)",
+        "text": "Enemy units within 6\" of this model worsen their models' Leadership characteristic by 1, and in the Battle-shock step of your opponent's Command phase, each of them that is below its Starting Strength must take a Battle-shock test.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Deathleaper",
+        "ruleId": "ab_wwg5fmmh"
+      },
+      {
+        "id": "unit:deathleaper:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Deathleaper",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:deathleaper:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Deathleaper",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "dimachaeron": [
+      {
+        "id": "unit:dimachaeron:digestion spine:standing",
+        "name": "Digestion Spine",
+        "text": "Each time this model fights, it regains up to D3 lost wounds once its attacks are resolved, provided they destroyed at least one enemy model (excluding Vehicle models).",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Dimachaeron",
+        "ruleId": "ab_jt36xrhh"
+      }
+    ],
+    "exocrine": [
+      {
+        "id": "unit:exocrine:symbiotic targeting",
+        "name": "Symbiotic Targeting",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. Until that phase ends, attacks made by friendly TYRANIDS units can re-roll every Hit roll of 1 against that unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Exocrine",
+        "ruleId": "ab_6ks27vs5"
+      }
+    ],
+    "gargoyles": [
+      {
+        "id": "unit:gargoyles:winged swarm",
+        "name": "Winged Swarm",
+        "text": "In your Shooting phase, once this unit has shot, and provided no enemy unit is within its Engagement Range, it may make a Normal move of up to 6\"; if it does, it cannot declare a charge until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gargoyles",
+        "ruleId": "ab_d98gshcf"
+      }
+    ],
+    "genestealers": [
+      {
+        "id": "unit:genestealers:vanguard predator:standing",
+        "name": "Vanguard Predator",
+        "text": "This unit's attacks:\n• Can re-roll every Hit roll of 1.\n• Can also re-roll every Wound roll of 1 if their target is within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Genestealers",
+        "ruleId": "ab_xt6thz3k"
+      }
+    ],
+    "harpy": [
+      {
+        "id": "unit:harpy:spore mine cysts",
+        "name": "Spore Mine Cysts",
+        "text": "When your opponent's Fight phase ends, you may do one of these:\n• Pick one enemy unit this unit can see within 24\" (excluding Lone Operative units) and roll six D6; every 3+ inflicts 1 mortal wound on it.\n• Your army gains a new SPORE MINES unit, D3 models strong, placed within 6\" of this model, anywhere on the battlefield that is more than 8\" horizontally from every enemy unit. Only one model per turn may take this option.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Harpy",
+        "ruleId": "ab_gfgfmt9k"
+      }
+    ],
+    "harridan": [
+      {
+        "id": "unit:harridan:frenzied metabolism",
+        "name": "Frenzied Metabolism",
+        "text": "Whenever this model is picked to shoot, it may use this ability: its attacks add 1 to their Wound rolls until the end of the phase, and after they resolve, it suffers D3 mortal wounds if one D6 rolls a 2+.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Harridan",
+        "ruleId": "ab_4pv7skrs"
+      }
+    ],
+    "haruspex": [
+      {
+        "id": "unit:haruspex:grisly spectacle",
+        "name": "Grisly Spectacle",
+        "text": "Each time this model is selected to fight, once its attacks are resolved, if one or more enemy units have been destroyed by those attacks, every enemy unit within 6\" of this model has to take a Battle-shock test.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Haruspex",
+        "ruleId": "ab_cqr4hs7v"
+      }
+    ],
+    "hierophant": [
+      {
+        "id": "unit:hierophant:apex beast:standing",
+        "name": "Apex-beast",
+        "text": "Each time this model makes an attack targeting a Battle-shocked unit, add 1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hierophant",
+        "ruleId": "ab_tvkftvrj"
+      },
+      {
+        "id": "unit:hierophant:apex beast:standing:fight",
+        "name": "Apex-beast",
+        "text": "Each time this model makes an attack targeting a Battle-shocked unit, add 1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hierophant",
+        "ruleId": "ab_tvkftvrj"
+      },
+      {
+        "id": "unit:hierophant:stalking forward:standing",
+        "name": "Stalking Forward",
+        "text": "Whenever this model makes a Normal, Advance or Fall Back move, models (excluding TITANIC models) and terrain features no taller than 4\" do not block it: it can move over them as though nothing were there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hierophant",
+        "ruleId": "ab_k5mq8ynv"
+      }
+    ],
+    "hive crone": [
+      {
+        "id": "unit:hive crone:airborne predator:standing",
+        "name": "Airborne Predator",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hive Crone",
+        "ruleId": "ab_dwhy5s9c"
+      }
+    ],
+    "hive guard": [
+      {
+        "id": "unit:hive guard:defensive stance:standing",
+        "name": "Defensive Stance",
+        "text": "Each time the Fire Overwatch Stratagem targets this unit, it scores a hit on each unmodified Hit roll of 5+, or of 4+ instead while this unit is in range of an objective marker you control.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hive Guard",
+        "ruleId": "ab_9rff4cgf"
+      },
+      {
+        "id": "unit:hive guard:defensive stance:standing:charge",
+        "name": "Defensive Stance",
+        "text": "Each time the Fire Overwatch Stratagem targets this unit, it scores a hit on each unmodified Hit roll of 5+, or of 4+ instead while this unit is in range of an objective marker you control.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hive Guard",
+        "ruleId": "ab_9rff4cgf"
+      }
+    ],
+    "hive tyrant": [
+      {
+        "id": "unit:hive tyrant:onslaught aura psychic:standing",
+        "name": "Onslaught (Aura, Psychic)",
+        "text": "Each friendly TYRANIDS unit within 6\" of this model has [ASSAULT] and [LETHAL HITS] on its ranged weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hive Tyrant",
+        "ruleId": "ab_zzv2mbm4"
+      },
+      {
+        "id": "unit:hive tyrant:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:hive tyrant:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:hive tyrant:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:hive tyrant:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:hive tyrant:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "hormagaunts": [
+      {
+        "id": "unit:hormagaunts:bounding leap",
+        "name": "Bounding Leap",
+        "text": "Even in a turn in which it Advanced, this unit is eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hormagaunts",
+        "ruleId": "ab_9dv7bncp"
+      }
+    ],
+    "hyperadapted raveners": [
+      {
+        "id": "unit:hyperadapted raveners:alpha invader:standing",
+        "name": "Alpha Invader",
+        "text": "Weapons equipped by models in this unit gain the [SUSTAINED HITS 1] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hyperadapted Raveners",
+        "ruleId": "ab_csh9rpy5"
+      },
+      {
+        "id": "unit:hyperadapted raveners:alpha invader:standing:fight",
+        "name": "Alpha Invader",
+        "text": "Weapons equipped by models in this unit gain the [SUSTAINED HITS 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hyperadapted Raveners",
+        "ruleId": "ab_csh9rpy5"
+      },
+      {
+        "id": "unit:hyperadapted raveners:hypersensory array",
+        "name": "Hypersensory Array",
+        "text": "Once per battle round, the Rapid Ingress or Heroic Intervention Stratagem can target this unit regardless of any other uses of it this phase. When it does:\n• That use costs 1CP less.\n• That use doesn't stop other units being targeted with it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hyperadapted Raveners",
+        "ruleId": "ab_8f7knj9m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "lictor": [
+      {
+        "id": "unit:lictor:pheromone trail:standing",
+        "name": "Pheromone Trail",
+        "text": "Once per battle round, the Rapid Ingress Stratagem costs 0CP when you use it on one of your models with this ability.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lictor",
+        "ruleId": "ab_7xjrnnqp",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:lictor:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Lictor",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:lictor:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Lictor",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "malanthrope": [
+      {
+        "id": "unit:malanthrope:prey adaptation",
+        "name": "Prey Adaptation",
+        "text": "Each time this model's unit is picked to fight, choose one of the following for the melee weapons of that unit's models to have until the end of the phase:\n• [SUSTAINED HITS 1]\n• [LANCE]\n• [LETHAL HITS]",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Malanthrope",
+        "ruleId": "ab_skydm6x9"
+      },
+      {
+        "id": "unit:malanthrope:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Malanthrope",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "maleceptor": [
+      {
+        "id": "unit:maleceptor:encephalic diffusion aura psychic:standing",
+        "name": "Encephalic Diffusion (Aura, Psychic)",
+        "text": "Subtract 1 from the Hit roll of every attack made by a model of an enemy unit that is within 6\" of this model; when that enemy unit is Below Half-strength, its attacks also subtract 1 from the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Maleceptor",
+        "ruleId": "ab_24gtfy5v"
+      },
+      {
+        "id": "unit:maleceptor:encephalic diffusion aura psychic:standing:fight",
+        "name": "Encephalic Diffusion (Aura, Psychic)",
+        "text": "Subtract 1 from the Hit roll of every attack made by a model of an enemy unit that is within 6\" of this model; when that enemy unit is Below Half-strength, its attacks also subtract 1 from the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Maleceptor",
+        "ruleId": "ab_24gtfy5v"
+      }
+    ],
+    "mawloc": [
+      {
+        "id": "unit:mawloc:terror from the deep",
+        "name": "Terror from the Deep",
+        "text": "Whenever this unit arrives through the Deep Strike ability and is set up on the battlefield, roll one D6 for every enemy unit within 12\" of this model: a 2-4 means that unit suffers D3 mortal wounds; a 5+ means it suffers 3 mortal wounds and has to take a Battle-shock test.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mawloc",
+        "ruleId": "ab_rj73scbh"
+      }
+    ],
+    "mucolid spores": [
+      {
+        "id": "unit:mucolid spores:bio minefield:standing",
+        "name": "Bio-minefield",
+        "text": "An Advance move by an enemy unit can neither begin nor end within 6\" of this unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mucolid Spores",
+        "ruleId": "ab_kpwtvk6v"
+      },
+      {
+        "id": "unit:mucolid spores:floating death:standing",
+        "name": "Floating Death",
+        "text": "Each time a move by this unit or by an enemy unit ends, every model in this unit within 3\" of one or more enemy units picks one of those enemy units and is destroyed; then roll one D6 for it: a 2-5 means that enemy unit suffers D3 mortal wounds, a 6 means D6 mortal wounds.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mucolid Spores",
+        "ruleId": "ab_5hn8zv9y"
+      },
+      {
+        "id": "unit:mucolid spores:floating death:standing:charge",
+        "name": "Floating Death",
+        "text": "Each time a move by this unit or by an enemy unit ends, every model in this unit within 3\" of one or more enemy units picks one of those enemy units and is destroyed; then roll one D6 for it: a 2-5 means that enemy unit suffers D3 mortal wounds, a 6 means D6 mortal wounds.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mucolid Spores",
+        "ruleId": "ab_5hn8zv9y"
+      }
+    ],
+    "neurolictor": [
+      {
+        "id": "unit:neurolictor:neural disruption",
+        "name": "Neural Disruption",
+        "text": "In your Command phase, pick one enemy unit within 12\" of this model to take a Battle-shock test.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Neurolictor",
+        "ruleId": "ab_zyg9rv4s"
+      },
+      {
+        "id": "unit:neurolictor:psychological saboteur aura:defence",
+        "name": "Psychological Saboteur (Aura)",
+        "text": "While an enemy unit within 12\" of this model is Battle-shocked:\n• Each time a model of that unit attacks, subtract 1 from the Hit roll.\n• Each time a friendly TYRANIDS model makes an attack targeting that unit, add 1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Neurolictor",
+        "ruleId": "ab_jvmx4nqh"
+      },
+      {
+        "id": "unit:neurolictor:psychological saboteur aura:defence:fight",
+        "name": "Psychological Saboteur (Aura)",
+        "text": "While an enemy unit within 12\" of this model is Battle-shocked:\n• Each time a model of that unit attacks, subtract 1 from the Hit roll.\n• Each time a friendly TYRANIDS model makes an attack targeting that unit, add 1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Neurolictor",
+        "ruleId": "ab_jvmx4nqh"
+      },
+      {
+        "id": "unit:neurolictor:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Neurolictor",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:neurolictor:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Neurolictor",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "neurotyrant": [
+      {
+        "id": "unit:neurotyrant:node lash psychic:standing",
+        "name": "Node Lash (Psychic)",
+        "text": "While this model leads a unit, whenever a model in it makes an attack, you add 1 to the Hit roll, and you add 1 to the Wound roll as well if the target is Battle-shocked.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Neurotyrant",
+        "ruleId": "ab_9h93bcnb"
+      },
+      {
+        "id": "unit:neurotyrant:node lash psychic:standing:fight",
+        "name": "Node Lash (Psychic)",
+        "text": "While this model leads a unit, whenever a model in it makes an attack, you add 1 to the Hit roll, and you add 1 to the Wound roll as well if the target is Battle-shocked.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Neurotyrant",
+        "ruleId": "ab_9h93bcnb"
+      },
+      {
+        "id": "unit:neurotyrant:psychic terror psychic",
+        "name": "Psychic Terror (Psychic)",
+        "text": "Should the Shadow in the Warp be unleashed while one or more of your Neurotyrants stand on the battlefield, every enemy unit anywhere on the battlefield subtracts 1 from the Battle-shock test it must take as a result.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Neurotyrant",
+        "ruleId": "ab_3zcfsrg5"
+      },
+      {
+        "id": "unit:neurotyrant:neuroloids",
+        "name": "Neuroloids",
+        "text": "In your Command phase, you can pick up to two friendly Tyranids units that are within 18\" of this model's unit; until your next Command phase begins, those units count as being within Synapse Range of your army at all times. Mark each with a Neuroloid token as a reminder.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Neurotyrant",
+        "ruleId": "ab_5gdgqt6y"
+      }
+    ],
+    "norn assimilator": [
+      {
+        "id": "unit:norn assimilator:harpoon barbs:standing",
+        "name": "Harpoon Barbs",
+        "text": "Once per turn, as an enemy unit is selected to Fall Back while within Engagement Range of this unit, roll one D6: a 2+ means that enemy unit suffers D6 mortal wounds.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Norn Assimilator",
+        "ruleId": "ab_sctghq7f",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:norn assimilator:singular purpose",
+        "name": "Singular Purpose",
+        "text": "As the first battle round starts, choose one of these for the rest of the battle:\n• An enemy unit: this model's attacks against that unit can re-roll the Hit roll and the Wound roll.\n• An objective marker: while within range of it, this model has an Objective Control characteristic of 15 and the Feel No Pain 5+ ability.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Norn Assimilator",
+        "ruleId": "ab_4w2kk89d"
+      },
+      {
+        "id": "unit:norn assimilator:harpooned",
+        "name": "Harpooned",
+        "text": "When this unit declares a charge, this ability can be used if its toxinjector harpoon hit an enemy Monster or Vehicle unit within 12\" of it this turn. If you do:\n• Add 2 to this unit's Charge rolls until the end of the phase.\n• Its charge move has to finish within Engagement Range of the harpooned Monster or Vehicle unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Norn Assimilator",
+        "ruleId": "ab_2g7pwhc2"
+      }
+    ],
+    "norn emissary": [
+      {
+        "id": "unit:norn emissary:singular purpose",
+        "name": "Singular Purpose",
+        "text": "As the first battle round starts, choose one of these for the rest of the battle:\n• An enemy unit: this model's attacks against that unit can re-roll the Hit roll and the Wound roll.\n• An objective marker: while within range of it, this model has an Objective Control characteristic of 15 and the Feel No Pain 5+ ability.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Norn Emissary",
+        "ruleId": "ab_4w2kk89d"
+      }
+    ],
+    "old one eye": [
+      {
+        "id": "unit:old one eye:alpha leader:standing",
+        "name": "Alpha Leader",
+        "text": "While this model leads a unit, you can re-roll the Hit roll each time a model in that unit makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Old One Eye",
+        "ruleId": "ab_nkrfk84z"
+      },
+      {
+        "id": "unit:old one eye:alpha leader:standing:fight",
+        "name": "Alpha Leader",
+        "text": "While this model leads a unit, you can re-roll the Hit roll each time a model in that unit makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Old One Eye",
+        "ruleId": "ab_nkrfk84z"
+      },
+      {
+        "id": "unit:old one eye:unstoppable monster",
+        "name": "Unstoppable Monster",
+        "text": "At the start of each player's Command phase, up to D3 of this model's lost wounds come back.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Old One Eye",
+        "ruleId": "ab_zn48xgxg"
+      }
+    ],
+    "parasite of mortrex": [
+      {
+        "id": "unit:parasite of mortrex:parasitic infection:kill",
+        "name": "Parasitic Infection",
+        "text": "Each time an attack from this model's barbed ovipositor destroys an Infantry model, you may, once this model has made all its attacks, add a new Ripper Swarms unit of D3 models to your army and set it up within 3\" of this model. It may be placed within Engagement Range of the destroyed model's unit, though never within Engagement Range of any other enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Parasite of Mortrex",
+        "ruleId": "ab_4xbvg87k"
+      },
+      {
+        "id": "unit:parasite of mortrex:it itches",
+        "name": "It Itches!",
+        "text": "At the start of the Fight phase, one enemy unit within Engagement Range of this model is picked to take a Battle-shock test.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Parasite of Mortrex",
+        "ruleId": "ab_nvpgkq27"
+      },
+      {
+        "id": "unit:parasite of mortrex:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Parasite of Mortrex",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:parasite of mortrex:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Parasite of Mortrex",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "psychophage": [
+      {
+        "id": "unit:psychophage:bio stimulus",
+        "name": "Bio-stimulus",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. Until the turn ends, whenever a friendly Tyranids unit makes a melee attack targeting the chosen unit, improve the Armour Penetration characteristic of that attack by 1. Each enemy unit can be chosen for this ability only once per turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Psychophage",
+        "ruleId": "ab_45d2z5y9"
+      },
+      {
+        "id": "unit:psychophage:feeding frenzy:standing",
+        "name": "Feeding Frenzy",
+        "text": "Each time this model makes a melee attack against a unit below its Starting Strength, add 1 to the Hit roll, and when that unit is Below Half-strength as well, add 1 to the Wound roll too.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Psychophage",
+        "ruleId": "ab_xhkgvyjp"
+      }
+    ],
+    "pyrovores": [
+      {
+        "id": "unit:pyrovores:burning spray",
+        "name": "Burning Spray",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit that those attacks hit one or more times; it cannot have the Benefit of Cover until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pyrovores",
+        "ruleId": "ab_bprbkc9m"
+      }
+    ],
+    "raveners": [
+      {
+        "id": "unit:raveners:death from below:standing",
+        "name": "Death From Below",
+        "text": "At the end of your opponent’s turn, this unit can leave the battlefield for Strategic Reserves, provided it is not within Engagement Range of any enemy units.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Raveners",
+        "ruleId": "ab_bswgwznn"
+      }
+    ],
+    "screamer killer": [
+      {
+        "id": "unit:screamer killer:death scream",
+        "name": "Death Scream",
+        "text": "In your Shooting phase, once this model has shot, pick one unit that one or more of those attacks hit: it has to take a Battle-shock test with 1 subtracted from it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Screamer-Killer",
+        "ruleId": "ab_b769yvp7"
+      }
+    ],
+    "scythed hierodule": [
+      {
+        "id": "unit:scythed hierodule:irresistible force",
+        "name": "Irresistible Force",
+        "text": "In a turn when this model Fell Back, it is still eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scythed Hierodule",
+        "ruleId": "ab_tzvdyyhj"
+      }
+    ],
+    "spore mines": [
+      {
+        "id": "unit:spore mines:bio minefield:standing",
+        "name": "Bio-minefield",
+        "text": "An Advance move by an enemy unit can neither begin nor end within 6\" of this unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spore Mines",
+        "ruleId": "ab_kpwtvk6v"
+      },
+      {
+        "id": "unit:spore mines:floating death:standing",
+        "name": "Floating Death",
+        "text": "Each time a move by this unit or by an enemy unit ends, for every model in this unit within 3\" of one or more enemy units, choose one of those enemy units: that model of this unit is destroyed, and you then roll one D6 for it, with a 2-5 meaning that enemy unit suffers 1 mortal wound and a 6 meaning D3 mortal wounds.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Spore Mines",
+        "ruleId": "ab_sym2qxb4"
+      },
+      {
+        "id": "unit:spore mines:floating death:standing:charge",
+        "name": "Floating Death",
+        "text": "Each time a move by this unit or by an enemy unit ends, for every model in this unit within 3\" of one or more enemy units, choose one of those enemy units: that model of this unit is destroyed, and you then roll one D6 for it, with a 2-5 meaning that enemy unit suffers 1 mortal wound and a 6 meaning D3 mortal wounds.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Spore Mines",
+        "ruleId": "ab_sym2qxb4"
+      }
+    ],
+    "sporocyst": [
+      {
+        "id": "unit:sporocyst:seed mucolids",
+        "name": "Seed Mucolids",
+        "text": "Once per turn, in your Shooting phase, when one unit with this ability is selected to shoot, it can use this ability instead of making any ranged attacks: one new MUCOLID SPORES unit of 1 model joins your army, set up anywhere on the battlefield wholly within 18\" of this model and more than 8\" horizontally from all enemy units.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sporocyst",
+        "ruleId": "ab_5tng65wd",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sporocyst:hive defences",
+        "name": "Hive Defences",
+        "text": "This model may be targeted by the Fire Overwatch Stratagem for 0CP, even when another unit has already been its target this turn, though never more than once per turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sporocyst",
+        "ruleId": "ab_rc8rz3sg"
+      }
+    ],
+    "termagants": [
+      {
+        "id": "unit:termagants:skulking horrors",
+        "name": "Skulking Horrors",
+        "text": "When an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit may make a Normal move of up to D6\" unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Termagants",
+        "ruleId": "ab_88g9phnv"
+      }
+    ],
+    "tervigon": [
+      {
+        "id": "unit:tervigon:spawn termagants",
+        "name": "Spawn Termagants",
+        "text": "In your Command phase, pick one friendly TERMAGANTS unit that is within 6\" of this model: up to D3+3 of its destroyed TERMAGANT models can be returned to it. No TERMAGANTS unit can be picked for this more than once per phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tervigon",
+        "ruleId": "ab_5g4xjdjs"
+      },
+      {
+        "id": "unit:tervigon:brood progenitor aura psychic:standing",
+        "name": "Brood Progenitor (Aura, Psychic)",
+        "text": "Each friendly TERMAGANTS unit within 6\" of this model has [LETHAL HITS] on its ranged weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tervigon",
+        "ruleId": "ab_b5nnqszw"
+      }
+    ],
+    "the red terror": [
+      {
+        "id": "unit:the red terror:subterranean hunter",
+        "name": "Subterranean Hunter",
+        "text": "At the end of the Fight phase, so long as it is not within Engagement Range of any enemy units, this unit can be removed from the battlefield and placed into Strategic Reserves.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "The Red Terror",
+        "ruleId": "ab_5xm3qn8k"
+      }
+    ],
+    "the swarmlord": [
+      {
+        "id": "unit:the swarmlord:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Swarmlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:the swarmlord:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Swarmlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:the swarmlord:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Swarmlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:the swarmlord:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Swarmlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:the swarmlord:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Swarmlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "toxicrene": [
+      {
+        "id": "unit:toxicrene:grasping tendrils",
+        "name": "Grasping Tendrils",
+        "text": "Each time an enemy unit (excluding Titanic units) is selected to Fall Back while within Engagement Range of one or more of your units that have this ability, roll one D6 if you wish: a 3+ means it has to Remain Stationary instead.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Toxicrene",
+        "ruleId": "ab_sbb82wj8"
+      },
+      {
+        "id": "unit:toxicrene:hypertoxic miasma aura:standing",
+        "name": "Hypertoxic Miasma (Aura)",
+        "text": "At the end of your Movement phase, roll one D6 per enemy unit within 6\" of this model: a 2-3 means that unit suffers 1 mortal wound, a 4-5 means it suffers D3 mortal wounds, and a 6 means it suffers D6 mortal wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Toxicrene",
+        "ruleId": "ab_7cd5bbh2"
+      }
+    ],
+    "trygon": [
+      {
+        "id": "unit:trygon:subterranean tunnels",
+        "name": "Subterranean Tunnels",
+        "text": "In your Movement phase, when the Deep Strike ability brings this model onto the battlefield, a subterranean tunnel is open to it instead: the model is set up anywhere more than 6\" horizontally from all enemy units, but is not eligible to declare a charge until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Trygon",
+        "ruleId": "ab_4hn5k7ph"
+      }
+    ],
+    "tyranid prime with lash whip": [
+      {
+        "id": "unit:tyranid prime with lash whip:aggressive leader beast",
+        "name": "Aggressive Leader‑beast",
+        "text": "In your opponent's Shooting phase, whenever an enemy unit has finished shooting, if those attacks destroyed any models from this unit, a Surge move is open to this unit: roll one D6; its models move that many inches or fewer, finishing as near as they can to the nearest enemy unit (excluding Aircraft), and may enter Engagement Range of that enemy unit as they do. This unit cannot make a Surge move if it is Battle-shocked or has one or more enemy units within its Engagement Range, and it makes no more than one Surge move in a phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tyranid Prime with Lash Whip",
+        "ruleId": "ab_24s9xbdr"
+      }
+    ],
+    "tyranid warriors with melee bio weapons": [
+      {
+        "id": "unit:tyranid warriors with melee bio weapons:adaptive instincts",
+        "name": "Adaptive Instincts",
+        "text": "(Once per turn, per unit) During the Fight phase, as this unit is selected to fight, or as an enemy unit targets it, choose one:\n• +1 Strength for this unit's melee attacks.\n• +1 Toughness for this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tyranid Warriors with Melee Bio-Weapons",
+        "ruleId": "ab_rt2mr4zt",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "tyranid warriors with ranged bio weapons": [
+      {
+        "id": "unit:tyranid warriors with ranged bio weapons:adaptable predators",
+        "name": "Adaptable Predators",
+        "text": "In a turn when this unit Fell Back, it is still eligible to shoot and to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tyranid Warriors with Ranged Bio-Weapons",
+        "ruleId": "ab_8w5fpb4q"
+      }
+    ],
+    "tyrannocyte": [
+      {
+        "id": "unit:tyrannocyte:aerial seeding",
+        "name": "Aerial Seeding",
+        "text": "This model has to begin the battle in Reserves, and neither it nor the units embarked within it count against any limit on the number of Reserves units your army may begin the battle with. Whatever the mission rules say, you can set it up during the Reinforcements step in your first, second or third Movement phase. The units embarked within it must disembark the moment it has been set up on the battlefield, more than 8\" away from all enemy models, and nothing can embark within this model once it is set up.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tyrannocyte",
+        "ruleId": "ab_gsmkk5kd"
+      }
+    ],
+    "tyrannofex": [
+      {
+        "id": "unit:tyrannofex:resilient organism:standing",
+        "name": "Resilient Organism",
+        "text": "Once per battle, when an attack is allocated to this model, you can set that attack’s Damage characteristic to 0.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tyrannofex",
+        "ruleId": "ab_hxftyhq4",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:tyrannofex:resilient organism:standing:fight",
+        "name": "Resilient Organism",
+        "text": "Once per battle, when an attack is allocated to this model, you can set that attack’s Damage characteristic to 0.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tyrannofex",
+        "ruleId": "ab_hxftyhq4",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "venomthropes": [
+      {
+        "id": "unit:venomthropes:foul spores aura:standing",
+        "name": "Foul Spores (Aura)",
+        "text": "Friendly TYRANIDS units within 6\" of this unit are shrouded:\n• As an enemy unit is picked to shoot, your shrouded units over 12\" from it gain Stealth until it has finished shooting.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Venomthropes",
+        "ruleId": "ab_m5r72dfc"
+      },
+      {
+        "id": "unit:venomthropes:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Venomthropes",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "von ryan s leapers": [
+      {
+        "id": "unit:von ryan s leapers:pouncing leap",
+        "name": "Pouncing Leap",
+        "text": "The Heroic Intervention Stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Von Ryan's Leapers",
+        "ruleId": "ab_8ms2cc45"
+      },
+      {
+        "id": "unit:von ryan s leapers:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Von Ryan's Leapers",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "winged hive tyrant": [
+      {
+        "id": "unit:winged hive tyrant:paroxysm psychic",
+        "name": "Paroxysm (Psychic)",
+        "text": "At the start of the Fight phase, you can roll one D6 for one enemy unit that is visible to this model and within 12\" of it: on a 1, this Psyker suffers D3 mortal wounds; on a 2+, the weapons of that unit's models subtract 1 from their Attacks characteristic until the end of that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Winged Hive Tyrant",
+        "ruleId": "ab_rxwsfvfw"
+      },
+      {
+        "id": "unit:winged hive tyrant:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Winged Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:winged hive tyrant:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Winged Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:winged hive tyrant:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Winged Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:winged hive tyrant:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Winged Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:winged hive tyrant:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Winged Hive Tyrant",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "winged tyranid prime": [
+      {
+        "id": "unit:winged tyranid prime:alpha warrior:standing",
+        "name": "Alpha Warrior",
+        "text": "While this model leads a unit, that unit's weapons gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Winged Tyranid Prime",
+        "ruleId": "ab_jvp88dyn"
+      },
+      {
+        "id": "unit:winged tyranid prime:alpha warrior:standing:fight",
+        "name": "Alpha Warrior",
+        "text": "While this model leads a unit, that unit's weapons gain [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Winged Tyranid Prime",
+        "ruleId": "ab_jvp88dyn"
+      },
+      {
+        "id": "unit:winged tyranid prime:death blow:standing",
+        "name": "Death Blow",
+        "text": "Should a melee attack destroy this model before it has fought this phase, roll one D6: a 4+ means it is not removed from play yet; it can fight once the attacking model's unit has made all of its attacks, and is removed from play after that.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Winged Tyranid Prime",
+        "ruleId": "ab_fkc8tcxt"
+      }
+    ],
+    "zoanthropes": [
+      {
+        "id": "unit:zoanthropes:spirit leech aura psychic:standing",
+        "name": "Spirit Leech (Aura, Psychic)",
+        "text": "Each time an enemy unit within 6\" of this unit fails a Battle-shock test while this unit contains a Neurothrope, that enemy unit suffers D3 mortal wounds and one model of this unit regains up to D3 lost wounds.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Zoanthropes",
+        "ruleId": "ab_h6jyn795"
+      }
+    ],
+    "terror of vardenghast": [
+      {
+        "id": "unit:terror of vardenghast:death blow:standing",
+        "name": "Death Blow",
+        "text": "If this model is destroyed in the Fight phase before its unit has been picked to fight that phase, roll one D6. On a 4+, leave the model on the battlefield; it is removed once its unit has fought or as the phase ends, whichever happens first.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Terror of Vardenghast"
+      },
+      {
+        "id": "unit:terror of vardenghast:death blow:standing:fight",
+        "name": "Death Blow",
+        "text": "If this model is destroyed in the Fight phase before its unit has been picked to fight that phase, roll one D6. On a 4+, leave the model on the battlefield; it is removed once its unit has fought or as the phase ends, whichever happens first.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Terror of Vardenghast"
+      },
+      {
+        "id": "unit:terror of vardenghast:bio reserves once per battle per unit",
+        "name": "Bio-Reserves (Once per battle per unit)",
+        "text": "As your Movement phase begins or ends, this ability can be used in either of these ways:\n• One friendly VARDENGHAST SWARM TERMAGANTS unit that is unengaged regains 2D6 lost wounds.\n• Or: One friendly VARDENGHAST SWARM TERMAGANTS unit that was destroyed regains 10 wounds and goes into strategic reserves.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Terror of Vardenghast"
+      }
+    ],
+    "vardenghast swarm barbgaunts": [
+      {
+        "id": "unit:vardenghast swarm barbgaunts:disruption bombardment",
+        "name": "Disruption Bombardment",
+        "text": "After this unit has shot in your Shooting phase, you can pick one enemy unit those attacks hit; it is pinned until your next turn starts:\n• A pinned unit has -2\" M and -2 to its advance and charge rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vardenghast Swarm Barbgaunts"
+      }
+    ],
+    "vardenghast swarm psychophage": [
+      {
+        "id": "unit:vardenghast swarm psychophage:feeding frenzy:standing",
+        "name": "Feeding Frenzy",
+        "text": "This model's melee attacks get +1 to hit rolls against a unit under its starting strength, and +1 to wound rolls against a unit at below half-strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Vardenghast Swarm Psychophage"
+      }
+    ],
+    "vardenghast swarm termagants": [
+      {
+        "id": "unit:vardenghast swarm termagants:skulking horrors once per phase per unit",
+        "name": "Skulking Horrors (Once per phase per unit)",
+        "text": "When an enemy unit finishes a move 8\" or less from this unit during your opponent's Movement phase, this unit may move up to D6\" as a normal move, provided it is unengaged.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Vardenghast Swarm Termagants"
+      }
+    ],
+    "vardenghast swarm von ryan s leapers": [
+      {
+        "id": "unit:vardenghast swarm von ryan s leapers:pouncing leap once per turn per unit",
+        "name": "Pouncing Leap (Once per turn per unit)",
+        "text": "This unit can be targeted with the Heroic Intervention stratagem even if that stratagem has already been used this phase. When it is:\n• That use costs -1 CP.\n• That use does not stop the stratagem being used on other units this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vardenghast Swarm Von Ryan's Leapers"
+      }
+    ]
+  },
+  "enhancements": {
+    "encircling horrors": [
+      {
+        "id": "upgrade:encircling horrors",
+        "name": "Encircling Horrors",
+        "text": "In your opponent's Movement phase, this unit can move up to D3+3\" in a Normal move after any enemy unit finishes a move within 8\" of it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "upgrade": "Encircling Horrors",
+        "ruleId": "up_c5nzbcrz"
+      }
+    ],
+    "instinctive defence": [
+      {
+        "id": "enhancement:instinctive defence",
+        "name": "Instinctive Defence",
+        "text": "With one or more friendly Harvester units within 6\" of the equipped model:\n• Using the Heroic Intervention Stratagem on its unit costs 1CP less.\n• Its unit's models have Fights First.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Instinctive Defence",
+        "ruleId": "en_svw36jzm"
+      }
+    ],
+    "parasitic biomorphology": [
+      {
+        "id": "enhancement:parasitic biomorphology:kill",
+        "name": "Parasitic Biomorphology",
+        "text": "Melee weapons carried by models in the equipped model's unit get +1 Strength. The first time that unit, while within 6\" of a friendly Harvester, destroys an enemy unit in the Fight phase, those weapons also get +1 Attacks for the rest of the battle.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Parasitic Biomorphology",
+        "ruleId": "en_c5n8fn9c"
+      }
+    ],
+    "enraged reserves": [
+      {
+        "id": "enhancement:enraged reserves:standing",
+        "name": "Enraged Reserves",
+        "text": "A melee attack can destroy the equipped model before it has fought in this phase; when that happens, roll one D6, and on a 2+ leave it where it is: it fights after the attacking unit is done, and only then is it removed.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Enraged Reserves",
+        "ruleId": "en_r4j3z6qh"
+      }
+    ],
+    "monstrous nemesis": [
+      {
+        "id": "enhancement:monstrous nemesis:standing",
+        "name": "Monstrous Nemesis",
+        "text": "The equipped model's melee attacks against Monster and Vehicle units add 1 to their Wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Monstrous Nemesis",
+        "ruleId": "en_xymbrfyw"
+      }
+    ],
+    "enhanced senses": [
+      {
+        "id": "upgrade:enhanced senses:standing",
+        "name": "Enhanced Senses",
+        "text": "This unit's ranged attacks improve their Ballistic Skill by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Enhanced Senses",
+        "ruleId": "up_fzjqd6nw"
+      }
+    ],
+    "alien cunning": [
+      {
+        "id": "enhancement:alien cunning",
+        "name": "Alien Cunning",
+        "text": "Once both players have deployed, pick up to three of your Tyranids units and set them up again.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Alien Cunning",
+        "ruleId": "en_xgyqsfqg"
+      }
+    ],
+    "perfectly adapted": [
+      {
+        "id": "enhancement:perfectly adapted",
+        "name": "Perfectly Adapted",
+        "text": "Once per turn, you may re-roll one Hit roll, Wound roll, Damage roll, Advance roll, Charge roll or saving throw made for the equipped model.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Perfectly Adapted",
+        "ruleId": "en_6khb9ysp",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "synaptic strategy": [
+      {
+        "id": "enhancement:synaptic strategy:standing",
+        "name": "Synaptic Strategy",
+        "text": "Once per battle, the Rapid Ingress stratagem can target the equipped model's unit for 0CP, even if it's already targeted a different unit this phase.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Synaptic Strategy",
+        "ruleId": "en_6255bf2s",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "trygon prime": [
+      {
+        "id": "enhancement:trygon prime:standing",
+        "name": "Trygon Prime",
+        "text": "The equipped model gains the Synapse keyword, and its melee weapons improve their Strength and Weapon Skill by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Trygon Prime",
+        "ruleId": "en_rjz5xhhp"
+      }
+    ],
+    "vanguard intellect": [
+      {
+        "id": "enhancement:vanguard intellect",
+        "name": "Vanguard Intellect",
+        "text": "Whatever the mission rules say, the equipped model's unit may come down by Deep Strike during the Reinforcements step of your first, your second or your third Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Vanguard Intellect",
+        "ruleId": "en_gy2pvw6x"
+      }
+    ],
+    "synaptic control": [
+      {
+        "id": "enhancement:synaptic control:standing",
+        "name": "Synaptic Control",
+        "text": "Whenever an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Synaptic Control",
+        "ruleId": "en_ktg52ghp"
+      },
+      {
+        "id": "enhancement:synaptic control:standing:fight",
+        "name": "Synaptic Control",
+        "text": "Whenever an attack is allocated to the equipped model, subtract 1 from the Damage characteristic of that attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Synaptic Control",
+        "ruleId": "en_ktg52ghp"
+      }
+    ],
+    "the dirgeheart of kharis": [
+      {
+        "id": "enhancement:the dirgeheart of kharis:standing",
+        "name": "The Dirgeheart of Kharis",
+        "text": "Enemy units within 9\" of the equipped model worsen their Leadership by 1.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "The Dirgeheart of Kharis",
+        "ruleId": "en_x47226nb"
+      }
+    ],
+    "destabilising predation": [
+      {
+        "id": "upgrade:destabilising predation:standing",
+        "name": "Destabilising Predation",
+        "text": "This unit's ranged attacks gain [ANTI-CHARACTER 2+].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Destabilising Predation",
+        "ruleId": "up_57sz48zx"
+      }
+    ],
+    "adrenalised onslaught": [
+      {
+        "id": "enhancement:adrenalised onslaught:standing",
+        "name": "Adrenalised Onslaught",
+        "text": "Models in the equipped model's unit can move an extra 3\" when the unit Piles In or Consolidates.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Adrenalised Onslaught",
+        "ruleId": "en_cbgykczz"
+      }
+    ],
+    "naturalised camouflage": [
+      {
+        "id": "enhancement:naturalised camouflage",
+        "name": "Naturalised Camouflage",
+        "text": "When the first battle round begins, pick up to three friendly Endless Multitude units within 9\" of the equipped model: their models have the Benefit of Cover.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Naturalised camouflage",
+        "ruleId": "en_zwh9r4hv"
+      }
+    ],
+    "piercing talons": [
+      {
+        "id": "enhancement:piercing talons:standing",
+        "name": "Piercing Talons",
+        "text": "Attacks by models in the equipped model's unit improve their Armour Penetration by 1 on a Critical Wound.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Piercing Talons",
+        "ruleId": "en_ry79f3cm"
+      },
+      {
+        "id": "enhancement:piercing talons:standing:fight",
+        "name": "Piercing Talons",
+        "text": "Attacks by models in the equipped model's unit improve their Armour Penetration by 1 on a Critical Wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Piercing Talons",
+        "ruleId": "en_ry79f3cm"
+      }
+    ],
+    "hunting grounds": [
+      {
+        "id": "enhancement:hunting grounds",
+        "name": "Hunting Grounds",
+        "text": "While the equipped model is on the battlefield, whenever your opponent sets up a Reserves unit on the battlefield, roll a D6: a 2+ means that unit must take a Battle-shock test.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "prompt": "reminder",
+        "enhancement": "Hunting Grounds",
+        "ruleId": "en_33pj7dx6"
+      }
+    ],
+    "neuronode": [
+      {
+        "id": "enhancement:neuronode",
+        "name": "Neuronode",
+        "text": "Once both players have deployed, redeploy up to three friendly Vanguard Invader units of your choice; any of them may go into Strategic Reserves whatever the number of units already there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Neuronode",
+        "ruleId": "en_qnbzdfzz"
+      }
+    ],
+    "elevated might": [
+      {
+        "id": "enhancement:elevated might",
+        "name": "Elevated Might",
+        "text": "This model's melee attacks:\n• Can re-roll their Wound rolls.\n• Get +1 Armour Penetration.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Elevated Might",
+        "ruleId": "en_xpr7kv6h"
+      }
+    ],
+    "ocular adaptation": [
+      {
+        "id": "enhancement:ocular adaptation:standing",
+        "name": "Ocular Adaptation",
+        "text": "This unit's melee attacks add 1 to their Hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Ocular Adaptation",
+        "ruleId": "en_5scmjrr4"
+      }
+    ],
+    "adapted organism": [
+      {
+        "id": "enhancement:adapted organism:standing",
+        "name": "Adapted Organism",
+        "text": "The bearer has a 4+ InSv, and its melee attacks gain +2 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Adapted Organism"
+      }
+    ]
+  }
+}

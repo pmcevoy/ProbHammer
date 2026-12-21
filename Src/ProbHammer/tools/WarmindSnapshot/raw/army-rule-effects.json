@@ -1,0 +1,64 @@
+{
+  "space-marines": [
+    {
+      "label": "Combat Doctrines: Devastator Doctrine",
+      "ruleName": "Combat Doctrines",
+      "exclusiveKey": "combat-doctrine",
+      "phases": [
+        "shooting"
+      ],
+      "specs": [
+        {
+          "side": "attack",
+          "scopeKind": "ranged",
+          "addKeywords": [
+            "Assault"
+          ],
+          "assumes": [
+            "Devastator Doctrine active: the unit's ranged attacks have [ASSAULT]"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Combat Doctrines: Tactical Doctrine",
+      "ruleName": "Combat Doctrines",
+      "exclusiveKey": "combat-doctrine",
+      "phases": [
+        "shooting"
+      ],
+      "waivesFallBack": true,
+      "specs": []
+    }
+  ],
+  "aeldari": [
+    {
+      "label": "Star Engines",
+      "ruleName": "Agile Manoeuvres",
+      "forText": "[ASSAULT]",
+      "printedAs": [
+        "Battle Focus"
+      ],
+      "phases": [
+        "shooting"
+      ],
+      "appliesTo": {
+        "keywords": [
+          "Vehicle"
+        ]
+      },
+      "specs": [
+        {
+          "side": "attack",
+          "scopeKind": "ranged",
+          "addKeywords": [
+            "Assault"
+          ],
+          "assumes": [
+            "Star Engines: this VEHICLE Advanced and a Battle Focus token was spent; its ranged weapons have [ASSAULT] until the end of the turn"
+          ]
+        }
+      ]
+    }
+  ]
+}

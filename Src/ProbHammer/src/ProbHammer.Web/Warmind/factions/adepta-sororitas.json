@@ -1,8 +1,8 @@
 {
   "id": "adepta-sororitas",
   "name": "Adepta Sororitas",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:10.429Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.106Z",
   "armyRules": [
     {
       "name": "Acts of Faith",
@@ -15,6 +15,10 @@
     {
       "name": "Performing an Act of Faith",
       "description": "Just before you roll dice for a model or unit with the Acts of Faith ability, that unit may perform an Act of Faith if your Miracle dice pool isn't empty. To do so, pick one dice from the pool and substitute it for one of the dice about to be rolled (where a roll uses several dice, for example, a Charge roll, only one may be substituted). The substituted dice is never rolled: the Miracle dice's value stands in for it, counting as an unmodified roll of that value for all rules purposes. A given Miracle dice can only ever be substituted once. When your substitutions are settled, remove the used Miracle dice from your pool and roll whatever unsubstituted dice remain in that roll. An Act of Faith can substitute any of these roll types:\n• Advance roll\n• Battle-shock test\n• Charge roll\n• Damage roll\n• Hit roll\n• Saving throw\n• Wound roll"
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -249,7 +253,7 @@
         {
           "name": "Suffer Not the Unfaithful",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Pick either [LETHAL HITS] or [SUSTAINED HITS 1]. Until the phase ends, the weapons your unit's models carry have whichever ability you picked.",
           "target": "One Adepta Sororitas unit from your army, if it is Righteous and has not yet been picked this phase to shoot or fight.",
@@ -378,7 +382,7 @@
       "upgrades": [
         {
           "name": "Symphonic Payload",
-          "points": 10,
+          "points": 15,
           "text": "Rolls made to determine a weapon's Attacks can be re-rolled for this unit.",
           "restrictedTo": [
             "exorcist"
@@ -591,7 +595,7 @@
       "rules": [
         {
           "name": "Holy Quest",
-          "description": "Friendly CELESTIAN units make their attacks with +1 Ballistic Skill and Weapon Skill. This detachment has the REVEREND tag, so it cannot be taken alongside another REVEREND detachment."
+          "description": "Friendly CELESTIAN units make their attacks with +1 Ballistic Skill and Weapon Skill. Your army can include only one REVEREND detachment, and this is one."
         }
       ],
       "stratagems": [
@@ -1063,8 +1067,8 @@
           "range": "24\"",
           "a": "1",
           "skill": "4+",
-          "s": "4",
-          "ap": "0",
+          "s": "5",
+          "ap": "-1",
           "d": "1",
           "keywords": [
             "Anti-Infantry 4+",
@@ -1360,8 +1364,8 @@
                         "range": "24\"",
                         "a": "1",
                         "skill": "4+",
-                        "s": "4",
-                        "ap": "0",
+                        "s": "5",
+                        "ap": "-1",
                         "d": "1",
                         "keywords": [
                           "Anti-Infantry 4+",
@@ -2036,16 +2040,20 @@
           "description": "Models in the equipped model's unit re-roll a Hit roll of 1 each time they make an attack of any kind."
         },
         {
-          "name": "Sacred Command",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Acts of Faith",
           "description": "If Adepta Sororitas is your Army Faction, every unit of yours that has this ability may perform one Act of Faith in each phase, spending Miracle dice to do so.\n\nGAINING MIRACLE DICE\nIf Adepta Sororitas is your Army Faction, you gain 1 Miracle dice in each of these cases:\n• At the start of each turn.\n• Whenever an Adepta Sororitas unit of yours is destroyed.\n\nWhenever you gain a Miracle dice, roll one D6 to set its value; no rule can change or re-roll that value unless it says so specifically. The Miracle dice you hold, set aside, make up your Miracle dice pool.\n\nPERFORMING AN ACT OF FAITH\nJust before you roll dice for any of your models or units that has the Acts of Faith ability, that unit may perform an Act of Faith if your Miracle dice pool holds one or more dice: choose one dice from the pool to stand in for a dice of that roll (when a roll uses more than one dice, such as a Charge roll, just a single dice can be replaced). Instead of rolling the replaced dice, use the chosen Miracle dice's value, which is treated as an unmodified roll of exactly that value by every rule. No Miracle dice can stand in more than once. When every replacement is made, discard the chosen Miracle dice from your pool, then roll the dice of that roll that were not replaced. An Act of Faith can put Miracle dice into any of these rolls:\n• Wound roll\n• Saving throw\n• Hit roll\n• Damage roll\n• Charge roll\n• Battle-shock test\n• Advance roll"
         },
         {
           "name": "Leader",
           "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -2369,10 +2377,6 @@
           "description": "This model has a 4+ invulnerable save."
         },
         {
-          "name": "Sacred Command",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Acts of Faith",
           "description": "If Adepta Sororitas is your Army Faction, every unit of yours that has this ability may perform one Act of Faith in each phase, spending Miracle dice to do so.\n\nGAINING MIRACLE DICE\nIf Adepta Sororitas is your Army Faction, you gain 1 Miracle dice in each of these cases:\n• At the start of each turn.\n• Whenever an Adepta Sororitas unit of yours is destroyed.\n\nWhenever you gain a Miracle dice, roll one D6 to set its value; no rule can change or re-roll that value unless it says so specifically. The Miracle dice you hold, set aside, make up your Miracle dice pool.\n\nPERFORMING AN ACT OF FAITH\nJust before you roll dice for any of your models or units that has the Acts of Faith ability, that unit may perform an Act of Faith if your Miracle dice pool holds one or more dice: choose one dice from the pool to stand in for a dice of that roll (when a roll uses more than one dice, such as a Charge roll, just a single dice can be replaced). Instead of rolling the replaced dice, use the chosen Miracle dice's value, which is treated as an unmodified roll of exactly that value by every rule. No Miracle dice can stand in more than once. When every replacement is made, discard the chosen Miracle dice from your pool, then roll the dice of that roll that were not replaced. An Act of Faith can put Miracle dice into any of these rolls:\n• Wound roll\n• Saving throw\n• Hit roll\n• Damage roll\n• Charge roll\n• Battle-shock test\n• Advance roll"
         },
@@ -2383,6 +2387,14 @@
         {
           "name": "Leader",
           "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -2746,7 +2758,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 165
+          "points": 175
         }
       ],
       "attachTo": []
@@ -4165,7 +4177,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 40
+          "points": 30
         }
       ],
       "attachTo": [
@@ -4292,7 +4304,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 45
+          "points": 35
         }
       ],
       "attachTo": [
@@ -4360,8 +4372,8 @@
           "range": "24\"",
           "a": "1",
           "skill": "4+",
-          "s": "4",
-          "ap": "0",
+          "s": "5",
+          "ap": "-1",
           "d": "1",
           "keywords": [
             "Anti-Infantry 4+",
@@ -4628,8 +4640,8 @@
                         "range": "24\"",
                         "a": "1",
                         "skill": "4+",
-                        "s": "4",
-                        "ap": "0",
+                        "s": "5",
+                        "ap": "-1",
                         "d": "1",
                         "keywords": [
                           "Anti-Infantry 4+",
@@ -4987,7 +4999,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 90
+          "points": 100
         }
       ],
       "attachTo": []
@@ -5217,7 +5229,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 175
+          "points": 180
         }
       ],
       "attachTo": []
@@ -5488,7 +5500,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 55
+          "points": 45
         }
       ],
       "attachTo": [
@@ -5760,7 +5772,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 100
+          "points": 110
         }
       ],
       "attachTo": []
@@ -5884,6 +5896,10 @@
         {
           "name": "Feel No Pain 5+",
           "description": "Each time this model is about to lose a wound, a roll of 5+ on one D6 means it keeps that wound."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5969,7 +5985,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 155
         }
       ],
       "attachTo": []
@@ -6034,10 +6050,6 @@
           "description": "• This unit has the Stealth ability.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit."
         },
         {
-          "name": "Fiery Conviction",
-          "description": "At the start of your Command phase, while this model is on the battlefield, pick one:\n• Discard 1 Miracle dice to gain 1CP.\n• Test this model's Leadership, gaining 1CP if the test is passed."
-        },
-        {
           "name": "Invulnerable Save",
           "description": "This model has a 4+ invulnerable save."
         },
@@ -6052,6 +6064,14 @@
         {
           "name": "Leader",
           "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -6778,7 +6798,7 @@
         },
         {
           "models": 2,
-          "points": 130
+          "points": 140
         }
       ],
       "attachTo": []
@@ -6902,6 +6922,10 @@
         {
           "name": "Supreme Commander",
           "description": "This model must be your Warlord if you include it in your army."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -6984,7 +7008,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 215
+          "points": 245
         }
       ],
       "attachTo": [
@@ -7681,7 +7705,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 165
+          "points": 185
         }
       ],
       "attachTo": []
@@ -8087,7 +8111,7 @@
         },
         {
           "models": 10,
-          "points": 140
+          "points": 150
         }
       ],
       "attachTo": []
@@ -8416,8 +8440,8 @@
           "range": "24\"",
           "a": "1",
           "skill": "4+",
-          "s": "4",
-          "ap": "0",
+          "s": "5",
+          "ap": "-1",
           "d": "1",
           "keywords": [
             "Anti-Infantry 4+",
@@ -8662,8 +8686,8 @@
                         "range": "24\"",
                         "a": "1",
                         "skill": "4+",
-                        "s": "4",
-                        "ap": "0",
+                        "s": "5",
+                        "ap": "-1",
                         "d": "1",
                         "keywords": [
                           "Anti-Infantry 4+",
@@ -9127,7 +9151,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 135
+          "points": 125
         }
       ],
       "attachTo": [
@@ -9309,10 +9333,6 @@
         {
           "name": "Invulnerable Save",
           "description": "Every model in this unit has a 5+ invulnerable save."
-        },
-        {
-          "name": "Assigned Agents",
-          "description": "If every model in your army has the IMPERIUM keyword but AGENTS OF THE IMPERIUM is not your Army Faction, your army may still include AGENTS OF THE IMPERIUM units even if they lack the Faction keyword chosen when you selected your Army Faction. The battle size sets how many AGENTS OF THE IMPERIUM units it can then have:\n• Incursion: 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED\n• Strike Force: 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED\n• Onslaught: 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED\n\nSuch an army can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units as usual, but each of them must begin the battle with at least one unit embarked within it, or it cannot be deployed and counts as destroyed in the first battle round."
         },
         {
           "name": "Acts of Faith",
@@ -10841,7 +10861,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 65
+          "points": 75
         }
       ],
       "attachTo": []
@@ -10989,7 +11009,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "attachTo": [

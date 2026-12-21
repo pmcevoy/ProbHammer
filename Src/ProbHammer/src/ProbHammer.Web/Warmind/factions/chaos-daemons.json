@@ -1,8 +1,8 @@
 {
   "id": "chaos-daemons",
   "name": "Chaos Daemons",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:10.901Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.537Z",
   "armyRules": [
     {
       "name": "The Shadow of Chaos",
@@ -19,6 +19,10 @@
     {
       "name": "Daemonic Pact",
       "description": "If every model in your army has the HERETIC ASTARTES or CHAOS KNIGHTS keyword, LEGIONES DAEMONICA units may be included even though they lack the Faction keyword chosen at the Select Army Faction step, within a combined points cost set by the battle size:\n• Incursion: 250 pts at most\n• Strike Force: 500 pts at most\n• Onslaught: 750 pts at most\nNone of these models can be your WARLORD or be given Enhancements. Taking the KHORNE, TZEENTCH, NURGLE and SLAANESH keywords each in turn, the non-BATTLELINE units with that keyword included this way can be no more numerous than the BATTLELINE units with it."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -219,7 +223,7 @@
         {
           "name": "Draught of Terror",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, weapons equipped by models in that unit improve their Armour Penetration characteristic by 1, and such weapons can re-roll their Wound rolls against Battle-shocked units.",
           "target": "One Legiones Daemonica unit from your army, not yet picked this phase to shoot or fight.",
@@ -311,7 +315,7 @@
         {
           "name": "Rapturous Agony",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "In your opponent's Shooting phase or the Fight phase, the moment an enemy unit picks a friendly Legiones Daemonica Slaanesh unit (excluding Monster and Vehicle units) as its target.",
           "effect": "Each attack made against your unit whose Strength is higher than your unit's Toughness suffers -1 to its Wound roll.",
           "target": "That Legiones Daemonica Slaanesh unit.",
@@ -320,7 +324,7 @@
         {
           "name": "Overwhelming Excess",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, when an enemy unit picks its targets.",
           "effect": "Until the phase ends, attacks targeting your unit subtract 1 from their Hit rolls.",
           "target": "One Legiones Daemonica Slaanesh unit from your army, provided the attacking unit has targeted it with at least one attack.",
@@ -478,7 +482,7 @@
         {
           "name": "Fever Visions",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit add 1 to their Hit rolls. Once your unit finishes making its attacks, pick one enemy unit hit by them: it must take a Battle-shock test.",
           "target": "One Legiones Daemonica Nurgle unit from your army, not yet picked this phase to shoot or fight.",
@@ -578,7 +582,7 @@
         {
           "name": "Pyrogenesis",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, weapons equipped by your unit's models add 2 to their Strength characteristic; or spend one Flux token, and those weapons instead add 3 to their Strength characteristic and improve their Armour Penetration characteristic by 1.",
           "target": "One Legiones Daemonica Tzeentch unit from your army, not yet picked that phase to shoot or fight.",
@@ -662,7 +666,7 @@
       "rules": [
         {
           "name": "First Prince of Chaos",
-          "description": "Each unit in your army gains the one of these abilities that matches it.\nMurderer's Cowl (only for Shadow Legion Khorne units): Advancing does not stop this unit from shooting or from declaring a charge that turn.\nPenumbral Puppetry (only for Shadow Legion Tzeentch units): this unit has the Stealth ability, and a melee attack that targets it subtracts 1 from its Hit roll.\nGloam Rot (only for Shadow Legion Nurgle units): each time an attack targets this unit, if that attack's Strength is greater than this unit's Toughness, subtract 1 from the Wound roll.\nShadow's Caress (only for Shadow Legion Slaanesh units): this unit can never be the target of an enemy's snap shooting attacks.\nDisciples of Be'lakor (only for Shadow Legion Undivided units):\n• Although Heretic Astartes is not your Army Faction, this unit can make Dark Pacts by that army rule from Codex: Chaos Space Marines, and Be'lakor passes the Leadership test a Dark Pact needs without rolling.\n• Deep Strike is given to the Shadow Legion Heretic Astartes models in this unit.\nArmies whose Army Faction is Legiones Daemonica can take this Shadow Legion Detachment rule too.\nThe Shadow Legion keyword goes to your Be'lakor, Heretic Astartes and Legiones Daemonica units, and the Undivided keyword to your Be'lakor and Heretic Astartes units."
+          "description": "Each unit in your army gains the one of these abilities that matches it.\nMurderer's Cowl (only for Shadow Legion Khorne units): Advancing does not stop this unit from shooting or from declaring a charge that turn.\nPenumbral Puppetry (only for Shadow Legion Tzeentch units): in your opponent's Shooting phase, your Shadow Legion Tzeentch units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot; and a melee attack that targets this unit subtracts 1 from its Hit roll.\nGloam Rot (only for Shadow Legion Nurgle units): an attack against this unit subtracts 1 from its Wound roll if its Strength is higher than this unit's Toughness.\nShadow's Caress (only for Shadow Legion Slaanesh units): this unit can never be the target of an enemy's snap shooting attacks.\nDisciples of Be'lakor (only for Shadow Legion Undivided units):\n• Although Heretic Astartes is not your Army Faction, this unit can make Dark Pacts by that army rule from Codex: Chaos Space Marines, and Be'lakor passes the Leadership test a Dark Pact needs without rolling.\n• Deep Strike is given to the Shadow Legion Heretic Astartes models in this unit.\nArmies whose Army Faction is Legiones Daemonica can take this Shadow Legion Detachment rule too.\nThe Shadow Legion keyword goes to your Be'lakor, Heretic Astartes and Legiones Daemonica units, and the Undivided keyword to your Be'lakor and Heretic Astartes units."
         }
       ],
       "stratagems": [
@@ -1186,7 +1190,6 @@
         "Psyker",
         "Chaos",
         "Daemon",
-        "Shadow Legion",
         "Be'lakor"
       ],
       "factionKeywords": [
@@ -1314,6 +1317,10 @@
         {
           "name": "Shadow Lord (Aura, Psychic)",
           "description": "While one or more friendly Legiones Daemonica or Shadow Legion units are within 6\" of this model, every attack by those units re-rolls a Hit roll of 1."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -1405,7 +1412,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle non-Battleline",
-        "Shadow Legion",
         "Beasts of Nurgle"
       ],
       "factionKeywords": [
@@ -1516,7 +1522,6 @@
         "Daemon",
         "Khorne",
         "Khorne non-Battleline",
-        "Shadow Legion",
         "Bloodcrushers"
       ],
       "factionKeywords": [
@@ -1705,7 +1710,6 @@
         "Daemon",
         "Khorne",
         "Khorne Battleline",
-        "Shadow Legion",
         "Bloodletters"
       ],
       "factionKeywords": [
@@ -1832,7 +1836,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 110
+          "points": 100
         }
       ],
       "attachTo": []
@@ -1848,7 +1852,6 @@
         "Daemon",
         "Khorne",
         "Khorne non-Battleline",
-        "Shadow Legion",
         "Bloodmaster"
       ],
       "factionKeywords": [
@@ -1936,7 +1939,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 65
+          "points": 55
         }
       ],
       "attachTo": [
@@ -1955,7 +1958,6 @@
         "Daemon",
         "Khorne",
         "Khorne non-Battleline",
-        "Shadow Legion",
         "Bloodthirster"
       ],
       "factionKeywords": [
@@ -2092,6 +2094,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2237,7 +2243,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 320
+          "points": 310
         }
       ],
       "attachTo": []
@@ -2253,7 +2259,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch Battleline",
-        "Shadow Legion",
         "Horrors"
       ],
       "factionKeywords": [
@@ -2398,7 +2403,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 125
+          "points": 115
         }
       ],
       "attachTo": []
@@ -2414,7 +2419,6 @@
         "Tzeentch",
         "Fly",
         "Tzeentch non-Battleline",
-        "Shadow Legion",
         "Burning Chariot"
       ],
       "factionKeywords": [
@@ -2582,7 +2586,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 115
+          "points": 105
         }
       ],
       "attachTo": []
@@ -2599,7 +2603,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch non-Battleline",
-        "Shadow Legion",
         "Changecaster"
       ],
       "factionKeywords": [
@@ -2766,7 +2769,6 @@
         "Chaos",
         "Slaanesh",
         "Slaanesh non-Battleline",
-        "Shadow Legion",
         "Contorted Epitome"
       ],
       "factionKeywords": [
@@ -2888,7 +2890,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 115
+          "points": 100
         }
       ],
       "attachTo": [
@@ -2904,7 +2906,6 @@
         "Character",
         "Chaos",
         "Daemon",
-        "Shadow Legion",
         "Daemon Prince of Chaos"
       ],
       "factionKeywords": [
@@ -2959,7 +2960,7 @@
       "abilities": [
         {
           "name": "Prince of Darkness (Aura)",
-          "description": "Each friendly LEGIONES DAEMONICA unit within 6\" of this model has the Stealth ability on its models."
+          "description": "Friendly LEGIONES DAEMONICA units within 6\" of this unit are shrouded:\n• As an enemy unit is picked to shoot, your shrouded units over 12\" from it gain Stealth until it has finished shooting."
         },
         {
           "name": "Unholy Vigour",
@@ -3060,7 +3061,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 165
+          "points": 190
         }
       ],
       "attachTo": []
@@ -3075,7 +3076,6 @@
         "Chaos",
         "Daemon",
         "Fly",
-        "Shadow Legion",
         "Daemon Prince of Chaos with Wings"
       ],
       "factionKeywords": [
@@ -3227,7 +3227,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 190
+          "points": 175
         }
       ],
       "attachTo": []
@@ -3243,7 +3243,6 @@
         "Daemon",
         "Slaanesh",
         "Slaanesh Battleline",
-        "Shadow Legion",
         "Daemonettes"
       ],
       "factionKeywords": [
@@ -3380,7 +3379,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 100
+          "points": 90
         }
       ],
       "attachTo": []
@@ -3507,7 +3506,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch non-Battleline",
-        "Shadow Legion",
         "Exalted Flamer"
       ],
       "factionKeywords": [
@@ -3677,7 +3675,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch non-Battleline",
-        "Shadow Legion",
         "Fateskimmer"
       ],
       "factionKeywords": [
@@ -3872,7 +3869,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle non-Battleline",
-        "Shadow Legion",
         "Frame",
         "Feculent Gnarlmaw"
       ],
@@ -3948,7 +3944,6 @@
         "Daemon",
         "Slaanesh",
         "Slaanesh non-Battleline",
-        "Shadow Legion",
         "Fiends"
       ],
       "factionKeywords": [
@@ -4058,7 +4053,7 @@
         },
         {
           "models": 6,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -4074,7 +4069,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch non-Battleline",
-        "Shadow Legion",
         "Flamers"
       ],
       "factionKeywords": [
@@ -4238,7 +4232,6 @@
         "Daemon",
         "Khorne",
         "Khorne non-Battleline",
-        "Shadow Legion",
         "Flesh Hounds"
       ],
       "factionKeywords": [
@@ -4392,7 +4385,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch non-Battleline",
-        "Shadow Legion",
         "Fluxmaster"
       ],
       "factionKeywords": [
@@ -4463,7 +4455,7 @@
         },
         {
           "name": "Altered Reality (Psychic)",
-          "description": "Once per battle round, once a saving throw, a Wound roll or a Hit roll has been made for this model, you can change that roll to a 6."
+          "description": "Once per battle round, you can turn a roll made for this model into an unmodified 6 after seeing it, be it a saving throw, a Wound roll or a Hit roll."
         },
         {
           "name": "Invulnerable Save: Fluxmaster",
@@ -4557,8 +4549,7 @@
         "Chaos",
         "Daemon",
         "Fly",
-        "Furies",
-        "Shadow Legion"
+        "Furies"
       ],
       "factionKeywords": [
         "Legiones Daemonica"
@@ -4658,8 +4649,7 @@
       "keywords": [
         "Monster",
         "Chaos",
-        "Giant Chaos Spawn",
-        "Shadow Legion"
+        "Giant Chaos Spawn"
       ],
       "factionKeywords": [
         "Legiones Daemonica"
@@ -4780,7 +4770,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle non-Battleline",
-        "Shadow Legion",
         "Great Unclean One"
       ],
       "factionKeywords": [
@@ -4922,6 +4911,10 @@
         {
           "name": "Reverberating Summons",
           "description": "Whenever this weapon destroys a model, one friendly Plaguebearers unit within 12\" of the equipped model can be picked, and 1 of its destroyed Plaguebearer models returned to it."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5053,7 +5046,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 265
+          "points": 255
         }
       ],
       "attachTo": []
@@ -5068,7 +5061,6 @@
         "Daemon",
         "Slaanesh",
         "Slaanesh non-Battleline",
-        "Shadow Legion",
         "Hellflayers"
       ],
       "factionKeywords": [
@@ -5259,7 +5251,6 @@
         "Daemon",
         "Slaanesh",
         "Herald of Slaanesh",
-        "Shadow Legion",
         "Slaanesh non-Battleline",
         "Herald of Slaanesh on Steed of Slaanesh"
       ],
@@ -5543,7 +5534,6 @@
         "Daemon",
         "Slaanesh",
         "Slaanesh non-Battleline",
-        "Shadow Legion",
         "Infernal Enrapturess"
       ],
       "factionKeywords": [
@@ -5780,10 +5770,6 @@
           "description": "This model has a 4+ invulnerable save."
         },
         {
-          "name": "One Head Looks Forward",
-          "description": "At the end of your Command phase, while this model is on the battlefield, a Leadership test is taken for it, and you gain 1CP if it is passed."
-        },
-        {
           "name": "One Head Looks Back (Aura)",
           "description": "Once per turn, a stratagem your opponent uses on a unit of theirs within 12\" of this model may be made to cost 1CP more through this ability."
         },
@@ -5810,6 +5796,14 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -5873,7 +5867,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 305
+          "points": 285
         }
       ],
       "attachTo": []
@@ -6034,7 +6028,6 @@
         "Daemon",
         "Slaanesh",
         "Slaanesh non-Battleline",
-        "Shadow Legion",
         "Keeper of Secrets"
       ],
       "factionKeywords": [
@@ -6173,6 +6166,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -6317,7 +6314,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch non-Battleline",
-        "Shadow Legion",
         "Lord of Change"
       ],
       "factionKeywords": [
@@ -6438,6 +6434,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -6542,7 +6542,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 320
+          "points": 310
         }
       ],
       "attachTo": []
@@ -6558,7 +6558,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle Battleline",
-        "Shadow Legion",
         "Nurglings"
       ],
       "factionKeywords": [
@@ -6646,7 +6645,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 45
+          "points": 40
         },
         {
           "models": 6,
@@ -6666,7 +6665,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch Battleline",
-        "Shadow Legion",
         "Horrors"
       ],
       "factionKeywords": [
@@ -6880,7 +6878,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle non-Battleline",
-        "Shadow Legion",
         "Plague Drones"
       ],
       "factionKeywords": [
@@ -7097,11 +7094,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 110
+          "points": 100
         },
         {
           "models": 6,
-          "points": 220
+          "points": 200
         }
       ],
       "attachTo": []
@@ -7116,8 +7113,7 @@
         "Daemon",
         "Nurgle",
         "Plague Toads",
-        "Nurgle non-Battleline",
-        "Shadow Legion"
+        "Nurgle non-Battleline"
       ],
       "factionKeywords": [
         "Legiones Daemonica"
@@ -7247,7 +7243,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle Battleline",
-        "Shadow Legion",
         "Plaguebearers"
       ],
       "factionKeywords": [
@@ -7380,7 +7375,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 115
+          "points": 105
         }
       ],
       "attachTo": []
@@ -7395,8 +7390,7 @@
         "Daemon",
         "Nurgle",
         "Pox Riders",
-        "Nurgle non-Battleline",
-        "Shadow Legion"
+        "Nurgle non-Battleline"
       ],
       "factionKeywords": [
         "Legiones Daemonica"
@@ -7596,7 +7590,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle non-Battleline",
-        "Shadow Legion",
         "Poxbringer"
       ],
       "factionKeywords": [
@@ -7710,7 +7703,6 @@
         "Daemon",
         "Khorne",
         "Khorne non-Battleline",
-        "Shadow Legion",
         "Rendmaster on Blood Throne"
       ],
       "factionKeywords": [
@@ -7939,6 +7931,10 @@
         {
           "name": "Feel No Pain 6+",
           "description": "Each time this model is about to lose a wound, a roll of 6+ on one D6 means it keeps that wound."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -8001,7 +7997,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 280
+          "points": 270
         }
       ],
       "attachTo": []
@@ -8189,7 +8185,6 @@
         "Daemon",
         "Tzeentch",
         "Tzeentch non-Battleline",
-        "Shadow Legion",
         "Screamers"
       ],
       "factionKeywords": [
@@ -8294,7 +8289,6 @@
         "Daemon",
         "Slaanesh",
         "Slaanesh non-Battleline",
-        "Shadow Legion",
         "Seekers"
       ],
       "factionKeywords": [
@@ -8619,6 +8613,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -8815,6 +8813,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -8885,7 +8887,6 @@
         "Daemon",
         "Khorne",
         "Khorne non-Battleline",
-        "Shadow Legion",
         "Frame",
         "Skull Altar"
       ],
@@ -8961,7 +8962,6 @@
         "Daemon",
         "Khorne",
         "Khorne non-Battleline",
-        "Shadow Legion",
         "Skull Cannon"
       ],
       "factionKeywords": [
@@ -9109,7 +9109,6 @@
         "Daemon",
         "Khorne",
         "Khorne non-Battleline",
-        "Shadow Legion",
         "Skullmaster"
       ],
       "factionKeywords": [
@@ -9355,7 +9354,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle non-Battleline",
-        "Shadow Legion",
         "Sloppity Bilepiper"
       ],
       "factionKeywords": [
@@ -9463,8 +9461,7 @@
         "Walker",
         "Chaos",
         "Daemon",
-        "Soul Grinder",
-        "Shadow Legion"
+        "Soul Grinder"
       ],
       "factionKeywords": [
         "Legiones Daemonica"
@@ -9792,8 +9789,7 @@
       "keywords": [
         "Monster",
         "Chaos",
-        "Spined Chaos Beast",
-        "Shadow Legion"
+        "Spined Chaos Beast"
       ],
       "factionKeywords": [
         "Legiones Daemonica"
@@ -9913,7 +9909,6 @@
         "Daemon",
         "Nurgle",
         "Nurgle non-Battleline",
-        "Shadow Legion",
         "Spoilpox Scrivener"
       ],
       "factionKeywords": [
@@ -10544,7 +10539,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 95
         }
       ],
       "attachTo": []
@@ -10657,7 +10652,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 95
+          "points": 85
         }
       ],
       "attachTo": []
@@ -10674,7 +10669,6 @@
         "Daemon",
         "Slaanesh",
         "Slaanesh non-Battleline",
-        "Shadow Legion",
         "Tormentbringer"
       ],
       "factionKeywords": [
@@ -10871,7 +10865,6 @@
         "Daemon",
         "Slaanesh",
         "Slaanesh non-Battleline",
-        "Shadow Legion",
         "Tranceweaver"
       ],
       "factionKeywords": [

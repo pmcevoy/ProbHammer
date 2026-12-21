@@ -1,8 +1,8 @@
 {
   "id": "tyranids",
   "name": "Tyranids",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.882Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.484Z",
   "armyRules": [
     {
       "name": "Synapse",
@@ -11,6 +11,10 @@
     {
       "name": "Shadow in the Warp",
       "description": "If TYRANIDS is your Army Faction, once per battle, in either player's Command phase, you can call on the Shadow in the Warp as long as any of your units with this ability is on the battlefield. Then all enemy units on the battlefield must take a Battle-shock test, subtracting 1 if it's within 6\" of any of your SYNAPSE units."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -217,9 +221,9 @@
           "name": "Untrammelled Ferocity",
           "cost": 1,
           "turn": "your",
-          "when": "Your Movement phase.",
-          "effect": "Until the phase ends, models in your unit making a Normal, Advance or Fall Back move can pass through models (TITANIC models excluded) and through sections of terrain features 4\" or less in height. They can move within Engagement Range of enemy models while doing so, but cannot end the move within Engagement Range of them. They can also pass through terrain sections more than 4\" high, but if one does, roll one D6 after its unit moves: on a 1, your unit is Battle-shocked.",
-          "target": "One TYRANIDS MONSTER unit from your army not yet picked to move this phase.",
+          "when": "Your Movement/Charge phase, as you pick one of your TYRANIDS MONSTER units to move, or as it declares a charge.",
+          "effect": "Your unit has MOBILE.",
+          "target": "That TYRANIDS MONSTER unit.",
           "category": "Strategic Ploy"
         },
         {
@@ -232,20 +236,20 @@
           "category": "Battle Tactic"
         },
         {
-          "name": "Massive Impact",
-          "cost": 1,
-          "turn": "your",
-          "when": "Your Charge phase, right after a TYRANIDS MONSTER model from your army finishes a Charge move.",
-          "effect": "Roll six D6 for one enemy unit of your choice within Engagement Range of your model; it suffers 1 mortal wound for each 4+.",
-          "target": "That TYRANIDS MONSTER model.",
-          "category": "Epic Deed"
+          "name": "Subdermal Cysts",
+          "cost": 2,
+          "turn": "either",
+          "when": "The Fight phase or your opponent's Shooting phase, right after an enemy unit chooses one of your TYRANIDS MONSTER units to attack.",
+          "effect": "Until that enemy unit has finished attacking, subtract 1 from the Damage of attacks against your unit.",
+          "target": "That TYRANIDS MONSTER unit.",
+          "category": "Crusher Stampede"
         }
       ],
       "enhancements": [
         {
           "name": "Enraged Reserves",
           "points": 20,
-          "text": "When a melee attack destroys the equipped model while it has not yet fought this phase, roll a D6; a 3+ keeps it in play.",
+          "text": "A melee attack can destroy the equipped model before it has fought in this phase; when that happens, roll one D6, and on a 2+ leave it where it is: it fights after the attacking unit is done, and only then is it removed.",
           "restrictedTo": [
             "tyranids monster"
           ]
@@ -259,14 +263,6 @@
           ]
         },
         {
-          "name": "Null Nodules",
-          "points": 10,
-          "text": "Once per battle, when a Psychic Attack gets allocated to the equipped model, it has Feel No Pain 5+ against Psychic Attacks until the end of the phase.",
-          "restrictedTo": [
-            "tyranids monster"
-          ]
-        },
-        {
           "name": "Ominous Presence",
           "points": 15,
           "text": "The equipped model gets +3 Objective Control.",
@@ -275,7 +271,16 @@
           ]
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        {
+          "name": "Enhanced Senses",
+          "points": 10,
+          "text": "This unit's ranged attacks improve their Ballistic Skill by 1.",
+          "restrictedTo": [
+            "carnifexes"
+          ]
+        }
+      ]
     },
     {
       "name": "Invasion Fleet",
@@ -876,7 +881,7 @@
         {
           "name": "Alien Physiology",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an enemy unit picks a friendly TYRANID WARRIORS unit to attack.",
           "effect": "Attacks targeting your unit suffer -1 to their wound rolls if their Strength exceeds your unit's Toughness.",
           "target": "That TYRANID WARRIORS unit.",
@@ -1308,7 +1313,7 @@
           "skill": "2+",
           "s": "6",
           "ap": "-2",
-          "d": "2",
+          "d": "3",
           "keywords": [
             "Devastating Wounds",
             "Twin-linked"
@@ -1361,7 +1366,7 @@
                 "skill": "2+",
                 "s": "6",
                 "ap": "-2",
-                "d": "2",
+                "d": "3",
                 "keywords": [
                   "Devastating Wounds",
                   "Twin-linked"
@@ -1376,7 +1381,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 80
+          "points": 85
         }
       ],
       "attachTo": [
@@ -1450,7 +1455,7 @@
           "kind": "melee",
           "range": "Melee",
           "a": "6",
-          "skill": "4+",
+          "skill": "3+",
           "s": "9",
           "ap": "-2",
           "d": "3",
@@ -1483,7 +1488,7 @@
           "kind": "melee",
           "range": "Melee",
           "a": "4",
-          "skill": "4+",
+          "skill": "3+",
           "s": "12",
           "ap": "-3",
           "d": "D6+1",
@@ -1493,26 +1498,24 @@
           "name": "Heavy venom cannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D3",
+          "a": "2",
           "skill": "4+",
-          "s": "9",
-          "ap": "-2",
-          "d": "3",
-          "keywords": [
-            "Blast"
-          ]
+          "s": "12",
+          "ap": "-3",
+          "d": "D3+3",
+          "keywords": []
         },
         {
           "name": "Stranglethorn cannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D6+1",
+          "a": "4",
           "skill": "4+",
-          "s": "7",
-          "ap": "-1",
+          "s": "8",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Blast"
+            "Blast 2"
           ]
         },
         {
@@ -1520,7 +1523,7 @@
           "kind": "melee",
           "range": "Melee",
           "a": "2",
-          "skill": "4+",
+          "skill": "3+",
           "s": "9",
           "ap": "-2",
           "d": "3",
@@ -1576,7 +1579,7 @@
                         "kind": "melee",
                         "range": "Melee",
                         "a": "6",
-                        "skill": "4+",
+                        "skill": "3+",
                         "s": "9",
                         "ap": "-2",
                         "d": "3",
@@ -1624,7 +1627,7 @@
                         "kind": "melee",
                         "range": "Melee",
                         "a": "4",
-                        "skill": "4+",
+                        "skill": "3+",
                         "s": "12",
                         "ap": "-3",
                         "d": "D6+1",
@@ -1646,7 +1649,7 @@
                         "kind": "melee",
                         "range": "Melee",
                         "a": "2",
-                        "skill": "4+",
+                        "skill": "3+",
                         "s": "9",
                         "ap": "-2",
                         "d": "3",
@@ -1695,14 +1698,12 @@
                         "name": "Heavy venom cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D3",
+                        "a": "2",
                         "skill": "4+",
-                        "s": "9",
-                        "ap": "-2",
-                        "d": "3",
-                        "keywords": [
-                          "Blast"
-                        ]
+                        "s": "12",
+                        "ap": "-3",
+                        "d": "D3+3",
+                        "keywords": []
                       }
                     ]
                   },
@@ -1713,13 +1714,13 @@
                         "name": "Stranglethorn cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D6+1",
+                        "a": "4",
                         "skill": "4+",
-                        "s": "7",
-                        "ap": "-1",
+                        "s": "8",
+                        "ap": "-2",
                         "d": "2",
                         "keywords": [
-                          "Blast"
+                          "Blast 2"
                         ]
                       }
                     ]
@@ -1732,7 +1733,7 @@
                         "kind": "melee",
                         "range": "Melee",
                         "a": "4",
-                        "skill": "4+",
+                        "skill": "3+",
                         "s": "12",
                         "ap": "-3",
                         "d": "D6+1",
@@ -1796,7 +1797,32 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "deathspitters with slimer maggots"
+            ],
+            "to": [
+              "deathspitters with slimer maggots"
+            ]
+          },
+          {
+            "from": [
+              "devourers with brainleech worms"
+            ],
+            "to": [
+              "devourers with brainleech worms"
+            ]
+          },
+          {
+            "from": [
+              "Carnifex crushing claws"
+            ],
+            "to": [
+              "Carnifex crushing claws"
+            ]
+          }
+        ]
       },
       "pricing": [
         {
@@ -2051,7 +2077,7 @@
           "range": "36\"",
           "a": "D6+3",
           "skill": "3+",
-          "s": "9",
+          "s": "10",
           "ap": "-3",
           "d": "3",
           "keywords": [
@@ -2103,7 +2129,7 @@
                 "range": "36\"",
                 "a": "D6+3",
                 "skill": "3+",
-                "s": "9",
+                "s": "10",
                 "ap": "-3",
                 "d": "3",
                 "keywords": [
@@ -2131,7 +2157,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "attachTo": []
@@ -2284,7 +2310,7 @@
           "range": "Melee",
           "a": "4",
           "skill": "2+",
-          "s": "4",
+          "s": "6",
           "ap": "-2",
           "d": "1",
           "keywords": []
@@ -2322,7 +2348,7 @@
                 "range": "Melee",
                 "a": "4",
                 "skill": "2+",
-                "s": "4",
+                "s": "6",
                 "ap": "-2",
                 "d": "1",
                 "keywords": []
@@ -2336,11 +2362,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 75
+          "points": 80
         },
         {
           "models": 10,
-          "points": 140
+          "points": 150
         }
       ],
       "attachTo": []
@@ -2376,13 +2402,13 @@
           "name": "Twin stranglethorn cannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D6+1",
-          "skill": "2+",
-          "s": "7",
-          "ap": "-1",
+          "a": "4",
+          "skill": "4+",
+          "s": "8",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Blast",
+            "Blast 2",
             "Twin-linked"
           ]
         },
@@ -2390,13 +2416,12 @@
           "name": "Twin heavy venom cannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D3",
-          "skill": "3+",
-          "s": "9",
-          "ap": "-2",
-          "d": "3",
+          "a": "2",
+          "skill": "4+",
+          "s": "12",
+          "ap": "-3",
+          "d": "D3+3",
           "keywords": [
-            "Blast",
             "Twin-linked"
           ]
         },
@@ -2486,13 +2511,13 @@
                         "name": "Twin stranglethorn cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D6+1",
-                        "skill": "2+",
-                        "s": "7",
-                        "ap": "-1",
+                        "a": "4",
+                        "skill": "4+",
+                        "s": "8",
+                        "ap": "-2",
                         "d": "2",
                         "keywords": [
-                          "Blast",
+                          "Blast 2",
                           "Twin-linked"
                         ]
                       }
@@ -2505,13 +2530,12 @@
                         "name": "Twin heavy venom cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D3",
-                        "skill": "3+",
-                        "s": "9",
-                        "ap": "-2",
-                        "d": "3",
+                        "a": "2",
+                        "skill": "4+",
+                        "s": "12",
+                        "ap": "-3",
+                        "d": "D3+3",
                         "keywords": [
-                          "Blast",
                           "Twin-linked"
                         ]
                       }
@@ -2527,7 +2551,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 185
+          "points": 175
         }
       ],
       "attachTo": []
@@ -3373,26 +3397,24 @@
           "name": "Heavy venom cannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D3",
+          "a": "2",
           "skill": "2+",
-          "s": "9",
-          "ap": "-2",
-          "d": "3",
-          "keywords": [
-            "Blast"
-          ]
+          "s": "12",
+          "ap": "-3",
+          "d": "D3+3",
+          "keywords": []
         },
         {
           "name": "Stranglethorn cannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D6+1",
+          "a": "4",
           "skill": "2+",
-          "s": "7",
-          "ap": "-1",
+          "s": "8",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Blast"
+            "Blast 2"
           ]
         },
         {
@@ -3419,10 +3441,6 @@
           "description": "This model can lead any one of these units:\n• Tyrant Guard"
         },
         {
-          "name": "Will of the Hive Mind",
-          "description": "Once per battle round, when a Stratagem targets a friendly Tyranids unit within 12\" of one of your models with this ability, that model can use this ability to make that use of the Stratagem cost 1CP less."
-        },
-        {
           "name": "Shadow in the Warp",
           "description": "If TYRANIDS is your Army Faction, once per battle, in either player's Command phase, you can call on the Shadow in the Warp as long as any of your units with this ability is on the battlefield. Then all enemy units on the battlefield must take a Battle-shock test, subtracting 1 if it's within 6\" of any of your SYNAPSE units."
         },
@@ -3437,6 +3455,14 @@
         {
           "name": "Deadly Demise D3",
           "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -3477,14 +3503,12 @@
                         "name": "Heavy venom cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D3",
+                        "a": "2",
                         "skill": "2+",
-                        "s": "9",
-                        "ap": "-2",
-                        "d": "3",
-                        "keywords": [
-                          "Blast"
-                        ]
+                        "s": "12",
+                        "ap": "-3",
+                        "d": "D3+3",
+                        "keywords": []
                       }
                     ]
                   },
@@ -3495,13 +3519,13 @@
                         "name": "Stranglethorn cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D6+1",
+                        "a": "4",
                         "skill": "2+",
-                        "s": "7",
-                        "ap": "-1",
+                        "s": "8",
+                        "ap": "-2",
                         "d": "2",
                         "keywords": [
-                          "Blast"
+                          "Blast 2"
                         ]
                       }
                     ]
@@ -3555,14 +3579,12 @@
                         "name": "Heavy venom cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D3",
+                        "a": "2",
                         "skill": "2+",
-                        "s": "9",
-                        "ap": "-2",
-                        "d": "3",
-                        "keywords": [
-                          "Blast"
-                        ]
+                        "s": "12",
+                        "ap": "-3",
+                        "d": "D3+3",
+                        "keywords": []
                       }
                     ]
                   },
@@ -3573,13 +3595,13 @@
                         "name": "Stranglethorn cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D6+1",
+                        "a": "4",
                         "skill": "2+",
-                        "s": "7",
-                        "ap": "-1",
+                        "s": "8",
+                        "ap": "-2",
                         "d": "2",
                         "keywords": [
-                          "Blast"
+                          "Blast 2"
                         ]
                       }
                     ]
@@ -4318,7 +4340,6 @@
         "Monster",
         "Great Devourer",
         "Vanguard Invader",
-        "Burrower",
         "Mawloc"
       ],
       "factionKeywords": [
@@ -4804,6 +4825,10 @@
           "description": "This model has a 4+ invulnerable save."
         },
         {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
           "name": "Neuroloids",
           "description": "In your Command phase, you can pick up to two friendly Tyranids units that are within 18\" of this model's unit; until your next Command phase begins, those units count as being within Synapse Range of your army at all times. Mark each with a Neuroloid token as a reminder."
         }
@@ -5255,7 +5280,7 @@
           "kind": "melee",
           "range": "Melee",
           "a": "6",
-          "skill": "3+",
+          "skill": "2+",
           "s": "14",
           "ap": "-3",
           "d": "D6+1",
@@ -5266,10 +5291,10 @@
           "kind": "melee",
           "range": "Melee",
           "a": "12",
-          "skill": "3+",
+          "skill": "2+",
           "s": "6",
           "ap": "-1",
-          "d": "1",
+          "d": "2",
           "keywords": []
         }
       ],
@@ -5308,7 +5333,7 @@
                 "kind": "melee",
                 "range": "Melee",
                 "a": "6",
-                "skill": "3+",
+                "skill": "2+",
                 "s": "14",
                 "ap": "-3",
                 "d": "D6+1",
@@ -5319,10 +5344,10 @@
                 "kind": "melee",
                 "range": "Melee",
                 "a": "12",
-                "skill": "3+",
+                "skill": "2+",
                 "s": "6",
                 "ap": "-1",
-                "d": "1",
+                "d": "2",
                 "keywords": []
               }
             ],
@@ -5334,7 +5359,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 130
+          "points": 140
         }
       ],
       "attachTo": [
@@ -6884,6 +6909,10 @@
         {
           "name": "Deadly Demise D6",
           "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D6 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -7152,10 +7181,6 @@
       ],
       "abilities": [
         {
-          "name": "Hive Commander",
-          "description": "At the start of your Command phase, you gain 1CP while this model is on the battlefield."
-        },
-        {
           "name": "Malign Presence (Aura)",
           "description": "Once per turn, a Stratagem your opponent uses on a unit of theirs within 12\" of this model may be made to cost 1CP more through this ability."
         },
@@ -7182,6 +7207,14 @@
         {
           "name": "Deadly Demise D3",
           "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -7365,7 +7398,6 @@
         "Monster",
         "Great Devourer",
         "Vanguard Invader",
-        "Burrower",
         "Trygon"
       ],
       "factionKeywords": [
@@ -8671,7 +8703,7 @@
       "abilities": [
         {
           "name": "Foul Spores (Aura)",
-          "description": "Models in a friendly Tyranids unit within 6\" of this unit have Stealth."
+          "description": "Friendly TYRANIDS units within 6\" of this unit are shrouded:\n• As an enemy unit is picked to shoot, your shrouded units over 12\" from it gain Stealth until it has finished shooting."
         },
         {
           "name": "Synapse",
@@ -8712,11 +8744,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 55
+          "points": 85
         },
         {
           "models": 6,
-          "points": 110
+          "points": 140
         }
       ],
       "attachTo": []
@@ -8879,27 +8911,25 @@
           "name": "Stranglethorn cannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D6+1",
+          "a": "4",
           "skill": "2+",
-          "s": "7",
-          "ap": "-1",
+          "s": "8",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Blast"
+            "Blast 2"
           ]
         },
         {
           "name": "Heavy venom cannon",
           "kind": "ranged",
           "range": "36\"",
-          "a": "D3",
+          "a": "2",
           "skill": "2+",
-          "s": "9",
-          "ap": "-2",
-          "d": "3",
-          "keywords": [
-            "Blast"
-          ]
+          "s": "12",
+          "ap": "-3",
+          "d": "D3+3",
+          "keywords": []
         },
         {
           "name": "Monstrous bonesword and lash whip",
@@ -8921,10 +8951,6 @@
           "description": "At the start of the Fight phase, you can roll one D6 for one enemy unit that is visible to this model and within 12\" of it: on a 1, this Psyker suffers D3 mortal wounds; on a 2+, the weapons of that unit's models subtract 1 from their Attacks characteristic until the end of that phase."
         },
         {
-          "name": "Will of the Hive Mind",
-          "description": "Once per battle round, when a Stratagem targets a friendly Tyranids unit within 12\" of one of your models with this ability, that model can use this ability to make that use of the Stratagem cost 1CP less."
-        },
-        {
           "name": "Shadow in the Warp",
           "description": "If TYRANIDS is your Army Faction, once per battle, in either player's Command phase, you can call on the Shadow in the Warp as long as any of your units with this ability is on the battlefield. Then all enemy units on the battlefield must take a Battle-shock test, subtracting 1 if it's within 6\" of any of your SYNAPSE units."
         },
@@ -8943,6 +8969,14 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -8997,14 +9031,12 @@
                         "name": "Heavy venom cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D3",
+                        "a": "2",
                         "skill": "2+",
-                        "s": "9",
-                        "ap": "-2",
-                        "d": "3",
-                        "keywords": [
-                          "Blast"
-                        ]
+                        "s": "12",
+                        "ap": "-3",
+                        "d": "D3+3",
+                        "keywords": []
                       }
                     ]
                   },
@@ -9015,13 +9047,13 @@
                         "name": "Stranglethorn cannon",
                         "kind": "ranged",
                         "range": "36\"",
-                        "a": "D6+1",
+                        "a": "4",
                         "skill": "2+",
-                        "s": "7",
-                        "ap": "-1",
+                        "s": "8",
+                        "ap": "-2",
                         "d": "2",
                         "keywords": [
-                          "Blast"
+                          "Blast 2"
                         ]
                       }
                     ]

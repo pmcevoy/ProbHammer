@@ -1,0 +1,41 @@
+{
+  "chaos-daemons": [
+    "Legiones Daemonica"
+  ],
+  "space-marines": [
+    "Adeptus Astartes"
+  ],
+  "black-templars": [
+    "Adeptus Astartes"
+  ],
+  "blood-angels": [
+    "Adeptus Astartes"
+  ],
+  "dark-angels": [
+    "Adeptus Astartes"
+  ],
+  "deathwatch": [
+    "Adeptus Astartes"
+  ],
+  "space-wolves": [
+    "Adeptus Astartes"
+  ],
+  "grey-knights": [
+    "Adeptus Astartes"
+  ],
+  "chaos-space-marines": [
+    "Heretic Astartes"
+  ],
+  "death-guard": [
+    "Heretic Astartes"
+  ],
+  "thousand-sons": [
+    "Heretic Astartes"
+  ],
+  "world-eaters": [
+    "Heretic Astartes"
+  ],
+  "emperors-children": [
+    "Heretic Astartes"
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "id": "adeptus-mechanicus",
   "name": "Adeptus Mechanicus",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:10.473Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.150Z",
   "armyRules": [
     {
       "name": "Doctrina Imperatives",
@@ -15,6 +15,10 @@
     {
       "name": "Conqueror Imperative",
       "description": "• This unit's models' ranged weapons gain [ASSAULT].\n• The Weapon Skill of this unit's models' melee weapons improves by 1.\n• Its models' attacks improve their Armour Penetration by 1 while this unit has the BATTLELINE keyword and/or is within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE units."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -179,7 +183,7 @@
         },
         {
           "name": "Necromechanic",
-          "points": 20,
+          "points": 40,
           "text": "Once per battle round, after a friendly Vehicle within 12\" of the equipped model, Legio Cybernetica or Adeptus Mechanicus, fails a saving throw, you can make that attack's Damage 0.",
           "restrictedTo": [
             "tech priest"
@@ -506,7 +510,7 @@
         {
           "name": "Eradication Protocols",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit re-roll Wound rolls of 1, and re-roll Hit rolls of 1 as well if it is a Halo Override unit.",
           "target": "One Adeptus Mechanicus unit from your army, not yet picked this phase to shoot or fight.",
@@ -515,7 +519,7 @@
         {
           "name": "Targeting Override",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "For the rest of the phase, attacks made by models in that unit score Critical Hits on unmodified Hit rolls of 5+.",
           "target": "One Adeptus Mechanicus unit from your army, not yet picked this phase to shoot or fight.",
@@ -606,9 +610,9 @@
         {
           "name": "Scriptural Prognosis",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "When a friendly TECH-PRIEST unit within range of an objective is targeted by an enemy unit, in your opponent's Shooting phase or in the Fight phase.",
-          "effect": "Until that enemy unit has attacked, attacks targeting your unit have -1 AP.",
+          "effect": "Until that enemy unit has finished attacking, worsen by 1 the Armour Penetration of attacks against your unit.",
           "target": "That TECH-PRIEST unit.",
           "category": "Lords of the Forge"
         },
@@ -672,14 +676,14 @@
       "rules": [
         {
           "name": "Cyber-Static Canticles",
-          "description": "• Ranged attacks by friendly CORPUSCARII units have [LETHAL HITS].\n• A friendly FULGURITE unit heals D3 wounds once it has fought.\nThis detachment has the DATA-PSALM tag, so another DATA-PSALM detachment cannot be taken alongside it."
+          "description": "• Ranged attacks by friendly CORPUSCARII units have [LETHAL HITS].\n• A friendly FULGURITE unit heals D3 wounds once it has fought.\nYour army can include only one DATA-PSALM detachment, and this is one."
         }
       ],
       "stratagems": [
         {
           "name": "Echoes of the Conduit Wars",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or either player's Fight phase, as a friendly ELECTRO-PRIESTS unit is chosen to attack.",
           "effect": "Against a unit within range of an objective, your unit's attacks can:\n• Re-roll hit rolls of 1.\n• Re-roll wound rolls of 1.",
           "target": "That ELECTRO-PRIESTS unit.",
@@ -835,7 +839,7 @@
       "rules": [
         {
           "name": "Stealth Optimisation",
-          "description": "Friendly Skitarii Infantry, Skitarii Mounted and Ironstrider Ballistarii units have the Stealth ability."
+          "description": "In your opponent's Shooting phase, your Skitarii Infantry, Skitarii Mounted and Ironstrider Ballistarii units have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot."
         }
       ],
       "stratagems": [
@@ -1571,6 +1575,10 @@
         {
           "name": "Shroudpsalm (Aura)",
           "description": "Each friendly ADEPTUS MECHANICUS unit within 6\" of this model has the Stealth ability."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -1642,7 +1650,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 220
+          "points": 245
         }
       ],
       "attachTo": []
@@ -1763,11 +1771,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 60
+          "points": 50
         },
         {
           "models": 10,
-          "points": 120
+          "points": 100
         }
       ],
       "attachTo": []
@@ -1984,11 +1992,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 65
+          "points": 55
         },
         {
           "models": 10,
-          "points": 130
+          "points": 110
         }
       ],
       "attachTo": []
@@ -2237,7 +2245,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 100
+          "points": 90
         }
       ],
       "attachTo": []
@@ -2605,15 +2613,15 @@
       "pricing": [
         {
           "models": 1,
-          "points": 80
+          "points": 85
         },
         {
           "models": 2,
-          "points": 160
+          "points": 170
         },
         {
           "models": 3,
-          "points": 250
+          "points": 265
         }
       ],
       "attachTo": []
@@ -2903,7 +2911,7 @@
         },
         {
           "models": 4,
-          "points": 300
+          "points": 320
         }
       ],
       "attachTo": []
@@ -3102,11 +3110,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 140
+          "points": 130
         },
         {
           "models": 6,
-          "points": 290
+          "points": 260
         }
       ],
       "attachTo": []
@@ -3720,7 +3728,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 150
+          "points": 160
         }
       ],
       "attachTo": []
@@ -6168,7 +6176,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 35
+          "points": 30
         }
       ],
       "attachTo": [
@@ -6953,7 +6961,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 85
+          "points": 80
         }
       ],
       "attachTo": []
@@ -7170,7 +7178,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 160
+          "points": 170
         }
       ],
       "attachTo": []
@@ -7457,15 +7465,15 @@
       "pricing": [
         {
           "models": 1,
-          "points": 55
+          "points": 50
         },
         {
           "models": 2,
-          "points": 95
+          "points": 90
         },
         {
           "models": 3,
-          "points": 140
+          "points": 130
         }
       ],
       "attachTo": []
@@ -7945,6 +7953,10 @@
         {
           "name": "Doctrina Imperatives",
           "description": "At the start of the battle round, you can pick one of the Doctrina Imperatives below: until the end of the battle round it is active for your army, and each of your units with the Doctrina Imperatives ability gains the abilities listed under it.\n\nPROTECTOR IMPERATIVE\n• This unit's models have [HEAVY] on their ranged weapons.\n• Improve the Ballistic Skill characteristic of this unit's models' ranged weapons by 1.\n• If this unit has the Battleline keyword and/or is within 6\" of one or more friendly Adeptus Mechanicus Battleline units, each time a melee attack targets it, that attack subtracts 1 from its Hit roll.\n\nCONQUEROR IMPERATIVE\n• This unit's models have [ASSAULT] on their ranged weapons.\n• Improve the Weapon Skill characteristic of this unit's models' melee weapons by 1.\n• If this unit is a Battleline unit or is within 6\" of one or more friendly Adeptus Mechanicus Battleline units, each time a model of this unit attacks, that attack improves its Armour Penetration characteristic by 1."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -8234,7 +8246,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 55
+          "points": 65
         }
       ],
       "attachTo": [
@@ -8337,6 +8349,10 @@
         {
           "name": "Doctrina Imperatives",
           "description": "At the start of the battle round, you can pick one of the Doctrina Imperatives below: until the end of the battle round it is active for your army, and each of your units with the Doctrina Imperatives ability gains the abilities listed under it.\n\nPROTECTOR IMPERATIVE\n• This unit's models have [HEAVY] on their ranged weapons.\n• Improve the Ballistic Skill characteristic of this unit's models' ranged weapons by 1.\n• If this unit has the Battleline keyword and/or is within 6\" of one or more friendly Adeptus Mechanicus Battleline units, each time a melee attack targets it, that attack subtracts 1 from its Hit roll.\n\nCONQUEROR IMPERATIVE\n• This unit's models have [ASSAULT] on their ranged weapons.\n• Improve the Weapon Skill characteristic of this unit's models' melee weapons by 1.\n• If this unit is a Battleline unit or is within 6\" of one or more friendly Adeptus Mechanicus Battleline units, each time a model of this unit attacks, that attack improves its Armour Penetration characteristic by 1."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -8923,6 +8939,10 @@
         {
           "name": "The Fires of Mars",
           "description": "Pick one friendly Skitarii or THULIA GHULD unit within 6\" of this model: it has the Conqueror Imperative active alongside the Protector Imperative until the start of your next Command phase."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -8991,7 +9011,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 180
+          "points": 205
         }
       ],
       "attachTo": []

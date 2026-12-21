@@ -1,0 +1,2480 @@
+{
+  "armyRules": [
+    {
+      "id": "army:waaagh",
+      "name": "Waaagh!",
+      "text": "Friendly ORKS units that have this ability can:\n• Re-roll their advance rolls.\n• Become riled up, where another rule says so. All of the following apply while a unit is riled up:\n  ◦ It has 5+ InSv.\n  ◦ Its ranged attacks have [ASSAULT].\n  ◦ Selecting it to make an advance move does not stop it being eligible to declare a charge.\n\nWar Cry (Once per battle, per army): use this at the start of the Command phase. Every friendly ORKS unit with the Waaagh! ability is then riled up until the end of the next turn.",
+      "phase": "command",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "prompt": "choice",
+      "lines": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "ruleId": "ar_8fshv4dc",
+      "useLimits": {
+        "unit": {
+          "kind": "battle",
+          "perArmy": true
+        },
+        "army": "battle"
+      }
+    }
+  ],
+  "detachments": {
+    "Runt Swarm": [
+      {
+        "id": "detachment:sneaky little gitz",
+        "name": "Sneaky Little Gitz",
+        "text": "• Friendly GRETCHIN units gain BATTLELINE.\n• An advance or fall-back move made by a friendly GRETCHIN unit does not stop that unit being eligible to start an action.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Gretchin"
+          ]
+        },
+        "lines": [
+          1
+        ],
+        "ruleId": "dr_mc6hpysv"
+      },
+      {
+        "id": "detachment:sneaky little gitz:shooting",
+        "name": "Sneaky Little Gitz",
+        "text": "• Friendly GRETCHIN units gain BATTLELINE.\n• An advance or fall-back move made by a friendly GRETCHIN unit does not stop that unit being eligible to start an action.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Gretchin"
+          ]
+        },
+        "lines": [
+          1
+        ],
+        "ruleId": "dr_mc6hpysv"
+      }
+    ],
+    "Dread Mob": [
+      {
+        "id": "detachment:try dat button",
+        "name": "Try Dat Button!",
+        "text": "When a friendly ORKS WALKER unit that is not TITANIC is picked to make its attacks, whether in your Shooting phase or in the Fight phase, this ability lets you roll one D6 or two D6 first, re-rolling duplicates until every result differs. Each result gives this unit's attacks the matching entry below:\n• 1-2: +1 A\n• 3-4: +2 S\n• 5-6: +1 AP\nAfter attacking with two D6 rolled, this unit makes one hazard roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Walker"
+          ],
+          "excludeKeywords": [
+            "Titanic"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_xbsvxb8y"
+      },
+      {
+        "id": "detachment:try dat button:fight",
+        "name": "Try Dat Button!",
+        "text": "When a friendly ORKS WALKER unit that is not TITANIC is picked to make its attacks, whether in your Shooting phase or in the Fight phase, this ability lets you roll one D6 or two D6 first, re-rolling duplicates until every result differs. Each result gives this unit's attacks the matching entry below:\n• 1-2: +1 A\n• 3-4: +2 S\n• 5-6: +1 AP\nAfter attacking with two D6 rolled, this unit makes one hazard roll.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Walker"
+          ],
+          "excludeKeywords": [
+            "Titanic"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_xbsvxb8y"
+      }
+    ],
+    "Blitz Brigade": [
+      {
+        "id": "detachment:unstoppable momentum",
+        "name": "Unstoppable Momentum",
+        "text": "• Friendly WAGON units can re-roll their charge rolls.\n• A friendly WAGON unit selected to make an advance move can change advance rolls to a 6.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Wagon"
+          ]
+        },
+        "lines": [
+          1
+        ],
+        "ruleId": "dr_9ktfywhp"
+      },
+      {
+        "id": "detachment:unstoppable momentum:charge",
+        "name": "Unstoppable Momentum",
+        "text": "• Friendly WAGON units can re-roll their charge rolls.\n• A friendly WAGON unit selected to make an advance move can change advance rolls to a 6.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Wagon"
+          ]
+        },
+        "lines": [
+          0
+        ],
+        "ruleId": "dr_9ktfywhp"
+      }
+    ],
+    "Taktikal Brigade": [
+      {
+        "id": "detachment:suspiciously well organised",
+        "name": "Suspiciously Well Organised",
+        "text": "• Friendly STORMBOYZ units gain BATTLELINE.\n• A fall-back move made by a friendly BOYZ/KOMMANDOS/STORMBOYZ unit does not stop that unit being eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "units": [
+            "Stormboyz",
+            "Boyz",
+            "Kommandos"
+          ]
+        },
+        "lines": [
+          1
+        ],
+        "ruleId": "dr_dtgz569m"
+      }
+    ],
+    "Wreckas": [
+      {
+        "id": "detachment:wreckin and lootin",
+        "name": "Wreckin' and Lootin'",
+        "text": "A friendly BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit selected to shoot in your Shooting phase can re-roll hit rolls of 1 with its attacks, if either of the following is true:\n• That unit is within range of an objective.\n• The target of the attack is within range of an objective.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "units": [
+            "Breaka Boyz",
+            "Flash Gitz",
+            "Tankbustas"
+          ]
+        },
+        "ruleId": "dr_rs6cmkjp"
+      }
+    ],
+    "Da Big Hunt": [
+      {
+        "id": "detachment:da hunt is on",
+        "name": "Da Hunt Is On",
+        "text": "When a friendly BEAST SNAGGA unit's attacks target a MONSTER/VEHICLE unit, those attacks have +1 AP.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Beast Snagga"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_5zs373v7"
+      }
+    ],
+    "Madcap Meks": [
+      {
+        "id": "detachment:unpredictable genius",
+        "name": "Unpredictable Genius",
+        "text": "In your Shooting phase, when a friendly BIG MEK/MEK GUNZ/MORKANAUT/WAZBOM BLASTAJET unit aims all of its ranged attacks at a single enemy unit, roll one D6:\n• 1 Dat's Weird: Until your unit has finished shooting, its target has 4+ InSv.\n• 2-3 Hop Splat: Pick one other enemy unit that is within 3\" of the target: it suffers D3 mortal wounds.\n• 4 Seekerz: +1 to hit rolls for those attacks.\n• 5 Lifted: Until your unit has finished shooting, its target has FLY and gets no benefit of cover.\n• 6 Runtified: Until your unit has finished shooting, its target has -1 T.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "anyOf": [
+            {
+              "keywords": [
+                "Big Mek"
+              ]
+            },
+            {
+              "units": [
+                "Mek Gunz",
+                "Morkanaut",
+                "Wazbom Blastajet"
+              ]
+            }
+          ]
+        },
+        "ruleId": "dr_vjbmmj3m"
+      }
+    ],
+    "Wurrband": [
+      {
+        "id": "detachment:powers of da waaagh",
+        "name": "Powers of da Waaagh!",
+        "text": "[PSYCHIC] attacks made by friendly ORKS PSYKER models have:\n• +1 S.\n• A further +1 S for each 5 models in this unit, or embarked within this model.\nFriendly ORKS PSYKER models also carry these psychic abilities:\n• Roar of Mork (psychic level 1): use this in your Movement phase while this unit is not battle-shocked, making a psychic roll of one D6 for the unit. On a 1 the unit is battle-shocked. Then pick one enemy unit within 12\" of it, excluding MONSTER/VEHICLE units, and that enemy unit makes a battle-shock roll, applying -1 to that roll for each 10 models in this unit.\n• Visions of Violence (psychic level 1): use this at the start of the Fight phase while this unit is not battle-shocked, making a psychic roll of one D6 for the unit. On a 1 the unit is battle-shocked. This unit has Fights First.\n\n(This detachment has no stratagems.)",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Psyker"
+          ]
+        },
+        "lines": [
+          3,
+          4
+        ],
+        "ruleId": "dr_zc8dnj8t"
+      },
+      {
+        "id": "detachment:powers of da waaagh:fight",
+        "name": "Powers of da Waaagh!",
+        "text": "[PSYCHIC] attacks made by friendly ORKS PSYKER models have:\n• +1 S.\n• A further +1 S for each 5 models in this unit, or embarked within this model.\nFriendly ORKS PSYKER models also carry these psychic abilities:\n• Roar of Mork (psychic level 1): use this in your Movement phase while this unit is not battle-shocked, making a psychic roll of one D6 for the unit. On a 1 the unit is battle-shocked. Then pick one enemy unit within 12\" of it, excluding MONSTER/VEHICLE units, and that enemy unit makes a battle-shock roll, applying -1 to that roll for each 10 models in this unit.\n• Visions of Violence (psychic level 1): use this at the start of the Fight phase while this unit is not battle-shocked, making a psychic roll of one D6 for the unit. On a 1 the unit is battle-shocked. This unit has Fights First.\n\n(This detachment has no stratagems.)",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Psyker"
+          ]
+        },
+        "lines": [
+          3,
+          5
+        ],
+        "ruleId": "dr_zc8dnj8t"
+      }
+    ]
+  },
+  "units": {
+    "attack fighta": [
+      {
+        "id": "unit:attack fighta:interceptor:standing",
+        "name": "Interceptor",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Attack Fighta",
+        "ruleId": "ab_zvgz77jd"
+      },
+      {
+        "id": "unit:attack fighta:small bomms",
+        "name": "Small Bomms",
+        "text": "Each time the equipped model ends a Normal move, one enemy unit it crossed during that move can be chosen and rolled for with three D6; every 4+ inflicts 1 mortal wound on that unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Attack Fighta",
+        "ruleId": "ab_5q6vyv52"
+      }
+    ],
+    "bannernob": [
+      {
+        "id": "unit:bannernob:waaagh banner:standing",
+        "name": "Waaagh! Banner",
+        "text": "Charge rolls for this unit have +1.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bannernob",
+        "ruleId": "ab_w6wj8pj6"
+      }
+    ],
+    "battlewagon": [
+      {
+        "id": "unit:battlewagon:mobile fortress:defence",
+        "name": "Mobile Fortress",
+        "text": "Ranged attacks targeting this unit have -1 D.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Battlewagon",
+        "ruleId": "ab_3kp626c9"
+      }
+    ],
+    "beast snagga boyz": [
+      {
+        "id": "unit:beast snagga boyz:mobbed:standing",
+        "name": "Mobbed",
+        "text": "When this unit ends a charge move, every enemy MONSTER/VEHICLE unit engaged with it makes a battle-shock roll:\n• At -1.\n• Or: at -2 while this unit has 13+ models.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Beast Snagga Boyz",
+        "ruleId": "ab_f6gq2pjm"
+      }
+    ],
+    "beastboss": [
+      {
+        "id": "unit:beastboss:keep huntin once per battle round per army",
+        "name": "Keep Huntin'! (Once per battle round, per army)",
+        "text": "At the start or end of its move in your Movement phase, this unit can pick out one friendly BEAST SNAGGA unit within 6\" of it. That unit:\n• Stops being battle-shocked.\n• Is riled up until your next turn begins.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Beastboss",
+        "ruleId": "ab_qdtzvbwt",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:beastboss:dodge dis:standing",
+        "name": "Dodge Dis!",
+        "text": "Attacks made by this unit have +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Beastboss",
+        "ruleId": "ab_mqzqjbpp"
+      },
+      {
+        "id": "unit:beastboss:dodge dis:standing:fight",
+        "name": "Dodge Dis!",
+        "text": "Attacks made by this unit have +1 to hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Beastboss",
+        "ruleId": "ab_mqzqjbpp"
+      }
+    ],
+    "beastboss on squigosaur": [
+      {
+        "id": "unit:beastboss on squigosaur:thundering stampede aura:standing",
+        "name": "Thundering Stampede (Aura)",
+        "text": "+1 to charge rolls for friendly BEAST SNAGGA units within 6\" of this unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Beastboss on Squigosaur",
+        "ruleId": "ab_wy8n4wqt"
+      },
+      {
+        "id": "unit:beastboss on squigosaur:keep huntin once per battle round per army",
+        "name": "Keep Huntin'! (Once per battle round, per army)",
+        "text": "At the start or end of its move in your Movement phase, this unit can pick out one friendly BEAST SNAGGA unit within 6\" of it. That unit:\n• Stops being battle-shocked.\n• Is riled up until your next turn begins.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Beastboss on Squigosaur",
+        "ruleId": "ab_qdtzvbwt",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "big gunz": [
+      {
+        "id": "unit:big gunz:splat",
+        "name": "Splat!",
+        "text": "Each time a model in this unit makes a ranged attack targeting a unit of 10 or more models, re-roll a Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Gunz",
+        "ruleId": "ab_ktccvdv3"
+      }
+    ],
+    "big mek": [
+      {
+        "id": "unit:big mek:more dakka:standing",
+        "name": "More Dakka",
+        "text": "Ranged attacks made by this unit have:\n• [IGNORES COVER]\n• [SUSTAINED HITS 1] while this unit is riled up.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek",
+        "ruleId": "ab_bkmv8728"
+      },
+      {
+        "id": "unit:big mek:shokk boosta",
+        "name": "Shokk-boosta",
+        "text": "In your Movement phase, this ability is open to you as this unit is selected to make an advance move. Should you use it:\n• That advance roll can be changed to a 6.\n• This unit can pass through models of every type.\n• Once it ends that advance move, every model in this unit has a hazard roll made for it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek",
+        "ruleId": "ab_hjwnsdwp"
+      }
+    ],
+    "big mek dakkarig": [
+      {
+        "id": "unit:big mek dakkarig:even more dakka:standing",
+        "name": "Even More Dakka",
+        "text": "Ranged attacks made by this unit have [SUSTAINED HITS 1] while this unit is riled up.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek Dakkarig",
+        "ruleId": "ab_xws7pm2m"
+      },
+      {
+        "id": "unit:big mek dakkarig:blitz dem gitz:standing",
+        "name": "Blitz Dem Gitz!",
+        "text": "In your Shooting phase, this unit's Blitzkannon weapon has +6 A against a unit that is not MONSTER/VEHICLE.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek Dakkarig",
+        "ruleId": "ab_3pmkxkc6"
+      }
+    ],
+    "big mek in mega armour": [
+      {
+        "id": "unit:big mek in mega armour:fix dat armour up once per battle per unit",
+        "name": "Fix Dat Armour Up (Once per battle, per unit)",
+        "text": "This unit heals 3 wounds in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek in Mega Armour",
+        "ruleId": "ab_ftw4n75v",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:big mek in mega armour:more dakka:standing",
+        "name": "More Dakka",
+        "text": "Ranged attacks made by this unit have:\n• [IGNORES COVER]\n• [SUSTAINED HITS 1] while this unit is riled up.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek in Mega Armour",
+        "ruleId": "ab_bkmv8728"
+      },
+      {
+        "id": "unit:big mek in mega armour:kustom force field:standing",
+        "name": "Kustom Force Field",
+        "text": "Against ranged attacks, this unit has 4+ InSv.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Big Mek in Mega Armour",
+        "battlegear": "kustom force field",
+        "ruleId": "ab_9vyywzy5"
+      }
+    ],
+    "big mek on warbike": [
+      {
+        "id": "unit:big mek on warbike:more dakka:standing",
+        "name": "More Dakka",
+        "text": "While this model leads a unit, ranged attacks made by that unit's models can re-roll every Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek on Warbike",
+        "ruleId": "ab_3wkwbcb9"
+      },
+      {
+        "id": "unit:big mek on warbike:mekaniak",
+        "name": "Mekaniak",
+        "text": "When your Movement phase ends, you can pick one friendly ORKS VEHICLE model within 3\" of this model to patch up: it regains up to D3 lost wounds, and until your next Movement phase starts, each time it makes an attack, add 1 to the Hit roll. No model can be patched up more than once per turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Big Mek on Warbike",
+        "ruleId": "ab_5pf8gz98"
+      },
+      {
+        "id": "unit:big mek on warbike:kustom force field:standing",
+        "name": "Kustom Force Field",
+        "text": "Each model in a unit the equipped model is leading has a 4+ invulnerable save, though only against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Big Mek on Warbike",
+        "battlegear": "Kustom Force Field",
+        "ruleId": "ab_9p3b6c34"
+      }
+    ],
+    "big mek with kustom force field": [
+      {
+        "id": "unit:big mek with kustom force field:more dakka:standing",
+        "name": "More Dakka",
+        "text": "While this model leads a unit, ranged attacks made by that unit's models can re-roll every Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek with Kustom Force Field",
+        "ruleId": "ab_3wkwbcb9"
+      },
+      {
+        "id": "unit:big mek with kustom force field:kustom force field",
+        "name": "Kustom Force Field",
+        "text": "Each model in a unit this model is leading has a 5+ invulnerable save, though only against ranged attacks. At the start of any phase, once per battle, this model can push its kustom force field to overcharge: until the end of the phase, that invulnerable save becomes 4+.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Big Mek with Kustom Force Field",
+        "ruleId": "ab_kkdvng5z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:big mek with kustom force field:kustom force field:movement",
+        "name": "Kustom Force Field",
+        "text": "Each model in a unit this model is leading has a 5+ invulnerable save, though only against ranged attacks. At the start of any phase, once per battle, this model can push its kustom force field to overcharge: until the end of the phase, that invulnerable save becomes 4+.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Big Mek with Kustom Force Field",
+        "ruleId": "ab_kkdvng5z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:big mek with kustom force field:kustom force field:shooting",
+        "name": "Kustom Force Field",
+        "text": "Each model in a unit this model is leading has a 5+ invulnerable save, though only against ranged attacks. At the start of any phase, once per battle, this model can push its kustom force field to overcharge: until the end of the phase, that invulnerable save becomes 4+.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Big Mek with Kustom Force Field",
+        "ruleId": "ab_kkdvng5z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:big mek with kustom force field:kustom force field:charge",
+        "name": "Kustom Force Field",
+        "text": "Each model in a unit this model is leading has a 5+ invulnerable save, though only against ranged attacks. At the start of any phase, once per battle, this model can push its kustom force field to overcharge: until the end of the phase, that invulnerable save becomes 4+.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Big Mek with Kustom Force Field",
+        "ruleId": "ab_kkdvng5z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:big mek with kustom force field:kustom force field:fight",
+        "name": "Kustom Force Field",
+        "text": "Each model in a unit this model is leading has a 5+ invulnerable save, though only against ranged attacks. At the start of any phase, once per battle, this model can push its kustom force field to overcharge: until the end of the phase, that invulnerable save becomes 4+.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Big Mek with Kustom Force Field",
+        "ruleId": "ab_kkdvng5z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "big mek with shokk attack gun": [
+      {
+        "id": "unit:big mek with shokk attack gun:more dakka:standing",
+        "name": "More Dakka",
+        "text": "Ranged attacks made by this unit have:\n• [IGNORES COVER]\n• [SUSTAINED HITS 1] while this unit is riled up.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Mek with Shokk Attack Gun",
+        "ruleId": "ab_bkmv8728"
+      }
+    ],
+    "big trakk": [
+      {
+        "id": "unit:big trakk:spiked ram",
+        "name": "Spiked Ram",
+        "text": "At the end of a charge move by this unit, you may choose one enemy unit engaged with it and roll one D6: a 2-5 means that enemy unit suffers D3 mortal wounds, a 6 means it suffers 3 mortal wounds instead.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Big Trakk",
+        "ruleId": "ab_fmvf5zjv"
+      }
+    ],
+    "bigboss": [
+      {
+        "id": "unit:bigboss:sumfin to prove:standing",
+        "name": "Sumfin' to Prove",
+        "text": "Melee attacks made by this unit have +1 to hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Bigboss",
+        "ruleId": "ab_5mq92pf7"
+      }
+    ],
+    "blitza bommer": [
+      {
+        "id": "unit:blitza bommer:boom bomb",
+        "name": "Boom Bomb",
+        "text": "At the end of your opponent's Fight phase, pick one visible enemy unit no more than 24\" from this unit (excluding Lone Operative units) and roll one D6 for it:\n• 1-3: D3 mortal wounds for that enemy unit.\n• 4-5: 3 mortal wounds for that enemy unit.\n• 6: D3+3 mortal wounds for that enemy unit.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Blitza-Bommer",
+        "ruleId": "ab_p5hxvh3n"
+      }
+    ],
+    "boss snikrot": [
+      {
+        "id": "unit:boss snikrot:kunnin infiltrator",
+        "name": "Kunnin' Infiltrator",
+        "text": "At the end of your opponent's Fight phase, this unit can be placed in strategic reserves if every model in it is hidden and unengaged.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Boss Snikrot",
+        "ruleId": "ab_zth9stpj"
+      },
+      {
+        "id": "unit:boss snikrot:deff from the shadows first battle round onwards:standing",
+        "name": "Deff from the Shadows (First battle round onwards)",
+        "text": "At the end of your opponent's Movement phase, an ingress move is open to this unit while it is in strategic reserves.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Boss Snikrot",
+        "ruleId": "ab_76wj3fhn"
+      },
+      {
+        "id": "unit:boss snikrot:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Boss Snikrot",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:boss snikrot:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Boss Snikrot",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "boss zagstruk": [
+      {
+        "id": "unit:boss zagstruk:drill boss:standing",
+        "name": "Drill Boss",
+        "text": "Melee attacks made by this unit have +1 to hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Boss Zagstruk",
+        "ruleId": "ab_j2xtp8cp"
+      },
+      {
+        "id": "unit:boss zagstruk:plummeting descent",
+        "name": "Plummeting Descent",
+        "text": "Any turn this unit has made an ingress move, its charge rolls can be re-rolled.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Boss Zagstruk",
+        "ruleId": "ab_h96s2gzy"
+      }
+    ],
+    "boyz": [
+      {
+        "id": "unit:boyz:ammo runts once per battle per unit",
+        "name": "Ammo Runts (Once per battle, per unit)",
+        "text": "You can use this ability in your Shooting phase, as this unit is selected to shoot. If you do, ranged attacks made by this unit have +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Boyz",
+        "ruleId": "ab_3gvfz73h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:boyz:tide of muscle:standing",
+        "name": "Tide of Muscle",
+        "text": "In the Fight phase, melee attacks made by this unit have [LETHAL HITS] in a turn when it made a charge move.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Boyz",
+        "ruleId": "ab_xq4j37gj"
+      }
+    ],
+    "breaka boyz": [
+      {
+        "id": "unit:breaka boyz:bomb squigs once per turn twice per battle per unit",
+        "name": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+        "text": "In your Movement phase, once this unit ends a normal move, you can pick one visible enemy unit no more than 12\" from this unit and roll one D6:\n• A 3+ means that enemy unit suffers D3 mortal wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Breaka Boyz",
+        "ruleId": "ab_37z96csx",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:breaka boyz:trophy hunters:standing",
+        "name": "Trophy Hunters",
+        "text": "Charge rolls for this unit have +1.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Breaka Boyz",
+        "ruleId": "ab_6mqnmtxb"
+      }
+    ],
+    "burna boyz": [
+      {
+        "id": "unit:burna boyz:pyromaniaks:standing",
+        "name": "Pyromaniaks",
+        "text": "Attacks made by this unit against a unit within 6\" of it can re-roll wound rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Burna Boyz",
+        "ruleId": "ab_r7hxw7zv"
+      },
+      {
+        "id": "unit:burna boyz:pyromaniaks:standing:fight",
+        "name": "Pyromaniaks",
+        "text": "Attacks made by this unit against a unit within 6\" of it can re-roll wound rolls of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Burna Boyz",
+        "ruleId": "ab_r7hxw7zv"
+      }
+    ],
+    "burna bommer": [
+      {
+        "id": "unit:burna bommer:burna bomb",
+        "name": "Burna Bomb",
+        "text": "At the end of your opponent's Fight phase, pick one visible enemy unit no more than 36\" from this unit (excluding Lone Operative and MONSTER/VEHICLE units) and roll one D6 for it. On a 2+:\n• D3 mortal wounds for that enemy unit.\n• That enemy unit cannot be hidden until your next turn ends.\n• [IGNORES COVER] applies to ranged attacks against that enemy unit until your next turn ends.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Burna-Bommer",
+        "ruleId": "ab_vzkqx35y"
+      }
+    ],
+    "chinork warkopta": [
+      {
+        "id": "unit:chinork warkopta:aerial deployment",
+        "name": "Aerial Deployment",
+        "text": "Should this model begin in Strategic Reserves, you can set it up during the Reinforcements step in your first, second or third Movement phase, whatever the mission rules say.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chinork Warkopta",
+        "ruleId": "ab_m23j3nhp"
+      },
+      {
+        "id": "unit:chinork warkopta:big bomms",
+        "name": "Big Bomms",
+        "text": "Once per battle, when the equipped model has ended a Normal move, you may choose one enemy unit it passed over on that move and roll six D6; it suffers 1 mortal wound for every 4+.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chinork Warkopta",
+        "battlegear": "Big Bomms",
+        "ruleId": "ab_2v267gfp",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "da red gobbo": [
+      {
+        "id": "unit:da red gobbo:da revolushun:standing",
+        "name": "Da Revolushun!",
+        "text": "While this model leads a unit, add 1 to the Hit roll each time a model in that unit makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Da Red Gobbo",
+        "ruleId": "ab_r7rvxcpw"
+      },
+      {
+        "id": "unit:da red gobbo:da revolushun:standing:fight",
+        "name": "Da Revolushun!",
+        "text": "While this model leads a unit, add 1 to the Hit roll each time a model in that unit makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Da Red Gobbo",
+        "ruleId": "ab_r7rvxcpw"
+      },
+      {
+        "id": "unit:da red gobbo:has yoo been a good little grot this year",
+        "name": "Has Yoo Been a Good Little Grot This Year?",
+        "text": "Once per battle, in your Shooting phase, this model's unit may be targeted by the Grenade Stratagem, which then costs 0CP, even if that Stratagem has already been used on another unit this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Da Red Gobbo",
+        "ruleId": "ab_hpttfk3y",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "da red gobbo s squigmobile": [
+      {
+        "id": "unit:da red gobbo s squigmobile:redistributin da gifts",
+        "name": "Redistributin' da Gifts",
+        "text": "The Explosives Stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Da Red Gobbo's Squigmobile",
+        "ruleId": "ab_6tbs47gy"
+      },
+      {
+        "id": "unit:da red gobbo s squigmobile:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Da Red Gobbo's Squigmobile",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "dakkajet": [
+      {
+        "id": "unit:dakkajet:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "In your Shooting phase, ranged attacks made by this unit have +1 to hit rolls against a unit that is not FLY.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dakkajet",
+        "ruleId": "ab_h3bhwv7n"
+      }
+    ],
+    "deff dread": [
+      {
+        "id": "unit:deff dread:dread ard:defence",
+        "name": "Dread 'Ard",
+        "text": "Attacks targeting this unit have -1 D.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Deff Dread",
+        "ruleId": "ab_8bjhbvks"
+      },
+      {
+        "id": "unit:deff dread:dread ard:defence:fight",
+        "name": "Dread 'Ard",
+        "text": "Attacks targeting this unit have -1 D.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Deff Dread",
+        "ruleId": "ab_8bjhbvks"
+      }
+    ],
+    "deff rolla battle fortress": [
+      {
+        "id": "unit:deff rolla battle fortress:rolling fortress:standing",
+        "name": "Rolling Fortress",
+        "text": "Each time an ORKS model from your army has a ranged attack allocated to it, if this DEFF ROLLA BATTLE FORTRESS model is why that model is not fully visible to the whole attacking unit, that model has the Benefit of Cover against that attack.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Deff Rolla Battle Fortress",
+        "ruleId": "ab_rhz3pbbq"
+      }
+    ],
+    "deffkilla wartrike": [
+      {
+        "id": "unit:deffkilla wartrike:get back in da race once per battle round per army",
+        "name": "Get Back in da Race! (Once per battle round, per army)",
+        "text": "At the start or end of its move in your Movement phase, this unit can pick out one friendly SPEED FREEKS unit within 6\" of it. That unit, along with whatever is embarked within it:\n• Stops being battle-shocked.\n• Is riled up until your next turn begins.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deffkilla Wartrike",
+        "ruleId": "ab_zjprfdb9",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:deffkilla wartrike:fuel mixa grot:standing",
+        "name": "Fuel-mixa Grot",
+        "text": "Advance rolls for this unit have +1.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deffkilla Wartrike",
+        "ruleId": "ab_7fnny2dx"
+      }
+    ],
+    "deffkoptas": [
+      {
+        "id": "unit:deffkoptas:deff from above:standing",
+        "name": "Deff from Above",
+        "text": "In your Shooting phase, ranged attacks made by this unit have +1 to hit rolls in a turn when it made an ingress move.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deffkoptas",
+        "ruleId": "ab_x3g4tzxb"
+      },
+      {
+        "id": "unit:deffkoptas:aerial manoover",
+        "name": "Aerial Manoover",
+        "text": "At the end of your opponent's Fight phase, this unit can be placed in strategic reserves while it is unengaged.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Deffkoptas",
+        "ruleId": "ab_7bm89twq"
+      }
+    ],
+    "deffkoptas with big shootas": [
+      {
+        "id": "unit:deffkoptas with big shootas:deff from above",
+        "name": "Deff from Above",
+        "text": "Whenever this unit finishes a Normal move, pick one enemy unit it crossed during that move, if you wish, and roll one D6 per model in this unit; every 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deffkoptas with Big Shootas",
+        "ruleId": "ab_fgy28ytj"
+      }
+    ],
+    "fighta bommer": [
+      {
+        "id": "unit:fighta bommer:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that cannot Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fighta-Bommer",
+        "ruleId": "ab_58tpq4xz"
+      },
+      {
+        "id": "unit:fighta bommer:small bomms",
+        "name": "Small Bomms",
+        "text": "Each time the equipped model ends a Normal move, one enemy unit it crossed during that move can be chosen and rolled for with three D6; every 4+ inflicts 1 mortal wound on that unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fighta-Bommer",
+        "battlegear": "Small Bomms",
+        "ruleId": "ab_5q6vyv52"
+      }
+    ],
+    "flash gitz": [
+      {
+        "id": "unit:flash gitz:finderz keeperz:standing",
+        "name": "Finderz Keeperz",
+        "text": "In your Shooting phase, ranged attacks made by this unit have +1 AP if either of the following is true:\n• This unit is within range of an objective.\n• The target of the attack is within range of an objective.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Flash Gitz",
+        "ruleId": "ab_xfkj3s6n"
+      }
+    ],
+    "ghazghkull thraka": [
+      {
+        "id": "unit:ghazghkull thraka:makari hoist dat banner once per battle per army",
+        "name": "Makari, Hoist Dat Banner! (Once per battle, per army)",
+        "text": "In your Movement phase, you can pick friendly ORKS units, as many as the current battle round number at most; those units are riled up until your next turn starts.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ghazghkull Thraka",
+        "ruleId": "ab_j7f6m7gy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ghazghkull thraka:prophet of da great waaagh aura:standing",
+        "name": "Prophet of da Great Waaagh! (Aura)",
+        "text": "Melee attacks made by a friendly ORKS unit within 6\" of this unit have:\n• +1 to hit rolls.\n• +1 to wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ghazghkull Thraka",
+        "ruleId": "ab_qspmytn2"
+      }
+    ],
+    "gorkanaut": [
+      {
+        "id": "unit:gorkanaut:gut hatch:standing",
+        "name": "Gut Hatch",
+        "text": "In your Movement phase, once this unit has finished a normal move, the assault disembark move (pg 121) is open to the units embarked within it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gorkanaut",
+        "ruleId": "ab_6hrkmw67"
+      },
+      {
+        "id": "unit:gorkanaut:big an stompy",
+        "name": "Big an' Stompy",
+        "text": "Melee attacks made by this unit can re-roll hit rolls of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Gorkanaut",
+        "ruleId": "ab_4mysy6n8"
+      },
+      {
+        "id": "unit:gorkanaut:special move types",
+        "name": "Special Move Types",
+        "text": "ASSAULT DISEMBARK MOVE. Set-up distance: 3\" at most. Eligible if: a rule permits this move type, and all of the following hold for the unit: it is embarked within a TRANSPORT model on the battlefield; it has not embarked within that TRANSPORT during this phase; and that TRANSPORT has made no advance or fall-back move this phase. Effect: the unit is set up as Set Up describes (Core Rules, 03.02). While moving: every model in the unit is set up wholly within the set-up distance from that TRANSPORT.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gorkanaut",
+        "ruleId": "ab_325fs225"
+      }
+    ],
+    "gretchin": [
+      {
+        "id": "unit:gretchin:thievin scavengers:standing",
+        "name": "Thievin' Scavengers",
+        "text": "At the end of your Movement phase, if this unit controls an objective, that objective becomes secured.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Gretchin",
+        "ruleId": "ab_7qyv9rcy"
+      }
+    ],
+    "grot bomm launcha": [
+      {
+        "id": "unit:grot bomm launcha:furious barrage",
+        "name": "Furious Barrage",
+        "text": "Each time this model makes a ranged attack targeting an enemy unit of five or more models, you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grot Bomm Launcha",
+        "ruleId": "ab_8sq7wjht"
+      }
+    ],
+    "grot mega tank": [
+      {
+        "id": "unit:grot mega tank:bizarrely resilient:defence",
+        "name": "Bizarrely Resilient",
+        "text": "Attacks targeting this unit have -1 AP.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Grot Mega-Tank",
+        "ruleId": "ab_7sxd7v28"
+      },
+      {
+        "id": "unit:grot mega tank:bizarrely resilient:defence:fight",
+        "name": "Bizarrely Resilient",
+        "text": "Attacks targeting this unit have -1 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grot Mega-Tank",
+        "ruleId": "ab_7sxd7v28"
+      }
+    ],
+    "grot tanks": [
+      {
+        "id": "unit:grot tanks:scatter once per phase per unit",
+        "name": "Scatter! (Once per phase, per unit)",
+        "text": "In your opponent's Movement phase, when an enemy unit's move ends within 8\" of this unit, this unit may make a normal move, up to 6\", so long as it is unengaged.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Grot Tanks",
+        "ruleId": "ab_cg6ytbdq"
+      }
+    ],
+    "hunta rig": [
+      {
+        "id": "unit:hunta rig:tramplasquig charge:standing",
+        "name": "Tramplasquig Charge",
+        "text": "Each use of the Crushing Impact stratagem on this unit is -1 CP.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hunta Rig",
+        "ruleId": "ab_ktzfk657"
+      }
+    ],
+    "kannonwagon": [
+      {
+        "id": "unit:kannonwagon:big booms:standing",
+        "name": "Big Booms",
+        "text": "In your Shooting phase, as soon as this model's supa-kannon has a target, roll one D6 each for that target unit and for every other unit within 3\" of it; on a 5+, a concussive wave strikes the unit you rolled for. When this model has finished its attacks on the target unit this phase, each unit a concussive wave struck this phase suffers D3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kannonwagon",
+        "ruleId": "ab_2nkbm3p9"
+      }
+    ],
+    "kaptin badrukk": [
+      {
+        "id": "unit:kaptin badrukk:flashiest gitz",
+        "name": "Flashiest Gitz",
+        "text": "Ranged attacks made by this unit can re-roll hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kaptin Badrukk",
+        "ruleId": "ab_9z3hvnc9"
+      }
+    ],
+    "kill krusha": [
+      {
+        "id": "unit:kill krusha:da biggest booms",
+        "name": "Da Biggest Booms",
+        "text": "In your Shooting phase, as soon as this model's krusha kannon has a target, that target unit and every other enemy INFANTRY unit within 3\" of it have to take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kill Krusha",
+        "ruleId": "ab_kg5bhpph"
+      }
+    ],
+    "kill rig": [
+      {
+        "id": "unit:kill rig:wurrboy psyker level 1",
+        "name": "Wurrboy (psyker level 1)",
+        "text": "This model carries the psychic abilities below.\nBeastscent (psychic level 1): in your Movement phase, as a unit that is embarked within this unit is picked to make a disembark move, you can roll one D6 for this unit as a psychic roll, provided it is not battle-shocked. If you do:\n• A 1 makes this unit battle-shocked.\n• Until the turn ends, the disembarking unit's attacks get +1 to wound rolls against a MONSTER/VEHICLE unit.\nWarpath (psychic level 1): in the Fight phase, as this unit is picked to fight, you can roll one D6 for it as a psychic roll, provided it is not battle-shocked. If you do:\n• A 1 makes this unit battle-shocked.\n• This unit's melee attacks get [LETHAL HITS] and [PSYCHIC].",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kill Rig",
+        "lines": [
+          1,
+          2,
+          3
+        ],
+        "ruleId": "ab_6tbzsj7y"
+      },
+      {
+        "id": "unit:kill rig:wurrboy psyker level 1:fight",
+        "name": "Wurrboy (psyker level 1)",
+        "text": "This model carries the psychic abilities below.\nBeastscent (psychic level 1): in your Movement phase, as a unit that is embarked within this unit is picked to make a disembark move, you can roll one D6 for this unit as a psychic roll, provided it is not battle-shocked. If you do:\n• A 1 makes this unit battle-shocked.\n• Until the turn ends, the disembarking unit's attacks get +1 to wound rolls against a MONSTER/VEHICLE unit.\nWarpath (psychic level 1): in the Fight phase, as this unit is picked to fight, you can roll one D6 for it as a psychic roll, provided it is not battle-shocked. If you do:\n• A 1 makes this unit battle-shocked.\n• This unit's melee attacks get [LETHAL HITS] and [PSYCHIC].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kill Rig",
+        "lines": [
+          4,
+          5,
+          6
+        ],
+        "ruleId": "ab_6tbzsj7y"
+      }
+    ],
+    "kill tank": [
+      {
+        "id": "unit:kill tank:da biggest boom",
+        "name": "Da Biggest Boom",
+        "text": "In your Shooting phase, once this unit has shot, you can pick one enemy unit its Tank Kannon attacks hit. Each enemy unit within 3\" of that unit (excluding MONSTER/VEHICLE units) then makes a battle-shock roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kill Tank",
+        "ruleId": "ab_5rdnfxzv"
+      }
+    ],
+    "killa kans": [
+      {
+        "id": "unit:killa kans:spiteful power trip:standing",
+        "name": "Spiteful Power Trip",
+        "text": "Attacks made by this unit have +1 to hit rolls against a unit with no model of T 7+.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Killa Kans",
+        "ruleId": "ab_h7t8ptcr"
+      },
+      {
+        "id": "unit:killa kans:spiteful power trip:standing:fight",
+        "name": "Spiteful Power Trip",
+        "text": "Attacks made by this unit have +1 to hit rolls against a unit with no model of T 7+.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Killa Kans",
+        "ruleId": "ab_h7t8ptcr"
+      }
+    ],
+    "kommandos": [
+      {
+        "id": "unit:kommandos:found em",
+        "name": "Found 'Em!",
+        "text": "In your Movement phase, you can pick one enemy unit within 12\" of this unit; it has +3\" detection range until the turn ends.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kommandos",
+        "ruleId": "ab_xppkcbn6"
+      },
+      {
+        "id": "unit:kommandos:nowhere to hide:standing",
+        "name": "Nowhere to Hide",
+        "text": "Against a hidden unit, this unit's attacks get +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kommandos",
+        "ruleId": "ab_mbyqkqjg"
+      },
+      {
+        "id": "unit:kommandos:nowhere to hide:standing:fight",
+        "name": "Nowhere to Hide",
+        "text": "Against a hidden unit, this unit's attacks get +1 to hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kommandos",
+        "ruleId": "ab_mbyqkqjg"
+      },
+      {
+        "id": "unit:kommandos:bomb squig once per battle per unit",
+        "name": "Bomb Squig (Once per battle, per unit)",
+        "text": "In your Movement phase, once this unit ends a normal move, you can pick one visible enemy unit no more than 12\" from this unit and roll one D6:\n• A 3+ means that enemy unit suffers D3 mortal wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kommandos",
+        "ruleId": "ab_vyvc46gc",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kommandos:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kommandos",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "lifta wagon": [
+      {
+        "id": "unit:lifta wagon:da bigger dey are da better dey drop:standing",
+        "name": "Da Bigger Dey Are, Da Better Dey Drop",
+        "text": "In your Shooting phase, when an enemy MONSTER/VEHICLE model that has Deadly Demise is destroyed by this unit's Lifta-droppa, that model's Deadly Demise roll succeeds on a 3+ rather than only on a 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lifta Wagon",
+        "ruleId": "ab_krd36ph7"
+      }
+    ],
+    "lootas": [
+      {
+        "id": "unit:lootas:dat s our loot",
+        "name": "Dat's Our Loot",
+        "text": "• Ranged attacks made by this unit can re-roll hit rolls of 1.\n• Where the target is within range of an objective, ranged attacks made by this unit can re-roll hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lootas",
+        "ruleId": "ab_krwypd9q"
+      }
+    ],
+    "mad dok grotsnik": [
+      {
+        "id": "unit:mad dok grotsnik:one scalpel short of a medpack",
+        "name": "One Scalpel Short of a Medpack",
+        "text": "This unit stays eligible to declare a charge after it is selected to make a fall-back move.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mad Dok Grotsnik",
+        "ruleId": "ab_2w2rq5kt"
+      },
+      {
+        "id": "unit:mad dok grotsnik:mad dok",
+        "name": "Mad Dok",
+        "text": "In your Command phase, pick one of these for one friendly ORKS INFANTRY unit within 6\" of this model:\n• It heals 3 wounds.\n• Or: revive one CHARACTER model in it, provided every model in it is at its starting number of wounds.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mad Dok Grotsnik",
+        "ruleId": "ab_gttdhzsc"
+      }
+    ],
+    "mega dread": [
+      {
+        "id": "unit:mega dread:mega carnage",
+        "name": "Mega Carnage",
+        "text": "Each time this model is selected to fight, one enemy unit within Engagement Range of it can be picked and one D6 rolled, with 2 added to the result if this model made a Charge move this turn: a 4-5 means that enemy unit suffers D3 mortal wounds, and a 6+ means it suffers 3 mortal wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mega Dread",
+        "ruleId": "ab_jc6v44dz"
+      }
+    ],
+    "meganobz": [
+      {
+        "id": "unit:meganobz:arrogant invulnerability:defence",
+        "name": "Arrogant Invulnerability",
+        "text": "Attacks targeting this unit have -1 AP.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Meganobz",
+        "ruleId": "ab_jpq8zj88"
+      },
+      {
+        "id": "unit:meganobz:arrogant invulnerability:defence:fight",
+        "name": "Arrogant Invulnerability",
+        "text": "Attacks targeting this unit have -1 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Meganobz",
+        "ruleId": "ab_jpq8zj88"
+      },
+      {
+        "id": "unit:meganobz:krumpin time:standing",
+        "name": "Krumpin' Time",
+        "text": "While riled up, this unit gets +1 to hit rolls in the Fight phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Meganobz",
+        "ruleId": "ab_jcjrg365"
+      }
+    ],
+    "mek": [
+      {
+        "id": "unit:mek:kustom dakka:standing",
+        "name": "Kustom Dakka",
+        "text": "Ranged attacks made by this unit have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mek",
+        "ruleId": "ab_2mg8ftfv"
+      },
+      {
+        "id": "unit:mek:clever know wotz",
+        "name": "Clever Know-wotz",
+        "text": "When this unit starts or ends its move in your Movement phase, you can pick one friendly ORKS VEHICLE model that is within 3\" of this model (excluding AIRCRAFT/TITANIC models):\n• The VEHICLE model heals D3 wounds.\n• Until your next Movement phase starts, the VEHICLE model's attacks get +1 to hit rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mek",
+        "ruleId": "ab_vxds846b"
+      }
+    ],
+    "mek gunz": [
+      {
+        "id": "unit:mek gunz:madcap artillery",
+        "name": "Madcap Artillery",
+        "text": "In your Shooting phase, once this unit has shot, and provided every Mek Gunz model in this unit has the same ranged weapon, pick one enemy unit those attacks hit. Until your next turn starts, that enemy unit has whichever ability below matches that weapon's name:\n• Bubblechukka: this unit is wobbled. A wobbled unit's targets have the benefit of cover against its attacks.\n• Kustom Mega-kannon: this unit is zapped. A zapped unit has -1 Ld.\n• Smasha Gun: this unit is smashed. A smashed unit has -2\" M.\n• Traktor Kannon: this unit is grounded. A grounded unit cannot take to the skies.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mek Gunz",
+        "ruleId": "ab_sx7qdzkt"
+      }
+    ],
+    "meka dread": [
+      {
+        "id": "unit:meka dread:mekaniak",
+        "name": "Mekaniak",
+        "text": "When your Movement phase ends, you can pick one friendly ORKS VEHICLE model within 3\" of this model to patch up: it regains up to D3 lost wounds, and until your next Movement phase starts, each time it makes an attack, add 1 to the Hit roll. No model can be patched up more than once per turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Meka-Dread",
+        "ruleId": "ab_5pf8gz98"
+      }
+    ],
+    "mekboy workshop": [
+      {
+        "id": "unit:mekboy workshop:workshop",
+        "name": "Workshop",
+        "text": "• Set up every part of this unit as one group, each part no more than 1\" from another.\n• At the end of the Movement phase, every friendly ORKS VEHICLE unit within 6\" of this unit heals D3 wounds, but no unit can be healed this way more than once per turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Mekboy Workshop",
+        "ruleId": "ab_hxm47qjy"
+      }
+    ],
+    "morkanaut": [
+      {
+        "id": "unit:morkanaut:gut hatch:standing",
+        "name": "Gut Hatch",
+        "text": "In your Movement phase, once this unit has finished a normal move, the assault disembark move (pg 121) is open to the units embarked within it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Morkanaut",
+        "ruleId": "ab_6hrkmw67"
+      },
+      {
+        "id": "unit:morkanaut:big an shooty",
+        "name": "Big an' Shooty",
+        "text": "In your Shooting phase, ranged attacks made by this unit can re-roll hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Morkanaut",
+        "ruleId": "ab_w3h68q6d"
+      },
+      {
+        "id": "unit:morkanaut:special move types",
+        "name": "Special Move Types",
+        "text": "ASSAULT DISEMBARK MOVE. Set-up distance: 3\" at most. Eligible if: a rule permits this move type, and all of the following hold for the unit: it is embarked within a TRANSPORT model on the battlefield; it has not embarked within that TRANSPORT during this phase; and that TRANSPORT has made no advance or fall-back move this phase. Effect: the unit is set up as Set Up describes (Core Rules, 03.02). While moving: every model in the unit is set up wholly within the set-up distance from that TRANSPORT.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Morkanaut",
+        "ruleId": "ab_325fs225"
+      }
+    ],
+    "mozrog skragbad": [
+      {
+        "id": "unit:mozrog skragbad:one last kill:standing",
+        "name": "One Last Kill",
+        "text": "In the Fight phase, when this model is destroyed while this unit has yet to be selected to fight this phase, roll one D6:\n• A 2+ keeps this model on the battlefield for now; it is removed at the end of the phase, or as soon as this unit has fought, whichever happens first.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mozrog Skragbad",
+        "ruleId": "ab_x5rv8hvx"
+      },
+      {
+        "id": "unit:mozrog skragbad:da bigger dey iz",
+        "name": "Da Bigger Dey Iz...",
+        "text": "Melee attacks made by this unit can re-roll wound rolls against a MONSTER/VEHICLE unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mozrog Skragbad",
+        "ruleId": "ab_gv4pyc8m"
+      }
+    ],
+    "nobz": [
+      {
+        "id": "unit:nobz:get out da way:standing",
+        "name": "Get Out da Way!",
+        "text": "During a charge move, this unit can pass through models (excluding MONSTER/VEHICLE models).",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Nobz",
+        "ruleId": "ab_y9dyrxwt"
+      },
+      {
+        "id": "unit:nobz:ammo runts once per battle per unit",
+        "name": "Ammo Runts (Once per battle, per unit)",
+        "text": "You can use this ability in your Shooting phase, as this unit is selected to shoot. If you do, ranged attacks made by this unit have +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Nobz",
+        "ruleId": "ab_3gvfz73h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:nobz:paired krumpas:standing",
+        "name": "Paired Krumpas",
+        "text": "This model's Kustom Krumpa weapon can re-roll its hit rolls and its wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nobz",
+        "battlegear": "paired krumpas",
+        "ruleId": "ab_q5m6gtvp"
+      }
+    ],
+    "nobz on warbikes": [
+      {
+        "id": "unit:nobz on warbikes:drive by krumpin:standing",
+        "name": "Drive-by Krumpin'",
+        "text": "Whenever this unit Consolidates, its models may each move up to 6\" rather than 3\".",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nobz on Warbikes",
+        "ruleId": "ab_zp8m2ngr"
+      }
+    ],
+    "painboss": [
+      {
+        "id": "unit:painboss:push dat bit back in once per battle per unit",
+        "name": "Push Dat Bit Back In (Once per battle, per unit)",
+        "text": "In your Command phase, pick one friendly BEAST SNAGGA unit that is within 6\" of this unit, and that unit heals 3 wounds.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Painboss",
+        "ruleId": "ab_wy3n7v9j",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:painboss:hardy bioniks:defence",
+        "name": "Hardy Bioniks",
+        "text": "Attacks targeting this unit have -1 to wound rolls where their S exceeds this unit's T.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Painboss",
+        "ruleId": "ab_x8ztwfv5"
+      },
+      {
+        "id": "unit:painboss:hardy bioniks:defence:fight",
+        "name": "Hardy Bioniks",
+        "text": "Attacks targeting this unit have -1 to wound rolls where their S exceeds this unit's T.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Painboss",
+        "ruleId": "ab_x8ztwfv5"
+      }
+    ],
+    "painboy": [
+      {
+        "id": "unit:painboy:crude surgery",
+        "name": "Crude Surgery",
+        "text": "This unit heals 3 wounds in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Painboy",
+        "ruleId": "ab_vvvsvfwx"
+      }
+    ],
+    "rukkatrukk squigbuggies": [
+      {
+        "id": "unit:rukkatrukk squigbuggies:squig barrage",
+        "name": "Squig Barrage",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit (excluding MONSTER/VEHICLE units) that this unit's Squig Launchas weapons hit. It is covered in Squigs until your next turn starts:\n• A unit covered in Squigs takes -1 to hit rolls with its attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rukkatrukk Squigbuggies",
+        "ruleId": "ab_94yvdw2f"
+      }
+    ],
+    "skorchas": [
+      {
+        "id": "unit:skorchas:pyromaniaks",
+        "name": "Pyromaniaks",
+        "text": "Against an enemy unit within 6\", ranged attacks made by this unit's models with their Torrent weapons can re-roll every Wound roll of 1, or if that unit also stands within range of an objective marker, they can re-roll the Wound roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Skorchas",
+        "ruleId": "ab_wyf6zbcg"
+      }
+    ],
+    "squiggoth": [
+      {
+        "id": "unit:squiggoth:trample",
+        "name": "Trample",
+        "text": "Each time this model is selected to fight, one enemy unit within Engagement Range of it can be picked and one D6 rolled, with 2 added to the result if this model made a Charge move this turn: a 4-5 means that enemy unit suffers D3 mortal wounds, and a 6+ means it suffers 3 mortal wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Squiggoth",
+        "ruleId": "ab_q5h5599j"
+      }
+    ],
+    "squighog boyz": [
+      {
+        "id": "unit:squighog boyz:bomb squig once per battle per unit",
+        "name": "Bomb Squig (Once per battle, per unit)",
+        "text": "In your Movement phase, once this unit ends a normal move, you can pick one visible enemy unit no more than 12\" from this unit and roll one D6:\n• A 3+ means that enemy unit suffers D3 mortal wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Squighog Boyz",
+        "ruleId": "ab_vyvc46gc",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:squighog boyz:brutal impact:standing",
+        "name": "Brutal Impact",
+        "text": "In a turn when this unit made a charge move, attacks made by this unit have +1 D.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Squighog Boyz",
+        "ruleId": "ab_34mmd54n"
+      }
+    ],
+    "stompa": [
+      {
+        "id": "unit:stompa:idol of belligerence",
+        "name": "Idol of Belligerence",
+        "text": "In your Movement phase, when a disembark move is selected for a unit embarked within this unit, that unit becomes riled up until your next turn starts.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stompa",
+        "ruleId": "ab_chp8v3k8"
+      }
+    ],
+    "stormboyz": [
+      {
+        "id": "unit:stormboyz:rokkit charge",
+        "name": "Rokkit Charge",
+        "text": "You can use this ability when this unit is selected to fight, provided it made a charge move this turn. If you do, melee attacks made by this unit have:\n• +1 A and S.\n• [HAZARDOUS]",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormboyz",
+        "ruleId": "ab_8jyz9vcq"
+      }
+    ],
+    "tankbustas": [
+      {
+        "id": "unit:tankbustas:rokkit barrage",
+        "name": "Rokkit Barrage",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit those attacks hit: it makes a battle-shock roll at -1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tankbustas",
+        "ruleId": "ab_yppns5jh"
+      },
+      {
+        "id": "unit:tankbustas:bomb squigs once per turn twice per battle per unit",
+        "name": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+        "text": "In your Movement phase, once this unit ends a normal move, you can pick one visible enemy unit no more than 12\" from this unit and roll one D6:\n• A 3+ means that enemy unit suffers D3 mortal wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tankbustas",
+        "ruleId": "ab_37z96csx",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:tankbustas:pulsa rokkit",
+        "name": "Pulsa Rokkit",
+        "text": "Pulsa Rokkit (Once per battle, per unit): when this unit is selected to shoot in your Shooting phase, you can pick one enemy MONSTER/VEHICLE unit within 24\" of it. This unit's attacks against that unit then have:\n• +1 AP\n• [LETHAL HITS]",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tankbustas",
+        "battlegear": "pulsa rokkit",
+        "ruleId": "ab_rsfvwg55",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "trukk": [
+      {
+        "id": "unit:trukk:pilin out",
+        "name": "Pilin' Out",
+        "text": "In your opponent's Movement phase, when an enemy unit's move ends within 8\" of this model, the units embarked within it may disembark in the rapid disembark mode, as a disembark move.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Trukk",
+        "ruleId": "ab_2sgs6bv9"
+      }
+    ],
+    "ufthak blackhawk": [
+      {
+        "id": "unit:ufthak blackhawk:gargantsmasha:standing",
+        "name": "Gargantsmasha",
+        "text": "Each time this model makes an attack targeting a Titanic unit, you can re-roll the Hit roll and the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ufthak Blackhawk",
+        "ruleId": "ab_94rbfn3j"
+      },
+      {
+        "id": "unit:ufthak blackhawk:gargantsmasha:standing:fight",
+        "name": "Gargantsmasha",
+        "text": "Each time this model makes an attack targeting a Titanic unit, you can re-roll the Hit roll and the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ufthak Blackhawk",
+        "ruleId": "ab_94rbfn3j"
+      }
+    ],
+    "warbikers": [
+      {
+        "id": "unit:warbikers:high speed carnage:standing",
+        "name": "High-speed Carnage",
+        "text": "In a turn when this unit made a charge move, melee attacks made by this unit have:\n• +1 S and D.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warbikers",
+        "ruleId": "ab_z898mgq2"
+      }
+    ],
+    "warboss": [
+      {
+        "id": "unit:warboss:boss ammo runt once per battle per unit",
+        "name": "Boss' Ammo Runt (Once per battle, per unit)",
+        "text": "You can use this ability in your Shooting phase, as this unit is selected to shoot. If you do, ranged attacks made by this model have +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warboss",
+        "ruleId": "ab_m8x7kyvz",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:warboss:might is right:standing",
+        "name": "Might Is Right",
+        "text": "In a turn when this unit made a charge move, melee attacks made by this model have:\n• +3 A\n• +2 S",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warboss",
+        "ruleId": "ab_bkrfpqck"
+      },
+      {
+        "id": "unit:warboss:intimidating motivation once per battle round per army",
+        "name": "Intimidating Motivation (Once per battle round, per army)",
+        "text": "At the start or end of its move in your Movement phase, this unit may pick one friendly ORKS unit within 6\" of it. That unit:\n• Stops being battle-shocked.\n• Is riled up until your next turn begins.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warboss",
+        "ruleId": "ab_24mw5s2x",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "warboss in mega armour": [
+      {
+        "id": "unit:warboss in mega armour:krushin impetus",
+        "name": "Krushin' Impetus",
+        "text": "When this unit ends a charge move, you can pick one enemy unit engaged with it and roll one D6 for every model in this unit that is engaged with that enemy unit:\n• Each 3+ costs that enemy unit 1 mortal wound.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warboss in Mega Armour",
+        "ruleId": "ab_fnqqr3fp"
+      },
+      {
+        "id": "unit:warboss in mega armour:intimidating motivation once per battle round per army",
+        "name": "Intimidating Motivation (Once per battle round, per army)",
+        "text": "At the start or end of its move in your Movement phase, this unit may pick one friendly ORKS unit within 6\" of it. That unit:\n• Stops being battle-shocked.\n• Is riled up until your next turn begins.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warboss in Mega Armour",
+        "ruleId": "ab_24mw5s2x",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "warboss on warbike": [
+      {
+        "id": "unit:warboss on warbike:speedboss:standing",
+        "name": "Speedboss",
+        "text": "Melee attacks made by this unit have +1 to hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Warboss on Warbike",
+        "ruleId": "ab_ccr3by6q"
+      },
+      {
+        "id": "unit:warboss on warbike:get back in da race",
+        "name": "Get Back in Da Race",
+        "text": "At the start or end of its move in your Movement phase, this unit can pick out one friendly SPEED FREEKS unit within 6\" of it. That unit, along with whatever is embarked within it:\n• Stops being battle-shocked.\n• Is riled up until your next turn begins.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warboss on Warbike",
+        "ruleId": "ab_7y563rqd"
+      }
+    ],
+    "warbuggies": [
+      {
+        "id": "unit:warbuggies:drive by skorchin",
+        "name": "Drive-by Skorchin'",
+        "text": "In your Movement phase, you can pick one visible enemy unit no more than 6\" from this unit (excluding MONSTER/VEHICLE units):\n• Until the turn ends, the Fire Overwatch stratagem cannot target that enemy unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Warbuggies",
+        "ruleId": "ab_b59cm6b9"
+      }
+    ],
+    "wartrakks": [
+      {
+        "id": "unit:wartrakks:bust em",
+        "name": "Bust 'Em",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit those attacks hit. That unit is busted until the turn ends.\n• Attacks made by friendly SPEED FREEKS units against a busted unit have [LETHAL HITS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wartrakks",
+        "ruleId": "ab_pjvj6m4c"
+      }
+    ],
+    "wazbom blastajet": [
+      {
+        "id": "unit:wazbom blastajet:go fer da weak spot:standing",
+        "name": "Go fer da Weak Spot",
+        "text": "In your Shooting phase, ranged attacks made by this unit have +1 to wound rolls against a MONSTER/VEHICLE unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wazbom Blastajet",
+        "ruleId": "ab_6t4dbqpc"
+      }
+    ],
+    "wazdakka gutsmek": [
+      {
+        "id": "unit:wazdakka gutsmek:full throttle",
+        "name": "Full Throttle",
+        "text": "In your Command phase, pick one Throttlerokkit Shokka Engine ability; this unit has it until your next Command phase starts.\nTHROTTLEROKKIT SHOKKA ENGINE ABILITIES:\n• Turbo Engine: being selected to make an advance or fall-back move does not cost this unit its eligibility to declare a charge.\n• Shokk Attack Engine: in your Command phase, this unit can be placed in strategic reserves while it is unengaged.\n• Pulse Jet: when this unit is selected to move in your Movement phase, it can make a pulse jet move (pg 121) while unengaged.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wazdakka Gutsmek",
+        "ruleId": "ab_wqsnhv4s"
+      },
+      {
+        "id": "unit:wazdakka gutsmek:special move types",
+        "name": "Special Move Types",
+        "text": "PULSE JET MOVE. Maximum distance: the pulse roll plus 18\". Eligible if: a rule permits this move type. Effect: the unit moves as set out in Moving (Core Rules, 03). Before moving: roll one D6 as the pulse roll. While moving: vertical distance is left out when measuring how far the unit has moved; it can pass through models of every type, and through terrain features of every category, horizontally and vertically alike. After moving: the unit has to end unengaged; it loses eligibility to declare a charge and to start an action for the rest of the turn; and until your next turn starts, attacks that target it take -1 to hit rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wazdakka Gutsmek",
+        "ruleId": "ab_zcprhnh2"
+      },
+      {
+        "id": "unit:wazdakka gutsmek:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Wazdakka Gutsmek",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "weirdboy": [
+      {
+        "id": "unit:weirdboy:waaagh energy psyker level 1",
+        "name": "Waaagh! Energy (psyker level 1)",
+        "text": "This model carries the psychic abilities below.\nDa Jump (psychic level 1, once per army, per battle round): in your Movement phase, provided this unit is not battle-shocked, you can roll one D6 as a psychic roll for it. If you do:\n• On a 1, the unit becomes battle-shocked.\n• The unit goes into strategic reserves.\n• The unit gains Deep Strike.\nWarpath (psychic level 1): in the Fight phase, as this unit is selected to fight, and provided it is not battle-shocked, you can roll one D6 as a psychic roll for it. If you do:\n• On a 1, the unit becomes battle-shocked.\n• This unit's melee attacks may re-roll wound rolls of 1.\n• The unit's melee attacks gain [PSYCHIC].",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Weirdboy",
+        "lines": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "ruleId": "ab_r6khsbwg"
+      },
+      {
+        "id": "unit:weirdboy:waaagh energy psyker level 1:fight",
+        "name": "Waaagh! Energy (psyker level 1)",
+        "text": "This model carries the psychic abilities below.\nDa Jump (psychic level 1, once per army, per battle round): in your Movement phase, provided this unit is not battle-shocked, you can roll one D6 as a psychic roll for it. If you do:\n• On a 1, the unit becomes battle-shocked.\n• The unit goes into strategic reserves.\n• The unit gains Deep Strike.\nWarpath (psychic level 1): in the Fight phase, as this unit is selected to fight, and provided it is not battle-shocked, you can roll one D6 as a psychic roll for it. If you do:\n• On a 1, the unit becomes battle-shocked.\n• This unit's melee attacks may re-roll wound rolls of 1.\n• The unit's melee attacks gain [PSYCHIC].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Weirdboy",
+        "lines": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "ruleId": "ab_r6khsbwg"
+      }
+    ],
+    "nazdreg": [
+      {
+        "id": "unit:nazdreg:intimidating motivation once per battle round per army",
+        "name": "Intimidating Motivation (Once per battle round, per army)",
+        "text": "At the start or end of its move in your Movement phase, this unit may pick one friendly ORKS unit within 6\" of it. That unit:\n• Stops being battle-shocked.\n• Is riled up until your next turn begins.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Nazdreg",
+        "ruleId": "ab_24mw5s2x",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:nazdreg:nazdreg s know wotz:standing",
+        "name": "Nazdreg's Know-wotz",
+        "text": "• This unit has Deep Strike.\n• Ranged attacks made by this unit have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Nazdreg",
+        "ruleId": "ab_rtghvp2y"
+      },
+      {
+        "id": "unit:nazdreg:supreme kunnin once per phase per army",
+        "name": "Supreme Kunnin' (Once per phase, per army)",
+        "text": "In your opponent's Movement phase, when an enemy unit's move ends within 8\" of this unit, this unit can, if unengaged:\n• Make a normal move of up to D6\".\n• Or, while riled up, make a normal move of up to 5\".",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Nazdreg",
+        "ruleId": "ab_5sz49ww2"
+      }
+    ],
+    "runtherd": [
+      {
+        "id": "unit:runtherd:that ll learn ya once per battle round per unit",
+        "name": "That'll Learn Ya (Once per battle round, per unit)",
+        "text": "Should this unit become battle-shocked while it contains 4+ Gretchin models, one D3 can be rolled:\n• That many Gretchin models in this unit are destroyed.\n• This unit is no longer battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Runtherd",
+        "ruleId": "ab_t7hp2rpw",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "gunwagon": [
+      {
+        "id": "unit:gunwagon:mobile arsenal",
+        "name": "Mobile Arsenal",
+        "text": "In your Shooting phase, ranged attacks made by this unit can re-roll hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gunwagon",
+        "ruleId": "ab_fsryxvdp"
+      }
+    ],
+    "ardmob gretchin": [
+      {
+        "id": "unit:ardmob gretchin:grot infestation once per battle per unit",
+        "name": "Grot Infestation (Once per battle per unit)",
+        "text": "Use this ability when this unit is destroyed: it is no longer destroyed, every destroyed model returns to it, and it goes into strategic reserves with Deep Strike.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "'Ardmob Gretchin"
+      }
+    ],
+    "ardmob warboss": [
+      {
+        "id": "unit:ardmob warboss:smash em up:standing",
+        "name": "Smash 'Em Up",
+        "text": "Each time this unit is picked to fight in the Fight phase, pick which of these its melee attacks gain:\n• [LETHAL HITS].\n• Or: [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "'Ardmob Warboss"
+      }
+    ],
+    "ardmob wartrakk": [
+      {
+        "id": "unit:ardmob wartrakk:indiscriminate detonations",
+        "name": "Indiscriminate Detonations",
+        "text": "After this unit shoots in your Shooting phase, pick one enemy unit those attacks hit: it is suppressed until your next turn starts.\n• A suppressed unit gets -1 to hit rolls with its attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "'Ardmob Wartrakk"
+      }
+    ],
+    "ardmob weirdboy": [
+      {
+        "id": "unit:ardmob weirdboy:totem of mork psychic:standing",
+        "name": "Totem of Mork (Psychic)",
+        "text": "An objective this unit controls when your Command phase ends becomes secured.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "'Ardmob Weirdboy"
+      }
+    ]
+  },
+  "enhancements": {
+    "headwoppa s killchoppa": [
+      {
+        "id": "enhancement:headwoppa s killchoppa:standing",
+        "name": "Headwoppa's Killchoppa",
+        "text": "ORKS model only. Melee attacks made by this model have +1 AP in a turn when this unit made a charge move.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Headwoppa's Killchoppa",
+        "ruleId": "en_9cg6tkw2"
+      }
+    ],
+    "da boss is watchin": [
+      {
+        "id": "enhancement:da boss is watchin",
+        "name": "Da Boss Is Watchin'",
+        "text": "ORKS model only. (Once per battle, per army) Use this ability in your Movement phase to make this unit riled up until your next turn starts.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Da Boss Is Watchin'",
+        "ruleId": "en_2g8r9qrt",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "kunnin but brutal": [
+      {
+        "id": "enhancement:kunnin but brutal",
+        "name": "Kunnin' But Brutal",
+        "text": "ORKS model only. A fall-back move this unit is selected to make does not stop it being eligible to shoot or to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Kunnin' But Brutal",
+        "ruleId": "en_h77t2tjn"
+      }
+    ],
+    "ferocious show off": [
+      {
+        "id": "enhancement:ferocious show off:standing",
+        "name": "Ferocious Show Off",
+        "text": "ORKS INFANTRY model only. Melee attacks made by this model have +1 A, rising to +2 A while this unit has 11+ models.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Ferocious Show Off",
+        "ruleId": "en_wj62m239"
+      }
+    ],
+    "wimp kickaz": [
+      {
+        "id": "upgrade:wimp kickaz",
+        "name": "Wimp-Kickaz",
+        "text": "NOBZ unit only. Should an enemy unit that is engaged with this unit be selected for a fall-back move, the desperate escape mode is forced on it; while riled up, this unit makes that enemy unit take -1 to its hazard rolls for the desperate escape.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Wimp-Kickaz",
+        "ruleId": "up_kxpw287k"
+      }
+    ],
+    "supa glowy fing": [
+      {
+        "id": "enhancement:supa glowy fing",
+        "name": "Supa-glowy Fing",
+        "text": "ORKS INFANTRY model only (excluding WEIRDBOY models). Ranged attacks made by this model have [ANTI-INFANTRY 4+], [DEVASTATING WOUNDS] and [SUPA-HAZARDOUS]. ([SUPA-HAZARDOUS]: whenever a unit is selected to shoot, once it has resolved its attacks in full, make two hazard rolls for it per [SUPA-HAZARDOUS] weapon chosen in the Select Weapons step.)",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Supa-glowy Fing",
+        "ruleId": "en_jbfw9w7p"
+      }
+    ],
+    "targetin squigs": [
+      {
+        "id": "enhancement:targetin squigs:standing",
+        "name": "Targetin' Squigs",
+        "text": "BIG MEK/BIGBOSS/WARBOSS model only. Ranged attacks made by this unit have +3\" R, except for [TORRENT] attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Targetin' Squigs",
+        "ruleId": "en_bkcqmdng"
+      }
+    ],
+    "dreadherder": [
+      {
+        "id": "enhancement:dreadherder",
+        "name": "Dreadherder",
+        "text": "BIG MEK model only. Both of the following apply whenever a friendly ORKS WALKER unit that is not BIG MEK is within 3\" of this model: this model has Lone Operative; and in your Shooting phase you can pick one friendly ORKS WALKER unit that is within 3\" of this model, whose attacks can then re-roll hit rolls of 1 until the turn ends.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Dreadherder",
+        "ruleId": "en_6xz7h35m"
+      }
+    ],
+    "targetin gizmos": [
+      {
+        "id": "upgrade:targetin gizmos:standing",
+        "name": "Targetin' Gizmos",
+        "text": "WAGON unit only. With a BIG MEK model embarked within it, this unit's ranged attacks have [IGNORES COVER], plus [SUSTAINED HITS 1] while it is riled up.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Targetin' Gizmos",
+        "ruleId": "up_4pstsvxy"
+      }
+    ],
+    "throat slittas": [
+      {
+        "id": "upgrade:throat slittas:standing",
+        "name": "Throat-Slittas",
+        "text": "KOMMANDOS/STORMBOYZ unit only. Melee attacks made by this unit have [LETHAL HITS: non-MONSTER/VEHICLE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Throat-Slittas",
+        "ruleId": "up_7tggvky9"
+      }
+    ],
+    "kaptin s hat": [
+      {
+        "id": "enhancement:kaptin s hat",
+        "name": "Kaptin's Hat",
+        "text": "BIG MEK/WARBOSS INFANTRY model only. Once both players have deployed their armies, up to three friendly ORKS INFANTRY units can be redeployed. Those units may be set up in strategic reserves as you do so, whatever number of units is already held there. This model may be attached to Flash Gitz.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Kaptin's Hat",
+        "ruleId": "en_k675vgwh"
+      }
+    ],
+    "glory hog": [
+      {
+        "id": "enhancement:glory hog",
+        "name": "Glory Hog",
+        "text": "BEAST SNAGGA model only. A fall-back move does not cost this unit its eligibility to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Glory Hog",
+        "ruleId": "en_gsw7rwnd"
+      }
+    ],
+    "temperamental shokka": [
+      {
+        "id": "upgrade:temperamental shokka",
+        "name": "Temperamental Shokka",
+        "text": "BIG MEK WITH SHOKK ATTACK GUN model only. When this unit is picked to shoot in your Shooting phase, one D6 can be rolled for this model's Shokk Attack Gun weapon: a 1 gives it [TORRENT] and this model is destroyed after this unit has shot; a 2-5 gives it +1 A; a 6 gives it [SUSTAINED HITS 2].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Temperamental Shokka",
+        "ruleId": "up_w94s9cnw"
+      }
+    ],
+    "enhanced runt maw": [
+      {
+        "id": "upgrade:enhanced runt maw",
+        "name": "Enhanced Runt-Maw",
+        "text": "BIG MEK WITH SHOKK ATTACK GUN model only. Once this unit has shot, pick one enemy unit that those attacks hit. It stays infested with Snotlings until your next turn starts, and an enemy unit infested with Snotlings has -1 to leadership rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Enhanced Runt-Maw",
+        "ruleId": "up_yqvfr8b2"
+      }
+    ],
+    "competitive streak": [
+      {
+        "id": "enhancement:competitive streak:standing",
+        "name": "Competitive Streak",
+        "text": "DEFFKILLA WARTRIKE model only. Charge rolls made by this unit can be re-rolled.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Competitive Streak",
+        "ruleId": "en_xwp5hc9j"
+      }
+    ],
+    "flyboss": [
+      {
+        "id": "upgrade:flyboss:standing",
+        "name": "Flyboss",
+        "text": "ORKS AIRCRAFT unit only. This unit has CHARACTER. Whenever this unit ends an ingress move, friendly ORKS AIRCRAFT/DEFFKOPTAS units become riled up until your next turn starts, provided they are within 6\" of it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Flyboss",
+        "ruleId": "up_6pgqvkdk"
+      }
+    ],
+    "impulsive recon": [
+      {
+        "id": "upgrade:impulsive recon:standing",
+        "name": "Impulsive Recon",
+        "text": "ORKS AIRCRAFT unit only. An ingress move is open to this unit during your first Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Impulsive Recon",
+        "ruleId": "up_68yvpyxr"
+      }
+    ],
+    "surly as a squiggoth": [
+      {
+        "id": "enhancement:surly as a squiggoth:standing",
+        "name": "Surly as a Squiggoth",
+        "text": "INFANTRY WARBOSS model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6: a 2+ puts this model back on the battlefield, unengaged, as near as it can be to where it fell, with 3 wounds remaining.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Surly as a Squiggoth",
+        "ruleId": "en_z8s22kx7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:surly as a squiggoth:standing:movement",
+        "name": "Surly as a Squiggoth",
+        "text": "INFANTRY WARBOSS model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6: a 2+ puts this model back on the battlefield, unengaged, as near as it can be to where it fell, with 3 wounds remaining.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Surly as a Squiggoth",
+        "ruleId": "en_z8s22kx7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:surly as a squiggoth:standing:shooting",
+        "name": "Surly as a Squiggoth",
+        "text": "INFANTRY WARBOSS model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6: a 2+ puts this model back on the battlefield, unengaged, as near as it can be to where it fell, with 3 wounds remaining.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Surly as a Squiggoth",
+        "ruleId": "en_z8s22kx7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:surly as a squiggoth:standing:charge",
+        "name": "Surly as a Squiggoth",
+        "text": "INFANTRY WARBOSS model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6: a 2+ puts this model back on the battlefield, unengaged, as near as it can be to where it fell, with 3 wounds remaining.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Surly as a Squiggoth",
+        "ruleId": "en_z8s22kx7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:surly as a squiggoth:standing:fight",
+        "name": "Surly as a Squiggoth",
+        "text": "INFANTRY WARBOSS model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6: a 2+ puts this model back on the battlefield, unengaged, as near as it can be to where it fell, with 3 wounds remaining.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Surly as a Squiggoth",
+        "ruleId": "en_z8s22kx7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "brutal but kunnin": [
+      {
+        "id": "enhancement:brutal but kunnin:standing",
+        "name": "Brutal But Kunnin'",
+        "text": "WARBOSS model only. Melee attacks made by this model have +1 D.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Brutal But Kunnin'",
+        "ruleId": "en_hfvt4qvg"
+      }
+    ],
+    "morgog s finkin cap": [
+      {
+        "id": "enhancement:morgog s finkin cap",
+        "name": "Morgog's Finkin' Cap",
+        "text": "WARBOSS model only. (Once per battle, per army) At the end of your opponent's Movement phase, so long as this unit is unengaged, a normal move of up to D6\" is open to it; while riled up, this unit can re-roll that D6.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Morgog's Finkin' Cap",
+        "ruleId": "en_45j9dnhv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "rallying war cry": [
+      {
+        "id": "enhancement:rallying war cry",
+        "name": "Rallying War Cry",
+        "text": "(Once per battle, per unit) Use this ability during your Command phase: up to D3+2 of this unit's destroyed bodyguard models return to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Rallying War Cry"
+      }
+    ]
+  }
+}

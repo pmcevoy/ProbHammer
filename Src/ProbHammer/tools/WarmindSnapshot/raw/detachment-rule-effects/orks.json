@@ -1,0 +1,18 @@
+{
+  "Kult of Speed": [
+    {
+      "label": "Adrenaline Junkies",
+      "ruleName": "Adrenaline Junkies",
+      "forText": "leaves your Speed Freeks units",
+      "auto": true,
+      "appliesTo": {
+        "keywords": [
+          "Speed Freeks"
+        ]
+      },
+      "waivesFallBack": true,
+      "waivesAdvance": true,
+      "specs": []
+    }
+  ]
+}

@@ -1,0 +1,891 @@
+{
+  "armyRules": [
+    {
+      "id": "army:harbingers of dread",
+      "name": "Harbingers of Dread",
+      "text": "With CHAOS KNIGHTS as your Army Faction, your units with this ability share every Dread ability your army has active. Your army starts the battle with Deathly Terror active. As the battle's first, second and fourth rounds begin, you either pick one more Dread ability yourself, or roll two D6, re-rolling a double, and the two Dread abilities with those numbers become active.\nOnce active, a Dread ability stays active until the battle ends. A Dread ability can be picked at most once per battle.",
+      "phase": "round-start",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "prompt": "choice",
+      "ruleId": "ar_5bzxhf7q",
+      "useLimits": {
+        "unit": {
+          "kind": "battle",
+          "perArmy": false
+        },
+        "army": "battle"
+      }
+    }
+  ],
+  "detachments": {
+    "Houndpack Lance": [
+      {
+        "id": "detachment:marked prey",
+        "name": "Marked Prey",
+        "text": "Each Command phase of yours, you can name one enemy unit as marked prey until the turn ends. Whenever one of your WAR DOGS units shoots or fights, its attacks against marked prey gain your choice of:\n◦ [LETHAL HITS].\n◦ [SUSTAINED HITS 1].\n\nKeywords\nWhile you use the Houndpack Lance Detachment:\n\n- At least 3 War Dog units must be in your army.\n- Your War Dog units are BATTLELINE.\n- As you muster your army, pick three of its WAR DOG units: for the whole battle, each of them gains the CHARACTER keyword along with the Strategic Commander army rule.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "War Dog"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_dwrkwwxk"
+      }
+    ],
+    "Hunting Warpack": [
+      {
+        "id": "detachment:scenting fear",
+        "name": "Scenting Fear",
+        "text": "Friendly WAR DOG units have this ability:\nScenting Fear: Each Shooting phase of yours, this unit can scent one visible enemy unit up to 24\" away; a scented unit's detection range grows by 3\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "prompt": "choice",
+        "ruleId": "dr_bhkhqp6z"
+      }
+    ],
+    "Infernal Lance": [
+      {
+        "id": "detachment:malefic surge",
+        "name": "Malefic Surge",
+        "text": "In your Command phase, each of your Chaos Knights units may attempt a Malefic Surge. A unit that tries takes a Leadership test, suffering D3 mortal wounds if it fails, and is then Empowered until your next Command phase begins. While Empowered, a unit can call on one Malefic Surge ability from the list below; doing so ends its Empowered state.\n\nUnholy Hunger: Whenever a model of this unit moves (Normal, Advance or Fall Back), its Move characteristic is 3\" higher until the phase ends.\n\nDiabolic Power: As this unit is picked to shoot or fight, choose [LETHAL HITS] or [SUSTAINED HITS 1]; its models' weapons have that ability until the phase ends.\n\nUnnatural Fortitude: As this unit is picked as the target of an attack, choose one of these to last until the phase ends:\n- its models have a 5+ invulnerable save\n- its models have the Feel No Pain 6+ ability.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "excludeKeywords": [
+            "Titanicus Traitoris"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_9xqt3w8s"
+      }
+    ],
+    "Traitoris Lance": [
+      {
+        "id": "detachment:paragons of terror",
+        "name": "Paragons of Terror",
+        "text": "Your army does not pick Dread abilities through the Harbingers of Dread army rule: instead, every Dread ability becomes active for your army as the first battle round starts.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "excludeKeywords": [
+            "Titanicus Traitoris"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_7gkdy6vk"
+      }
+    ]
+  },
+  "units": {
+    "chaos acastus knight asterius": [
+      {
+        "id": "unit:chaos acastus knight asterius:sunderer of fortresses:standing",
+        "name": "Sunderer of Fortresses",
+        "text": "Each time this model makes an attack targeting a Vehicle, improve the Strength and Damage characteristics of that attack by 1; against a Fortification, improve them by 2 instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Acastus Knight Asterius",
+        "ruleId": "ab_58ch2d9z"
+      },
+      {
+        "id": "unit:chaos acastus knight asterius:sunderer of fortresses:standing:fight",
+        "name": "Sunderer of Fortresses",
+        "text": "Each time this model makes an attack targeting a Vehicle, improve the Strength and Damage characteristics of that attack by 1; against a Fortification, improve them by 2 instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaos Acastus Knight Asterius",
+        "ruleId": "ab_58ch2d9z"
+      },
+      {
+        "id": "unit:chaos acastus knight asterius:conversion:standing",
+        "name": "Conversion",
+        "text": "Each time this weapon targets a unit more than 24\" from the equipped model, an unmodified successful Hit roll of 4+ counts as a Critical Hit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Acastus Knight Asterius",
+        "ruleId": "ab_ks2qggdf"
+      }
+    ],
+    "chaos acastus knight porphyrion": [
+      {
+        "id": "unit:chaos acastus knight porphyrion:bastion of firepower:standing",
+        "name": "Bastion of Firepower",
+        "text": "Whenever this model Remains Stationary, ranged weapons equipped by it have the [LETHAL HITS] ability until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Acastus Knight Porphyrion",
+        "ruleId": "ab_mmnbbs6y"
+      }
+    ],
+    "chaos cerastus knight acheron": [
+      {
+        "id": "unit:chaos cerastus knight acheron:searing flames",
+        "name": "Searing Flames",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit that an Acheron flame cannon hit with one or more of those shots: until the end of the phase, it cannot have the Benefit of Cover.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Acheron",
+        "ruleId": "ab_dk82szsy"
+      },
+      {
+        "id": "unit:chaos cerastus knight acheron:unrestrained terror aura",
+        "name": "Unrestrained Terror (Aura)",
+        "text": "This ability affects a friendly War Dog model within 6\" of this model. At the start of the Fight phase, every enemy unit within Engagement Range of one or more War Dog units that this ability affects must take a Battle-shock test.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Chaos Cerastus Knight Acheron",
+        "ruleId": "ab_7j7n7rr6"
+      }
+    ],
+    "chaos cerastus knight atrapos": [
+      {
+        "id": "unit:chaos cerastus knight atrapos:macro extinction protocols:standing",
+        "name": "Macro-extinction Protocols",
+        "text": "Against a MONSTER or VEHICLE target, this model's attacks get +1 to the Hit roll, and if that target is TITANIC or TOWERING, they get +1 to the Wound roll as well.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Atrapos",
+        "ruleId": "ab_kgyxtq7z"
+      },
+      {
+        "id": "unit:chaos cerastus knight atrapos:macro extinction protocols:standing:fight",
+        "name": "Macro-extinction Protocols",
+        "text": "Against a MONSTER or VEHICLE target, this model's attacks get +1 to the Hit roll, and if that target is TITANIC or TOWERING, they get +1 to the Wound roll as well.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Atrapos",
+        "ruleId": "ab_kgyxtq7z"
+      },
+      {
+        "id": "unit:chaos cerastus knight atrapos:consumed with hunger aura:standing",
+        "name": "Consumed with Hunger (Aura)",
+        "text": "Each friendly War Dog model within 6\" of this model can re-roll the Hit roll for every attack it makes against a Titanic or Towering unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Atrapos",
+        "ruleId": "ab_dg97znz9"
+      },
+      {
+        "id": "unit:chaos cerastus knight atrapos:consumed with hunger aura:standing:fight",
+        "name": "Consumed with Hunger (Aura)",
+        "text": "Each friendly War Dog model within 6\" of this model can re-roll the Hit roll for every attack it makes against a Titanic or Towering unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Atrapos",
+        "ruleId": "ab_dg97znz9"
+      }
+    ],
+    "chaos cerastus knight castigator": [
+      {
+        "id": "unit:chaos cerastus knight castigator:storm of bolts",
+        "name": "Storm of Bolts",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit (excluding Monsters and Vehicles) that one or more of its shots hit: that enemy unit is suppressed until the start of your next turn, for as long as this model is on the battlefield. A suppressed unit's models subtract 1 from the Hit roll of each attack they make.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Castigator",
+        "ruleId": "ab_mngjsgsd"
+      },
+      {
+        "id": "unit:chaos cerastus knight castigator:offerings for the dark gods aura:standing",
+        "name": "Offerings for the Dark Gods (Aura)",
+        "text": "Each friendly War Dog model within 6\" of this model has [SUSTAINED HITS 1] on its ranged weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Castigator",
+        "ruleId": "ab_wbhp6qmf"
+      }
+    ],
+    "chaos cerastus knight lancer": [
+      {
+        "id": "unit:chaos cerastus knight lancer:shock charge:standing",
+        "name": "Shock Charge",
+        "text": "You can use the Tank Shock Stratagem for 0CP on this model, and that is allowed even when that Stratagem has been used on another unit this phase already.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Lancer",
+        "ruleId": "ab_7ng5tpv9"
+      },
+      {
+        "id": "unit:chaos cerastus knight lancer:dark fervour aura:standing",
+        "name": "Dark Fervour (Aura)",
+        "text": "Each friendly War Dog model within 6\" of this model has [ASSAULT] on its ranged weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Cerastus Knight Lancer",
+        "ruleId": "ab_2vcjhx2v"
+      }
+    ],
+    "chaos questoris knight magaera": [
+      {
+        "id": "unit:chaos questoris knight magaera:repair auto simulacra",
+        "name": "Repair Auto-simulacra",
+        "text": "At the end of each of your Command phases, up to D3 of this model's lost wounds come back.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Chaos Questoris Knight Magaera",
+        "ruleId": "ab_9xqqsys5"
+      },
+      {
+        "id": "unit:chaos questoris knight magaera:huntmaster aura:standing",
+        "name": "Huntmaster (Aura)",
+        "text": "Each friendly War Dog model within 6\" of this model has [ASSAULT] on its ranged weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Questoris Knight Magaera",
+        "ruleId": "ab_hgft5f6w"
+      }
+    ],
+    "chaos questoris knight styrix": [
+      {
+        "id": "unit:chaos questoris knight styrix:grav pinned:standing",
+        "name": "Grav-pinned",
+        "text": "In your Shooting phase, once this model's shooting is done, if a graviton crusher hit an enemy INFANTRY unit with one or more of those shots, that unit is grav-pinned until the end of your opponent's next turn. A grav-pinned unit has 2 subtracted from its Move characteristic and 2 subtracted from Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Questoris Knight Styrix",
+        "ruleId": "ab_nbq2pf2s"
+      },
+      {
+        "id": "unit:chaos questoris knight styrix:preysight aura:standing",
+        "name": "Preysight (Aura)",
+        "text": "Each friendly War Dog model within 6\" of this model has [IGNORES COVER] on its ranged weapons.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Questoris Knight Styrix",
+        "ruleId": "ab_6k3s4b5k"
+      }
+    ],
+    "chaos reaver titan": [
+      {
+        "id": "unit:chaos reaver titan:god machine",
+        "name": "God-machine",
+        "text": "In a turn in which it Fell Back, this model remains eligible to shoot and declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Reaver Titan",
+        "ruleId": "ab_97mxvnt9"
+      }
+    ],
+    "chaos warbringer nemesis titan": [
+      {
+        "id": "unit:chaos warbringer nemesis titan:titanic fire support",
+        "name": "Titanic Fire Support",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit that one or more of its shots hit. For the rest of the phase, whenever a friendly CHAOS model makes an attack that targets that unit, on a Critical Wound improve by 1 the Armour Penetration characteristic of that attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Warbringer Nemesis Titan",
+        "ruleId": "ab_q3wzqt5b"
+      }
+    ],
+    "chaos warhound titan": [
+      {
+        "id": "unit:chaos warhound titan:flank speed:standing",
+        "name": "Flank Speed",
+        "text": "This model makes no Advance roll when it Advances; its Move characteristic is 8\" higher for the rest of the phase instead.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Warhound Titan",
+        "ruleId": "ab_v7nzydpg"
+      }
+    ],
+    "chaos warlord titan": [
+      {
+        "id": "unit:chaos warlord titan:wrath of the omnissiah",
+        "name": "Wrath of the Omnissiah",
+        "text": "After this model shoots in your Shooting phase, one enemy unit that one or more of its attacks struck takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaos Warlord Titan",
+        "ruleId": "ab_gkcxv6tc"
+      }
+    ],
+    "knight abominant": [
+      {
+        "id": "unit:knight abominant:vortex terrors psychic",
+        "name": "Vortex Terrors (Psychic)",
+        "text": "At the start of your Shooting phase, pick one enemy unit that is visible to this model and within 24\" of it: that unit must take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Knight Abominant",
+        "ruleId": "ab_3v6pjgb3"
+      },
+      {
+        "id": "unit:knight abominant:warp storms psychic:standing",
+        "name": "Warp Storms (Psychic)",
+        "text": "At the end of your Movement phase, roll one D6 per enemy unit within 9\" of one or more models that have this ability: a 3+ means that enemy unit suffers D3 mortal wounds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Knight Abominant",
+        "ruleId": "ab_cj465b69"
+      }
+    ],
+    "knight desecrator": [
+      {
+        "id": "unit:knight desecrator:taskmaster aura:standing",
+        "name": "Taskmaster (Aura)",
+        "text": "While a friendly War Dog model is within 9\" of this model, you can re-roll a Hit roll of 1 each time that War Dog model makes a ranged attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Desecrator",
+        "ruleId": "ab_j26vcg56"
+      },
+      {
+        "id": "unit:knight desecrator:obsessive ruthlessness:standing",
+        "name": "Obsessive Ruthlessness",
+        "text": "When this unit attacks a MONSTER or VEHICLE unit, you choose which modifiers, if any, to apply to its Ballistic Skill, its Weapon Skill and the Hit and Wound rolls of those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Desecrator",
+        "ruleId": "ab_b893j3gw"
+      },
+      {
+        "id": "unit:knight desecrator:obsessive ruthlessness:standing:fight",
+        "name": "Obsessive Ruthlessness",
+        "text": "When this unit attacks a MONSTER or VEHICLE unit, you choose which modifiers, if any, to apply to its Ballistic Skill, its Weapon Skill and the Hit and Wound rolls of those attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Desecrator",
+        "ruleId": "ab_b893j3gw"
+      }
+    ],
+    "knight despoiler": [
+      {
+        "id": "unit:knight despoiler:seething hatred",
+        "name": "Seething Hatred",
+        "text": "Each time this model is selected to shoot or fight, one Hit roll or one Wound roll is yours to re-roll while resolving those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Despoiler",
+        "ruleId": "ab_b7s8rfpf"
+      },
+      {
+        "id": "unit:knight despoiler:seething hatred:fight",
+        "name": "Seething Hatred",
+        "text": "Each time this model is selected to shoot or fight, one Hit roll or one Wound roll is yours to re-roll while resolving those attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Despoiler",
+        "ruleId": "ab_b7s8rfpf"
+      }
+    ],
+    "knight rampager": [
+      {
+        "id": "unit:knight rampager:frenzied rampage aura:standing",
+        "name": "Frenzied Rampage (Aura)",
+        "text": "While a friendly War Dog model is within 9\" of this model, you can re-roll a Hit roll of 1 each time that War Dog model makes a melee attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Rampager",
+        "ruleId": "ab_fr75dg6d"
+      },
+      {
+        "id": "unit:knight rampager:bloodlust:standing",
+        "name": "Bloodlust",
+        "text": "Each time this model makes a Charge move, its melee weapons have the [Devastating Wounds] ability until the end of the turn.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Rampager",
+        "ruleId": "ab_ygxpvkg6"
+      }
+    ],
+    "knight ruinator": [
+      {
+        "id": "unit:knight ruinator:methodical destruction",
+        "name": "Methodical Destruction",
+        "text": "At the start of the first battle round, pick one unit of your opponent's army as this model's victim. Each time this model makes an attack targeting its victim, you can re-roll its Wound roll. Whenever the victim is destroyed, pick one new enemy unit as this model's victim.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Knight Ruinator",
+        "ruleId": "ab_kg3bhrcy"
+      },
+      {
+        "id": "unit:knight ruinator:close range killers aura:standing",
+        "name": "Close-range Killers (Aura)",
+        "text": "While a friendly War Dog model is within 9\" of this model, improve the Armour Penetration characteristic of that attack by 1 each time that War Dog model makes an attack targeting the closest enemy unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Ruinator",
+        "ruleId": "ab_7nxdt25c"
+      },
+      {
+        "id": "unit:knight ruinator:close range killers aura:standing:fight",
+        "name": "Close-range Killers (Aura)",
+        "text": "While a friendly War Dog model is within 9\" of this model, improve the Armour Penetration characteristic of that attack by 1 each time that War Dog model makes an attack targeting the closest enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Knight Ruinator",
+        "ruleId": "ab_7nxdt25c"
+      }
+    ],
+    "knight tyrant": [
+      {
+        "id": "unit:knight tyrant:bastion of corruption",
+        "name": "Bastion of Corruption",
+        "text": "Enemy Reinforcements arriving on the battlefield must be set up more than 12\" away from this model.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight Tyrant",
+        "ruleId": "ab_mgpq263t"
+      }
+    ],
+    "war dog brigand": [
+      {
+        "id": "unit:war dog brigand:brigand:standing",
+        "name": "Brigand",
+        "text": "This model's ranged weapons have the [Ignores Cover] ability while targeting enemy units within range of one or more objective markers.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Dog Brigand",
+        "ruleId": "ab_xshzsyx7"
+      }
+    ],
+    "war dog executioner": [
+      {
+        "id": "unit:war dog executioner:executioner",
+        "name": "Executioner",
+        "text": "Whenever this model makes an attack against a unit that is Below Half-strength, you add 1 to the Hit roll. Whenever this model's attacks destroy an enemy unit, every other unit of your opponent's army within 3\" of it must take a Battle-shock test before that unit's last model leaves the battlefield.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Dog Executioner",
+        "ruleId": "ab_d34mg92n"
+      },
+      {
+        "id": "unit:war dog executioner:executioner:fight",
+        "name": "Executioner",
+        "text": "Whenever this model makes an attack against a unit that is Below Half-strength, you add 1 to the Hit roll. Whenever this model's attacks destroy an enemy unit, every other unit of your opponent's army within 3\" of it must take a Battle-shock test before that unit's last model leaves the battlefield.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "War Dog Executioner",
+        "ruleId": "ab_d34mg92n"
+      }
+    ],
+    "war dog huntsman": [
+      {
+        "id": "unit:war dog huntsman:huntsman:standing",
+        "name": "Huntsman",
+        "text": "Each time this model makes an attack targeting a Monster or Vehicle unit, you can re-roll its Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Dog Huntsman",
+        "ruleId": "ab_cjhxsrmk"
+      },
+      {
+        "id": "unit:war dog huntsman:huntsman:standing:fight",
+        "name": "Huntsman",
+        "text": "Each time this model makes an attack targeting a Monster or Vehicle unit, you can re-roll its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "War Dog Huntsman",
+        "ruleId": "ab_cjhxsrmk"
+      }
+    ],
+    "war dog karnivore": [
+      {
+        "id": "unit:war dog karnivore:karnivore:standing",
+        "name": "Karnivore",
+        "text": "This model may re-roll its Advance rolls and its Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Dog Karnivore",
+        "ruleId": "ab_49vg7nrg"
+      },
+      {
+        "id": "unit:war dog karnivore:karnivore:standing:charge",
+        "name": "Karnivore",
+        "text": "This model may re-roll its Advance rolls and its Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Dog Karnivore",
+        "ruleId": "ab_49vg7nrg"
+      }
+    ],
+    "war dog moirax": [
+      {
+        "id": "unit:war dog moirax:protection protocols",
+        "name": "Protection Protocols",
+        "text": "The Heroic Intervention Stratagem can target this unit regardless of any other uses of it this phase. When it does:\n• That use costs 1CP less.\n• That use doesn't stop other units being targeted with it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Dog Moirax",
+        "ruleId": "ab_fhb9cm3v"
+      },
+      {
+        "id": "unit:war dog moirax:conversion:standing",
+        "name": "Conversion",
+        "text": "An unmodified Hit roll of 4+ counts as a Critical Hit each time this weapon attacks an enemy unit more than 12\" away.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Dog Moirax",
+        "ruleId": "ab_4pggkbrx"
+      }
+    ],
+    "war dog stalker": [
+      {
+        "id": "unit:war dog stalker:stalker:standing",
+        "name": "Stalker",
+        "text": "Add 1 to the Wound roll each time this model makes an attack targeting an enemy unit, if no other unit from your opponent's army is within 6\" of that target.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "War Dog Stalker",
+        "ruleId": "ab_7hq5x64b"
+      },
+      {
+        "id": "unit:war dog stalker:stalker:standing:fight",
+        "name": "Stalker",
+        "text": "Add 1 to the Wound roll each time this model makes an attack targeting an enemy unit, if no other unit from your opponent's army is within 6\" of that target.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "War Dog Stalker",
+        "ruleId": "ab_7hq5x64b"
+      }
+    ]
+  },
+  "enhancements": {
+    "pterrorshade rookery": [
+      {
+        "id": "enhancement:pterrorshade rookery",
+        "name": "Pterrorshade Rookery",
+        "text": "When this unit is picked to shoot, choose one enemy unit within 24\": its detection range is increased by 6\" until this unit has finished shooting.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Pterrorshade Rookery",
+        "ruleId": "en_gj7vzhjn"
+      }
+    ],
+    "hunter s helm": [
+      {
+        "id": "enhancement:hunter s helm:standing",
+        "name": "Hunter's Helm",
+        "text": "Advance and Charge rolls for the equipped model's unit can be re-rolled.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Hunter's Helm",
+        "ruleId": "en_zq6sng2b"
+      },
+      {
+        "id": "enhancement:hunter s helm:standing:charge",
+        "name": "Hunter's Helm",
+        "text": "Advance and Charge rolls for the equipped model's unit can be re-rolled.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Hunter's Helm",
+        "ruleId": "en_zq6sng2b"
+      }
+    ],
+    "octagram of conjuration": [
+      {
+        "id": "enhancement:octagram of conjuration",
+        "name": "Octagram of Conjuration",
+        "text": "The equipped model has the following ability: Octagram of Conjuration (Aura): after a friendly War Dog model within 9\" of this model has shot, one enemy unit of your choice that it hit must take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Octagram of Conjuration",
+        "ruleId": "en_88y8vkhb"
+      }
+    ],
+    "throne tyrannicus": [
+      {
+        "id": "enhancement:throne tyrannicus:standing",
+        "name": "Throne Tyrannicus",
+        "text": "In your Command phase, pick another Chaos Knights Character model within 9\" of the equipped model. If the equipped model has Aura abilities that affect friendly War Dogs, the chosen Character benefits from them too until the start of your next Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Throne Tyrannicus",
+        "ruleId": "en_bxv3hsyq"
+      }
+    ],
+    "loping predator": [
+      {
+        "id": "enhancement:loping predator:standing",
+        "name": "Loping Predator",
+        "text": "The equipped model's ranged weapons have [ASSAULT].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Loping Predator",
+        "ruleId": "en_459gst2t"
+      }
+    ],
+    "snarling rivalry": [
+      {
+        "id": "upgrade:snarling rivalry:standing",
+        "name": "Snarling Rivalry",
+        "text": "This unit's ranged attacks gain [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Snarling Rivalry",
+        "ruleId": "up_h9czp279"
+      }
+    ],
+    "soul spoor auspicator": [
+      {
+        "id": "upgrade:soul spoor auspicator:standing",
+        "name": "Soul-spoor Auspicator",
+        "text": "This unit's ranged attacks get +6\" Range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Soul-spoor Auspicator",
+        "ruleId": "up_qwbpgk3q"
+      }
+    ],
+    "cruel lashmaster aura": [
+      {
+        "id": "enhancement:cruel lashmaster aura:standing",
+        "name": "Cruel Lashmaster (Aura)",
+        "text": "A friendly Damned unit within 6\" of the equipped model gets +2\" Move until the end of the phase when it makes a Normal, Advance or Fall Back move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Cruel Lashmaster (Aura)",
+        "ruleId": "en_5mgp4gny"
+      }
+    ],
+    "iconoclast idol aura": [
+      {
+        "id": "enhancement:iconoclast idol aura:standing",
+        "name": "Iconoclast Idol (Aura)",
+        "text": "Using the Heroic Intervention Stratagem on a friendly Damned unit within 6\" of the equipped model costs 1CP less.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Iconoclast Idol (Aura)",
+        "ruleId": "en_82thsdc4"
+      }
+    ],
+    "bestial aspect": [
+      {
+        "id": "enhancement:bestial aspect:standing",
+        "name": "Bestial Aspect",
+        "text": "The equipped model's ranged weapons have [ASSAULT]; while it uses the Unholy Hunger ability, modifiers to its Move and its Advance rolls can be ignored.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Bestial Aspect",
+        "ruleId": "en_4zwjskws"
+      },
+      {
+        "id": "enhancement:bestial aspect:standing:shooting",
+        "name": "Bestial Aspect",
+        "text": "The equipped model's ranged weapons have [ASSAULT]; while it uses the Unholy Hunger ability, modifiers to its Move and its Advance rolls can be ignored.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Bestial Aspect",
+        "ruleId": "en_4zwjskws"
+      }
+    ],
+    "blasphemous engine": [
+      {
+        "id": "enhancement:blasphemous engine:standing",
+        "name": "Blasphemous Engine",
+        "text": "The equipped model gets +2 Wounds, and the Leadership test its unit takes for a Malefic Surge can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Blasphemous Engine",
+        "ruleId": "en_q4b78w6k"
+      }
+    ],
+    "knight diabolus": [
+      {
+        "id": "enhancement:knight diabolus:standing",
+        "name": "Knight Diabolus",
+        "text": "The equipped model's melee weapons improve their Weapon Skill by 1, and have [LANCE] while it's using Diabolic Power.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Knight Diabolus",
+        "ruleId": "en_mngvfw64"
+      }
+    ],
+    "blade of celerity": [
+      {
+        "id": "enhancement:blade of celerity",
+        "name": "Blade of Celerity",
+        "text": "The equipped model's ranged weapons have [ASSAULT]; once per battle, in the Fight phase, its unit has Fights First until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Blade of Celerity",
+        "ruleId": "en_9vx87k5p",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "putrid carapace": [
+      {
+        "id": "enhancement:putrid carapace",
+        "name": "Putrid Carapace",
+        "text": "The equipped model has a 2+ Save; once per battle, at the start of either player's Command phase, it regains up to D6 lost wounds.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Putrid Carapace",
+        "ruleId": "en_djws3yr4",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "throne mechanicum of skulls": [
+      {
+        "id": "enhancement:throne mechanicum of skulls:standing",
+        "name": "Throne Mechanicum of Skulls",
+        "text": "Charge rolls for the equipped model's unit can be re-rolled; once per battle, in your Charge phase, it may charge in a turn in which it Advanced.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Throne Mechanicum of Skulls",
+        "ruleId": "en_45bmy5bv",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "warp borne stalker": [
+      {
+        "id": "enhancement:warp borne stalker",
+        "name": "Warp-borne Stalker",
+        "text": "The equipped model has Deep Strike; once per battle, at the end of your opponent's turn, if it isn't in Engagement Range, you may remove it into Strategic Reserves.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Warp-borne Stalker",
+        "ruleId": "en_5n6n6zck",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "nightmare s master": [
+      {
+        "id": "enhancement:nightmare s master",
+        "name": "Nightmare's Master",
+        "text": "At the start of the Fight phase, every enemy unit within Engagement Range of the equipped model must take a Battle-shock test.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Nightmare's Master",
+        "ruleId": "en_ft3gjw22"
+      }
+    ],
+    "tyrant s shadow": [
+      {
+        "id": "enhancement:tyrant s shadow:standing",
+        "name": "Tyrant's Shadow",
+        "text": "At the end of your Command phase, pick one objective marker you control that is within range of the equipped model. It stays under your control until a phase ends with your opponent holding the higher Level of Control over it. While it is yours, that marker has the Deathly Terror ability the way one of your CHAOS KNIGHTS models does.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Tyrant's Shadow",
+        "ruleId": "en_58ry5v37"
+      }
+    ],
+    "veil of medrengard": [
+      {
+        "id": "enhancement:veil of medrengard:standing",
+        "name": "Veil of Medrengard",
+        "text": "Against ranged attacks the equipped model has a 4+ invulnerable save, which becomes 5+ against melee attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Veil of Medrengard",
+        "ruleId": "en_msjdm43r"
+      },
+      {
+        "id": "enhancement:veil of medrengard:standing:fight",
+        "name": "Veil of Medrengard",
+        "text": "Against ranged attacks the equipped model has a 4+ invulnerable save, which becomes 5+ against melee attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Veil of Medrengard",
+        "ruleId": "en_msjdm43r"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Valourstrike Lance": [
+    {
+      "label": "Bold Gallantry",
+      "ruleName": "Bold Gallantry",
+      "phases": [
+        "shooting"
+      ],
+      "specs": [
+        {
+          "side": "attack",
+          "scopeKind": "ranged",
+          "addKeywords": [
+            "Assault"
+          ],
+          "assumes": [
+            "Bold Gallantry: an Imperial Knights unit Advanced this turn; ranged weapons have [ASSAULT]"
+          ]
+        }
+      ]
+    }
+  ]
+}

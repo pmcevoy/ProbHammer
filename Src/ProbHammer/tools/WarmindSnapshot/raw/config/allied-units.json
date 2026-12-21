@@ -1,0 +1,17 @@
+{
+  "chaos-space-marines": {
+    "label": "Cult of the Dark Gods",
+    "units": [
+      "Khorne Berzerkers",
+      "Rubric Marines",
+      "Plague Marines",
+      "Noise Marines"
+    ],
+    "caps": [
+      250,
+      250,
+      500,
+      750
+    ]
+  }
+}

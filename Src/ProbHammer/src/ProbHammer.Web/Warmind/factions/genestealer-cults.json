@@ -1,24 +1,28 @@
 {
   "id": "genestealer-cults",
   "name": "Genestealer Cults",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.434Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.050Z",
   "armyRules": [
     {
       "name": "Cult Ambush",
-      "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• A new unit identical to the destroyed one (excluding CHARACTER models) joins your army in Cult Ambush at its Starting Strength, with every wound intact and any [ONE SHOT] weapons its models carry counted as unfired.\n• Put down one Cult Ambush marker anywhere on the battlefield more than 8\" horizontally from every enemy unit (where that is impossible, place no marker)."
+      "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed."
     },
     {
       "name": "Resurgence Point Costs",
-      "description": "• Aberrants: 5 models cost 4 points, 10 models cost 8.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 4.\n• Atalan Jackals: 5 models cost 2 points, 10 models cost 6.\n• Neophyte Hybrids: 10 models cost 3 points, 20 models cost 6.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 6."
+      "description": "• Aberrants: 5 models cost 3 points, 10 models cost 6.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 3.\n• Atalan Jackals: 5 models cost 2 points, 9 or 10 models cost 5.\n• Neophyte Hybrids: 10 models cost 2 points, 20 models cost 5.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 5."
     },
     {
       "name": "Units in Cult Ambush",
-      "description": "Cult Ambush counts as Strategic Reserves. The Rapid Ingress Stratagem cannot target a unit in Cult Ambush, which arrives through a Cult Ambush marker or, in a later turn, under the usual Strategic Reserves rules. A unit still in Cult Ambush when the third battle round ends is not destroyed for that reason."
+      "description": "Units in Cult Ambush are in Strategic Reserves, with three differences: the Rapid Ingress Stratagem cannot be used on them; they can arrive through one of your Cult Ambush markers as well as by the usual Strategic Reserves rules in any later turn, your first turn included; and a unit still waiting when the third battle round ends is not destroyed."
     },
     {
       "name": "Cult Ambush Markers",
-      "description": "Cult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. Once your opponent's next Movement phase has had its Reinforcements step, each marker of yours still in play lets you place one of your units in Cult Ambush on it: more than 8\" horizontally from every enemy unit, one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
+      "description": "Cult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. When your opponent's next Movement phase ends, each marker of yours still in play lets one of your units in Cult Ambush make an ingress move onto it: one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -27,7 +31,7 @@
       "rules": [
         {
           "name": "Hypermorphic Fury",
-          "description": "Charge rolls made for your Aberrants, Biophagus and Purestrain Genestealers units add 1. Additionally, when such a unit is picked to fight after making a Charge move this turn, the melee weapons its models carry get +1 Attacks until the end of the phase."
+          "description": "Your Aberrants, Biophagus and Purestrain Genestealers units get +1 to their Charge rolls. When one of them is picked to fight in a turn in which it charged, its melee attacks have [SUSTAINED HITS 1] until the phase ends."
         }
       ],
       "stratagems": [
@@ -258,7 +262,7 @@
         {
           "name": "Avenge the Star Children",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an enemy unit finishes its shooting or fighting.",
           "effect": "For the rest of the battle, attacks by Genestealer Cults models from your army against that enemy unit add 1 to their Hit rolls and 1 to their Wound rolls.",
           "target": "One Tyranids Character unit from your army that the enemy unit destroyed in this phase; the Stratagem can still be used on it.",
@@ -340,7 +344,7 @@
         {
           "name": "Living Up to Legend",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or either player's Fight phase, as soon as a friendly KILLER unit has finished its attacks, provided they destroyed an enemy unit or an enemy CHARACTER model.",
           "effect": "Each friendly battle-shocked GENESTEALER CULTS unit within 12\" of your unit that is visible stops being battle-shocked.",
           "target": "That KILLER unit.",
@@ -349,7 +353,7 @@
         {
           "name": "Surging Broodworship",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or either player's Fight phase, as a friendly KILLER unit is chosen to attack.",
           "effect": "Your unit's KILLER models have [DEVASTATING WOUNDS] on their attacks.",
           "target": "That KILLER unit.",
@@ -405,11 +409,11 @@
         },
         {
           "name": "Primed and Readied",
-          "cost": 2,
+          "cost": 1,
           "turn": "either",
-          "when": "Your Shooting phase or the Fight phase.",
-          "effect": "Until the phase ends, attacks by models in your unit score a Critical Hit on an unmodified Hit roll of 5+ instead of only a 6.",
-          "target": "One GENESTEALER CULTS unit from your army, not yet picked this phase to shoot or fight.",
+          "when": "The Fight phase or your Shooting phase, the moment you choose one of your GENESTEALER CULTS units to fight or shoot.",
+          "effect": "Add 1 to the Strength of your unit's attacks.",
+          "target": "That GENESTEALER CULTS unit.",
           "category": "Battle Tactic"
         },
         {
@@ -516,9 +520,9 @@
           "name": "Close-range Shoot-out",
           "cost": 1,
           "turn": "your",
-          "when": "Your Shooting phase.",
-          "effect": "Until the phase ends, ranged weapons equipped by models in your unit have [LETHAL HITS] while targeting an enemy unit within 18\".",
-          "target": "One GENESTEALER CULTS MOUNTED or GENESTEALER CULTS VEHICLE unit from your army, not yet picked this phase to shoot.",
+          "when": "Your Shooting phase, as one of your GENESTEALER CULTS MOUNTED/VEHICLE units is picked to shoot.",
+          "effect": "Against an enemy unit 18\" or closer, your unit's ranged attacks have [LETHAL HITS] and [SUSTAINED HITS 1].",
+          "target": "That GENESTEALER CULTS MOUNTED/VEHICLE unit.",
           "category": "Battle Tactic"
         },
         {
@@ -626,7 +630,7 @@
         {
           "name": "Talons of the Sire",
           "points": 15,
-          "text": "Wound rolls of 1 for this unit's attacks can be re-rolled.",
+          "text": "Hit rolls of 1 and Wound rolls of 1 made for this unit's attacks can be re-rolled.",
           "restrictedTo": [
             "patriarch"
           ]
@@ -840,12 +844,14 @@
           "name": "Aberrant weapons",
           "kind": "melee",
           "range": "Melee",
-          "a": "3",
+          "a": "4",
           "skill": "3+",
           "s": "7",
           "ap": "-2",
           "d": "2",
-          "keywords": []
+          "keywords": [
+            "Lance"
+          ]
         }
       ],
       "abilities": [
@@ -859,7 +865,7 @@
         },
         {
           "name": "Cult Ambush",
-          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+          "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.\n\nRESURGENCE POINT COSTS\n• Aberrants: 5 models cost 3 points, 10 models cost 6.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 3.\n• Atalan Jackals: 5 models cost 2 points, 9 or 10 models cost 5.\n• Neophyte Hybrids: 10 models cost 2 points, 20 models cost 5.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 5.\n\nUNITS IN CULT AMBUSH\nUnits in Cult Ambush are in Strategic Reserves, with three differences: the Rapid Ingress Stratagem cannot be used on them; they can arrive through one of your Cult Ambush markers as well as by the usual Strategic Reserves rules in any later turn, your first turn included; and a unit still waiting when the third battle round ends is not destroyed.\n\nCULT AMBUSH MARKERS\nCult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. When your opponent's next Movement phase ends, each marker of yours still in play lets one of your units in Cult Ambush make an ingress move onto it: one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
         },
         {
           "name": "Deep Strike",
@@ -878,12 +884,14 @@
                 "name": "Aberrant weapons",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "3",
+                "a": "4",
                 "skill": "3+",
                 "s": "7",
                 "ap": "-2",
                 "d": "2",
-                "keywords": []
+                "keywords": [
+                  "Lance"
+                ]
               }
             ],
             "weaponGroups": []
@@ -898,12 +906,14 @@
                 "name": "Aberrant weapons",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "3",
+                "a": "4",
                 "skill": "3+",
                 "s": "7",
                 "ap": "-2",
                 "d": "2",
-                "keywords": []
+                "keywords": [
+                  "Lance"
+                ]
               }
             ],
             "weaponGroups": []
@@ -914,11 +924,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 140
+          "points": 150
         },
         {
           "models": 10,
-          "points": 280
+          "points": 300
         }
       ],
       "attachTo": []
@@ -956,8 +966,10 @@
           "skill": "3+",
           "s": "12",
           "ap": "-2",
-          "d": "D6+1",
-          "keywords": []
+          "d": "D3+3",
+          "keywords": [
+            "Lance"
+          ]
         }
       ],
       "abilities": [
@@ -998,8 +1010,10 @@
                 "skill": "3+",
                 "s": "12",
                 "ap": "-2",
-                "d": "D6+1",
-                "keywords": []
+                "d": "D3+3",
+                "keywords": [
+                  "Lance"
+                ]
               }
             ],
             "weaponGroups": []
@@ -1010,7 +1024,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 85
+          "points": 95
         }
       ],
       "attachTo": [
@@ -1108,7 +1122,7 @@
       "abilities": [
         {
           "name": "Crossfire",
-          "description": "Once this unit has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. Until the turn ends, whenever a friendly Genestealer Cults unit makes an attack targeting the chosen unit, improve the Armour Penetration characteristic of that attack by 1. Each enemy unit can be chosen for this ability only once per turn."
+          "description": "Once this unit has shot in your Shooting phase, pick one enemy unit that any of this model's ranged weapons targeted. Until the turn ends, attacks made by friendly GENESTEALER CULTS units against the picked unit improve their Armour Penetration by 1. Each enemy unit can be picked for this ability only once per turn."
         },
         {
           "name": "Flare Launcher",
@@ -1116,11 +1130,11 @@
         },
         {
           "name": "Spotter",
-          "description": "The Ballistic Skill characteristic of the equipped model's ranged weapons is 3+."
+          "description": "The equipped model's ranged weapons have Ballistic Skill 3+. Each time this unit is picked to shoot in your Shooting phase, it can light up one enemy unit up to 24\" away, whose detection range grows by 6\" until this unit has finished shooting."
         },
         {
           "name": "Survey Augur",
-          "description": "Whenever the equipped model's unit has shot, pick one enemy unit that the equipped model hit with at least one attack this phase: until the end of the phase, attacks made by friendly GENESTEALER CULTS models against that unit have the [IGNORES COVER] ability."
+          "description": "Once this unit has shot in your Shooting phase, pick one enemy unit that any of the equipped model's ranged weapons targeted: until the end of the phase, attacks made by friendly GENESTEALER CULTS models against that unit have [IGNORES COVER]."
         },
         {
           "name": "Deadly Demise 1",
@@ -1244,7 +1258,7 @@
                   {
                     "name": "spotter",
                     "weapons": [],
-                    "text": "The Ballistic Skill characteristic of the equipped model's ranged weapons is 3+.",
+                    "text": "The equipped model's ranged weapons have Ballistic Skill 3+. Each time this unit is picked to shoot in your Shooting phase, it can light up one enemy unit up to 24\" away, whose detection range grows by 6\" until this unit has finished shooting.",
                     "grantsAbility": [
                       "Spotter"
                     ]
@@ -1252,7 +1266,7 @@
                   {
                     "name": "survey augur",
                     "weapons": [],
-                    "text": "Whenever the equipped model's unit has shot, pick one enemy unit that the equipped model hit with at least one attack this phase: until the end of the phase, attacks made by friendly GENESTEALER CULTS models against that unit have the [IGNORES COVER] ability.",
+                    "text": "Once this unit has shot in your Shooting phase, pick one enemy unit that any of the equipped model's ranged weapons targeted: until the end of the phase, attacks made by friendly GENESTEALER CULTS models against that unit have [IGNORES COVER].",
                     "grantsAbility": [
                       "Survey Augur"
                     ]
@@ -1331,13 +1345,13 @@
           "name": "Heavy mining tool",
           "kind": "melee",
           "range": "Melee",
-          "a": "2",
+          "a": "3",
           "skill": "3+",
           "s": "5",
           "ap": "-2",
           "d": "3",
           "keywords": [
-            "Anti-Vehicle 4+"
+            "Anti-Monster/vehicle 4+"
           ]
         },
         {
@@ -1349,7 +1363,9 @@
           "s": "5",
           "ap": "-2",
           "d": "1",
-          "keywords": []
+          "keywords": [
+            "Anti-Monster/vehicle 4+"
+          ]
         }
       ],
       "abilities": [
@@ -1359,7 +1375,7 @@
         },
         {
           "name": "Cult Ambush",
-          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+          "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.\n\nRESURGENCE POINT COSTS\n• Aberrants: 5 models cost 3 points, 10 models cost 6.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 3.\n• Atalan Jackals: 5 models cost 2 points, 9 or 10 models cost 5.\n• Neophyte Hybrids: 10 models cost 2 points, 20 models cost 5.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 5.\n\nUNITS IN CULT AMBUSH\nUnits in Cult Ambush are in Strategic Reserves, with three differences: the Rapid Ingress Stratagem cannot be used on them; they can arrive through one of your Cult Ambush markers as well as by the usual Strategic Reserves rules in any later turn, your first turn included; and a unit still waiting when the third battle round ends is not destroyed.\n\nCULT AMBUSH MARKERS\nCult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. When your opponent's next Movement phase ends, each marker of yours still in play lets one of your units in Cult Ambush make an ingress move onto it: one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
         },
         {
           "name": "Deep Strike",
@@ -1421,7 +1437,9 @@
                         "s": "5",
                         "ap": "-2",
                         "d": "1",
-                        "keywords": []
+                        "keywords": [
+                          "Anti-Monster/vehicle 4+"
+                        ]
                       }
                     ]
                   }
@@ -1493,13 +1511,13 @@
                         "name": "Heavy mining tool",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "2",
+                        "a": "3",
                         "skill": "3+",
                         "s": "5",
                         "ap": "-2",
                         "d": "3",
                         "keywords": [
-                          "Anti-Vehicle 4+"
+                          "Anti-Monster/vehicle 4+"
                         ]
                       }
                     ]
@@ -1611,7 +1629,7 @@
         },
         {
           "name": "Cult Ambush",
-          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+          "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.\n\nRESURGENCE POINT COSTS\n• Aberrants: 5 models cost 3 points, 10 models cost 6.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 3.\n• Atalan Jackals: 5 models cost 2 points, 9 or 10 models cost 5.\n• Neophyte Hybrids: 10 models cost 2 points, 20 models cost 5.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 5.\n\nUNITS IN CULT AMBUSH\nUnits in Cult Ambush are in Strategic Reserves, with three differences: the Rapid Ingress Stratagem cannot be used on them; they can arrive through one of your Cult Ambush markers as well as by the usual Strategic Reserves rules in any later turn, your first turn included; and a unit still waiting when the third battle round ends is not destroyed.\n\nCULT AMBUSH MARKERS\nCult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. When your opponent's next Movement phase ends, each marker of yours still in play lets one of your units in Cult Ambush make an ingress move onto it: one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
         },
         {
           "name": "Deep Strike",
@@ -2041,7 +2059,7 @@
         },
         {
           "name": "Cult Ambush",
-          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+          "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.\n\nRESURGENCE POINT COSTS\n• Aberrants: 5 models cost 3 points, 10 models cost 6.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 3.\n• Atalan Jackals: 5 models cost 2 points, 9 or 10 models cost 5.\n• Neophyte Hybrids: 10 models cost 2 points, 20 models cost 5.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 5.\n\nUNITS IN CULT AMBUSH\nUnits in Cult Ambush are in Strategic Reserves, with three differences: the Rapid Ingress Stratagem cannot be used on them; they can arrive through one of your Cult Ambush markers as well as by the usual Strategic Reserves rules in any later turn, your first turn included; and a unit still waiting when the third battle round ends is not destroyed.\n\nCULT AMBUSH MARKERS\nCult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. When your opponent's next Movement phase ends, each marker of yours still in play lets one of your units in Cult Ambush make an ingress move onto it: one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
         },
         {
           "name": "Scouts 9\"",
@@ -2297,10 +2315,6 @@
         {
           "models": 10,
           "points": 150
-        },
-        {
-          "models": 9,
-          "points": 160
         }
       ],
       "attachTo": []
@@ -2386,8 +2400,8 @@
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
         },
         {
-          "name": "Leader",
-          "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+          "name": "Support",
+          "description": "This Character unit can only be fielded attached to an eligible Bodyguard unit, and it can never fight as a separate unit."
         },
         {
           "name": "Invulnerable Save",
@@ -2843,7 +2857,7 @@
       "abilities": [
         {
           "name": "Grinding Line-breaker",
-          "description": "When an enemy unit (excluding Monsters and Vehicles) Falls Back from within Engagement Range of this model, every model in it takes a Desperate Escape test, with 1 subtracted from each if that unit is Battle-shocked."
+          "description": "(Once per phase, per unit) The Crushing Impact Stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase."
         },
         {
           "name": "Damaged: 1-3 Wounds Remaining",
@@ -3262,7 +3276,7 @@
         },
         {
           "name": "Cult Ambush",
-          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+          "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.\n\nRESURGENCE POINT COSTS\n• Aberrants: 5 models cost 3 points, 10 models cost 6.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 3.\n• Atalan Jackals: 5 models cost 2 points, 9 or 10 models cost 5.\n• Neophyte Hybrids: 10 models cost 2 points, 20 models cost 5.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 5.\n\nUNITS IN CULT AMBUSH\nUnits in Cult Ambush are in Strategic Reserves, with three differences: the Rapid Ingress Stratagem cannot be used on them; they can arrive through one of your Cult Ambush markers as well as by the usual Strategic Reserves rules in any later turn, your first turn included; and a unit still waiting when the third battle round ends is not destroyed.\n\nCULT AMBUSH MARKERS\nCult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. When your opponent's next Movement phase ends, each marker of yours still in play lets one of your units in Cult Ambush make an ingress move onto it: one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
         },
         {
           "name": "Deep Strike",
@@ -4147,7 +4161,7 @@
         },
         {
           "name": "Cult Ambush",
-          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+          "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.\n\nRESURGENCE POINT COSTS\n• Aberrants: 5 models cost 3 points, 10 models cost 6.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 3.\n• Atalan Jackals: 5 models cost 2 points, 9 or 10 models cost 5.\n• Neophyte Hybrids: 10 models cost 2 points, 20 models cost 5.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 5.\n\nUNITS IN CULT AMBUSH\nUnits in Cult Ambush are in Strategic Reserves, with three differences: the Rapid Ingress Stratagem cannot be used on them; they can arrive through one of your Cult Ambush markers as well as by the usual Strategic Reserves rules in any later turn, your first turn included; and a unit still waiting when the third battle round ends is not destroyed.\n\nCULT AMBUSH MARKERS\nCult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. When your opponent's next Movement phase ends, each marker of yours still in play lets one of your units in Cult Ambush make an ingress move onto it: one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
         },
         {
           "name": "Deep Strike",
@@ -4603,10 +4617,6 @@
       ],
       "abilities": [
         {
-          "name": "Battlefield Analysis",
-          "description": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less."
-        },
-        {
           "name": "Cult Infiltration",
           "description": "At the start of each player's Command phase, while this model has not left the battlefield, you can move one Cult Ambush marker of yours up to 6\", provided that marker is still in play and has yet to move this turn."
         },
@@ -4617,6 +4627,10 @@
         {
           "name": "Support",
           "description": "This Character unit can only be fielded attached to an eligible Bodyguard unit, and it can never fight as a separate unit."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -4704,7 +4718,7 @@
           "skill": "2+",
           "s": "6",
           "ap": "-2",
-          "d": "2",
+          "d": "3",
           "keywords": [
             "Devastating Wounds",
             "Twin-linked"
@@ -4743,6 +4757,10 @@
         {
           "name": "Leader",
           "description": "This Character unit may join one eligible Bodyguard unit, and together they count as a single Attached unit for every rule."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4761,7 +4779,7 @@
                 "skill": "2+",
                 "s": "6",
                 "ap": "-2",
-                "d": "2",
+                "d": "3",
                 "keywords": [
                   "Devastating Wounds",
                   "Twin-linked"
@@ -4776,7 +4794,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 80
+          "points": 85
         }
       ],
       "attachTo": [
@@ -4852,7 +4870,7 @@
       "abilities": [
         {
           "name": "Cult Demagogue",
-          "description": "While this model is leading a unit, whenever a model in that unit makes an attack, you may add 1 to its Hit roll."
+          "description": "While this model leads a unit, you can re-roll the Hit roll each time a model in that unit makes an attack."
         },
         {
           "name": "Decoys and Misdirection",
@@ -4869,6 +4887,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4928,7 +4950,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 60
+          "points": 75
         }
       ],
       "attachTo": [
@@ -4968,7 +4990,7 @@
           "range": "Melee",
           "a": "4",
           "skill": "2+",
-          "s": "4",
+          "s": "6",
           "ap": "-2",
           "d": "1",
           "keywords": []
@@ -4981,7 +5003,7 @@
         },
         {
           "name": "Cult Ambush",
-          "description": "If Genestealer Cults is your Army Faction, your Resurgence points at the start of the battle depend on the battle size:\n• Incursion: 6 Resurgence points to start\n• Strike Force: 10 Resurgence points to start\n• Onslaught: 14 Resurgence points to start\nWhenever a unit of yours is destroyed and every model in it has this ability, you can spend Resurgence points, the cost set by that unit's Starting Strength:\nAberrants\n5 models cost 4 Resurgence points, 10 models cost 8\nHybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols\n5 models cost 2 Resurgence points, 10 models cost 4\nAtalan Jackals\n5 models cost 2 Resurgence points, 10 models cost 6\nNeophyte Hybrids\n10 models cost 3 Resurgence points, 20 models cost 6\nPurestrain Genestealers\n5 models cost 2 Resurgence points, 10 models cost 6\nIf you do:\n• A new unit identical to the destroyed unit joins your army in Cult Ambush, at its Starting Strength, with every wound remaining and its [ONE SHOT] weapons treated as not yet shot.\n• One Cult Ambush marker goes down on the battlefield, anywhere more than 8\" horizontally from every enemy unit (no marker if there is no room).\nUNITS IN CULT AMBUSH\nCult Ambush counts as a kind of Strategic Reserves; the Rapid Ingress Stratagem cannot be used on a unit in Cult Ambush, which arrives through a Cult Ambush marker (see below), or under the Strategic Reserves rules in a later turn.\nCULT AMBUSH MARKERS\nA Cult Ambush marker is a 32mm circle. Whenever an enemy model (excluding Aircraft) finishes a move of any kind within 8\" of a Cult Ambush marker of yours, that marker comes off the battlefield. Once your opponent's next Movement phase has had its Reinforcements step, every Cult Ambush marker you still have on the battlefield can bring in one of your units in Cult Ambush. That unit is set up more than 8\" horizontally from every enemy unit, at least one of its models touching the marker and the rest of them wholly within 3\" of it (the marker then comes off the battlefield)."
+          "description": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.\n\nRESURGENCE POINT COSTS\n• Aberrants: 5 models cost 3 points, 10 models cost 6.\n• Hybrid Metamorphs, Acolyte Hybrids with Hand Flamers, Acolyte Hybrids with Autopistols: 5 models cost 2 points, 10 models cost 3.\n• Atalan Jackals: 5 models cost 2 points, 9 or 10 models cost 5.\n• Neophyte Hybrids: 10 models cost 2 points, 20 models cost 5.\n• Purestrain Genestealers: 5 models cost 2 points, 10 models cost 5.\n\nUNITS IN CULT AMBUSH\nUnits in Cult Ambush are in Strategic Reserves, with three differences: the Rapid Ingress Stratagem cannot be used on them; they can arrive through one of your Cult Ambush markers as well as by the usual Strategic Reserves rules in any later turn, your first turn included; and a unit still waiting when the third battle round ends is not destroyed.\n\nCULT AMBUSH MARKERS\nCult Ambush markers are 32mm circles. Whenever any move by an enemy model (AIRCRAFT excluded) ends within 8\" of one of your markers, remove that marker. When your opponent's next Movement phase ends, each marker of yours still in play lets one of your units in Cult Ambush make an ingress move onto it: one model touching the marker and the others wholly within 3\" of it; the marker then comes off. During the first battle round, a unit in Cult Ambush may make an ingress move under this rule."
         },
         {
           "name": "Invulnerable Save",
@@ -5010,7 +5032,7 @@
                 "range": "Melee",
                 "a": "4",
                 "skill": "2+",
-                "s": "4",
+                "s": "6",
                 "ap": "-2",
                 "d": "1",
                 "keywords": []
@@ -5024,11 +5046,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 75
+          "points": 80
         },
         {
           "models": 10,
-          "points": 140
+          "points": 150
         }
       ],
       "attachTo": []

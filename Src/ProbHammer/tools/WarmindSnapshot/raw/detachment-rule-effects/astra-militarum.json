@@ -1,0 +1,29 @@
+{
+  "Steel Hammer": [
+    {
+      "label": "Ceaseless Cannonade",
+      "ruleName": "Ceaseless Cannonade",
+      "phases": [
+        "shooting"
+      ],
+      "appliesTo": {
+        "keywords": [
+          "Titanic",
+          "Squadron"
+        ]
+      },
+      "specs": [
+        {
+          "side": "attack",
+          "scopeKind": "ranged",
+          "addKeywords": [
+            "Close-Quarters"
+          ],
+          "assumes": [
+            "Ceaseless Cannonade: shooting the enemy unit within Engagement Range; no other friendly unit is engaged with it; non Indirect Fire attacks"
+          ]
+        }
+      ]
+    }
+  ]
+}

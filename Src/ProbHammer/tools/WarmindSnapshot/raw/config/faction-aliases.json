@@ -1,0 +1,71 @@
+{
+  "aeldari": [
+    "eldar",
+    "craftworld",
+    "craftworlds",
+    "craftworld eldar",
+    "asuryani"
+  ],
+  "drukhari": [
+    "dark eldar"
+  ],
+  "tau-empire": [
+    "tau",
+    "t au",
+    "tau empire"
+  ],
+  "adeptus-custodes": [
+    "custodes",
+    "custodian",
+    "custodians"
+  ],
+  "leagues-of-votann": [
+    "votann",
+    "squats",
+    "leagues of votann"
+  ],
+  "adepta-sororitas": [
+    "sisters of battle",
+    "sororitas",
+    "sisters"
+  ],
+  "astra-militarum": [
+    "imperial guard",
+    "guard",
+    "militarum"
+  ],
+  "adeptus-mechanicus": [
+    "admech",
+    "ad mech",
+    "mechanicus"
+  ],
+  "chaos-daemons": [
+    "daemons",
+    "demons",
+    "chaos demons"
+  ],
+  "chaos-space-marines": [
+    "csm",
+    "chaos marines"
+  ],
+  "space-marines": [
+    "adeptus astartes",
+    "astartes"
+  ],
+  "space-wolves": [
+    "space wolf"
+  ],
+  "genestealer-cults": [
+    "gsc",
+    "genestealers",
+    "genestealer cult"
+  ],
+  "tyranids": [
+    "nids"
+  ],
+  "imperial-agents": [
+    "agents of the imperium",
+    "agents",
+    "inquisition"
+  ]
+}

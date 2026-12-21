@@ -1,12 +1,12 @@
 {
   "id": "imperial-agents",
   "name": "Imperial Agents",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.465Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.080Z",
   "armyRules": [
     {
       "name": "Assigned Agents",
-      "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+      "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
     },
     {
       "name": "Agent Limits by Battle Size",
@@ -15,6 +15,10 @@
     {
       "name": "Kill Team",
       "description": "While this unit has models of differing Toughness, an attack that targets it uses the Toughness characteristic of the majority of its models to find the roll needed to wound (ties go to the highest), until the attacking unit finishes its attacks.\n\nFor embarking in a TRANSPORT, Kill Team Terminator, Kill Team Outrider and Kill Team Biker models and models with jump packs each take the space of 2 models, but can otherwise ride any TRANSPORT their unit can. For terrain features, every model in a unit with this ability counts as INFANTRY."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -75,7 +79,7 @@
         {
           "name": "Selfless Bodyguard",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, when an enemy unit picks its targets.",
           "effect": "Until the phase ends, when a [PRECISION] attack is allocated to a CHARACTER model in your unit while the unit still has one or more Bodyguard models, roll one D6: on a 2+, that attack goes to a Bodyguard model in your unit of your choice instead.",
           "target": "One AGENTS OF THE IMPERIUM Attached unit, provided the attacking unit has targeted it with at least one attack.",
@@ -442,7 +446,7 @@
         {
           "name": "Prime Target",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, attacks by models in your unit against a Character unit re-roll Wound rolls of 1, or can re-roll the Wound roll instead if the attack is made by an Officio Assassinorum model and targets the enemy Warlord.",
           "target": "One Agents of the Imperium unit from your army, not yet picked this phase to shoot or fight.",
@@ -451,7 +455,7 @@
         {
           "name": "Hyperstimms",
           "cost": 2,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, when an enemy unit picks its targets.",
           "effect": "Until the phase ends, models in your unit add 1 to their Toughness characteristic, and if it is an Eversor Assassin unit, it also has Feel No Pain 4+ until the phase ends.",
           "target": "One Agents of the Imperium Character unit from your army, provided the attacking unit has targeted it with at least one attack.",
@@ -539,12 +543,13 @@
       "keywords": [
         "Infantry",
         "Battleline",
-        "Grenades",
         "Imperium",
         "Deathwatch",
         "Retinue",
         "Ordo Xenos",
         "Tacticus",
+        "Explosives",
+        "Kill Team",
         "Aquila Kill Team",
         "Agents of the Imperium"
       ],
@@ -1477,7 +1482,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "attachTo": []
@@ -1601,7 +1606,7 @@
         },
         {
           "name": "Transport",
-          "description": "Transport capacity: 12 DEATHWATCH INFANTRY models. A JUMP PACK, GRAVIS or TERMINATOR model counts as 2 of them."
+          "description": "This model can transport up to 12 DEATHWATCH INFANTRY models."
         },
         {
           "name": "Damaged 1-5",
@@ -1753,7 +1758,15 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "auspex array"
+            ],
+            "to": [],
+            "model": "Corvus Blackstar"
+          }
+        ]
       },
       "pricing": [
         {
@@ -1914,7 +1927,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 85
+          "points": 75
         }
       ],
       "attachTo": []
@@ -1999,7 +2012,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -2640,12 +2653,12 @@
       "keywords": [
         "Infantry",
         "Battleline",
-        "Grenades",
         "Imperium",
         "Retinue",
         "Ordo Xenos",
         "Deathwatch",
         "Kill Team",
+        "Explosives",
         "Agents of the Imperium"
       ],
       "factionKeywords": [
@@ -3730,7 +3743,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -4206,7 +4219,136 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "storm bolter",
+              "power fist"
+            ],
+            "to": [
+              "storm bolter and power fist"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "power fist"
+            ],
+            "to": [
+              "storm bolter and power fist"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "power weapon"
+            ],
+            "to": [
+              "storm bolter and power weapon"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "power weapon"
+            ],
+            "to": [
+              "storm bolter and power weapon"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "chainfist"
+            ],
+            "to": [
+              "storm bolter and chainfist"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "chainfist"
+            ],
+            "to": [
+              "storm bolter and chainfist"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "storm bolter"
+            ],
+            "to": [],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "power fist"
+            ],
+            "to": [
+              "storm bolter and power fist"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "power fist"
+            ],
+            "to": [
+              "storm bolter and power fist"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "power weapon"
+            ],
+            "to": [
+              "storm bolter and power weapon"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "power weapon"
+            ],
+            "to": [
+              "storm bolter and power weapon"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "chainfist"
+            ],
+            "to": [
+              "storm bolter and chainfist"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "chainfist"
+            ],
+            "to": [
+              "storm bolter and chainfist"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "storm bolter"
+            ],
+            "to": [],
+            "model": "Deathwatch Terminators"
+          }
+        ]
       },
       "pricing": [
         {
@@ -4363,7 +4505,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "attachTo": []
@@ -4812,7 +4954,7 @@
       "pricing": [
         {
           "models": 11,
-          "points": 90
+          "points": 80
         }
       ],
       "attachTo": []
@@ -5045,7 +5187,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         },
         {
           "name": "Transport",
@@ -5968,7 +6110,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -6341,7 +6483,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 90
+          "points": 80
         }
       ],
       "attachTo": []
@@ -6755,7 +6897,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         },
         {
           "name": "Transport",
@@ -7217,12 +7359,16 @@
           "description": "While this model leads a unit, any Transport its Bodyguard unit can embark within is open to it as well."
         },
         {
-          "name": "Power of the Rosette",
-          "description": "Whenever a Stratagem targets this model's unit, a roll of 3+ on one D6 means you gain 1CP."
-        },
-        {
           "name": "Assigned Agents",
           "description": "If every model in your army has the IMPERIUM keyword but AGENTS OF THE IMPERIUM is not your Army Faction, your army may still include AGENTS OF THE IMPERIUM units even if they lack the Faction keyword chosen when you selected your Army Faction. The battle size sets how many AGENTS OF THE IMPERIUM units it can then have:\n• Incursion: 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED\n• Strike Force: 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED\n• Onslaught: 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED\n\nSuch an army can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units as usual, but each of them must begin the battle with at least one unit embarked within it, or it cannot be deployed and counts as destroyed in the first battle round."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -7514,10 +7660,6 @@
           "description": "While this model leads a unit, every model in it has a 6+ invulnerable save, improved to 4+ against attacks made by DAEMON models and against Psychic Attacks."
         },
         {
-          "name": "Spy Network",
-          "description": "Whenever an ability hands your opponent a CP, you gain 1CP as well if you roll a 2+ on one D6."
-        },
-        {
           "name": "Leader",
           "description": "This model can lead any one of these units:\n• Deathwatch Terminator Squad\n• Exaction Squad\n• Fortis Kill Team\n• Grey Knights Terminator Squad\n• Imperial Navy Breachers\n• Indomitor Kill Team\n• Inquisitorial Agents\n• Proteus Kill Team\n• Spectrus Kill Team\n• Subductor Squad\n• Vigilant Squad\n• Any IMPERIUM BATTLELINE INFANTRY unit"
         },
@@ -7532,6 +7674,14 @@
         {
           "name": "Assigned Agents",
           "description": "If every model in your army has the IMPERIUM keyword but AGENTS OF THE IMPERIUM is not your Army Faction, your army may still include AGENTS OF THE IMPERIUM units even if they lack the Faction keyword chosen when you selected your Army Faction. The battle size sets how many AGENTS OF THE IMPERIUM units it can then have:\n• Incursion: 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED\n• Strike Force: 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED\n• Onslaught: 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED\n\nSuch an army can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units as usual, but each of them must begin the battle with at least one unit embarked within it, or it cannot be deployed and counts as destroyed in the first battle round."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -7706,6 +7856,10 @@
         {
           "name": "Assigned Agents",
           "description": "If every model in your army has the IMPERIUM keyword but AGENTS OF THE IMPERIUM is not your Army Faction, your army may still include AGENTS OF THE IMPERIUM units even if they lack the Faction keyword chosen when you selected your Army Faction. The battle size sets how many AGENTS OF THE IMPERIUM units it can then have:\n• Incursion: 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED\n• Strike Force: 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED\n• Onslaught: 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED\n\nSuch an army can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units as usual, but each of them must begin the battle with at least one unit embarked within it, or it cannot be deployed and counts as destroyed in the first battle round."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -7859,7 +8013,7 @@
       "abilities": [
         {
           "name": "Leader",
-          "description": "This model can lead any one of these units:\n• Aquila Kill Team\n• Daemonhost\n• Deathwatch Kill Team\n• Deathwatch Terminator Squad\n• Exaction Squad\n• Fortis Kill Team\n• Imperial Navy Breachers\n• Indomitor Kill Team\n• Inquisitorial Agents\n• Proteus Kill Team\n• Sanctifiers\n• Spectrus Kill Team\n• Subductor Squad\n• Vigilant Squad"
+          "description": "This model can lead any one of these units:\n• Aquila Kill Team\n• Daemonhost\n• Deathwatch Kill Team\n• Deathwatch Terminator Squad\n• Exaction Squad\n• Fortis Kill Team\n• Imperial Navy Breachers\n• Indomitor Kill Team\n• Inquisitorial Agents\n• Proteus Kill Team\n• Sanctifiers\n• Spectrus Kill Team\n• Subductor Squad\n• Vigilant Squad\n• Any IMPERIUM BATTLELINE INFANTRY unit"
         },
         {
           "name": "Invulnerable Save",
@@ -7867,7 +8021,7 @@
         },
         {
           "name": "Malus Codicium",
-          "description": "While this model leads a unit, weapons equipped by Daemonhost models in that unit have their Attacks characteristic doubled."
+          "description": "While this model leads a unit, every Daemonhost in that unit has the Attacks characteristic of its melee weapons doubled."
         },
         {
           "name": "Dominate Will (Psychic)",
@@ -8062,6 +8216,10 @@
         {
           "name": "Assigned Agents",
           "description": "If every model in your army has the IMPERIUM keyword but AGENTS OF THE IMPERIUM is not your Army Faction, your army may still include AGENTS OF THE IMPERIUM units even if they lack the Faction keyword chosen when you selected your Army Faction. The battle size sets how many AGENTS OF THE IMPERIUM units it can then have:\n• Incursion: 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED\n• Strike Force: 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED\n• Onslaught: 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED\n\nSuch an army can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units as usual, but each of them must begin the battle with at least one unit embarked within it, or it cannot be deployed and counts as destroyed in the first battle round."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -8698,6 +8856,10 @@
         {
           "name": "Scouts 6\"",
           "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -8862,7 +9024,7 @@
         },
         {
           "name": "Leader",
-          "description": "This model can lead any one of these units:\n• Exaction Squad\n• Imperial Navy Breachers\n• Inquisitorial Agents\n• Sisters of Battle Squad\n• Subductor Squad\n• Vigilant Squad"
+          "description": "This model can lead any one of these units:\n• Exaction Squad\n• Imperial Navy Breachers\n• Inquisitorial Agents\n• Sisters of Battle Squad\n• Subductor Squad\n• Vigilant Squad\n• Any IMPERIUM BATTLELINE INFANTRY unit"
         },
         {
           "name": "Invulnerable Save",
@@ -9133,7 +9295,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -9968,7 +10130,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -10335,7 +10497,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         },
         {
           "name": "Kill Team",
@@ -10868,7 +11030,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -11598,7 +11760,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -12193,7 +12355,15 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "Close combat weapon"
+            ],
+            "to": [],
+            "model": "Kill Team Biker"
+          }
+        ]
       },
       "pricing": [
         {
@@ -12374,7 +12544,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -13181,7 +13351,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -13314,7 +13484,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 90
+          "points": 100
         }
       ],
       "attachTo": []
@@ -13391,8 +13561,8 @@
           "range": "24\"",
           "a": "1",
           "skill": "4+",
-          "s": "4",
-          "ap": "0",
+          "s": "5",
+          "ap": "-1",
           "d": "1",
           "keywords": [
             "Anti-Infantry 4+",
@@ -13591,7 +13761,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -13666,8 +13836,8 @@
                         "range": "24\"",
                         "a": "1",
                         "skill": "4+",
-                        "s": "4",
-                        "ap": "0",
+                        "s": "5",
+                        "ap": "-1",
                         "d": "1",
                         "keywords": [
                           "Anti-Infantry 4+",
@@ -14172,7 +14342,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 100
+          "points": 90
         }
       ],
       "attachTo": []
@@ -14394,7 +14564,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         },
         {
           "name": "Transport",
@@ -15200,7 +15370,7 @@
         },
         {
           "name": "Assigned Agents",
-          "description": "When AGENTS OF THE IMPERIUM is your Army Faction, the Select Detachment Rules step lets you pick any one Detachment on offer, as normal.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as every model in your army has the IMPERIUM keyword."
+          "description": "An army with AGENTS OF THE IMPERIUM as its Army Faction takes one or more Detachments, the same as any other army does.\n\nWith another Army Faction, AGENTS OF THE IMPERIUM units may still join your army, Faction keyword or not, as long as all of your army's models are IMPERIUM."
         }
       ],
       "composition": {
@@ -15816,7 +15986,7 @@
       "pricing": [
         {
           "models": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "attachTo": []
@@ -15988,7 +16158,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 110
+          "points": 100
         }
       ],
       "attachTo": []
@@ -16291,10 +16461,11 @@
         "Epic Hero",
         "Character",
         "Infantry",
-        "Grenades",
         "Imperium",
         "Deathwatch",
         "Ordo Xenos",
+        "Explosives",
+        "Captain",
         "Watch Captain Artemis",
         "Agents of the Imperium"
       ],
@@ -16362,6 +16533,10 @@
         {
           "name": "Leader",
           "description": "This model can lead any one of these units:\n• Aquila Kill Team\n• Deathwatch Kill Team\n• Deathwatch Terminator Squad\n• Fortis Kill Team\n• Indomitor Kill Team\n• Proteus Kill Team\n• Spectrus Kill Team"
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -16428,10 +16603,11 @@
       "keywords": [
         "Character",
         "Infantry",
-        "Grenades",
+        "Captain",
         "Imperium",
         "Deathwatch",
         "Ordo Xenos",
+        "Explosives",
         "Watch Master",
         "Agents of the Imperium"
       ],
@@ -16496,6 +16672,10 @@
         {
           "name": "Leader",
           "description": "This model can lead any one of these units:\n• Aquila Kill Team\n• Deathwatch Kill Team\n• Deathwatch Terminator Squad\n• Fortis Kill Team\n• Indomitor Kill Team\n• Proteus Kill Team\n• Spectrus Kill Team"
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {

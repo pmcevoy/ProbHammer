@@ -1,12 +1,12 @@
 {
   "id": "imperial-knights",
   "name": "Imperial Knights",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.475Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.090Z",
   "armyRules": [
     {
       "name": "Code Chivalric",
-      "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+      "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
     },
     {
       "name": "Deeds",
@@ -23,6 +23,10 @@
     {
       "name": "Freeblades",
       "description": "Provided all of your army's models have the IMPERIUM keyword, it can include either up to three ARMIGER models or one TITANIC IMPERIAL KNIGHTS model, even without the Faction keyword chosen in the Select Army Faction step, and no such model may be your WARLORD or be given Enhancements."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -104,7 +108,7 @@
         {
           "name": "Strength from Exile",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Until the phase ends, if no other friendly units are within 9\" of your unit, attacks by models in it re-roll Hit rolls of 1 and Wound rolls of 1.",
           "target": "One Imperial Knights unit from your army, not yet picked this phase to shoot or fight.",
@@ -294,7 +298,7 @@
       "rules": [
         {
           "name": "Cogbound Alliance",
-          "description": "Every friendly IMPERIAL KNIGHTS model has this ability:\n\nAssisted Targeting (Aura): A friendly ADEPTUS MECHANICUS unit within 6\" of this model makes its ranged attacks with +1 to Hit and [HEAVY].\n\nEvery friendly TECH-PRIEST model has this ability:\n\nSacristan Pledge: Once per Command phase of yours, this model may pick one friendly IMPERIAL KNIGHTS model within 3\" that no Sacristan Pledge has picked this phase; that model heals D3 wounds.\n\nMechanicus Allies: VANGUARD, RANGERS, MARSHAL, TECH-PRIEST MANIPULUS and TECH-PRIEST DOMINUS units may be included in your army, to a combined points value of at most 500."
+          "description": "Every friendly IMPERIAL KNIGHTS model has this ability:\n\nAssisted Targeting (Aura): A friendly ADEPTUS MECHANICUS unit within 6\" of this model makes its ranged attacks with +1 Ballistic Skill and [HEAVY].\n\nEvery friendly TECH-PRIEST model has this ability:\n\nSacristan Pledge: Once per Command phase of yours, this model may pick one friendly IMPERIAL KNIGHTS model within 3\" that no Sacristan Pledge has picked this phase; that model heals D3 wounds.\n\nMechanicus Allies: VANGUARD, RANGERS, MARSHAL, TECH-PRIEST MANIPULUS and TECH-PRIEST DOMINUS units may be included in your army, to a combined points value of at most 500."
         }
       ],
       "stratagems": [
@@ -559,7 +563,7 @@
       "rules": [
         {
           "name": "Driven From Their Lairs",
-          "description": "A friendly ARMIGER unit's ranged attacks have [IGNORES COVER] while it's affected by a Bondsman ability. This detachment carries the ARMIGERS tag and can't be combined with another ARMIGERS detachment."
+          "description": "A friendly ARMIGER unit's ranged attacks have [IGNORES COVER] while it's affected by a Bondsman ability. Your army can include only one ARMIGERS detachment, and this is one."
         }
       ],
       "stratagems": [
@@ -586,7 +590,7 @@
           "cost": 1,
           "turn": "your",
           "when": "Your Shooting phase, right after a friendly ARMIGER unit shoots.",
-          "effect": "Your unit stays eligible to start an action despite making those attacks.",
+          "effect": "Having shot does not stop your unit from starting an action.",
           "target": "That ARMIGER unit.",
           "category": "Throne-Bonded Outriders"
         }
@@ -725,7 +729,8 @@
         "Imperium",
         "Knight Asterius",
         "Acastus",
-        "Frame"
+        "Frame",
+        "Character"
       ],
       "factionKeywords": [
         "Imperial Knights"
@@ -817,7 +822,7 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Conversion",
@@ -825,7 +830,15 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "A Class of Their Own",
+          "description": "No Enhancement can go on this unit unless another rule allows it."
         }
       ],
       "composition": {
@@ -917,7 +930,8 @@
         "Imperium",
         "Acastus",
         "Knight Porphyrion",
-        "Frame"
+        "Frame",
+        "Character"
       ],
       "factionKeywords": [
         "Imperial Knights"
@@ -1026,15 +1040,23 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Bastion of Firepower",
           "description": "Whenever this model Remains Stationary, ranged weapons equipped by it have the [LETHAL HITS] ability until the end of the turn."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "A Class of Their Own",
+          "description": "No Enhancement can go on this unit unless another rule allows it."
         }
       ],
       "composition": {
@@ -1292,7 +1314,7 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         }
       ],
       "composition": {
@@ -1521,7 +1543,7 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Conversion",
@@ -2047,7 +2069,7 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         }
       ],
       "composition": {
@@ -2289,8 +2311,8 @@
           "description": "Once per battle, at the start of any phase, you can choose one friendly Imperium unit within 12\" of this model that is Battle-shocked: it stops being Battle-shocked."
         },
         {
-          "name": "Legendary Freeblade",
-          "description": "Once per turn, when a Stratagem targets one of your units with this ability, that unit can use this ability to make that use of the Stratagem cost 1CP less."
+          "name": "Using Sir Hekhtur",
+          "description": "When the Canis Rex model is destroyed, Sir Hekhtur makes an Emergency Disembarkation, as a model leaving a destroyed Transport would. Of your Stratagems, only Core Stratagems can target Sir Hekhtur. Canis Rex does not count as destroyed, or as having left the battlefield, until Sir Hekhtur is destroyed as well."
         },
         {
           "name": "Damaged: 1-9 Wounds Remaining",
@@ -2306,11 +2328,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -2449,21 +2479,20 @@
           "name": "Acheron flame cannon",
           "kind": "ranged",
           "range": "18\"",
-          "a": "2D6",
+          "a": "D6+6",
           "skill": "N/A",
-          "s": "8",
-          "ap": "-1",
+          "s": "10",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Torrent",
-            "Ignores Cover"
+            "Torrent"
           ]
         },
         {
           "name": "➤ Reaper chainfist - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -2474,7 +2503,7 @@
           "name": "➤ Reaper chainfist - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -2497,7 +2526,7 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Invulnerable Save",
@@ -2505,11 +2534,15 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Acheron's Duty (Bondsman)",
           "description": "As the Fight phase starts, a model under this ability's effect makes every enemy unit with one or more units with this ability within its Engagement Range face a Battle-shock test, with 1 subtracted from the result."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2524,14 +2557,13 @@
                 "name": "Acheron flame cannon",
                 "kind": "ranged",
                 "range": "18\"",
-                "a": "2D6",
+                "a": "D6+6",
                 "skill": "N/A",
-                "s": "8",
-                "ap": "-1",
+                "s": "10",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Torrent",
-                  "Ignores Cover"
+                  "Torrent"
                 ]
               },
               {
@@ -2552,7 +2584,7 @@
                 "name": "➤ Reaper chainfist - strike",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -2563,7 +2595,7 @@
                 "name": "➤ Reaper chainfist - sweep",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -2713,15 +2745,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Atrapos' Duty (Bondsman)",
           "description": "A model affected by this ability may re-roll the Hit roll and the Wound roll of its attacks against a Titanic or Towering model."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2865,14 +2901,15 @@
           "ap": "-2",
           "d": "2",
           "keywords": [
-            "Twin-linked"
+            "Twin-linked",
+            "Ignores Cover"
           ]
         },
         {
           "name": "➤ Tempest warblade - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -2883,7 +2920,7 @@
           "name": "➤ Tempest warblade - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -2910,15 +2947,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Castigator's Duty (Bondsman)",
           "description": "Every model affected by this ability has ranged weapons with [SUSTAINED HITS 1] and 1 better Armour Penetration."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2939,14 +2980,15 @@
                 "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Twin-linked"
+                  "Twin-linked",
+                  "Ignores Cover"
                 ]
               },
               {
                 "name": "➤ Tempest warblade - strike",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -2957,7 +2999,7 @@
                 "name": "➤ Tempest warblade - sweep",
                 "kind": "melee",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -3065,15 +3107,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Lancer's Duty (Bondsman)",
           "description": "Advancing does not stop a model affected by this ability declaring a charge that turn."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -3168,10 +3214,10 @@
         {
           "name": "➤ Plasma decimator - standard",
           "kind": "ranged",
-          "range": "48\"",
+          "range": "36\"",
           "a": "D6+3",
           "skill": "3+",
-          "s": "8",
+          "s": "9",
           "ap": "-3",
           "d": "2",
           "keywords": [
@@ -3181,10 +3227,10 @@
         {
           "name": "➤ Plasma decimator - supercharge",
           "kind": "ranged",
-          "range": "48\"",
+          "range": "36\"",
           "a": "D6+3",
           "skill": "3+",
-          "s": "9",
+          "s": "10",
           "ap": "-4",
           "d": "3",
           "keywords": [
@@ -3270,7 +3316,7 @@
         },
         {
           "name": "Ion Aegis (Aura)",
-          "description": "While a friendly Armiger model is within 6\" of this model, that Armiger model has the Benefit of Cover against each ranged attack that targets it."
+          "description": "Each of your ARMIGER units has Feel No Pain 6+ while it is within 6\" of this unit."
         },
         {
           "name": "Invulnerable Save",
@@ -3282,11 +3328,15 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -3300,10 +3350,10 @@
               {
                 "name": "➤ Plasma decimator - standard",
                 "kind": "ranged",
-                "range": "48\"",
+                "range": "36\"",
                 "a": "D6+3",
                 "skill": "3+",
-                "s": "8",
+                "s": "9",
                 "ap": "-3",
                 "d": "2",
                 "keywords": [
@@ -3313,10 +3363,10 @@
               {
                 "name": "➤ Plasma decimator - supercharge",
                 "kind": "ranged",
-                "range": "48\"",
+                "range": "36\"",
                 "a": "D6+3",
                 "skill": "3+",
-                "s": "9",
+                "s": "10",
                 "ap": "-4",
                 "d": "3",
                 "keywords": [
@@ -3444,7 +3494,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 425
+          "points": 435
         }
       ],
       "attachTo": []
@@ -3627,15 +3677,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Crusader's Duty (Bondsman)",
           "description": "Ranged attacks by a model affected by this ability add 1 to the Hit roll."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -3921,7 +3975,7 @@
           "range": "36\"",
           "a": "D6+3",
           "skill": "3+",
-          "s": "8",
+          "s": "9",
           "ap": "-2",
           "d": "2",
           "keywords": [
@@ -3934,7 +3988,7 @@
           "range": "36\"",
           "a": "D6+3",
           "skill": "3+",
-          "s": "9",
+          "s": "10",
           "ap": "-3",
           "d": "3",
           "keywords": [
@@ -3983,7 +4037,7 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Conversion",
@@ -3995,11 +4049,15 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Defender's Duty (Bondsman)",
           "description": "Whenever an attack is allocated to a model affected by this ability, subtract 1 from the Damage characteristic of that attack."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4030,7 +4088,7 @@
                 "range": "36\"",
                 "a": "D6+3",
                 "skill": "3+",
-                "s": "8",
+                "s": "9",
                 "ap": "-2",
                 "d": "2",
                 "keywords": [
@@ -4043,7 +4101,7 @@
                 "range": "36\"",
                 "a": "D6+3",
                 "skill": "3+",
-                "s": "9",
+                "s": "10",
                 "ap": "-3",
                 "d": "3",
                 "keywords": [
@@ -4263,11 +4321,11 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -4596,7 +4654,7 @@
           "name": "➤ Reaper chainsword - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -4607,7 +4665,7 @@
           "name": "➤ Reaper chainsword - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -4618,7 +4676,7 @@
           "name": "➤ Thunderstrike gauntlet - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "20",
           "ap": "-3",
@@ -4629,7 +4687,7 @@
           "name": "➤ Thunderstrike gauntlet - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "8",
+          "a": "10",
           "skill": "3+",
           "s": "10",
           "ap": "-2",
@@ -4656,15 +4714,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Errant's Duty (Bondsman)",
           "description": "A model affected by this ability may re-roll its Advance rolls, and its ranged weapons have [ASSAULT]."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4744,7 +4806,7 @@
                         "name": "➤ Reaper chainsword - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "14",
                         "ap": "-4",
@@ -4755,7 +4817,7 @@
                         "name": "➤ Reaper chainsword - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "12",
+                        "a": "15",
                         "skill": "3+",
                         "s": "9",
                         "ap": "-3",
@@ -4771,7 +4833,7 @@
                         "name": "➤ Thunderstrike gauntlet - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-3",
@@ -4782,7 +4844,7 @@
                         "name": "➤ Thunderstrike gauntlet - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "8",
+                        "a": "10",
                         "skill": "3+",
                         "s": "10",
                         "ap": "-2",
@@ -5033,15 +5095,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Gallant's Duty (Bondsman)",
           "description": "A model affected by this ability may re-roll its Charge rolls and the Hit rolls of its melee attacks."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5334,7 +5400,7 @@
           "name": "➤ Reaper chainsword - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -5345,7 +5411,7 @@
           "name": "➤ Reaper chainsword - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -5356,7 +5422,7 @@
           "name": "➤ Thunderstrike gauntlet - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "20",
           "ap": "-3",
@@ -5367,7 +5433,7 @@
           "name": "➤ Thunderstrike gauntlet - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "8",
+          "a": "10",
           "skill": "3+",
           "s": "10",
           "ap": "-2",
@@ -5394,15 +5460,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Paladin's Duty (Bondsman)",
           "description": "The weapons of a model affected by this ability have [LETHAL HITS], and its melee weapons have [LANCE] as well."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5495,7 +5565,7 @@
                         "name": "➤ Reaper chainsword - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "14",
                         "ap": "-4",
@@ -5506,7 +5576,7 @@
                         "name": "➤ Reaper chainsword - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "12",
+                        "a": "15",
                         "skill": "3+",
                         "s": "9",
                         "ap": "-3",
@@ -5522,7 +5592,7 @@
                         "name": "➤ Thunderstrike gauntlet - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-3",
@@ -5533,7 +5603,7 @@
                         "name": "➤ Thunderstrike gauntlet - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "8",
+                        "a": "10",
                         "skill": "3+",
                         "s": "10",
                         "ap": "-2",
@@ -5753,7 +5823,7 @@
           "name": "➤ Reaper chainsword - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -5764,7 +5834,7 @@
           "name": "➤ Reaper chainsword - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -5775,7 +5845,7 @@
           "name": "➤ Thunderstrike gauntlet - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "20",
           "ap": "-3",
@@ -5786,7 +5856,7 @@
           "name": "➤ Thunderstrike gauntlet - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "8",
+          "a": "10",
           "skill": "3+",
           "s": "10",
           "ap": "-2",
@@ -5813,15 +5883,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Mentor (Bondsman)",
           "description": "A model affected by this ability can re-roll the Wound roll of its attacks against this model's quarry."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5929,7 +6003,7 @@
                         "name": "➤ Reaper chainsword - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "14",
                         "ap": "-4",
@@ -5940,7 +6014,7 @@
                         "name": "➤ Reaper chainsword - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "12",
+                        "a": "15",
                         "skill": "3+",
                         "s": "9",
                         "ap": "-3",
@@ -5956,7 +6030,7 @@
                         "name": "➤ Thunderstrike gauntlet - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-3",
@@ -5967,7 +6041,7 @@
                         "name": "➤ Thunderstrike gauntlet - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "8",
+                        "a": "10",
                         "skill": "3+",
                         "s": "10",
                         "ap": "-2",
@@ -6085,13 +6159,12 @@
           "name": "Conflagration cannon",
           "kind": "ranged",
           "range": "18\"",
-          "a": "3D6",
+          "a": "D6+6",
           "skill": "N/A",
-          "s": "8",
-          "ap": "-1",
+          "s": "10",
+          "ap": "-2",
           "d": "2",
           "keywords": [
-            "Ignores Cover",
             "Torrent"
           ]
         },
@@ -6174,7 +6247,7 @@
         },
         {
           "name": "Ion Aegis (Aura)",
-          "description": "While a friendly Armiger model is within 6\" of this model, that Armiger model has the Benefit of Cover against each ranged attack that targets it."
+          "description": "Each of your ARMIGER units has Feel No Pain 6+ while it is within 6\" of this unit."
         },
         {
           "name": "Invulnerable Save",
@@ -6186,11 +6259,15 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -6205,13 +6282,12 @@
                 "name": "Conflagration cannon",
                 "kind": "ranged",
                 "range": "18\"",
-                "a": "3D6",
+                "a": "D6+6",
                 "skill": "N/A",
-                "s": "8",
-                "ap": "-1",
+                "s": "10",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Ignores Cover",
                   "Torrent"
                 ]
               },
@@ -6336,7 +6412,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "attachTo": []
@@ -6464,7 +6540,7 @@
           "name": "➤ Reaper chainsword - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "14",
           "ap": "-4",
@@ -6475,7 +6551,7 @@
           "name": "➤ Reaper chainsword - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "12",
+          "a": "15",
           "skill": "3+",
           "s": "9",
           "ap": "-3",
@@ -6486,7 +6562,7 @@
           "name": "➤ Thunderstrike gauntlet - strike",
           "kind": "melee",
           "range": "Melee",
-          "a": "4",
+          "a": "5",
           "skill": "3+",
           "s": "20",
           "ap": "-3",
@@ -6497,7 +6573,7 @@
           "name": "➤ Thunderstrike gauntlet - sweep",
           "kind": "melee",
           "range": "Melee",
-          "a": "8",
+          "a": "10",
           "skill": "3+",
           "s": "10",
           "ap": "-2",
@@ -6524,15 +6600,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Warden's Duty (Bondsman)",
           "description": "The weapons of a model affected by this ability have [SUSTAINED HITS 1], and its ranged weapons have [IGNORES COVER] as well."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -6623,7 +6703,7 @@
                         "name": "➤ Reaper chainsword - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "14",
                         "ap": "-4",
@@ -6634,7 +6714,7 @@
                         "name": "➤ Reaper chainsword - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "12",
+                        "a": "15",
                         "skill": "3+",
                         "s": "9",
                         "ap": "-3",
@@ -6650,7 +6730,7 @@
                         "name": "➤ Thunderstrike gauntlet - strike",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "4",
+                        "a": "5",
                         "skill": "3+",
                         "s": "20",
                         "ap": "-3",
@@ -6661,7 +6741,7 @@
                         "name": "➤ Thunderstrike gauntlet - sweep",
                         "kind": "melee",
                         "range": "Melee",
-                        "a": "8",
+                        "a": "10",
                         "skill": "3+",
                         "s": "10",
                         "ap": "-2",
@@ -6881,15 +6961,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Magaera's Duty (Bondsman)",
           "description": "Ranged attacks by a model affected by this ability against the closest eligible target have their Strength and Armour Penetration improved by 1."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -7155,15 +7239,19 @@
         },
         {
           "name": "Code Chivalric",
-          "description": "If IMPERIAL KNIGHTS is your Army Faction, you must determine an Oath for your army once the Read Mission Objectives step ends. Every Oath pairs one Deed with one Quality, and for each of the two you either choose one outright or roll a D6 to find it at random.\n\nThe first time your Deed is completed, your Oath is fulfilled: your army is Honoured for the rest of the battle and you gain 2CP, or 3CP if chance chose your Deed and/or your Quality (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit)."
+          "description": "As soon as the Read Mission Objectives step is over, an army whose Army Faction is IMPERIAL KNIGHTS swears its Oath for the battle: one Deed and one Quality, each picked by you or found with a D6 roll. Your Quality's ability then applies to each of your models that has this ability, until the battle ends.\n\nWhen your Deed is completed for the first time, the Oath is fulfilled: you gain 1CP, or 2CP if chance chose your Deed, your Quality or both (this CP gain is an exception to the Core Rules' 1CP-per-battle-round limit), and your army is Honoured from then on."
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Styrix's Duty (Bondsman)",
           "description": "Whenever a model affected by this ability is selected to shoot or fight, once all its attacks are resolved, pick one enemy unit that one or more of them hit: it takes a Battle-shock test with 1 subtracted."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -7448,7 +7536,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -7958,7 +8046,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -8462,7 +8550,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {
@@ -9003,7 +9091,7 @@
         },
         {
           "name": "Super-heavy Walker",
-          "description": "This model may pass through models (excluding Titanic models) and through sections of terrain features no more than 4\" high during a Normal, Advance or Fall Back move, entering the Engagement Range of enemy models on the way but not finishing inside it. Sections of terrain more than 4\" high are also open to it, but then one D6 is rolled after the move and a 1 leaves this model Battle-shocked."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         }
       ],
       "composition": {

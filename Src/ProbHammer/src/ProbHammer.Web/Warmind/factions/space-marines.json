@@ -1,8 +1,8 @@
 {
   "id": "space-marines",
   "name": "Space Marines",
-  "version": "1.6",
-  "generatedAt": "2026-12-07T01:54:26.512Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.221Z",
   "armyRules": [
     {
       "name": "Space Marine Chapters",
@@ -66,6 +66,12 @@
           "text": "GRAVIS model only. The bearer’s unit gains Scouts 5\".",
           "restrictedTo": [
             "gravis"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 5\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 5\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         },
         {
@@ -277,7 +283,7 @@
       "enhancements": [
         {
           "name": "Imperium's Sword",
-          "points": 20,
+          "points": 30,
           "text": "ADEPTUS ASTARTES model only. The equipped model carries this weapon:\nImperium’s Sword: A 6 and WS 2+ in melee, with S 7, AP -3 and D 3.",
           "restrictedTo": [
             "adeptus astartes"
@@ -300,7 +306,7 @@
       "upgrades": [
         {
           "name": "Furious Assault",
-          "points": 10,
+          "points": 15,
           "text": "ADEPTUS ASTARTES INFANTRY unit only. Melee attacks by the bearer’s unit gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE].",
           "restrictedTo": [
             "adeptus astartes infantry"
@@ -531,6 +537,12 @@
           "text": "TACTICUS model only. The bearer’s unit gains Scouts 6\".",
           "restrictedTo": [
             "tacticus"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 6\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         }
       ],
@@ -923,6 +935,12 @@
           "text": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). The bearer’s unit:\n• Has 5+ InSv.\n• Heals 1 wound at the end of your Command phase.",
           "restrictedTo": [
             "adeptus astartes vehicle -dedicated_transport -fly -walker"
+          ],
+          "grants": [
+            {
+              "name": "Invulnerable Save 5+",
+              "description": "This model has a 5+ invulnerable save."
+            }
           ]
         },
         {
@@ -940,7 +958,7 @@
       "rules": [
         {
           "name": "Mastered Doctrines",
-          "description": "While a MARNEUS CALGAR unit is in your army, every combat doctrine may be picked one extra time during the battle."
+          "description": "While a MARNEUS CALGAR unit is in your army, every combat doctrine may be picked one extra time during the battle.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the ULTRAMARINES can be part of your army."
         }
       ],
       "stratagems": [
@@ -1040,7 +1058,7 @@
       "rules": [
         {
           "name": "Adaptive Defence",
-          "description": "A friendly ADEPTUS ASTARTES unit inside a terrain area may re-roll wound rolls of 1 with its attacks.\n• A friendly ADEPTUS ASTARTES unit inside a terrain area is entrenched, so long as it was not set up this turn and has moved no more than 3\" this turn.\n• Friendly DARNATH LYSANDER/TOR GARADON units count as entrenched at all times."
+          "description": "A friendly ADEPTUS ASTARTES unit inside a terrain area may re-roll wound rolls of 1 with its attacks.\n• A friendly ADEPTUS ASTARTES unit inside a terrain area is entrenched, so long as it was not set up this turn and has moved no more than 3\" this turn.\n• Friendly DARNATH LYSANDER/TOR GARADON units count as entrenched at all times.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the IMPERIAL FISTS can be part of your army."
         }
       ],
       "stratagems": [
@@ -1140,7 +1158,7 @@
       "rules": [
         {
           "name": "Vulkan's Quest",
-          "description": "The devastator doctrine may be picked one extra time during the battle.\n• Ranged attacks from friendly ADEPTUS ASTARTES units gain +1 S against a target no more than 12\" away.\n• While a VULKAN HE'STAN unit is in your army, friendly INFERNUS SQUAD units gain the following:\n• Making an advance/fall-back move still leaves this unit able to begin an action.\n• Beginning an action still leaves this unit able to shoot."
+          "description": "The devastator doctrine is not spent by its first pick: you may pick it one extra time later in the battle.\n• Ranged attacks from friendly ADEPTUS ASTARTES units gain +1 S against a target no more than 12\" away.\n• While a VULKAN HE'STAN unit is in your army, friendly INFERNUS SQUAD units gain the following:\n• Making an advance/fall-back move still leaves this unit able to begin an action.\n• Beginning an action still leaves this unit able to shoot.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the SALAMANDERS can be part of your army."
         }
       ],
       "stratagems": [
@@ -1240,7 +1258,7 @@
       "rules": [
         {
           "name": "Armoured Wrath",
-          "description": "As a friendly ADEPTUS ASTARTES unit is chosen to attack, its attacks may re-roll one hit roll, one wound roll, or else one damage roll.\nThis ability is carried by friendly CAANOK VAR/IRON FATHER FEIRROS units (Aura): a friendly ADEPTUS ASTARTES unit no more than 6\" from this unit may, with its attacks:\n• One hit roll re-rolled.\n• One wound roll re-rolled.\n• One damage roll re-rolled."
+          "description": "Whenever a friendly ADEPTUS ASTARTES unit shoots or fights, you may pick one damage roll, one wound roll or one hit roll made for its attacks and re-roll it.\nThis ability is carried by friendly CAANOK VAR/IRON FATHER FEIRROS units (Aura): a friendly ADEPTUS ASTARTES unit no more than 6\" from this unit may, with its attacks:\n• One hit roll re-rolled.\n• One wound roll re-rolled.\n• One damage roll re-rolled.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the IRON HANDS can be part of your army."
         }
       ],
       "stratagems": [
@@ -1250,7 +1268,7 @@
           "turn": "your",
           "when": "Your Command phase.",
           "effect": "Until your next Command phase starts, your unit gets +1 T, +1 OC, +1\" M and +1 Ld, and the attacks it makes have +1 to hit rolls.",
-          "target": "One friendly DREADNOUGHT unit.",
+          "target": "One friendly ADEPTUS ASTARTES DREADNOUGHT unit.",
           "category": "Medusa's Wrath"
         },
         {
@@ -1267,7 +1285,7 @@
           "cost": 1,
           "turn": "either",
           "when": "In your Shooting phase or in the Fight phase, as a friendly ADEPTUS ASTARTES unit is chosen to attack.",
-          "effect": "The attacks your unit makes gain [SUSTAINED HITS 1], and have +1 to wound rolls as well while your unit is a VEHICLE unit.",
+          "effect": "The attacks your unit makes gain [SUSTAINED HITS 1].",
           "target": "That ADEPTUS ASTARTES unit.",
           "category": "Medusa's Wrath"
         },
@@ -1340,7 +1358,7 @@
       "rules": [
         {
           "name": "Shadow Tactics",
-          "description": "Friendly ADEPTUS ASTARTES units gain Stealth, and friendly PHOBOS/SCOUT SQUAD units have -3\" detection range.\nThis ability is carried by friendly AETHON SHAAN units:\nUnparalleled Tactician: (Once per battle round, per army) Your use of the Into Darkness stratagem is -1CP."
+          "description": "Against an enemy unit shooting in your opponent's Shooting phase, each friendly ADEPTUS ASTARTES unit that was more than 12\" from it when it was picked to shoot has Stealth until its shooting is done. Each friendly PHOBOS/SCOUT SQUAD unit's detection range gets -3\".\nThis ability is carried by friendly AETHON SHAAN units:\nUnparalleled Tactician: (Once per battle round, per army) The Into Darkness stratagem has a -1CP cost.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the RAVEN GUARD can be part of your army."
         }
       ],
       "stratagems": [
@@ -1406,6 +1424,12 @@
           "text": "ADEPTUS ASTARTES INFANTRY model only. The bearer’s unit gains Infiltrators.",
           "restrictedTo": [
             "adeptus astartes infantry"
+          ],
+          "grants": [
+            {
+              "name": "Infiltrators",
+              "description": "When every model in this unit has this ability, it can be set up during deployment wherever it is more than 8\" horizontally away from your opponent's deployment zone and from all enemy units."
+            }
           ]
         },
         {
@@ -1440,7 +1464,7 @@
       "rules": [
         {
           "name": "Storm-swift Onslaught",
-          "description": "The assault doctrine or the tactical doctrine may be picked one extra time during the battle.\n• Friendly ADEPTUS ASTARTES MOUNTED/SPEEDER units get +1 to their advance rolls.\n• This ability is carried by friendly SUBODEN KHAN units:\nWrath of the First Khan: as the Fight phase ends:\n• This unit, while unengaged, may make a normal move.\n• Or: while engaged, it may make a fall-back move."
+          "description": "The assault doctrine and the tactical doctrine have one extra time between them: either may be picked again after its first pick, but not both.\n• Advance rolls for friendly ADEPTUS ASTARTES MOUNTED/SPEEDER units get +1.\n• This ability is carried by friendly SUBODEN KHAN units:\nWrath of the First Khan: as the Fight phase ends, if this unit was eligible to fight in that phase:\n• This unit, while unengaged, may make a normal move.\n• Or: while engaged, it may make a fall-back move.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the WHITE SCARS can be part of your army."
         }
       ],
       "stratagems": [
@@ -1546,7 +1570,7 @@
         },
         {
           "name": "Deathwatch Allies",
-          "description": "Although DEATHWATCH units are drawn from another Chapter to the rest of your army, your army can include them, to a total of 500 points.\n• Your WARLORD cannot be a DEATHWATCH model.\n• A friendly KILL TEAM unit can be given no Enhancement other than those this Detachment offers.\n• A CHARACTER unit that joins a DEATHWATCH unit counts towards that 500 points, since you attach it while you muster your army. A DEDICATED TRANSPORT does not count towards it, unless it is a Corvus Blackstar."
+          "description": "Your army may hold one DEATHWATCH KILL TEAM unit and one DEATHWATCH CHARACTER unit at most, though their Chapter faction keyword differs from the rest of your army's.\n• Unless a rule says otherwise, no DEATHWATCH model can be picked as your WARLORD as you muster your army.\n• The only Enhancements a DEATHWATCH unit can hold are this Detachment's.\nThe Space Marine Chapters army rule, and the Chapter restrictions a detachment prints, both give way to this rule."
         }
       ],
       "stratagems": [
@@ -1927,7 +1951,6 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
-            "Close-quarters",
             "Twin-linked"
           ]
         },
@@ -2074,7 +2097,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -2172,7 +2194,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -2221,11 +2242,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -2605,7 +2626,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 95
         }
       ],
       "attachTo": [
@@ -3817,11 +3838,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 160
         }
       ],
       "attachTo": []
@@ -4194,11 +4215,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 90
         },
         {
           "models": 10,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -6101,7 +6122,7 @@
           "skill": "3+",
           "s": "12",
           "ap": "-3",
-          "d": "D6+1",
+          "d": "D3+3",
           "keywords": []
         },
         {
@@ -6267,7 +6288,7 @@
                         "skill": "3+",
                         "s": "12",
                         "ap": "-3",
-                        "d": "D6+1",
+                        "d": "D3+3",
                         "keywords": []
                       }
                     ]
@@ -8065,11 +8086,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -8493,7 +8514,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 100
+          "points": 110
         }
       ],
       "attachTo": [
@@ -10212,6 +10233,16 @@
               "Astartes chainsword"
             ],
             "to": [
+              "master-crafted power weapon"
+            ],
+            "model": "Captain on Bike"
+          },
+          {
+            "from": [
+              "bolt pistol and Astartes chainsword"
+            ],
+            "to": [
+              "heavy bolt pistol",
               "master-crafted power weapon"
             ],
             "model": "Captain on Bike"
@@ -12706,6 +12737,7 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
+            "Assault",
             "Rapid Fire 2",
             "Twin-linked"
           ]
@@ -12777,6 +12809,7 @@
                 "ap": "-1",
                 "d": "1",
                 "keywords": [
+                  "Assault",
                   "Rapid Fire 2",
                   "Twin-linked"
                 ]
@@ -12803,7 +12836,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -13373,6 +13406,7 @@
         "Character",
         "Epic Hero",
         "Explosives",
+        "Imperium",
         "Psyker",
         "Tacticus",
         "Ultramarines",
@@ -15452,7 +15486,7 @@
       "pricing": [
         {
           "models": 4,
-          "points": 125
+          "points": 135
         }
       ],
       "attachTo": []
@@ -19830,7 +19864,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 100
+          "points": 110
         },
         {
           "models": 6,
@@ -23465,7 +23499,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 90
         }
       ],
       "attachTo": []
@@ -23963,7 +23997,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 90
+          "points": 95
         },
         {
           "models": 10,
@@ -25029,11 +25063,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 150
         }
       ],
       "attachTo": []
@@ -25108,7 +25142,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -25177,7 +25211,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -25491,7 +25525,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "attachTo": []
@@ -25675,7 +25709,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 85
+          "points": 105
         }
       ],
       "attachTo": [
@@ -28216,7 +28250,7 @@
           "skill": "3+",
           "s": "10",
           "ap": "-3",
-          "d": "D3+3",
+          "d": "D3+2",
           "keywords": [
             "Melta 3"
           ]
@@ -28376,7 +28410,7 @@
                         "skill": "3+",
                         "s": "10",
                         "ap": "-3",
-                        "d": "D3+3",
+                        "d": "D3+2",
                         "keywords": [
                           "Melta 3"
                         ]
@@ -28418,7 +28452,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 230
+          "points": 220
         }
       ],
       "attachTo": []
@@ -29864,7 +29898,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "attachTo": []
@@ -30075,13 +30109,20 @@
               "pyrecannon"
             ],
             "model": "Land Speeder"
+          },
+          {
+            "from": [
+              "multi-melta"
+            ],
+            "to": [],
+            "model": "Land Speeder"
           }
         ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "attachTo": []
@@ -31656,7 +31697,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -32394,7 +32435,7 @@
           "skill": "3+",
           "s": "8",
           "ap": "-4",
-          "d": "D3",
+          "d": "D6",
           "keywords": [
             "Melta 2",
             "Pistol"
@@ -32485,7 +32526,7 @@
       "abilities": [
         {
           "name": "Might of Heroes (Psychic)",
-          "description": "While this model leads a unit, improve by 1 the Armour Penetration characteristic of melee weapons equipped by models in that unit."
+          "description": "While this model leads a unit, improve by 1 the Strength and Armour Penetration characteristics of melee weapons equipped by models in that unit."
         },
         {
           "name": "Leader",
@@ -32665,7 +32706,7 @@
                         "skill": "3+",
                         "s": "8",
                         "ap": "-4",
-                        "d": "D3",
+                        "d": "D6",
                         "keywords": [
                           "Melta 2",
                           "Pistol"
@@ -33844,7 +33885,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 180
+          "points": 200
         }
       ],
       "attachTo": [
@@ -34811,7 +34852,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -34880,7 +34921,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -35030,7 +35071,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -35107,11 +35148,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 80
+          "points": 90
         },
         {
           "models": 6,
-          "points": 160
+          "points": 180
         }
       ],
       "attachTo": []
@@ -36819,7 +36860,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 180
         }
       ],
       "attachTo": []
@@ -37937,6 +37978,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -39073,7 +39120,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 190
+          "points": 200
         }
       ],
       "attachTo": []
@@ -39348,7 +39395,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 260
+          "points": 270
         }
       ],
       "attachTo": []
@@ -39509,7 +39556,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "attachTo": []
@@ -39876,7 +39923,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 415
+          "points": 430
         }
       ],
       "attachTo": []
@@ -43472,6 +43519,13 @@
             ],
             "to": [],
             "model": "Sternguard Veteran"
+          },
+          {
+            "from": [
+              "artificer firearm"
+            ],
+            "to": [],
+            "model": "Sternguard Veteran"
           }
         ]
       },
@@ -44314,7 +44368,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 155
         }
       ],
       "attachTo": []
@@ -48134,7 +48188,7 @@
         },
         {
           "models": 10,
-          "points": 340
+          "points": 360
         }
       ],
       "attachTo": []
@@ -48631,7 +48685,7 @@
         },
         {
           "models": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "attachTo": []
@@ -49482,7 +49536,7 @@
       "statlines": [
         {
           "label": "Thunderhawk Gunship",
-          "M": "20\"",
+          "M": "14\"",
           "T": "12",
           "Sv": "2+",
           "W": "30",
@@ -49571,7 +49625,7 @@
       "abilities": [
         {
           "name": "Aerial Assault",
-          "description": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn."
+          "description": "Once this model completes a Normal move in your Movement phase, any unit aboard whose models all have Deep Strike can leave it by an assault disembark move."
         },
         {
           "name": "Damaged: 1-10 wounds remaining",
@@ -51579,17 +51633,53 @@
               "heavy bolt pistol"
             ],
             "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
           }
         ]
       },
       "pricing": [
         {
           "models": 5,
-          "points": 110
+          "points": 100
         },
         {
           "models": 10,
-          "points": 220
+          "points": 210
         }
       ],
       "attachTo": []
@@ -52854,7 +52944,7 @@
         },
         {
           "name": "Leader",
-          "description": "This model can lead any one of these units:\n• Assault Intercessor Squad\n• Assault Squad\n• Bladeguard Veteran Squad\n• Command Squad\n• Company Heroes\n• Eradicator Squad with Melta Rifles\n• Infernus Squad\n• Vanguard Veteran Squad"
+          "description": "This model can lead any one of these units:\n• Assault Intercessor Squad\n• Assault Squad\n• Bladeguard Veteran Squad\n• Command Squad\n• Company Heroes\n• Eradicator Squad with Melta Rifles\n• Infernus Squad\n• Sternguard Veteran Squad\n• Vanguard Veteran Squad"
         },
         {
           "name": "Invulnerable Save",
@@ -52929,7 +53019,8 @@
         "Infernus Squad",
         "Vanguard Veteran Squad",
         "Bladeguard Veteran Squad",
-        "Eradicator Squad with Melta Rifles"
+        "Eradicator Squad with Melta Rifles",
+        "Sternguard Veteran Squad"
       ]
     },
     {
@@ -53384,7 +53475,7 @@
       "pricing": [
         {
           "models": 6,
-          "points": 115
+          "points": 135
         }
       ],
       "attachTo": [
@@ -53939,6 +54030,7 @@
         "Character",
         "Epic Hero",
         "Explosives",
+        "Imperium",
         "Tacticus",
         "Ultramarines",
         "Kaius Konorius"
@@ -54085,7 +54177,8 @@
         "Victrix Honour Guard",
         "Assault Intercessor Squad",
         "Bladeguard Veteran Squad",
-        "Sternguard Veteran Squad"
+        "Sternguard Veteran Squad",
+        "Vanguard Veteran Squad"
       ]
     },
     {

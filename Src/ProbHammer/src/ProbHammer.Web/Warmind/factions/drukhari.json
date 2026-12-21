@@ -1,8 +1,8 @@
 {
   "id": "drukhari",
   "name": "Drukhari",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.412Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.029Z",
   "armyRules": [
     {
       "name": "Power from Pain",
@@ -10,7 +10,7 @@
     },
     {
       "name": "Gaining Pain Tokens",
-      "description": "If DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it."
+      "description": "If DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it."
     },
     {
       "name": "Empowered Through Pain",
@@ -19,6 +19,14 @@
     {
       "name": "Corsairs and Travelling Players",
       "description": "If DRUKHARI is your Army Faction, HARLEQUINS and ANHRATHE units may be included in your army despite lacking the DRUKHARI Faction keyword. The battle size caps their combined points value:\n• Incursion: 250 pts at most\n• Strike Force: 500 pts at most\n• Onslaught: 750 pts at most\nBeing your WARLORD is closed to any HARLEQUINS or ANHRATHE model included this way, as are Enhancements."
+    },
+    {
+      "name": "Aerialist Reactions",
+      "description": "Add 1 to every hazard roll a friendly DRUKHARI unit makes because it is disembarking from a TRANSPORT (for instance, ahead of an emergency disembark move)."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -127,7 +135,7 @@
       "rules": [
         {
           "name": "Exacting Cruelty",
-          "description": "Melee attacks by friendly WYCH CULT units have [LETHAL HITS: non-MONSTER/VEHICLE]."
+          "description": "• [LETHAL HITS: non-MONSTER/VEHICLE] applies to every melee attack your WYCH CULT units make.\n• In a turn in which it made a charge move, a WYCH CULT unit of yours has +1 Strength on its melee attacks."
         }
       ],
       "stratagems": [
@@ -150,11 +158,11 @@
           "category": "Exhibition of Slaughter"
         },
         {
-          "name": "Acrobatic Display",
+          "name": "Archdisruptor Darts",
           "cost": 1,
-          "turn": "opponent",
-          "when": "Your opponent's Shooting phase, as soon as an enemy unit picks a friendly WYCH CULT unit to shoot at.",
-          "effect": "Your unit has 5+ InSv.",
+          "turn": "your",
+          "when": "Your Charge phase, as one of your WYCH CULT units finishes a charge move.",
+          "effect": "Pick one enemy MONSTER/VEHICLE unit your unit is engaged with and roll six D6: each 4+ deals that unit 1 mortal wound.",
           "target": "That WYCH CULT unit.",
           "category": "Exhibition of Slaughter"
         }
@@ -169,11 +177,17 @@
           ]
         },
         {
-          "name": "Periapt of Torments",
+          "name": "Prelude Performer",
           "points": 20,
-          "text": "Enemy units can't make snap shooting attacks against this unit.",
+          "text": "The equipped model's unit gains Scouts 8\".",
           "restrictedTo": [
             "succubus"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 8\"",
+              "description": "When pre-battle abilities are resolved, if this ability is on every model in this unit, pick one:\n• A unit in Strategic Reserves: it is set up anywhere wholly within your deployment zone instead.\n• A unit wholly within your deployment zone: it makes a Scout move of up to 8\", which follows the rules for moving in the Movement phase, and it must finish more than 8\" horizontally away from all enemy units.\n• A Dedicated Transport wholly within your deployment zone: it makes that same Scout move, but only if every model embarked within it has this ability."
+            }
           ]
         }
       ],
@@ -184,14 +198,14 @@
       "rules": [
         {
           "name": "Contracted Harvest",
-          "description": "Ranged attacks by friendly BLADES FOR HIRE/KABAL units have [SUSTAINED HITS 1: non-MONSTER/VEHICLE]."
+          "description": "• [SUSTAINED HITS 1: non-MONSTER/VEHICLE] applies to every ranged attack your BLADES FOR HIRE/KABAL units make.\n• In a turn in which it made a charge move, a BLADES FOR HIRE/KABAL unit of yours has +1 Strength on its melee attacks."
         }
       ],
       "stratagems": [
         {
           "name": "Prioritised Victim",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "In your Shooting phase or the Fight phase, as soon as a friendly BLADES FOR HIRE/KABAL unit picks a CHARACTER unit as a target.",
           "effect": "Your unit's attacks against a CHARACTER unit can:\n• Re-roll hit rolls of 1.\n• Re-roll wound rolls of 1.",
           "target": "That BLADES FOR HIRE/KABAL unit.",
@@ -250,7 +264,7 @@
           "cost": 1,
           "turn": "either",
           "when": "Fight phase, right after an enemy unit picks its targets.",
-          "effect": "Until the phase ends, whenever an attack would be allocated to a model in your KABAL or BLADES FOR HIRE unit while your DRUKHARI unit is within Engagement Range of the attacking model, skip the saving throw: your DRUKHARI unit instead suffers mortal wounds equal to that attack's Damage characteristic.",
+          "effect": "Whenever an enemy unit makes attacks against your KABAL or BLADES FOR HIRE unit while the attacking unit is engaged with your DRUKHARI unit, your opponent goes through the successful wounds one at a time once the Wound Rolls step ends: they pick a wound, that attack's sequence stops there, and your DRUKHARI unit suffers mortal wounds equal to the attack's D. They carry on until no wounds are left or your DRUKHARI unit is destroyed, whichever comes first; after it is destroyed, any remaining attacks carry on with their sequence as normal.",
           "target": "One KABAL or BLADES FOR HIRE unit from your army that the attacking unit has targeted with at least one attack, plus one friendly DRUKHARI unit (excluding VEHICLES).",
           "category": "Strategic Ploy"
         },
@@ -434,7 +448,7 @@
         {
           "name": "Labyrinthine Cunning",
           "points": 25,
-          "text": "At the start of your Command phase, while the equipped model is on the battlefield, spend 1 Pain token to gain 1CP; if you do not, roll a D6, which gains you 1CP on a 4+.",
+          "text": "Ranged attacks by the equipped model's unit have [ASSAULT].\n• Advancing or falling back does not stop the equipped model's unit from being eligible to shoot, to declare a charge or to start an action afterwards.",
           "restrictedTo": [
             "archon"
           ]
@@ -454,7 +468,7 @@
         {
           "name": "Malicious Frenzy",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or the Fight phase.",
           "effect": "Choose [LETHAL HITS] or [SUSTAINED HITS 1]. Until the phase ends, weapons equipped by models in your unit have the ability you chose.",
           "target": "One Drukhari or Harlequins unit from your army, not yet picked this phase to shoot or fight.",
@@ -513,12 +527,6 @@
           "text": "A Dedicated Transport that has the equipped model embarked within it when the Declare Battle Formations step begins has Scouts 9\".",
           "restrictedTo": [
             "harlequins or drukhari"
-          ],
-          "grants": [
-            {
-              "name": "Scouts 9\"",
-              "description": "This works only if every model in the unit has it. As pre-battle abilities are resolved, you choose one: set the unit up from strategic reserves anywhere wholly within your deployment zone; or, with the unit wholly within your deployment zone, give it a scout move: up to 9\" as in the Movement phase, finishing more than 8\" horizontally from all enemy units; or give that scout move to a Dedicated Transport wholly within your deployment zone, if every model aboard it has this ability."
-            }
           ]
         },
         {
@@ -769,17 +777,17 @@
       "rules": [
         {
           "name": "Darkest Artifice",
-          "description": "Attacks targeting friendly CRONOS/TALOS units suffer -1 to their Wound rolls if their Strength exceeds the target's Toughness."
+          "description": "• Your CRONOS/TALOS units get +2 Toughness.\n• In a turn in which it made a charge move, a HAEMONCULUS COVENS unit of yours has +1 Strength on its melee attacks."
         }
       ],
       "stratagems": [
         {
-          "name": "Salting the Wound",
+          "name": "Sacrificial Sloughskin",
           "cost": 1,
           "turn": "either",
-          "when": "Fight phase, as one of your CRONOS/TALOS units is chosen to fight.",
-          "effect": "Your unit's attacks against a battle-shocked unit have [DEVASTATING WOUNDS].",
-          "target": "That CRONOS/TALOS unit.",
+          "when": "The Fight phase or your opponent's Shooting phase, right after an enemy unit chooses one of your HAEMONCULUS COVENS units to attack.",
+          "effect": "Until that enemy unit has finished attacking, worsen by 1 the Armour Penetration of attacks against your unit.",
+          "target": "That HAEMONCULUS COVENS unit.",
           "category": "Tools of Torment"
         },
         {
@@ -796,7 +804,7 @@
           "cost": 1,
           "turn": "your",
           "when": "Your Movement phase, when a friendly HAEMONCULUS COVENS unit is picked to make a fall-back move.",
-          "effect": "That move doesn't stop your unit from declaring a charge.",
+          "effect": "That move doesn't stop your unit from shooting or from declaring a charge.",
           "target": "That HAEMONCULUS COVENS unit.",
           "category": "Tools of Torment"
         }
@@ -932,10 +940,6 @@
           "description": "Once per battle, as any phase starts, one Battle-shocked friendly Drukhari unit within 12\" of this model can be picked: it stops being Battle-shocked."
         },
         {
-          "name": "Devious Mastermind",
-          "description": "Once per battle round, when a Stratagem targets the unit of one of your models with this ability, that model can use it: that use of the Stratagem costs 1CP less."
-        },
-        {
           "name": "Shadowfield",
           "description": "For as long as this model's invulnerable save stands, saving throws for this unit cannot be re-rolled; the moment this model loses a wound to anything but mortal wounds, its invulnerable save is gone for the rest of the battle."
         },
@@ -953,7 +957,15 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -1229,7 +1241,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Scouts 9\"",
@@ -1485,7 +1497,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         }
       ],
       "composition": {
@@ -1711,7 +1723,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deadly Demise 1",
@@ -1880,7 +1892,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         }
       ],
       "composition": {
@@ -1926,7 +1938,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 85
+          "points": 80
         }
       ],
       "attachTo": [
@@ -2017,7 +2029,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Feel No Pain 5+",
@@ -2183,7 +2195,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Feel No Pain 5+",
@@ -2475,7 +2487,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Scouts 7\"",
@@ -2848,7 +2860,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 115
+          "points": 110
         }
       ],
       "attachTo": []
@@ -2973,7 +2985,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deep Strike",
@@ -3292,7 +3304,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         }
       ],
       "composition": {
@@ -3580,7 +3592,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         }
       ],
       "composition": {
@@ -3847,7 +3859,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 110
+          "points": 100
         }
       ],
       "attachTo": []
@@ -3931,11 +3943,15 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Feel No Pain 5+",
           "description": "Each time this model is about to lose a wound, a roll of 5+ on one D6 means it keeps that wound."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4058,7 +4074,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Fights First",
@@ -4173,7 +4189,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deep Strike",
@@ -4270,11 +4286,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 80
+          "points": 75
         },
         {
           "models": 10,
-          "points": 160
+          "points": 150
         }
       ],
       "attachTo": []
@@ -4372,7 +4388,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Transport",
@@ -4545,7 +4561,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deadly Demise D3",
@@ -4709,7 +4725,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deadly Demise D3",
@@ -4923,7 +4939,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deadly Demise D3",
@@ -5089,7 +5105,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 155
         }
       ],
       "attachTo": []
@@ -5191,7 +5207,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deadly Demise D3",
@@ -5385,7 +5401,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         }
       ],
       "composition": {
@@ -5833,7 +5849,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deep Strike",
@@ -6243,7 +6259,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deep Strike",
@@ -6451,7 +6467,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 75
+          "points": 70
         }
       ],
       "attachTo": []
@@ -6520,7 +6536,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         }
       ],
       "composition": {
@@ -6724,7 +6740,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deadly Demise 1",
@@ -7030,7 +7046,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Transport",
@@ -7179,7 +7195,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Feel No Pain 4+",
@@ -7324,7 +7340,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Transport",
@@ -7548,7 +7564,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         },
         {
           "name": "Deadly Demise D3",
@@ -7666,7 +7682,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 245
+          "points": 225
         }
       ],
       "attachTo": []
@@ -7809,7 +7825,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         }
       ],
       "composition": {
@@ -8427,7 +8443,7 @@
         },
         {
           "name": "Power from Pain",
-          "description": "Every Drukhari unit has a Pain ability, marked with the word 'Pain'. A Pain ability works for a unit only while that unit is Empowered. If your Army Faction is Drukhari, spending Pain tokens is how you Empower your units that have Pain abilities.\nGAINING PAIN TOKENS\nWith Drukhari as your Army Faction, Pain tokens come to you like this:\n• 1 Pain token at the start of your Command phase.\n• 1 Pain token whenever an enemy unit is destroyed.\n• 1 Pain token whenever an enemy unit fails a Battle-shock test.\nKeep the Pain tokens you gain to one side as your Pain token pool, and take spent tokens out of that pool as you use them.\nEMPOWERED THROUGH PAIN\nEach Pain ability says when Pain tokens can be spent to Empower that unit. Doing so makes the unit Empowered until the end of the phase, with every Pain ability it has in effect. An Empowered Attached unit has the Pain abilities of all its Leader and Bodyguard units in effect, with no further Pain tokens needed for each one of them."
+          "description": "Every DRUKHARI unit has a Pain ability, tagged 'Pain'. A Pain ability only functions while its unit is Empowered. If DRUKHARI is your Army Faction, you can Empower your units that have Pain abilities by spending Pain tokens.\n\nGAINING PAIN TOKENS\nIf DRUKHARI is your Army Faction, Pain tokens come to you like this:\n• 2 as the battle starts.\n• 1 at the start of your Command phase.\n• 1 whenever an enemy unit is destroyed.\n• 1 whenever an enemy unit's Battle-shock test fails.\nEvery token you gain is kept to one side as your Pain token pool, and any token you spend is taken out of it.\n\nEMPOWERED THROUGH PAIN\nEach Pain ability states when Pain tokens can be spent to Empower its unit. When you spend them, the unit is Empowered until the end of the phase and all of its Pain abilities take effect. While an Attached unit is Empowered, every Leader and Bodyguard unit within it has its Pain abilities take effect too: no extra tokens are needed for each of them."
         }
       ],
       "composition": {

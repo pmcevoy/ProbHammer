@@ -1,0 +1,3293 @@
+{
+  "armyRules": [
+    {
+      "id": "army:voice of command",
+      "name": "Voice of Command",
+      "text": "With ASTRA MILITARUM as your Army Faction, every OFFICER model of yours that has this ability gives Orders. How many Orders an OFFICER can issue each battle round, and which units may receive them, is listed on its datasheet. Each Order you issue is one of those below, and it goes to one eligible friendly unit no more than 6\" from the OFFICER.\n\nOrders can be given in your Command phase, and also at the close of any phase in which the OFFICER was set up on the battlefield or disembarked from a TRANSPORT.\n\nAn Order lasts until your next Command phase starts. A unit holds just one Order at a time unless a rule says otherwise, so a new Order takes the place of the one it has. No Order can go to a Battle-shocked unit.\n\nIn a unit given an Order, only its ASTRA MILITARUM models get the Order's benefit.",
+      "phase": "command",
+      "turn": "your",
+      "source": "army",
+      "prompt": "choice",
+      "ruleId": "ar_v6g99nhz"
+    }
+  ],
+  "detachments": {
+    "Abhuman Auxiliaries": [
+      {
+        "id": "detachment:absolutist principles",
+        "name": "Absolutist Principles",
+        "text": "• Your BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units gain the ABHUMAN keyword.\n• Your COMMISSAR models may give Orders this way:\n◦ The Take Aim! Order.\n◦ 1 Order to one of your ABHUMAN units.\n• Your COMMISSAR/RATLINGS units each carry this ability:\nEnemy Position Identified: Once per phase, in your Shooting phase, one unit in your army with this ability can mark a visible enemy unit within 18\" of it. Ranged attacks your ASTRA MILITARUM units make against the marked unit have [IGNORES COVER].\nYour army can include only one ABHUMAN detachment, and this is one.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Commissar",
+            "Ratlings"
+          ]
+        },
+        "lines": [
+          4,
+          5
+        ],
+        "ruleId": "dr_t6mgwcw3"
+      },
+      {
+        "id": "detachment:absolutist principles:command",
+        "name": "Absolutist Principles",
+        "text": "• Your BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units gain the ABHUMAN keyword.\n• Your COMMISSAR models may give Orders this way:\n◦ The Take Aim! Order.\n◦ 1 Order to one of your ABHUMAN units.\n• Your COMMISSAR/RATLINGS units each carry this ability:\nEnemy Position Identified: Once per phase, in your Shooting phase, one unit in your army with this ability can mark a visible enemy unit within 18\" of it. Ranged attacks your ASTRA MILITARUM units make against the marked unit have [IGNORES COVER].\nYour army can include only one ABHUMAN detachment, and this is one.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Commissar"
+          ]
+        },
+        "lines": [
+          1,
+          2,
+          3
+        ],
+        "ruleId": "dr_t6mgwcw3"
+      }
+    ],
+    "Armoured Infantry": [
+      {
+        "id": "detachment:squadron command",
+        "name": "Squadron Command",
+        "text": "Officer units in your army can issue Orders to Squadron units as well, and the Order below joins the Voice of Command list.\n\nOn My Signal (Order): for Armoured Skirmisher units only, meaning your Astra Militarum Squadron units apart from Artillery units and units with a model of Wounds 13 or more. Whenever a Normal or Advance move by an enemy unit ends within 8\" of this unit, this unit may make a Normal move of up to D6\". No unit can move this way more than once per turn.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Officer",
+            "Squadron"
+          ]
+        },
+        "ruleId": "dr_d32rphg2"
+      }
+    ],
+    "Designation Force": [
+      {
+        "id": "detachment:designated targets",
+        "name": "Designated Targets",
+        "text": "Each friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE unit gains these abilities:\n• Signal Flares: In your Shooting phase, this unit may mark one enemy unit it can see within 24\" as designated:\n◦ A designated unit's detection range grows by 3\".\n• Enemy Position Identified: Once per phase, in your Shooting phase, one unit in your army with this ability can mark a visible enemy unit within 18\" of it. Ranged attacks your ASTRA MILITARUM units make against the marked unit have [IGNORES COVER].\nYour army can include only one RECON detachment, and this is one.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "anyOf": [
+            {
+              "units": [
+                "Scout Sentinels"
+              ]
+            },
+            {
+              "allKeywords": [
+                "Infantry",
+                "Smoke"
+              ]
+            }
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_zrcd924k"
+      }
+    ],
+    "Siege Regiment": [
+      {
+        "id": "detachment:artillery support",
+        "name": "Artillery Support",
+        "text": "At the start of each battle round, pick one type of artillery support below.\n\n- Creeping Barrage: Roll a D6 for each enemy unit more than 12\" from all of your models on the battlefield: on a 5+ it's shaken until the end of the battle round. A shaken unit's Move is reduced by 2\" and its Charge rolls suffer -2. The battle-size table below caps how many units can be shaken per battle round.\n\n- Incendiary Bombardment: Pick enemy units more than 12\" from all of your models on the battlefield; they're scattered until the end of the battle round. A scattered unit can't have the Benefit of Cover. The table below caps how many you can pick.\n\n- Smoke Shells: Pick units from your army; they have Stealth until the end of the battle round. The table below caps how many you can pick.\n\nBattle Size - Maximum Number of Units\nIncursion - 2\nStrike Force - 3\nOnslaught - 4",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "prompt": "choice",
+        "ruleId": "dr_4hpjpz7v"
+      }
+    ]
+  },
+  "units": {
+    "iron hand straken": [
+      {
+        "id": "unit:iron hand straken:been there seen it killed it",
+        "name": "Been There, Seen It, Killed It",
+        "text": "If this model made a Charge move this turn, it can re-roll the Hit roll and the Wound roll for every melee attack it makes.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "'Iron Hand' Straken",
+        "ruleId": "ab_8rk5k8km"
+      },
+      {
+        "id": "unit:iron hand straken:cold steel and courage:standing",
+        "name": "Cold Steel and Courage",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "'Iron Hand' Straken",
+        "ruleId": "ab_2dz732tw"
+      }
+    ],
+    "aegis defence line": [
+      {
+        "id": "unit:aegis defence line:emplacement platform:standing",
+        "name": "Emplacement Platform",
+        "text": "Friendly Astra Militarum Infantry models may finish a move of any kind on the platform section of this Fortification, or be set up there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aegis Defence Line",
+        "ruleId": "ab_rjvytwmg"
+      },
+      {
+        "id": "unit:aegis defence line:reinforced cover:standing",
+        "name": "Reinforced Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Aegis Defence Line",
+        "ruleId": "ab_xhcxvyyx"
+      }
+    ],
+    "aquila lander": [
+      {
+        "id": "unit:aquila lander:aerial deployment",
+        "name": "Aerial Deployment",
+        "text": "Whatever the mission rules say, this model can arrive in the Reinforcements step of your first Movement phase, your second or your third if it starts the game in Strategic Reserves and in Hover mode.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aquila Lander",
+        "ruleId": "ab_9grdg2mc"
+      }
+    ],
+    "arkurian stormhammer": [
+      {
+        "id": "unit:arkurian stormhammer:rolling fortress:standing",
+        "name": "Rolling Fortress",
+        "text": "Whenever a ranged attack is allocated to an ASTRA MILITARUM model from your army, that model has the Benefit of Cover against that attack if this Arkurian Stormhammer model stops it from being fully visible to each model of the attacking unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Arkurian Stormhammer",
+        "ruleId": "ab_xrn2c42x"
+      }
+    ],
+    "armageddon pattern medusa": [
+      {
+        "id": "unit:armageddon pattern medusa:pinning bombardment",
+        "name": "Pinning Bombardment",
+        "text": "Once this model's shooting in your Shooting phase is done, if the Medusa siege cannon of this model hit an enemy Infantry unit with one or more of those shots, that unit must take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Armageddon-Pattern Medusa",
+        "ruleId": "ab_w6qskyq7"
+      }
+    ],
+    "armoured sentinels": [
+      {
+        "id": "unit:armoured sentinels:mobile hunter killers:standing",
+        "name": "Mobile Hunter-killers",
+        "text": "Each time a model in this unit makes an attack targeting a Monster or Vehicle unit, you can re-roll its Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Armoured Sentinels",
+        "ruleId": "ab_n6yvcpd8"
+      },
+      {
+        "id": "unit:armoured sentinels:mobile hunter killers:standing:fight",
+        "name": "Mobile Hunter-killers",
+        "text": "Each time a model in this unit makes an attack targeting a Monster or Vehicle unit, you can re-roll its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Armoured Sentinels",
+        "ruleId": "ab_n6yvcpd8"
+      }
+    ],
+    "artillery team": [
+      {
+        "id": "unit:artillery team:remorseless barrage",
+        "name": "Remorseless Barrage",
+        "text": "Once this model's shooting in your Shooting phase is done, if an Indirect Fire weapon of this model hit an enemy unit with one or more of those shots, that unit must take a Battle-shock test (with 1 subtracted from it if the unit is an Infantry unit hit by one or more attacks from a multiple rocket launcher).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Artillery Team",
+        "ruleId": "ab_nwspt9rs"
+      }
+    ],
+    "arvus lighter": [
+      {
+        "id": "unit:arvus lighter:aerial deployment",
+        "name": "Aerial Deployment",
+        "text": "Whatever the mission rules say, this model can arrive in the Reinforcements step of your first Movement phase, your second or your third if it starts the game in Strategic Reserves and in Hover mode.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Arvus Lighter",
+        "ruleId": "ab_9grdg2mc"
+      }
+    ],
+    "atlas recovery vehicle": [
+      {
+        "id": "unit:atlas recovery vehicle:recovery vehicle",
+        "name": "Recovery Vehicle",
+        "text": "Once your Movement phase ends, this model can repair one friendly Astra Militarum Vehicle model within 3\" of it, which regains up to D3 lost wounds. A model can be repaired this way only once per turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Atlas Recovery Vehicle",
+        "ruleId": "ab_jykzvfq4"
+      }
+    ],
+    "attilan rough riders": [
+      {
+        "id": "unit:attilan rough riders:horsemasters",
+        "name": "Horsemasters",
+        "text": "In a turn when this unit Fell Back, it is still eligible to shoot and to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Attilan Rough Riders",
+        "ruleId": "ab_d8m7mcx7"
+      }
+    ],
+    "avenger strike fighter": [
+      {
+        "id": "unit:avenger strike fighter:fiery vengeance",
+        "name": "Fiery Vengeance",
+        "text": "Once per turn, when a unit that can Fly destroys another friendly ASTRA MILITARUM unit within 6\" of this model with an attack during your opponent's Shooting phase, one model of yours that has this ability can use it. Should it do so, once the attacking unit's attacks are all resolved, that model can shoot as though it were your Shooting phase, at that enemy unit alone and provided it is an eligible target.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Avenger Strike Fighter",
+        "ruleId": "ab_zc2z5xvf",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "baneblade": [
+      {
+        "id": "unit:baneblade:rolling fortress:standing",
+        "name": "Rolling Fortress",
+        "text": "Whenever a ranged attack is allocated to an Astra Militarum model from your army, that model has the Benefit of Cover against that attack if this Baneblade model stops it from being fully visible to each model of the attacking unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Baneblade",
+        "ruleId": "ab_52vsd2bp"
+      }
+    ],
+    "banehammer": [
+      {
+        "id": "unit:banehammer:tremor quake",
+        "name": "Tremor Quake",
+        "text": "In your Shooting phase, as soon as a target is chosen for the tremor cannon of this model, the target unit must take a Battle-shock test, as must every other enemy Infantry unit within 3\" of it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Banehammer",
+        "ruleId": "ab_dpkw6zvm"
+      }
+    ],
+    "banesword": [
+      {
+        "id": "unit:banesword:armour obliteration:kill",
+        "name": "Armour Obliteration",
+        "text": "Whenever this model destroys an enemy model that has Deadly Demise with a ranged attack from its quake cannon, the D6 roll for that ability inflicts its mortal wounds on a 3+ instead of a 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Banesword",
+        "ruleId": "ab_t3xsyvkz"
+      }
+    ],
+    "basilisk": [
+      {
+        "id": "unit:basilisk:earthshaker rounds:standing",
+        "name": "Earthshaker Rounds",
+        "text": "In your Shooting phase, once this model has shot, if its earthshaker cannon scored one or more hits on an enemy Infantry unit with those attacks, that unit is shaken until the start of your next Shooting phase. A shaken unit has 2\" subtracted from its Move characteristic and 2 from any Charge roll made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Basilisk",
+        "ruleId": "ab_djpnzp4r"
+      }
+    ],
+    "bullgryn squad": [
+      {
+        "id": "unit:bullgryn squad:wall of muscle:standing",
+        "name": "Wall of Muscle",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to a model in this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Bullgryn Squad",
+        "ruleId": "ab_93mjnghf"
+      },
+      {
+        "id": "unit:bullgryn squad:wall of muscle:standing:fight",
+        "name": "Wall of Muscle",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to a model in this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Bullgryn Squad",
+        "ruleId": "ab_93mjnghf"
+      }
+    ],
+    "cadian castellan": [
+      {
+        "id": "unit:cadian castellan:senior officer:standing",
+        "name": "Senior Officer",
+        "text": "While this model leads a unit, that unit's ranged weapons gain [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cadian Castellan",
+        "ruleId": "ab_3jj4k7ry"
+      },
+      {
+        "id": "unit:cadian castellan:get back in the fight:standing",
+        "name": "Get Back in the Fight",
+        "text": "While this model leads a unit, having Fell Back in a turn does not stop that unit from being eligible to shoot.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cadian Castellan",
+        "ruleId": "ab_nryxvqg4"
+      },
+      {
+        "id": "unit:cadian castellan:get back in the fight:standing:shooting",
+        "name": "Get Back in the Fight",
+        "text": "While this model leads a unit, having Fell Back in a turn does not stop that unit from being eligible to shoot.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cadian Castellan",
+        "ruleId": "ab_nryxvqg4"
+      }
+    ],
+    "cadian command squad": [
+      {
+        "id": "unit:cadian command squad:cadia stands:standing",
+        "name": "Cadia Stands!",
+        "text": "With an Officer model in it and an objective marker in range, this unit may re-roll its Battle-shock tests.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cadian Command Squad",
+        "ruleId": "ab_c9n9f7bm"
+      },
+      {
+        "id": "unit:cadian command squad:medi pack",
+        "name": "Medi-pack",
+        "text": "At the start of your Command phase, up to D3 destroyed PLATOON models (excluding CHARACTERS) can be returned to the equipped model's unit while it is below its Starting Strength.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Cadian Command Squad",
+        "ruleId": "ab_mvgb9mzn"
+      }
+    ],
+    "cadian heavy weapons squad": [
+      {
+        "id": "unit:cadian heavy weapons squad:covering fire:standing",
+        "name": "Covering Fire",
+        "text": "Whenever this unit is targeted with the Fire Overwatch Stratagem, a hit is scored on an unmodified Hit roll of 5+ while that Stratagem is resolved, or on an unmodified Hit roll of 4+ instead while one or more friendly Platoon units are within 6\" of this unit.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Cadian Heavy Weapons Squad",
+        "ruleId": "ab_njjv3v3d"
+      },
+      {
+        "id": "unit:cadian heavy weapons squad:covering fire:standing:charge",
+        "name": "Covering Fire",
+        "text": "Whenever this unit is targeted with the Fire Overwatch Stratagem, a hit is scored on an unmodified Hit roll of 5+ while that Stratagem is resolved, or on an unmodified Hit roll of 4+ instead while one or more friendly Platoon units are within 6\" of this unit.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Cadian Heavy Weapons Squad",
+        "ruleId": "ab_njjv3v3d"
+      }
+    ],
+    "cadian recon squad": [
+      {
+        "id": "unit:cadian recon squad:vox relay beacon",
+        "name": "Vox-relay Beacon",
+        "text": "One Vox-relay Beacon token can be set up for this unit at the start of the battle, at any point on the battlefield outside your opponent's deployment zone. Your Officer units can issue Orders to a friendly Astra Militarum Regiment unit within 6\" of that token as though the Officer were within 6\" of it. A Vox-relay Beacon token you set up is removed from the battlefield at the end of any phase in which an enemy unit is within 1\" of it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cadian Recon Squad",
+        "battlegear": "Vox-relay beacon",
+        "ruleId": "ab_vm3xgxzb"
+      },
+      {
+        "id": "unit:cadian recon squad:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Cadian Recon Squad",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "cadian shock troops": [
+      {
+        "id": "unit:cadian shock troops:shock troops",
+        "name": "Shock Troops",
+        "text": "If this unit is in range of an objective marker that you control as your Command phase ends, you keep that marker even with none of your models in range of it, and it stays yours until your opponent takes it over when a turn starts or ends.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Cadian Shock Troops",
+        "ruleId": "ab_wjnh3c93"
+      }
+    ],
+    "carnodon": [
+      {
+        "id": "unit:carnodon:ancient conquest:standing",
+        "name": "Ancient Conquest",
+        "text": "Against an enemy unit within your opponent's deployment zone, this model's attacks can re-roll every Hit roll of 1 and every Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Carnodon",
+        "ruleId": "ab_wmqjkg2n"
+      },
+      {
+        "id": "unit:carnodon:ancient conquest:standing:fight",
+        "name": "Ancient Conquest",
+        "text": "Against an enemy unit within your opponent's deployment zone, this model's attacks can re-roll every Hit roll of 1 and every Wound roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Carnodon",
+        "ruleId": "ab_wmqjkg2n"
+      }
+    ],
+    "catachan command squad": [
+      {
+        "id": "unit:catachan command squad:gung ho command:standing",
+        "name": "Gung-ho Command",
+        "text": "This unit's models have [ASSAULT] on their ranged weapons while an Officer is part of the unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Catachan Command Squad",
+        "ruleId": "ab_gnhcxk3g"
+      },
+      {
+        "id": "unit:catachan command squad:medi pack",
+        "name": "Medi-pack",
+        "text": "At the start of your Command phase, up to D3 destroyed PLATOON models (excluding CHARACTERS) can be returned to the equipped model's unit while it is below its Starting Strength.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Catachan Command Squad",
+        "battlegear": "Medi-pack",
+        "ruleId": "ab_mvgb9mzn"
+      }
+    ],
+    "catachan heavy weapons squad": [
+      {
+        "id": "unit:catachan heavy weapons squad:bring it down",
+        "name": "Bring It Down!",
+        "text": "Ranged attacks made by this unit's models against a Monster or Vehicle unit can re-roll every Hit roll of 1 and every Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Catachan Heavy Weapons Squad",
+        "ruleId": "ab_gh62pkwn"
+      }
+    ],
+    "catachan jungle fighters": [
+      {
+        "id": "unit:catachan jungle fighters:jungle fighters:standing",
+        "name": "Jungle Fighters",
+        "text": "In a turn when this unit charged or was charged, its melee attacks get +1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Catachan Jungle Fighters",
+        "ruleId": "ab_3jnvnzc2"
+      }
+    ],
+    "centaur light carrier": [
+      {
+        "id": "unit:centaur light carrier:blistering advance",
+        "name": "Blistering Advance",
+        "text": "Units may disembark from this TRANSPORT once it has Advanced; a unit that does counts as having made a Normal move in that phase and cannot declare a charge that turn, but is otherwise free to act for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Centaur Light Carrier",
+        "ruleId": "ab_kd57hkw4"
+      }
+    ],
+    "chimera": [
+      {
+        "id": "unit:chimera:mobile command vehicle:standing",
+        "name": "Mobile Command Vehicle",
+        "text": "During your Command phase, one Officer model riding in this Transport can issue Orders even while off the battlefield; distances are then measured from this Transport and to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chimera",
+        "ruleId": "ab_3j33kxd8"
+      }
+    ],
+    "ciaphas cain": [
+      {
+        "id": "unit:ciaphas cain:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_3yy5wcn7"
+      },
+      {
+        "id": "unit:ciaphas cain:hero of the imperium aura",
+        "name": "Hero of the Imperium (Aura)",
+        "text": "A friendly Astra Militarum unit within 6\" of this model can re-roll any Battle-shock roll it makes.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_p8fk4wtj"
+      },
+      {
+        "id": "unit:ciaphas cain:psychic blank:standing",
+        "name": "Psychic Blank",
+        "text": "Against Psychic Attacks and mortal wounds, this model has Feel No Pain 4+.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_f4dgxd7k"
+      },
+      {
+        "id": "unit:ciaphas cain:trapped by excuses",
+        "name": "Trapped by Excuses",
+        "text": "This unit must be set up on the battlefield during the Deploy Armies step, or riding in a Transport that is itself set up on the battlefield. No ability that redeploys units or places units in Strategic Reserves can affect this unit, nor a Transport it is embarked within.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_ysjqwcsr"
+      },
+      {
+        "id": "unit:ciaphas cain:unparalleled luck once per battle per army",
+        "name": "Unparalleled Luck (Once per battle, per army)",
+        "text": "As a phase starts, this ability can be used, and if it is, this model gains a 2+ invulnerable save.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_5wjxdckm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ciaphas cain:unparalleled luck once per battle per army:movement",
+        "name": "Unparalleled Luck (Once per battle, per army)",
+        "text": "As a phase starts, this ability can be used, and if it is, this model gains a 2+ invulnerable save.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_5wjxdckm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ciaphas cain:unparalleled luck once per battle per army:shooting",
+        "name": "Unparalleled Luck (Once per battle, per army)",
+        "text": "As a phase starts, this ability can be used, and if it is, this model gains a 2+ invulnerable save.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_5wjxdckm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ciaphas cain:unparalleled luck once per battle per army:charge",
+        "name": "Unparalleled Luck (Once per battle, per army)",
+        "text": "As a phase starts, this ability can be used, and if it is, this model gains a 2+ invulnerable save.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_5wjxdckm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ciaphas cain:unparalleled luck once per battle per army:fight",
+        "name": "Unparalleled Luck (Once per battle, per army)",
+        "text": "As a phase starts, this ability can be used, and if it is, this model gains a 2+ invulnerable save.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Ciaphas Cain",
+        "ruleId": "ab_5wjxdckm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "colossus": [
+      {
+        "id": "unit:colossus:tracking target:standing",
+        "name": "Tracking Target",
+        "text": "Each time this model is selected to shoot, if it Remained Stationary this turn its Colossus siege mortar gains the [ANTI-MONSTER 5+] and [ANTI-VEHICLE 5+] abilities while resolving those attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Colossus",
+        "ruleId": "ab_v544fhm7"
+      }
+    ],
+    "commissar": [
+      {
+        "id": "unit:commissar:summary execution",
+        "name": "Summary Execution",
+        "text": "Once per battle round, at the start of any phase, one Battle-shocked friendly Astra Militarum Infantry unit within 12\" of this model can be picked: one of its models is destroyed, and that unit then stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commissar",
+        "ruleId": "ab_yxps3zwf",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:commissar:political overwatch:standing",
+        "name": "Political Overwatch",
+        "text": "Battle-shock tests taken for this model's unit can be re-rolled while another Officer model is in that unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commissar",
+        "ruleId": "ab_pkfdwzk7"
+      }
+    ],
+    "commissar graves": [
+      {
+        "id": "unit:commissar graves:brutal disciplinarian",
+        "name": "Brutal Disciplinarian",
+        "text": "Once per turn, at the start of any phase, one Battle-shocked friendly Astra Militarum Infantry unit (excluding single-model units) that is visible to this model and within 24\" of it can be picked: one of its models is destroyed, and that unit stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commissar Graves",
+        "ruleId": "ab_rbszsctk",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:commissar graves:mechanised spearhead",
+        "name": "Mechanised Spearhead",
+        "text": "This model can issue 1 extra Order, beyond those it has already issued this turn, to each of your Astra Militarum Regiment units that disembarks from a Transport within 12\" of it in your Movement phase, once that unit has been set up.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commissar Graves",
+        "ruleId": "ab_spx8twvp"
+      },
+      {
+        "id": "unit:commissar graves:aquiline prow",
+        "name": "Aquiline Prow",
+        "text": "Whenever this unit ends a Charge move, one enemy unit within Engagement Range of it can be picked, and one D6 rolled: a 2-3 means that unit suffers D3 mortal wounds, a 4-5 means it suffers 3 mortal wounds, and a 6 means it suffers D3+3 mortal wounds.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commissar Graves",
+        "ruleId": "ab_njwv24pv"
+      },
+      {
+        "id": "unit:commissar graves:rush them",
+        "name": "Rush Them!",
+        "text": "In your Movement phase, you can pick one friendly Regiment unit this model can see within 9\": until the turn ends, that unit adds 1 to its Advance and Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commissar Graves",
+        "ruleId": "ab_hxjp4j33"
+      }
+    ],
+    "commissar graves on foot": [
+      {
+        "id": "unit:commissar graves on foot:brutal disciplinarian",
+        "name": "Brutal Disciplinarian",
+        "text": "Once per turn, at the start of any phase, one Battle-shocked friendly Astra Militarum Infantry unit (excluding single-model units) within 12\" of this model can be picked: one of its models is destroyed, and that unit stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Commissar Graves on Foot",
+        "ruleId": "ab_j4wcj29v",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:commissar graves on foot:icon of discipline",
+        "name": "Icon of Discipline",
+        "text": "In a turn in which it Fell Back, this model's unit remains eligible to shoot and declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commissar Graves on Foot",
+        "ruleId": "ab_v22p9sy3"
+      },
+      {
+        "id": "unit:commissar graves on foot:rush them",
+        "name": "Rush Them!",
+        "text": "In your Movement phase, you can pick one friendly Regiment unit this model can see within 9\": until the turn ends, that unit adds 1 to its Advance and Charge rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commissar Graves on Foot",
+        "ruleId": "ab_hxjp4j33"
+      }
+    ],
+    "commissar yarrick": [
+      {
+        "id": "unit:commissar yarrick:will of iron:standing",
+        "name": "Will of Iron",
+        "text": "When this model is destroyed for the first time, remove it from play and then roll one D6 at the end of the phase: on a 2+, it returns to the battlefield with 3 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Commissar Yarrick",
+        "ruleId": "ab_fmyf7hcq"
+      },
+      {
+        "id": "unit:commissar yarrick:will of iron:standing:fight",
+        "name": "Will of Iron",
+        "text": "When this model is destroyed for the first time, remove it from play and then roll one D6 at the end of the phase: on a 2+, it returns to the battlefield with 3 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Commissar Yarrick",
+        "ruleId": "ab_fmyf7hcq"
+      },
+      {
+        "id": "unit:commissar yarrick:counterstrategist",
+        "name": "Counterstrategist",
+        "text": "Once an enemy unit finishes a move within 8\" of this unit in your opponent's Movement phase, this unit, if unengaged, may react with one of these:\n• Move up to D3+3\" as a normal move.\n• Move up to D6\" as a surge move.\n• Shoot at that enemy unit with snap shooting.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Commissar Yarrick",
+        "ruleId": "ab_sfkrf33n"
+      },
+      {
+        "id": "unit:commissar yarrick:decisive command",
+        "name": "Decisive Command",
+        "text": "Once per battle round for your whole army, as this model gives a friendly unit an Order, every other eligible unit within 6\" of that unit can receive the same Order as well.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commissar Yarrick",
+        "ruleId": "ab_v3fs85bc",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:commissar yarrick:inspiring hero aura:standing",
+        "name": "Inspiring Hero (Aura)",
+        "text": "Each of your Astra Militarum units can re-roll its Leadership rolls while it is within 6\" of this model.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Commissar Yarrick",
+        "ruleId": "ab_nq4ydwbn"
+      }
+    ],
+    "crassus": [
+      {
+        "id": "unit:crassus:fire support",
+        "name": "Fire Support",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit that one or more of its shots hit. Until the end of the phase, whenever a friendly unit that disembarked from this Transport in this turn makes an attack targeting that unit, you can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crassus",
+        "ruleId": "ab_qgtms3f6"
+      }
+    ],
+    "cyclops demolition vehicle": [
+      {
+        "id": "unit:cyclops demolition vehicle:demolition charges:standing",
+        "name": "Demolition Charges",
+        "text": "Whenever a move by this model or by an enemy unit ends with this model within 3\" of one or more enemy units, pick one of those units: this model is destroyed, and instead of its Deadly Demise roll one D6 is rolled, a 2-5 meaning that unit suffers D3 mortal wounds and a 6 meaning it suffers D6 mortal wounds.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Cyclops Demolition Vehicle",
+        "ruleId": "ab_s7ycx8ng"
+      },
+      {
+        "id": "unit:cyclops demolition vehicle:demolition charges:standing:charge",
+        "name": "Demolition Charges",
+        "text": "Whenever a move by this model or by an enemy unit ends with this model within 3\" of one or more enemy units, pick one of those units: this model is destroyed, and instead of its Deadly Demise roll one D6 is rolled, a 2-5 meaning that unit suffers D3 mortal wounds and a 6 meaning it suffers D6 mortal wounds.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Cyclops Demolition Vehicle",
+        "ruleId": "ab_s7ycx8ng"
+      }
+    ],
+    "death korps grenadier squad": [
+      {
+        "id": "unit:death korps grenadier squad:grenadiers:standing",
+        "name": "Grenadiers",
+        "text": "Once per turn, you can use the Grenade Stratagem on this unit for 0CP.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Death Korps Grenadier Squad",
+        "ruleId": "ab_wjd2xmtb",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "death korps of krieg": [
+      {
+        "id": "unit:death korps of krieg:grim demeanour:standing",
+        "name": "Grim Demeanour",
+        "text": "Whenever a model in this unit makes an attack while the unit is below its Starting Strength, you add 1 to the Hit roll; if the unit is also Below Half-strength, you add 1 to the Wound roll as well.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Death Korps of Krieg",
+        "ruleId": "ab_wcwjmscg"
+      },
+      {
+        "id": "unit:death korps of krieg:grim demeanour:standing:fight",
+        "name": "Grim Demeanour",
+        "text": "Whenever a model in this unit makes an attack while the unit is below its Starting Strength, you add 1 to the Hit roll; if the unit is also Below Half-strength, you add 1 to the Wound roll as well.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Death Korps of Krieg",
+        "ruleId": "ab_wcwjmscg"
+      },
+      {
+        "id": "unit:death korps of krieg:death korps medi pack",
+        "name": "Death Korps Medi-Pack",
+        "text": "At the start of your Command phase, up to D3 destroyed Death Korps Troopers can be returned to the equipped model's unit while it is below its Starting Strength, or up to D3+1 instead if two models in the unit carry a Death Korps medi-pack.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Death Korps of Krieg",
+        "ruleId": "ab_gk3rkrsh"
+      }
+    ],
+    "death rider commissar": [
+      {
+        "id": "unit:death rider commissar:summary execution",
+        "name": "Summary Execution",
+        "text": "Once per battle round, at the start of any phase, one Battle-shocked friendly ASTRA MILITARUM INFANTRY or ASTRA MILITARUM MOUNTED unit within 12\" of this model can be picked: one of its models is destroyed, and that unit then stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Death Rider Commissar",
+        "ruleId": "ab_rb8dbbph",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:death rider commissar:political overwatch:standing",
+        "name": "Political Overwatch",
+        "text": "Battle-shock tests taken for this model's unit can be re-rolled while another Officer model is in that unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Death Rider Commissar",
+        "ruleId": "ab_pkfdwzk7"
+      }
+    ],
+    "death riders": [
+      {
+        "id": "unit:death riders:screening line",
+        "name": "Screening Line",
+        "text": "When an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit may make a Normal move of up to 6\" unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Death Riders",
+        "ruleId": "ab_bn7v7xrq"
+      }
+    ],
+    "deathstrike": [
+      {
+        "id": "unit:deathstrike:deathstrike missile",
+        "name": "Deathstrike Missile",
+        "text": "In your Shooting phase, each time this model is selected to shoot, if its Deathstrike missile has not been fired this battle, one of the following can be done on top of this model's own ranged attacks:\n• Designate Target: With no Deathstrike Target marker of this model on the battlefield, place one for it at any point on the battlefield.\n• Adjust Target: With this model's Deathstrike Target marker already on the battlefield, move it to any other point on the battlefield.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deathstrike",
+        "ruleId": "ab_x3p26qr3"
+      },
+      {
+        "id": "unit:deathstrike:plasma warhead",
+        "name": "Plasma Warhead",
+        "text": "This weapon can be fired only in your Shooting phase, and only if the equipped model Remained Stationary this turn and its Deathstrike Missile ability was not used this phase to Designate Target or Adjust Target. No target is chosen when it fires: its attacks are resolved against every unit within 6\" of its Deathstrike Target marker's centre, with a separate roll for each of those units.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deathstrike",
+        "ruleId": "ab_xsbyksfq"
+      }
+    ],
+    "dominus armoured siege bombard": [
+      {
+        "id": "unit:dominus armoured siege bombard:pinning bombardment",
+        "name": "Pinning Bombardment",
+        "text": "Once this model's shooting in your Shooting phase is done, if the Dominus triple bombard of this model hit an enemy Infantry unit with one or more of those shots, that unit must take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dominus Armoured Siege Bombard",
+        "ruleId": "ab_q2ypthy6"
+      }
+    ],
+    "earthshaker carriage battery": [
+      {
+        "id": "unit:earthshaker carriage battery:earthshaker rounds:standing",
+        "name": "Earthshaker Rounds",
+        "text": "In your Shooting phase, once this model's shooting is done, if the earthshaker cannon of this model hit an INFANTRY unit with one or more of those shots, that INFANTRY unit is shaken until the end of your opponent's next turn. A shaken unit has 2\" subtracted from its Move characteristic and 2 subtracted from Advance rolls and Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Earthshaker Carriage Battery",
+        "ruleId": "ab_4h8z843z"
+      }
+    ],
+    "earthshaker platform": [
+      {
+        "id": "unit:earthshaker platform:earthshaker rounds:standing",
+        "name": "Earthshaker Rounds",
+        "text": "In your Shooting phase, once this model's shooting is done, if the earthshaker cannon of this model hit an enemy Infantry unit with one or more of those shots, that unit is shaken until the end of your opponent's next turn. A shaken unit has 2\" subtracted from its Move characteristic and 2 subtracted from Advance rolls and Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Earthshaker Platform",
+        "ruleId": "ab_bt8pdkcy"
+      },
+      {
+        "id": "unit:earthshaker platform:reinforced cover:standing",
+        "name": "Reinforced Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Earthshaker Platform",
+        "ruleId": "ab_xhcxvyyx"
+      }
+    ],
+    "elysian drop sentinel": [
+      {
+        "id": "unit:elysian drop sentinel:meteoric descent",
+        "name": "Meteoric Descent",
+        "text": "Arriving by Deep Strike, this model may make a meteoric descent: it is then set up anywhere on the battlefield more than 6\" horizontally from every enemy unit, and cannot declare a charge for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Elysian Drop Sentinel",
+        "ruleId": "ab_mkk67rkb"
+      }
+    ],
+    "elysian sniper squad": [
+      {
+        "id": "unit:elysian sniper squad:mark the target:standing",
+        "name": "Mark the Target",
+        "text": "Whenever this unit Remains Stationary, ranged weapons equipped by models in this unit have [DEVASTATING WOUNDS] until the start of your next Movement phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Elysian Sniper Squad",
+        "ruleId": "ab_6r28rnb9"
+      }
+    ],
+    "field ordnance battery": [
+      {
+        "id": "unit:field ordnance battery:rearm reload fire:standing",
+        "name": "Rearm, Reload, Fire",
+        "text": "While this unit is affected by an Order, if it Remained Stationary this turn, every Heavy weapon equipped by models in this unit has [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Field Ordnance Battery",
+        "ruleId": "ab_wy3w2z9q"
+      },
+      {
+        "id": "unit:field ordnance battery:rearm reload fire:standing:fight",
+        "name": "Rearm, Reload, Fire",
+        "text": "While this unit is affected by an Order, if it Remained Stationary this turn, every Heavy weapon equipped by models in this unit has [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Field Ordnance Battery",
+        "ruleId": "ab_wy3w2z9q"
+      }
+    ],
+    "gaunt s ghosts": [
+      {
+        "id": "unit:gaunt s ghosts:covert stealth team",
+        "name": "Covert Stealth Team",
+        "text": "When your opponent's turn ends, if this unit is unengaged, this ability may be used:\n• This unit is placed in Strategic Reserves.\n• It has Deep Strike until your next Shooting phase starts.\n• In your next Movement phase (your first turn included) it must make an ingress move.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Gaunt's Ghosts",
+        "ruleId": "ab_7fpytkt2"
+      },
+      {
+        "id": "unit:gaunt s ghosts:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Gaunt's Ghosts",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:gaunt s ghosts:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Gaunt's Ghosts",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "gorgon heavy transport": [
+      {
+        "id": "unit:gorgon heavy transport:mount up",
+        "name": "Mount Up!",
+        "text": "If this Transport is empty when your opponent's Movement phase ends, one friendly Astra Militarum Infantry unit (not an Artillery unit) wholly within 6\" of it can embark within it, provided no enemy unit is within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Gorgon Heavy Transport",
+        "ruleId": "ab_5389kbp4"
+      }
+    ],
+    "griffon mortar carrier": [
+      {
+        "id": "unit:griffon mortar carrier:suppression bombardment",
+        "name": "Suppression Bombardment",
+        "text": "Once this model has shot in your Shooting phase, pick one enemy unit (excluding Monster and Vehicle units) that this model's Griffon heavy mortar hit with one or more of its attacks: that unit becomes suppressed until the start of your next turn, and while suppressed, its models subtract 1 from the Hit roll of every attack they make.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Griffon Mortar Carrier",
+        "ruleId": "ab_kq4qdpv5"
+      }
+    ],
+    "hades breaching drill": [
+      {
+        "id": "unit:hades breaching drill:subterranean assault",
+        "name": "Subterranean Assault",
+        "text": "Whenever this model arrives through Deep Strike, it can bring one friendly Astra Militarum Infantry unit from Strategic Reserves with it: set that unit up more than 8\" away from every enemy unit and wholly within 9\" of this model.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hades Breaching Drill",
+        "ruleId": "ab_kdvfkm8g"
+      }
+    ],
+    "heavy mortar team": [
+      {
+        "id": "unit:heavy mortar team:rearm reload fire:standing",
+        "name": "Rearm, Reload, Fire",
+        "text": "If it Remained Stationary this turn, while this model is affected by an Order, its ranged weapons have the [SUSTAINED HITS 1] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Heavy Mortar Team",
+        "ruleId": "ab_s3s4yyqs"
+      }
+    ],
+    "heavy quad launcher team": [
+      {
+        "id": "unit:heavy quad launcher team:suppression bombardment",
+        "name": "Suppression Bombardment",
+        "text": "Once this model has shot in your Shooting phase, pick one enemy unit (excluding Monster and Vehicle units) that one or more of its attacks hit: that unit is suppressed until the start of your next turn. A suppressed unit's models subtract 1 from the Hit roll of each attack they make.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Heavy Quad Launcher Team",
+        "ruleId": "ab_jtv2nht9"
+      }
+    ],
+    "hell s last": [
+      {
+        "id": "unit:hell s last:lesk s heroes:standing",
+        "name": "Lesk’s Heroes",
+        "text": "Add 1 to the Leadership characteristic of models in this unit; this unit's Battle-shock tests and Leadership tests can be re-rolled.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hell's Last",
+        "ruleId": "ab_z3rv8rnc"
+      },
+      {
+        "id": "unit:hell s last:heroic example:standing",
+        "name": "Heroic Example",
+        "text": "While this unit's Minka Lesk model is on the battlefield, for each attack made by a model in this unit you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hell's Last",
+        "ruleId": "ab_2g5vjc7q"
+      },
+      {
+        "id": "unit:hell s last:heroic example:standing:fight",
+        "name": "Heroic Example",
+        "text": "While this unit's Minka Lesk model is on the battlefield, for each attack made by a model in this unit you can re-roll the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hell's Last",
+        "ruleId": "ab_2g5vjc7q"
+      }
+    ],
+    "hellhammer": [
+      {
+        "id": "unit:hellhammer:close quarters warfare:standing",
+        "name": "Close-quarters Warfare",
+        "text": "This model’s ranged attacks do not suffer the Hit roll penalty for enemy units being within Engagement Range of it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hellhammer",
+        "ruleId": "ab_frppq3x5"
+      }
+    ],
+    "hellhound": [
+      {
+        "id": "unit:hellhound:flush them out",
+        "name": "Flush Them Out",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit that one or more of its shots hit: that unit is scattered until the start of your next Shooting phase. While scattered, a unit cannot have the Benefit of Cover.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hellhound",
+        "ruleId": "ab_5sfxb2kz"
+      }
+    ],
+    "hippogriff afv": [
+      {
+        "id": "unit:hippogriff afv:convoy escort vehicle",
+        "name": "Convoy Escort Vehicle",
+        "text": "Once this unit has shot in your Shooting phase, it may make a Normal move of up to D6\"; doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hippogriff AFV",
+        "ruleId": "ab_9rp2c5dx"
+      }
+    ],
+    "hydra": [
+      {
+        "id": "unit:hydra:flak battery:standing",
+        "name": "Flak Battery",
+        "text": "Each time this model makes an attack targeting a unit that can Fly, you can re-roll its Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hydra",
+        "ruleId": "ab_wzv23wvw"
+      },
+      {
+        "id": "unit:hydra:flak battery:standing:fight",
+        "name": "Flak Battery",
+        "text": "Each time this model makes an attack targeting a unit that can Fly, you can re-roll its Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hydra",
+        "ruleId": "ab_wzv23wvw"
+      }
+    ],
+    "hydra platform": [
+      {
+        "id": "unit:hydra platform:flak battery:standing",
+        "name": "Flak Battery",
+        "text": "Each time this model makes an attack targeting a unit that can Fly, you can re-roll its Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hydra Platform",
+        "ruleId": "ab_wzv23wvw"
+      },
+      {
+        "id": "unit:hydra platform:flak battery:standing:fight",
+        "name": "Flak Battery",
+        "text": "Each time this model makes an attack targeting a unit that can Fly, you can re-roll its Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hydra Platform",
+        "ruleId": "ab_wzv23wvw"
+      },
+      {
+        "id": "unit:hydra platform:reinforced cover:standing",
+        "name": "Reinforced Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hydra Platform",
+        "ruleId": "ab_xhcxvyyx"
+      }
+    ],
+    "kasrkin": [
+      {
+        "id": "unit:kasrkin:warrior elite",
+        "name": "Warrior Elite",
+        "text": "Once per battle round, at the start of any phase, one Order of your choice can be set to affect this unit until the start of your next Command phase, on top of any other Orders an Officer model issues to it this turn.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "ruleId": "ab_qdcvrmrc",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:warrior elite:movement",
+        "name": "Warrior Elite",
+        "text": "Once per battle round, at the start of any phase, one Order of your choice can be set to affect this unit until the start of your next Command phase, on top of any other Orders an Officer model issues to it this turn.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "ruleId": "ab_qdcvrmrc",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:warrior elite:shooting",
+        "name": "Warrior Elite",
+        "text": "Once per battle round, at the start of any phase, one Order of your choice can be set to affect this unit until the start of your next Command phase, on top of any other Orders an Officer model issues to it this turn.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "ruleId": "ab_qdcvrmrc",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:warrior elite:charge",
+        "name": "Warrior Elite",
+        "text": "Once per battle round, at the start of any phase, one Order of your choice can be set to affect this unit until the start of your next Command phase, on top of any other Orders an Officer model issues to it this turn.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "ruleId": "ab_qdcvrmrc",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:warrior elite:fight",
+        "name": "Warrior Elite",
+        "text": "Once per battle round, at the start of any phase, one Order of your choice can be set to affect this unit until the start of your next Command phase, on top of any other Orders an Officer model issues to it this turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "ruleId": "ab_qdcvrmrc",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:melta mine",
+        "name": "Melta Mine",
+        "text": "Once per battle, at the start of any phase, you can pick one enemy unit within 3\" of the equipped model and roll one D6 for it: on a 2+ it suffers D3 mortal wounds, while a Vehicle unit suffers 2D3 mortal wounds instead.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "battlegear": "Melta mine",
+        "ruleId": "ab_prrdwgbk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:melta mine:movement",
+        "name": "Melta Mine",
+        "text": "Once per battle, at the start of any phase, you can pick one enemy unit within 3\" of the equipped model and roll one D6 for it: on a 2+ it suffers D3 mortal wounds, while a Vehicle unit suffers 2D3 mortal wounds instead.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "battlegear": "Melta mine",
+        "ruleId": "ab_prrdwgbk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:melta mine:shooting",
+        "name": "Melta Mine",
+        "text": "Once per battle, at the start of any phase, you can pick one enemy unit within 3\" of the equipped model and roll one D6 for it: on a 2+ it suffers D3 mortal wounds, while a Vehicle unit suffers 2D3 mortal wounds instead.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "battlegear": "Melta mine",
+        "ruleId": "ab_prrdwgbk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:melta mine:charge",
+        "name": "Melta Mine",
+        "text": "Once per battle, at the start of any phase, you can pick one enemy unit within 3\" of the equipped model and roll one D6 for it: on a 2+ it suffers D3 mortal wounds, while a Vehicle unit suffers 2D3 mortal wounds instead.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "battlegear": "Melta mine",
+        "ruleId": "ab_prrdwgbk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kasrkin:melta mine:fight",
+        "name": "Melta Mine",
+        "text": "Once per battle, at the start of any phase, you can pick one enemy unit within 3\" of the equipped model and roll one D6 for it: on a 2+ it suffers D3 mortal wounds, while a Vehicle unit suffers 2D3 mortal wounds instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Kasrkin",
+        "battlegear": "Melta mine",
+        "ruleId": "ab_prrdwgbk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "krieg combat engineers": [
+      {
+        "id": "unit:krieg combat engineers:grenadiers:standing",
+        "name": "Grenadiers",
+        "text": "Once per turn, you can use the Grenade Stratagem on this unit for 0CP.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Krieg Combat Engineers",
+        "ruleId": "ab_wjd2xmtb",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:krieg combat engineers:remote mine",
+        "name": "Remote Mine",
+        "text": "Once per battle, as your Shooting phase begins, the bearer can set off its remote mine: pick a visible enemy unit within 9\" of it and roll one D6. On a 3+ that unit suffers D3 mortal wounds (2D3 if it is a Vehicle or Fortifications unit). Keep a Remote Mine token by the unit until the mine is spent.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Krieg Combat Engineers",
+        "battlegear": "Remote mine",
+        "ruleId": "ab_nwfwznwk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "krieg heavy weapons squad": [
+      {
+        "id": "unit:krieg heavy weapons squad:final duty:standing",
+        "name": "Final Duty",
+        "text": "While the Fire Coordinator model is on the battlefield, whenever a Heavy Weapons Gunner model is destroyed, roll one D6: on a 3+, it stays in play long enough to shoot once the unit of the attacking model has finished its attacks, and is removed from play after that.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Krieg Heavy Weapons Squad",
+        "ruleId": "ab_9jdjpbjd"
+      }
+    ],
+    "leman russ battle tank": [
+      {
+        "id": "unit:leman russ battle tank:armoured spearhead:standing",
+        "name": "Armoured Spearhead",
+        "text": "This model's attacks can re-roll every Hit roll of 1; if the enemy unit they target is within range of an objective marker that is not under your control, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Leman Russ Battle Tank",
+        "ruleId": "ab_4thwsj53"
+      },
+      {
+        "id": "unit:leman russ battle tank:armoured spearhead:standing:fight",
+        "name": "Armoured Spearhead",
+        "text": "This model's attacks can re-roll every Hit roll of 1; if the enemy unit they target is within range of an objective marker that is not under your control, they can re-roll the Hit roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Leman Russ Battle Tank",
+        "ruleId": "ab_4thwsj53"
+      }
+    ],
+    "leman russ commander": [
+      {
+        "id": "unit:leman russ commander:death befitting an officer",
+        "name": "Death Befitting An Officer",
+        "text": "If this unit is destroyed in your opponent's Shooting phase, roll one D6 before its Deadly Demise roll:\n• On a 2+, it stays on the battlefield. Once the attacking unit has shot, this unit may shoot as normal, at that enemy unit only. Its Deadly Demise roll is resolved, and it is removed, once it has shot or the phase ends, whichever is sooner.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leman Russ Commander",
+        "ruleId": "ab_yxzntf9s"
+      }
+    ],
+    "leman russ demolisher": [
+      {
+        "id": "unit:leman russ demolisher:line breaker:standing",
+        "name": "Line-breaker",
+        "text": "This model's demolisher battle cannon can target enemy units within Engagement Range of it, as long as no other friendly unit is also within Engagement Range of that enemy unit. On top of that, this model's ranged attacks carry no Hit roll penalty for being made while it is within Engagement Range of one or more enemy units.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Leman Russ Demolisher",
+        "ruleId": "ab_89jp6sqg"
+      }
+    ],
+    "leman russ eradicator": [
+      {
+        "id": "unit:leman russ eradicator:urban warfare:defence",
+        "name": "Urban Warfare",
+        "text": "A ranged attack against this model has its Damage characteristic reduced by 1 if the model gets the Benefit of Cover against it.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leman Russ Eradicator",
+        "ruleId": "ab_d447xtnz"
+      }
+    ],
+    "leman russ executioner": [
+      {
+        "id": "unit:leman russ executioner:gung ho executioners:standing",
+        "name": "Gung-ho Executioners",
+        "text": "Attacks this model makes with its executioner plasma cannon against a unit that is Below Half-strength get +1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Leman Russ Executioner",
+        "ruleId": "ab_8hj86dtw"
+      },
+      {
+        "id": "unit:leman russ executioner:gung ho executioners:standing:fight",
+        "name": "Gung-ho Executioners",
+        "text": "Attacks this model makes with its executioner plasma cannon against a unit that is Below Half-strength get +1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Leman Russ Executioner",
+        "ruleId": "ab_8hj86dtw"
+      }
+    ],
+    "leman russ exterminator": [
+      {
+        "id": "unit:leman russ exterminator:withering hail",
+        "name": "Withering Hail",
+        "text": "After this model shoots in your Shooting phase, choose one enemy unit its exterminator autocannon hit. For the rest of that phase, whenever a friendly Astra Militarum unit makes an attack targeting the chosen unit, improve its Armour Penetration by 1. No enemy unit can be chosen for this ability more than once per phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Leman Russ Exterminator",
+        "ruleId": "ab_y626c2w4"
+      }
+    ],
+    "leman russ punisher": [
+      {
+        "id": "unit:leman russ punisher:mow down the enemy:standing",
+        "name": "Mow Down the Enemy",
+        "text": "Whenever this model makes an attack with its punisher gatling cannon targeting an enemy unit (excluding Monsters and Vehicles), that attack has [DEVASTATING WOUNDS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Leman Russ Punisher",
+        "ruleId": "ab_37mq28vk"
+      }
+    ],
+    "leman russ vanquisher": [
+      {
+        "id": "unit:leman russ vanquisher:tank killer",
+        "name": "Tank-killer",
+        "text": "Each time this model makes a ranged attack with its vanquisher battle cannon targeting a Monster or Vehicle unit, you can re-roll its Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Leman Russ Vanquisher",
+        "ruleId": "ab_gxt3x3v7"
+      }
+    ],
+    "lord marshal dreir": [
+      {
+        "id": "unit:lord marshal dreir:tough to kill:standing",
+        "name": "Tough to Kill",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield with D3 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lord Marshal Dreir",
+        "ruleId": "ab_btb3cyt3"
+      },
+      {
+        "id": "unit:lord marshal dreir:tough to kill:standing:fight",
+        "name": "Tough to Kill",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield with D3 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lord Marshal Dreir",
+        "ruleId": "ab_btb3cyt3"
+      },
+      {
+        "id": "unit:lord marshal dreir:leading the charge:standing",
+        "name": "Leading the Charge",
+        "text": "After a Charge move by this model's unit, the melee weapons of its models have [DEVASTATING WOUNDS] for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord Marshal Dreir",
+        "ruleId": "ab_7vrsm295"
+      },
+      {
+        "id": "unit:lord marshal dreir:leading the charge:standing:fight",
+        "name": "Leading the Charge",
+        "text": "After a Charge move by this model's unit, the melee weapons of its models have [DEVASTATING WOUNDS] for the rest of the turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord Marshal Dreir",
+        "ruleId": "ab_7vrsm295"
+      }
+    ],
+    "lord solar leontus": [
+      {
+        "id": "unit:lord solar leontus:the collegiate astrolex",
+        "name": "The Collegiate Astrolex",
+        "text": "Once both players have deployed their armies, you can redeploy up to three Astra Militarum units from your army, and any of them may go into Strategic Reserves as you do, even if the usual limit on units there has already been reached.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lord Solar Leontus",
+        "ruleId": "ab_q7btnt36"
+      },
+      {
+        "id": "unit:lord solar leontus:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord Solar Leontus",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:lord solar leontus:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord Solar Leontus",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:lord solar leontus:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord Solar Leontus",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:lord solar leontus:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord Solar Leontus",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:lord solar leontus:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lord Solar Leontus",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "macharius": [
+      {
+        "id": "unit:macharius:battlefield control",
+        "name": "Battlefield Control",
+        "text": "While this model is within range of an objective marker you control, you can re-roll a Hit roll of 1 each time it makes a ranged attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Macharius",
+        "ruleId": "ab_c7hh4cwv"
+      }
+    ],
+    "macharius omega": [
+      {
+        "id": "unit:macharius omega:overwhelming short range firepower:standing",
+        "name": "Overwhelming Short-range Firepower",
+        "text": "This model's attacks against the closest eligible enemy unit can re-roll every Hit roll of 1 and every Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Macharius Omega",
+        "ruleId": "ab_kqxfns8j"
+      },
+      {
+        "id": "unit:macharius omega:overwhelming short range firepower:standing:fight",
+        "name": "Overwhelming Short-range Firepower",
+        "text": "This model's attacks against the closest eligible enemy unit can re-roll every Hit roll of 1 and every Wound roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Macharius Omega",
+        "ruleId": "ab_kqxfns8j"
+      }
+    ],
+    "macharius vanquisher": [
+      {
+        "id": "unit:macharius vanquisher:tank hunter",
+        "name": "Tank Hunter",
+        "text": "Against a MONSTER or VEHICLE unit, this model can re-roll the Hit roll for ranged attacks it makes with a Macharius twin vanquisher cannon.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Macharius Vanquisher",
+        "ruleId": "ab_gs474bpk"
+      }
+    ],
+    "macharius vulcan": [
+      {
+        "id": "unit:macharius vulcan:armoured aggressor:standing",
+        "name": "Armoured Aggressor",
+        "text": "Being within Engagement Range of one or more enemy units gives this model's ranged attacks no penalty to their Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Macharius Vulcan",
+        "ruleId": "ab_pmpdk9b5"
+      }
+    ],
+    "malcador": [
+      {
+        "id": "unit:malcador:rugged reliability:defence",
+        "name": "Rugged Reliability",
+        "text": "Worsen by 1 the Armour Penetration characteristic of each ranged attack that targets this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Malcador",
+        "ruleId": "ab_xnmrgvgz"
+      }
+    ],
+    "malcador annihilator": [
+      {
+        "id": "unit:malcador annihilator:battlefield dominance:standing",
+        "name": "Battlefield Dominance",
+        "text": "Against an enemy unit within half range, this model's ranged weapons have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Malcador Annihilator",
+        "ruleId": "ab_p2vr4pvg"
+      }
+    ],
+    "malcador defender": [
+      {
+        "id": "unit:malcador defender:armoured defender:standing",
+        "name": "Armoured Defender",
+        "text": "If this model is targeted with the Fire Overwatch Stratagem, a hit is scored on an unmodified Hit roll of 5+ while that Stratagem is resolved.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Malcador Defender",
+        "ruleId": "ab_rkxvqzk3"
+      },
+      {
+        "id": "unit:malcador defender:armoured defender:standing:charge",
+        "name": "Armoured Defender",
+        "text": "If this model is targeted with the Fire Overwatch Stratagem, a hit is scored on an unmodified Hit roll of 5+ while that Stratagem is resolved.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Malcador Defender",
+        "ruleId": "ab_rkxvqzk3"
+      }
+    ],
+    "malcador infernus": [
+      {
+        "id": "unit:malcador infernus:explosive death:standing",
+        "name": "Explosive Death",
+        "text": "When this model is destroyed, one D6 is rolled for it: on a 3+, it stays in play, and once every attack from the attacking model's unit is done, it may shoot as if it were your Shooting phase, with its inferno gun only and counting as having all its wounds, before it is removed from play.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Malcador Infernus",
+        "ruleId": "ab_q6psjzcs"
+      },
+      {
+        "id": "unit:malcador infernus:explosive death:standing:fight",
+        "name": "Explosive Death",
+        "text": "When this model is destroyed, one D6 is rolled for it: on a 3+, it stays in play, and once every attack from the attacking model's unit is done, it may shoot as if it were your Shooting phase, with its inferno gun only and counting as having all its wounds, before it is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Malcador Infernus",
+        "ruleId": "ab_q6psjzcs"
+      }
+    ],
+    "manticore": [
+      {
+        "id": "unit:manticore:furious barrage",
+        "name": "Furious Barrage",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit (excluding Monsters and Vehicles) that the storm eagle rockets of this model hit with one or more of those shots: that unit is staggered until the start of your next Shooting phase. While staggered, a unit has 1 subtracted from the Objective Control characteristic of its models (to a minimum of 1).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Manticore",
+        "ruleId": "ab_hk48m4c2"
+      }
+    ],
+    "manticore platform": [
+      {
+        "id": "unit:manticore platform:reinforced cover:standing",
+        "name": "Reinforced Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Manticore Platform",
+        "ruleId": "ab_xhcxvyyx"
+      },
+      {
+        "id": "unit:manticore platform:furious barrage:standing",
+        "name": "Furious Barrage",
+        "text": "Each time this model makes an attack with its storm eagle rockets targeting an enemy unit with five or more models in it, you can re-roll its Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Manticore Platform",
+        "ruleId": "ab_hfz8rxsk"
+      }
+    ],
+    "marauder bomber": [
+      {
+        "id": "unit:marauder bomber:heavy bombs",
+        "name": "Heavy Bombs",
+        "text": "Whenever the equipped model ends a Normal move, one enemy unit it passed over during that move can be picked; if so, roll nine D6, with 1 added to each result when that unit is a MONSTER or VEHICLE, and every 5+ costs that unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Marauder Bomber",
+        "battlegear": "Heavy Bombs",
+        "ruleId": "ab_cf2jmch6"
+      },
+      {
+        "id": "unit:marauder bomber:inferno bombs",
+        "name": "Inferno Bombs",
+        "text": "Whenever the equipped model ends a Normal move, one enemy unit it passed over during that move can be picked; if so, roll nine D6, with 1 added to each result when that unit is not a MONSTER or VEHICLE, and every 5+ costs that unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Marauder Bomber",
+        "battlegear": "Inferno Bombs",
+        "ruleId": "ab_gw4z5tvt"
+      }
+    ],
+    "marauder destroyer": [
+      {
+        "id": "unit:marauder destroyer:bomb drop",
+        "name": "Bomb Drop",
+        "text": "Whenever this model ends a Normal move, one enemy unit it passed over during that move can be picked; if so, roll six D6, and every 3+ costs that unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Marauder Destroyer",
+        "ruleId": "ab_ybvmzgby"
+      }
+    ],
+    "medusa carriage battery": [
+      {
+        "id": "unit:medusa carriage battery:siege bombardment",
+        "name": "Siege Bombardment",
+        "text": "Once this unit's shooting in your Shooting phase is done, one enemy unit that one or more of its shots hit must take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Medusa Carriage Battery",
+        "ruleId": "ab_9bpxkvq2"
+      }
+    ],
+    "militarum tempestus command squad": [
+      {
+        "id": "unit:militarum tempestus command squad:tempestor prime:standing",
+        "name": "Tempestor Prime",
+        "text": "While a Tempestor Prime is in this unit, ranged weapons equipped by models in it gain the [SUSTAINED HITS 1] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Militarum Tempestus Command Squad",
+        "ruleId": "ab_tmz7c85r"
+      },
+      {
+        "id": "unit:militarum tempestus command squad:medi pack",
+        "name": "Medi-pack",
+        "text": "As your Command phase starts, if the equipped model's unit is below its Starting Strength, up to D3 destroyed Tempestus Scions models may return to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Militarum Tempestus Command Squad",
+        "battlegear": "Medi-pack",
+        "ruleId": "ab_n3ybt6x9"
+      }
+    ],
+    "ministorum priest": [
+      {
+        "id": "unit:ministorum priest:holy piety",
+        "name": "Holy Piety",
+        "text": "For each melee attack this model makes, you can re-roll the Hit roll unless its unit is Battle-shocked.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ministorum Priest",
+        "ruleId": "ab_y68hdkwx"
+      },
+      {
+        "id": "unit:ministorum priest:war hymns:standing",
+        "name": "War Hymns",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [SUSTAINED HITS 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ministorum Priest",
+        "ruleId": "ab_wjdsc834"
+      }
+    ],
+    "minotaur": [
+      {
+        "id": "unit:minotaur:armoured frontis:defence",
+        "name": "Armoured Frontis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Minotaur",
+        "ruleId": "ab_9qq3zd5n"
+      },
+      {
+        "id": "unit:minotaur:armoured frontis:defence:fight",
+        "name": "Armoured Frontis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Minotaur",
+        "ruleId": "ab_9qq3zd5n"
+      }
+    ],
+    "mukaali riders": [
+      {
+        "id": "unit:mukaali riders:desert riders",
+        "name": "Desert Riders",
+        "text": "You can ignore any or all modifiers to the Move characteristic of this unit and to the Advance rolls and Charge rolls made for it. Having Fell Back in a turn also does not stop this unit from being eligible to shoot and declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mukaali Riders",
+        "ruleId": "ab_msrwn5gr"
+      }
+    ],
+    "munitorum servitors": [
+      {
+        "id": "unit:munitorum servitors:mindlock:standing",
+        "name": "Mindlock",
+        "text": "While a friendly Tech-Priest Enginseer model is leading this unit, the ranged and melee weapons of this unit's Munitorum Servitor models have their Ballistic Skill and Weapon Skill characteristics improved by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Munitorum Servitors",
+        "ruleId": "ab_mcw33cvz"
+      }
+    ],
+    "nork deddog": [
+      {
+        "id": "unit:nork deddog:thunderous head butt",
+        "name": "Thunderous Head-butt",
+        "text": "Whenever this model's unit is selected to fight, one enemy unit within Engagement Range of this model can be picked and one D6 rolled: a 2-5 means that unit suffers D3 mortal wounds, and a 6 means it suffers D3+3 mortal wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nork Deddog",
+        "ruleId": "ab_dvyk8sz9"
+      }
+    ],
+    "ogryn squad": [
+      {
+        "id": "unit:ogryn squad:point blank barrage:standing",
+        "name": "Point-blank Barrage",
+        "text": "Whenever a model in this unit attacks the closest eligible target with a ranged weapon, improve that attack's Armour Penetration characteristic by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ogryn Squad",
+        "ruleId": "ab_574k4p35"
+      }
+    ],
+    "praetor": [
+      {
+        "id": "unit:praetor:targeting coordinates:standing",
+        "name": "Targeting Coordinates",
+        "text": "While an Order is in effect on this model, its Praetor launcher's attacks carry no Hit roll penalty for their target not being visible to it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Praetor",
+        "ruleId": "ab_f52bdmny"
+      },
+      {
+        "id": "unit:praetor:targeting coordinates:standing:fight",
+        "name": "Targeting Coordinates",
+        "text": "While an Order is in effect on this model, its Praetor launcher's attacks carry no Hit roll penalty for their target not being visible to it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Praetor",
+        "ruleId": "ab_f52bdmny"
+      }
+    ],
+    "primaris psyker": [
+      {
+        "id": "unit:primaris psyker:psychic barrier psychic",
+        "name": "Psychic Barrier (Psychic)",
+        "text": "At the start of your opponent’s Shooting phase, one D6 can be rolled: a 1 means the unit of this PSYKER suffers D3 mortal wounds, and a 2+ means models in this PSYKER’s unit have a 4+ invulnerable save until the end of that phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Primaris Psyker",
+        "ruleId": "ab_7sp7z5qf"
+      },
+      {
+        "id": "unit:primaris psyker:malign wardings psychic:standing",
+        "name": "Malign Wardings(Psychic)",
+        "text": "While this model leads a unit, models in that unit gain the Feel No Pain 4+ ability against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Primaris Psyker",
+        "ruleId": "ab_45hjxxx2"
+      }
+    ],
+    "provisionally prepared": [
+      {
+        "id": "unit:provisionally prepared:a hearty pick me up:standing",
+        "name": "A Hearty 'Pick Me Up'",
+        "text": "While this model leads a unit, as many as D3 destroyed models can come back to that unit in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Provisionally Prepared",
+        "ruleId": "ab_23r33pns"
+      },
+      {
+        "id": "unit:provisionally prepared:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Provisionally Prepared",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "rapier laser destroyer battery": [
+      {
+        "id": "unit:rapier laser destroyer battery:powerful volley:standing",
+        "name": "Powerful Volley",
+        "text": "If it Remained Stationary this turn, while this unit is affected by an Order, Heavy weapons equipped by models in it have the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rapier Laser Destroyer Battery",
+        "ruleId": "ab_jxnmthkv"
+      },
+      {
+        "id": "unit:rapier laser destroyer battery:powerful volley:standing:fight",
+        "name": "Powerful Volley",
+        "text": "If it Remained Stationary this turn, while this unit is affected by an Order, Heavy weapons equipped by models in it have the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Rapier Laser Destroyer Battery",
+        "ruleId": "ab_jxnmthkv"
+      }
+    ],
+    "ratlings": [
+      {
+        "id": "unit:ratlings:shoot sharp and scarper",
+        "name": "Shoot Sharp and Scarper",
+        "text": "Once this unit has shot in your Shooting phase, it can make a Normal move as though it were your Movement phase, so long as no enemy unit is within its Engagement Range. Doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ratlings",
+        "ruleId": "ab_yjz75z98"
+      },
+      {
+        "id": "unit:ratlings:ratling battlemutt",
+        "name": "Ratling Battlemutt",
+        "text": "Once per battle, when this unit is picked to shoot, you can use this ability for it. Until that phase ends, the ranged weapons of models in this unit have the [LETHAL HITS] ability. (Put a Ratling Battlemutt token beside the unit, and take it away once the ability is used.)",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ratlings",
+        "battlegear": "Ratling Battlemutt",
+        "ruleId": "ab_tq46xzzm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:ratlings:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ratlings",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "regimental attach s": [
+      {
+        "id": "unit:regimental attach s:aeronautica commander",
+        "name": "Aeronautica Commander",
+        "text": "When your Shooting phase starts, choose one enemy unit that this unit's Officer of the Fleet model can see within 30\". Until that phase ends, ranged attacks made by friendly Astra Militarum Aircraft units have +1 to their Hit rolls against that unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Regimental Attachés",
+        "ruleId": "ab_kp9bcd9s"
+      },
+      {
+        "id": "unit:regimental attach s:divination psychic",
+        "name": "Divination (Psychic)",
+        "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from this unit's Astropath model.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Regimental Attachés",
+        "ruleId": "ab_2fvgz465"
+      },
+      {
+        "id": "unit:regimental attach s:artillery commander",
+        "name": "Artillery Commander",
+        "text": "At the start of your Shooting phase, pick one enemy unit that is visible to this unit's Master of Ordnance model and within 30\" of it, and that this ability has not picked already this phase. Until the end of the phase, Blast weapons carried by friendly ASTRA MILITARUM ARTILLERY models have [SUSTAINED HITS 1] against that unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Regimental Attachés",
+        "ruleId": "ab_83nxsmrw"
+      }
+    ],
+    "rein and raus": [
+      {
+        "id": "unit:rein and raus:shoot sharp and scarper",
+        "name": "Shoot Sharp and Scarper",
+        "text": "Once this unit has shot in your Shooting phase, it can make a Normal move, so long as no enemy unit is within its Engagement Range. Doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rein and Raus",
+        "ruleId": "ab_gq3sqmrr"
+      },
+      {
+        "id": "unit:rein and raus:the ratling twins:standing",
+        "name": "The Ratling Twins",
+        "text": "While 2 models are in this unit, whenever a model in it makes a ranged attack you can re-roll the Hit roll and the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rein and Raus",
+        "ruleId": "ab_z4jjyyn4"
+      },
+      {
+        "id": "unit:rein and raus:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Rein and Raus",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:rein and raus:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Rein and Raus",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "rogal dorn battle tank": [
+      {
+        "id": "unit:rogal dorn battle tank:ablative plating:defence",
+        "name": "Ablative Plating",
+        "text": "When an attack is allocated to this model, you can change that attack's Damage characteristic to 0; this ability can be used once per battle.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Rogal Dorn Battle Tank",
+        "ruleId": "ab_sghknnvf",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:rogal dorn battle tank:ablative plating:defence:fight",
+        "name": "Ablative Plating",
+        "text": "When an attack is allocated to this model, you can change that attack's Damage characteristic to 0; this ability can be used once per battle.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Rogal Dorn Battle Tank",
+        "ruleId": "ab_sghknnvf",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "rogal dorn commander": [
+      {
+        "id": "unit:rogal dorn commander:called shots",
+        "name": "Called Shots",
+        "text": "Each time this model is selected to shoot, one Hit roll, one Wound roll and one Damage roll made for its attacks are yours to re-roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rogal Dorn Commander",
+        "ruleId": "ab_btgkykm3"
+      }
+    ],
+    "sabre weapons battery": [
+      {
+        "id": "unit:sabre weapons battery:sentinel directives:standing",
+        "name": "Sentinel Directives",
+        "text": "When this unit is the target of the Fire Overwatch Stratagem, unmodified Hit rolls of 5+ score hits while resolving it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sabre Weapons Battery",
+        "ruleId": "ab_pjp85s58"
+      },
+      {
+        "id": "unit:sabre weapons battery:sentinel directives:standing:charge",
+        "name": "Sentinel Directives",
+        "text": "When this unit is the target of the Fire Overwatch Stratagem, unmodified Hit rolls of 5+ score hits while resolving it.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sabre Weapons Battery",
+        "ruleId": "ab_pjp85s58"
+      },
+      {
+        "id": "unit:sabre weapons battery:defence searchlight",
+        "name": "Defence Searchlight",
+        "text": "At the start of your Shooting phase, one enemy unit that is visible to the equipped model and within 24\" of it can be picked: until the end of the phase, it cannot have the Benefit of Cover.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Sabre Weapons Battery",
+        "battlegear": "Defence Searchlight",
+        "ruleId": "ab_hc42ckj6"
+      }
+    ],
+    "salamander command vehicle": [
+      {
+        "id": "unit:salamander command vehicle:auspex surveyor",
+        "name": "Auspex Surveyor",
+        "text": "Each time this model has shot, one enemy unit that one or more of its shots hit can be picked: it cannot have the Benefit of Cover until the end of that phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Salamander Command Vehicle",
+        "ruleId": "ab_4q3k67yd"
+      }
+    ],
+    "scout sentinels": [
+      {
+        "id": "unit:scout sentinels:daring recon",
+        "name": "Daring Recon",
+        "text": "When your Shooting phase starts, choose one enemy unit that this unit can see within 18\". Until that phase ends, attacks made by friendly Astra Militarum units can re-roll every Hit roll of 1 against that unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Scout Sentinels",
+        "ruleId": "ab_4d8msbsh"
+      }
+    ],
+    "sentinel powerlifter": [
+      {
+        "id": "unit:sentinel powerlifter:powerlifter charge",
+        "name": "Powerlifter Charge",
+        "text": "Each time this model ends a Charge move, one enemy unit within Engagement Range of it is picked and one D6 rolled: a 2-5 means that enemy unit suffers D3 mortal wounds, and a 6 means it suffers 3 mortal wounds.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sentinel Powerlifter",
+        "ruleId": "ab_35vpd56g"
+      }
+    ],
+    "sergeant harker": [
+      {
+        "id": "unit:sergeant harker:harker s hellraisers:defence",
+        "name": "Harker’s Hellraisers",
+        "text": "While this model leads a unit, each time a ranged attack targets that unit, subtract 1 from the Hit roll if the attacking model is more than 12\" away.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sergeant Harker",
+        "ruleId": "ab_9rdb23gq"
+      },
+      {
+        "id": "unit:sergeant harker:payback time",
+        "name": "Payback Time",
+        "text": "Once per battle, when this model is selected to shoot, this ability can be used: until the end of the phase, its Payback has an Attacks characteristic of 6 and [SUSTAINED HITS 3] in place of [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sergeant Harker",
+        "ruleId": "ab_88pv4ndr",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "shadowsword": [
+      {
+        "id": "unit:shadowsword:titan killer:standing",
+        "name": "Titan-killer",
+        "text": "Whenever this model makes a ranged attack with its volcano cannon targeting a Monster or Vehicle unit, that attack has [DEVASTATING WOUNDS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shadowsword",
+        "ruleId": "ab_zc88m2cb"
+      }
+    ],
+    "sly marbo": [
+      {
+        "id": "unit:sly marbo:like fighting a shadow",
+        "name": "Like Fighting a Shadow",
+        "text": "Once this model has shot in your Shooting phase, it can make a Normal move, so long as no enemy unit is within its Engagement Range. Doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sly Marbo",
+        "ruleId": "ab_yf73xyx5"
+      },
+      {
+        "id": "unit:sly marbo:one man army",
+        "name": "One-man Army",
+        "text": "Once per turn, when a friendly Regiment unit within 3\" of this model is the target of a ranged attack made by an enemy unit during your opponent's Shooting phase, this model can shoot once that enemy unit has shot, as though it were your Shooting phase, at that enemy unit alone and provided it is an eligible target.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sly Marbo",
+        "ruleId": "ab_q3qqzsk2",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sly marbo:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sly Marbo",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:sly marbo:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sly Marbo",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "storm chimera": [
+      {
+        "id": "unit:storm chimera:mobile command vehicle:standing",
+        "name": "Mobile Command Vehicle",
+        "text": "During your Command phase, one Officer model riding in this Transport can issue Orders even while off the battlefield; distances are then measured from this Transport and to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Storm Chimera",
+        "ruleId": "ab_3j33kxd8"
+      }
+    ],
+    "stormblade": [
+      {
+        "id": "unit:stormblade:close range devastation",
+        "name": "Close-range Devastation",
+        "text": "Each time this model makes a ranged attack with its Stormblade plasma blastgun targeting a unit within half range, you can re-roll its Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormblade",
+        "ruleId": "ab_vnw3y2gq"
+      }
+    ],
+    "stormlord": [
+      {
+        "id": "unit:stormlord:mount up",
+        "name": "Mount Up!",
+        "text": "If this Transport is empty when your opponent's Movement phase ends, one friendly Astra Militarum Infantry unit (not an Artillery unit) wholly within 6\" of it can embark within it, provided no enemy unit is within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Stormlord",
+        "ruleId": "ab_5389kbp4"
+      }
+    ],
+    "stormsword": [
+      {
+        "id": "unit:stormsword:concussive wave",
+        "name": "Concussive Wave",
+        "text": "In your Shooting phase, as soon as you choose a target for the Stormsword siege cannon of this model, roll one D6 each for the target unit and the other units within 3\" of it: on a 5+, a concussive wave strikes the unit rolled for. When this model has finished making its attacks against the target unit this phase, every unit a concussive wave struck suffers D3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormsword",
+        "ruleId": "ab_yhnzjphf"
+      }
+    ],
+    "stygies destroyer tank hunter": [
+      {
+        "id": "unit:stygies destroyer tank hunter:tank hunter:standing",
+        "name": "Tank Hunter",
+        "text": "Add 1 to the Wound roll each time this model makes a ranged attack targeting a Vehicle unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stygies Destroyer Tank Hunter",
+        "ruleId": "ab_nj466ddd"
+      }
+    ],
+    "tarantula battery": [
+      {
+        "id": "unit:tarantula battery:sentry programming",
+        "name": "Sentry Programming",
+        "text": "The Fire Overwatch Stratagem can target this unit for 0CP, even if it has already been used on another unit this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tarantula Battery",
+        "ruleId": "ab_dw29yy4r"
+      }
+    ],
+    "tauros assault vehicle": [
+      {
+        "id": "unit:tauros assault vehicle:turbo boost:standing",
+        "name": "Turbo-boost",
+        "text": "Whenever this model Advances, no Advance roll is made for it; instead, its Move characteristic is raised by 6\" until the end of the phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tauros Assault Vehicle",
+        "ruleId": "ab_xr68fkb3"
+      }
+    ],
+    "tauros venator": [
+      {
+        "id": "unit:tauros venator:mobile hunter killer:standing",
+        "name": "Mobile Hunter-killer",
+        "text": "Each time this model makes an attack targeting a Monster or Vehicle unit, you can re-roll its Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tauros Venator",
+        "ruleId": "ab_x7gyvf45"
+      },
+      {
+        "id": "unit:tauros venator:mobile hunter killer:standing:fight",
+        "name": "Mobile Hunter-killer",
+        "text": "Each time this model makes an attack targeting a Monster or Vehicle unit, you can re-roll its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tauros Venator",
+        "ruleId": "ab_x7gyvf45"
+      }
+    ],
+    "taurox": [
+      {
+        "id": "unit:taurox:rapid deployment",
+        "name": "Rapid Deployment",
+        "text": "Even after this Transport has Advanced, units may disembark from it; each unit that does so has made a Normal move that phase and cannot declare a charge that turn, but can act as usual otherwise.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Taurox",
+        "ruleId": "ab_z35d7kqw"
+      }
+    ],
+    "taurox prime": [
+      {
+        "id": "unit:taurox prime:transport support",
+        "name": "Transport Support",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit that one or more of its shots hit. Until the end of the phase, whenever a friendly unit that disembarked from this Transport in this turn makes an attack targeting that unit, you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Taurox Prime",
+        "ruleId": "ab_fxcb8wyd"
+      }
+    ],
+    "tech priest enginseer": [
+      {
+        "id": "unit:tech priest enginseer:omnissiah s blessing",
+        "name": "Omnissiah’s Blessing",
+        "text": "In your Command phase, pick one friendly Astra Militarum Vehicle model that sits within 3\" of this model: that model has a 4+ invulnerable save until your next Command phase starts, and it gets back up to D3 lost wounds. Each model can be picked for this only once per turn.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tech-Priest Enginseer",
+        "ruleId": "ab_hjtn9khg"
+      }
+    ],
+    "tempestus aquilons": [
+      {
+        "id": "unit:tempestus aquilons:precision drop",
+        "name": "Precision Drop",
+        "text": "Set up on the battlefield in your Movement phase through the Deep Strike ability, this unit can make a precision drop: when it does, it may be placed at any point on the battlefield more than 6\" horizontally away from all enemy units, and it is then not eligible to declare a charge until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tempestus Aquilons",
+        "ruleId": "ab_8x4pgnxm"
+      },
+      {
+        "id": "unit:tempestus aquilons:servo sentry",
+        "name": "Servo-sentry",
+        "text": "Once this unit has been set up on the battlefield through the Deep Strike ability, its Tempestor Aquilon can then shoot its sentry weapon (its sentry grenade launcher, sentry hot-shot volley gun or sentry flamer).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tempestus Aquilons",
+        "ruleId": "ab_7hymbtbj"
+      }
+    ],
+    "tempestus scions": [
+      {
+        "id": "unit:tempestus scions:storm troopers:standing",
+        "name": "Storm Troopers",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tempestus Scions",
+        "ruleId": "ab_nw8cm42j"
+      },
+      {
+        "id": "unit:tempestus scions:storm troopers:standing:fight",
+        "name": "Storm Troopers",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Tempestus Scions",
+        "ruleId": "ab_nw8cm42j"
+      }
+    ],
+    "trojan support vehicle": [
+      {
+        "id": "unit:trojan support vehicle:support vehicle",
+        "name": "Support Vehicle",
+        "text": "In your Command phase, you can pick one friendly ASTRA MILITARUM VEHICLE model within 3\" of this model to tend: it regains up to D3 lost wounds, and until your next Command phase starts, it can re-roll every Hit roll of 1 whenever it makes an attack. A VEHICLE model tended this way cannot also receive a REGIMENTAL ENGINSEER's Omnissiah's Blessing that turn, and no model can be tended more than once per Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Trojan Support Vehicle",
+        "ruleId": "ab_4x57vnym"
+      }
+    ],
+    "ursula creed": [
+      {
+        "id": "unit:ursula creed:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ursula Creed",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ursula creed:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ursula Creed",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ursula creed:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ursula Creed",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ursula creed:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ursula Creed",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:ursula creed:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ursula Creed",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "valdor": [
+      {
+        "id": "unit:valdor:power overload:standing",
+        "name": "Power Overload",
+        "text": "Each time this model makes an attack targeting a MONSTER or VEHICLE unit, you can re-roll its Damage roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Valdor",
+        "ruleId": "ab_yjs2x2bw"
+      },
+      {
+        "id": "unit:valdor:power overload:standing:fight",
+        "name": "Power Overload",
+        "text": "Each time this model makes an attack targeting a MONSTER or VEHICLE unit, you can re-roll its Damage roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Valdor",
+        "ruleId": "ab_yjs2x2bw"
+      }
+    ],
+    "valkyrie": [
+      {
+        "id": "unit:valkyrie:airborne insertion:standing",
+        "name": "Airborne Insertion",
+        "text": "Units embarked within this Transport can leave it at the end of your opponent's Movement phase.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Valkyrie",
+        "ruleId": "ab_7hwmxffb"
+      }
+    ],
+    "valkyrie sky talon": [
+      {
+        "id": "unit:valkyrie sky talon:fire support",
+        "name": "Fire Support",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. For the rest of the phase, whenever a friendly unit that disembarked from this TRANSPORT during this turn makes an attack targeting that unit, it can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Valkyrie Sky Talon",
+        "ruleId": "ab_vvmdsxc9"
+      }
+    ],
+    "vendetta gunship": [
+      {
+        "id": "unit:vendetta gunship:anti armour gunship",
+        "name": "Anti-armour Gunship",
+        "text": "Each time this model makes a ranged attack that is allocated to a Vehicle or Monster model, a Damage roll of 1 for that attack can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vendetta Gunship",
+        "ruleId": "ab_p6vyrmbb"
+      }
+    ],
+    "voss pattern lightning": [
+      {
+        "id": "unit:voss pattern lightning:agile dogfighter:defence",
+        "name": "Agile Dogfighter",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Voss-Pattern Lightning",
+        "ruleId": "ab_b8cf5kz4"
+      },
+      {
+        "id": "unit:voss pattern lightning:agile dogfighter:defence:fight",
+        "name": "Agile Dogfighter",
+        "text": "Subtract 1 from the Hit roll of every attack aimed at this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Voss-Pattern Lightning",
+        "ruleId": "ab_b8cf5kz4"
+      }
+    ],
+    "vulture gunship": [
+      {
+        "id": "unit:vulture gunship:gunship barrage",
+        "name": "Gunship Barrage",
+        "text": "After this model shoots in your Shooting phase, one enemy unit that one or more of its attacks struck takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vulture Gunship",
+        "ruleId": "ab_hbc47fzh"
+      }
+    ],
+    "wyvern": [
+      {
+        "id": "unit:wyvern:suppression bombardment",
+        "name": "Suppression Bombardment",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit (excluding Monsters and Vehicles) that the Wyvern quad stormshard mortar of this model hit with one or more attacks: that unit is suppressed until the start of your next Shooting phase. A suppressed unit's models subtract 1 from the Hit roll of each attack they make.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Wyvern",
+        "ruleId": "ab_xdmw4tjj"
+      }
+    ],
+    "drayden s lance attilan rough riders": [
+      {
+        "id": "unit:drayden s lance attilan rough riders:horsemasters",
+        "name": "Horsemasters",
+        "text": "Even after a fall-back move, this unit may shoot and may declare a charge that turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Drayden's Lance Attilan Rough Riders"
+      }
+    ],
+    "drayden s lance command squad": [
+      {
+        "id": "unit:drayden s lance command squad:over there",
+        "name": "Over There",
+        "text": "As your Shooting phase begins, you can give +3\" detection range to one enemy unit that is 24\" or less from this unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Command Squad"
+      }
+    ],
+    "drayden s lance kasrkin": [
+      {
+        "id": "unit:drayden s lance kasrkin:warrior elite once per battle round per unit",
+        "name": "Warrior Elite (Once per battle round, per unit)",
+        "text": "As any phase begins, you can use this ability to pick one Order: it applies to this unit, alongside any other Orders it has been given, until your next Command phase starts.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:warrior elite once per battle round per unit:movement",
+        "name": "Warrior Elite (Once per battle round, per unit)",
+        "text": "As any phase begins, you can use this ability to pick one Order: it applies to this unit, alongside any other Orders it has been given, until your next Command phase starts.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:warrior elite once per battle round per unit:shooting",
+        "name": "Warrior Elite (Once per battle round, per unit)",
+        "text": "As any phase begins, you can use this ability to pick one Order: it applies to this unit, alongside any other Orders it has been given, until your next Command phase starts.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:warrior elite once per battle round per unit:charge",
+        "name": "Warrior Elite (Once per battle round, per unit)",
+        "text": "As any phase begins, you can use this ability to pick one Order: it applies to this unit, alongside any other Orders it has been given, until your next Command phase starts.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:warrior elite once per battle round per unit:fight",
+        "name": "Warrior Elite (Once per battle round, per unit)",
+        "text": "As any phase begins, you can use this ability to pick one Order: it applies to this unit, alongside any other Orders it has been given, until your next Command phase starts.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:melta mine once per battle per unit",
+        "name": "Melta Mine (Once per battle, per unit)",
+        "text": "As any phase begins, this ability lets you roll one D6 against one enemy unit that is 3\" or less from this model. On a 2+:\n• That unit suffers D3 mortal wounds.\n• Or: A VEHICLE unit suffers 2D3 mortal wounds instead.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:melta mine once per battle per unit:movement",
+        "name": "Melta Mine (Once per battle, per unit)",
+        "text": "As any phase begins, this ability lets you roll one D6 against one enemy unit that is 3\" or less from this model. On a 2+:\n• That unit suffers D3 mortal wounds.\n• Or: A VEHICLE unit suffers 2D3 mortal wounds instead.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:melta mine once per battle per unit:shooting",
+        "name": "Melta Mine (Once per battle, per unit)",
+        "text": "As any phase begins, this ability lets you roll one D6 against one enemy unit that is 3\" or less from this model. On a 2+:\n• That unit suffers D3 mortal wounds.\n• Or: A VEHICLE unit suffers 2D3 mortal wounds instead.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:melta mine once per battle per unit:charge",
+        "name": "Melta Mine (Once per battle, per unit)",
+        "text": "As any phase begins, this ability lets you roll one D6 against one enemy unit that is 3\" or less from this model. On a 2+:\n• That unit suffers D3 mortal wounds.\n• Or: A VEHICLE unit suffers 2D3 mortal wounds instead.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      },
+      {
+        "id": "unit:drayden s lance kasrkin:melta mine once per battle per unit:fight",
+        "name": "Melta Mine (Once per battle, per unit)",
+        "text": "As any phase begins, this ability lets you roll one D6 against one enemy unit that is 3\" or less from this model. On a 2+:\n• That unit suffers D3 mortal wounds.\n• Or: A VEHICLE unit suffers 2D3 mortal wounds instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Drayden's Lance Kasrkin"
+      }
+    ]
+  },
+  "enhancements": {
+    "sharp eyes": [
+      {
+        "id": "upgrade:sharp eyes:standing",
+        "name": "Sharp Eyes",
+        "text": "When this unit is picked to shoot, enemy units' detection range is increased by 6\" until it has finished shooting.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Sharp Eyes",
+        "ruleId": "up_p3hjk6nx"
+      }
+    ],
+    "master manoeuvrist": [
+      {
+        "id": "enhancement:master manoeuvrist:standing",
+        "name": "Master Manoeuvrist",
+        "text": "At the end of your opponent's Fight phase, if the equipped model's unit isn't within Engagement Range of enemies and every model in it is within 3\" of one of your Astra Militarum Transports, the unit can embark in that Transport.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Master Manoeuvrist",
+        "ruleId": "en_xfzd3xt8"
+      }
+    ],
+    "priority drop beacon": [
+      {
+        "id": "enhancement:priority drop beacon:standing",
+        "name": "Priority Drop Beacon",
+        "text": "This unit may perform an ingress move as early as your first Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Priority Drop Beacon",
+        "ruleId": "en_w9bvmbz8"
+      }
+    ],
+    "grand strategist": [
+      {
+        "id": "enhancement:grand strategist:standing",
+        "name": "Grand Strategist",
+        "text": "In your Command phase, the equipped model can issue one extra Order.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Grand Strategist",
+        "ruleId": "en_pbkv647v"
+      }
+    ],
+    "recon star": [
+      {
+        "id": "upgrade:recon star:standing",
+        "name": "Recon Star",
+        "text": "This unit may perform an ingress move as early as your first Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Recon Star",
+        "ruleId": "up_2jwvxng4"
+      }
+    ],
+    "aquilan eye": [
+      {
+        "id": "enhancement:aquilan eye",
+        "name": "Aquilan Eye",
+        "text": "When picking an Order for the equipped model to issue, you may pick this one: Target Weak Spot (Order): Ranged attacks by this unit's models against enemy units within 12\" improve their Armour Penetration by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Aquilan Eye",
+        "ruleId": "en_7tvk9wxm"
+      }
+    ],
+    "spec ops veteran": [
+      {
+        "id": "enhancement:spec ops veteran",
+        "name": "Spec Ops Veteran",
+        "text": "When picking an Order for the equipped model to issue, you may pick this one: Move to the Shadows (Order): When a ranged attack targets this unit, its models have Stealth until those attacks are resolved.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Spec Ops Veteran",
+        "ruleId": "en_fg7q6wh9"
+      }
+    ],
+    "veteran crew": [
+      {
+        "id": "enhancement:veteran crew",
+        "name": "Veteran Crew",
+        "text": "Ranged attacks by models in the equipped model's unit re-roll Hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Veteran Crew",
+        "ruleId": "en_vst7tpkn"
+      }
+    ],
+    "bold leadership": [
+      {
+        "id": "enhancement:bold leadership",
+        "name": "Bold Leadership",
+        "text": "If the equipped model's unit, or a Transport carrying it, controls an objective marker at the end of your Command phase, you keep control of that marker while none of your models are in range of it, until your opponent gains control of it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "prompt": "reminder",
+        "enhancement": "Bold Leadership",
+        "ruleId": "en_t6kzwnx7"
+      }
+    ],
+    "sacred unguents": [
+      {
+        "id": "enhancement:sacred unguents:standing",
+        "name": "Sacred Unguents",
+        "text": "At the start of your Shooting phase, pick a Transport within 3\" (Aircraft and Titanic excluded): its Hit rolls can be re-rolled this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Sacred Unguents",
+        "ruleId": "en_s9b9z67k"
+      }
+    ],
+    "vanguard honours": [
+      {
+        "id": "enhancement:vanguard honours:standing",
+        "name": "Vanguard Honours",
+        "text": "Even when its Transport Advanced, the equipped model's unit may disembark from it; doing so counts as a Normal move, and the unit cannot declare a charge that turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Vanguard Honours",
+        "ruleId": "en_smxkfvfr"
+      }
+    ],
+    "scare gas grenades": [
+      {
+        "id": "enhancement:scare gas grenades",
+        "name": "Scare Gas Grenades",
+        "text": "Once per battle, at the start of any phase, pick one enemy unit within 8\" of the equipped model's unit (Monsters and Vehicles excluded): it must take a Battle-shock test.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Scare Gas Grenades",
+        "ruleId": "en_v9dfsjb4",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "flash grenades": [
+      {
+        "id": "enhancement:flash grenades:standing",
+        "name": "Flash Grenades",
+        "text": "Enemy units can't target the equipped model's unit with the Fire Overwatch Stratagem.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Flash Grenades",
+        "ruleId": "en_km9qjsxy"
+      },
+      {
+        "id": "enhancement:flash grenades:standing:charge",
+        "name": "Flash Grenades",
+        "text": "Enemy units can't target the equipped model's unit with the Fire Overwatch Stratagem.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Flash Grenades",
+        "ruleId": "en_km9qjsxy"
+      }
+    ],
+    "assault hatches": [
+      {
+        "id": "enhancement:assault hatches",
+        "name": "Assault Hatches",
+        "text": "A unit that disembarks from the equipped model after it made a Normal move can still declare a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Assault Hatches",
+        "ruleId": "en_56sn8n7z"
+      }
+    ],
+    "call up the reserves": [
+      {
+        "id": "enhancement:call up the reserves",
+        "name": "Call Up the Reserves",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the DRAYDEN'S LANCE keyword, and it regains D3+2 lost wounds.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Call Up the Reserves"
+      },
+      {
+        "id": "enhancement:call up the reserves:movement",
+        "name": "Call Up the Reserves",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the DRAYDEN'S LANCE keyword, and it regains D3+2 lost wounds.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Call Up the Reserves"
+      },
+      {
+        "id": "enhancement:call up the reserves:shooting",
+        "name": "Call Up the Reserves",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the DRAYDEN'S LANCE keyword, and it regains D3+2 lost wounds.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Call Up the Reserves"
+      },
+      {
+        "id": "enhancement:call up the reserves:charge",
+        "name": "Call Up the Reserves",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the DRAYDEN'S LANCE keyword, and it regains D3+2 lost wounds.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Call Up the Reserves"
+      },
+      {
+        "id": "enhancement:call up the reserves:fight",
+        "name": "Call Up the Reserves",
+        "text": "(Once per battle, per unit) Use this ability as any phase begins: pick one friendly unit with the DRAYDEN'S LANCE keyword, and it regains D3+2 lost wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Call Up the Reserves"
+      }
+    ]
+  }
+}

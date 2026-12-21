@@ -1,16 +1,20 @@
 {
   "id": "astra-militarum",
   "name": "Astra Militarum",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:10.582Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.235Z",
   "armyRules": [
     {
       "name": "Voice of Command",
-      "description": "If ASTRA MILITARUM is your Army Faction, OFFICER models with this ability can issue Orders. How many Orders an OFFICER can issue each battle round, and which units may receive them, is listed on its datasheet. To issue an Order, pick one of the Orders below and one eligible friendly unit within 6\" of the OFFICER.\n\nAn OFFICER can issue Orders in your Command phase, and at the end of any phase in which it disembarked from a TRANSPORT or was set up on the battlefield.\n\nThe chosen unit is affected by the Order until the start of your next Command phase. Unless stated otherwise, a unit can only be under one Order at a time: a new Order issued to it replaces the old one. Battle-shocked units can't be issued Orders, and a unit that becomes Battle-shocked immediately stops being affected by its Order.\n\nOnly ASTRA MILITARUM models benefit from an Order issued to their unit."
+      "description": "With ASTRA MILITARUM as your Army Faction, every OFFICER model of yours that has this ability gives Orders. How many Orders an OFFICER can issue each battle round, and which units may receive them, is listed on its datasheet. Each Order you issue is one of those below, and it goes to one eligible friendly unit no more than 6\" from the OFFICER.\n\nOrders can be given in your Command phase, and also at the close of any phase in which the OFFICER was set up on the battlefield or disembarked from a TRANSPORT.\n\nAn Order lasts until your next Command phase starts. A unit holds just one Order at a time unless a rule says otherwise, so a new Order takes the place of the one it has. No Order can go to a Battle-shocked unit.\n\nIn a unit given an Order, only its ASTRA MILITARUM models get the Order's benefit."
     },
     {
       "name": "Orders",
       "description": "MOVE! MOVE! MOVE!: This unit's models get +3\" Move.\n\nFIX BAYONETS!: The Weapon Skill of this unit's models' melee weapons improves by 1.\n\nTAKE AIM!: The Ballistic Skill of this unit's models' ranged weapons improves by 1.\n\nFIRST RANK, FIRE! SECOND RANK, FIRE!: Rapid Fire weapons carried by this unit's models get +1 to their Attacks characteristic.\n\nTAKE COVER!: This unit's models improve their Save characteristic by 1 (to no better than 3+).\n\nDUTY AND HONOUR!: This unit's models improve their Leadership and Objective Control characteristics by 1."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -19,16 +23,16 @@
       "rules": [
         {
           "name": "Absolutist Principles",
-          "description": "• Friendly BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units have ABHUMAN.\n• Friendly COMMISSAR models can:\n◦ Issue the Take Aim! Order.\n◦ Issue 1 Order to a friendly ABHUMAN unit.\nThis detachment carries the ABHUMAN tag and can't be combined with another ABHUMAN detachment."
+          "description": "• Your BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units gain the ABHUMAN keyword.\n• Your COMMISSAR models may give Orders this way:\n◦ The Take Aim! Order.\n◦ 1 Order to one of your ABHUMAN units.\n• Your COMMISSAR/RATLINGS units each carry this ability:\nEnemy Position Identified: Once per phase, in your Shooting phase, one unit in your army with this ability can mark a visible enemy unit within 18\" of it. Ranged attacks your ASTRA MILITARUM units make against the marked unit have [IGNORES COVER].\nYour army can include only one ABHUMAN detachment, and this is one."
         }
       ],
       "stratagems": [
         {
           "name": "Thick-skulled Obdurance",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an enemy unit chooses as a target a friendly BULLGRYN SQUAD/OGRYN SQUAD unit that is within range of an objective.",
-          "effect": "Until that enemy unit has attacked, attacks targeting your unit have -1 AP.",
+          "effect": "Until that enemy unit has finished attacking, worsen by 1 the Armour Penetration of attacks against your unit.",
           "target": "That BULLGRYN SQUAD/OGRYN SQUAD unit.",
           "category": "Abhuman Auxiliaries"
         },
@@ -176,7 +180,7 @@
       "rules": [
         {
           "name": "Fire Zone Purge",
-          "description": "While a friendly MILITARUM TEMPESTUS OFFICER model is your WARLORD, friendly TEMPESTUS SCIONS units:\n- are BATTLELINE.\n- have +1 OC.\n\nA friendly MILITARUM TEMPESTUS unit that was set up this turn adds +1 to the Hit rolls of its ranged attacks when it is picked to shoot."
+          "description": "As long as your WARLORD is a MILITARUM TEMPESTUS OFFICER model, your TEMPESTUS SCIONS units:\n- are BATTLELINE.\n- have +1 OC.\n\nA friendly MILITARUM TEMPESTUS unit that was set up this turn adds +1 to the Hit rolls of its ranged attacks when it is picked to shoot.\n\nFriendly MILITARUM TEMPESTUS COMMAND SQUAD units have this ability:\nEnemy Position Identified: Once per phase, in your Shooting phase, one unit in your army with this ability can mark a visible enemy unit within 18\" of it. Ranged attacks your ASTRA MILITARUM units make against the marked unit have [IGNORES COVER]."
         }
       ],
       "stratagems": [
@@ -304,7 +308,7 @@
         {
           "name": "Drill Commander",
           "points": 20,
-          "text": "While the equipped model leads a unit that has Remained Stationary, an unmodified Hit roll of 5+ scores a Critical Hit for that unit's ranged attacks.",
+          "text": "This OFFICER can issue 1 more Order than usual, and its Orders can go to:\n• REGIMENT units.\n• SQUADRON units.\n• TITANIC units.",
           "restrictedTo": [
             "officer"
           ]
@@ -333,7 +337,7 @@
       "rules": [
         {
           "name": "Designated Targets",
-          "description": "Each friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE unit gains this ability:\nSignal Flares: When your Shooting phase comes, this unit may mark one enemy unit it can see within 12\" as designated:\n◦ A designated unit's detection range grows by 3\".\nThis detachment carries the RECON tag: it cannot share an army with another RECON detachment."
+          "description": "Each friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE unit gains these abilities:\n• Signal Flares: In your Shooting phase, this unit may mark one enemy unit it can see within 24\" as designated:\n◦ A designated unit's detection range grows by 3\".\n• Enemy Position Identified: Once per phase, in your Shooting phase, one unit in your army with this ability can mark a visible enemy unit within 18\" of it. Ranged attacks your ASTRA MILITARUM units make against the marked unit have [IGNORES COVER].\nYour army can include only one RECON detachment, and this is one."
         }
       ],
       "stratagems": [
@@ -702,7 +706,7 @@
       "rules": [
         {
           "name": "Masters of Camouflage",
-          "description": "Friendly Astra Militarum units (excluding Titanic units) have Stealth."
+          "description": "In your opponent's Shooting phase, your ASTRA MILITARUM units (other than TITANIC units) have Stealth against attacks by any enemy unit that is more than 12\" away from them when it is picked to shoot."
         }
       ],
       "stratagems": [
@@ -1107,7 +1111,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -5225,7 +5229,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -5238,6 +5242,10 @@
         {
           "name": "Orders",
           "description": "This OFFICER gives out 2 Orders, each to a Regiment unit."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5656,7 +5664,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Leader",
@@ -7332,7 +7340,7 @@
         },
         {
           "name": "Attached Leaders",
-          "description": "Up to two Leader units can be attached to this unit, as long as no more than one of them is a Command Squad unit. If this Bodyguard unit is then destroyed, the Leader units it had attached split off into separate units again, keeping their original Starting Strengths."
+          "description": "Two Leader units at most can be attached to this unit, and only one of them may be a Command Squad unit."
         }
       ],
       "composition": {
@@ -7676,11 +7684,11 @@
       "pricing": [
         {
           "models": 10,
-          "points": 70
+          "points": 65
         },
         {
           "models": 20,
-          "points": 145
+          "points": 130
         }
       ],
       "attachTo": []
@@ -8405,7 +8413,7 @@
       "abilities": [
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Leader",
@@ -9229,7 +9237,7 @@
         },
         {
           "name": "Attached Leaders",
-          "description": "Up to two Leader units can be attached to this unit, as long as no more than one of them is a Command Squad unit. If this Bodyguard unit is then destroyed, the Leader units it had attached split off into separate units again, keeping their original Starting Strengths."
+          "description": "Two Leader units at most can be attached to this unit, and only one of them may be a Command Squad unit."
         },
         {
           "name": "Scouts 6\"",
@@ -9377,11 +9385,11 @@
       "pricing": [
         {
           "models": 10,
-          "points": 70
+          "points": 65
         },
         {
           "models": 20,
-          "points": 135
+          "points": 120
         }
       ],
       "attachTo": []
@@ -10132,7 +10140,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Hero of the Imperium (Aura)",
@@ -10553,7 +10561,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -10704,6 +10712,7 @@
         "Squadron",
         "Character",
         "Frame",
+        "Commissar",
         "Commissar Graves"
       ],
       "factionKeywords": [
@@ -10792,7 +10801,7 @@
         },
         {
           "name": "Mechanised Spearhead",
-          "description": "Whenever a friendly Astra Militarum Regiment unit disembarks from a Transport within 6\" of this model in your Movement phase, 1 Order can be issued to that unit by this model once it is set up, however many Orders it has issued this turn already."
+          "description": "This model can issue 1 extra Order, beyond those it has already issued this turn, to each of your Astra Militarum Regiment units that disembarks from a Transport within 12\" of it in your Movement phase, once that unit has been set up."
         },
         {
           "name": "Aquiline Prow",
@@ -10800,7 +10809,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -10813,6 +10822,14 @@
         {
           "name": "Orders",
           "description": "This OFFICER issues 1 Order at most, to Regiment or Squadron units; Move! Move! Move!, Duty and Honour! and Fix Bayonets! are the only Orders this OFFICER may issue."
+        },
+        {
+          "name": "Rush Them!",
+          "description": "In your Movement phase, you can pick one friendly Regiment unit this model can see within 9\": until the turn ends, that unit adds 1 to its Advance and Charge rolls."
+        },
+        {
+          "name": "Vox-net",
+          "description": "This model can issue each of its Orders to an eligible unit as far as 12\" away."
         }
       ],
       "composition": {
@@ -10910,6 +10927,7 @@
         "Character",
         "Infantry",
         "Officer",
+        "Commissar",
         "Commissar Graves on Foot"
       ],
       "factionKeywords": [
@@ -10971,7 +10989,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -10980,6 +10998,10 @@
         {
           "name": "Orders",
           "description": "This OFFICER issues 1 Order at most, to Regiment units; Move! Move! Move!, Duty and Honour! and Fix Bayonets! are the only Orders this OFFICER may issue."
+        },
+        {
+          "name": "Rush Them!",
+          "description": "In your Movement phase, you can pick one friendly Regiment unit this model can see within 9\": until the turn ends, that unit adds 1 to its Advance and Charge rolls."
         }
       ],
       "composition": {
@@ -11046,6 +11068,7 @@
         "Character",
         "Epic Hero",
         "Officer",
+        "Commissar",
         "Commissar Yarrick"
       ],
       "factionKeywords": [
@@ -11135,12 +11158,8 @@
           "description": "This model can lead any one of these units:\n• Cadian Shock Troops\n• Catachan Jungle Fighters\n• Death Korps Grenadier Squad\n• Death Korps of Krieg\n• Kasrkin\n• Krieg Combat Engineers\n• Tempestus Scions"
         },
         {
-          "name": "Hero of Hades Hive",
-          "description": "During your Command phase, this model takes one ability of your choice from the Hero of Hades Hive list below, keeping it until your next Command phase starts."
-        },
-        {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -11152,15 +11171,19 @@
         },
         {
           "name": "Counterstrategist",
-          "description": "At the end of your opponent's Movement phase, you may pick one enemy unit that finished a move or was set up within 8\" of this model, along with one friendly Regiment unit that this model can see within 6\" and that has neither made a Normal move nor been the target of the Fire Overwatch Stratagem this phase. That unit then either makes a Normal move of up to D6\"; or shoots at that enemy unit (provided it is an eligible target), with only an unmodified Hit roll of 6 scoring a hit for the rest of the phase; or makes a Surge move, rolling one D6 and moving each of its models that many inches at most, ending as near as possible to the closest enemy unit (excluding Aircraft) and able to move within its Engagement Range. A Battle-shocked unit cannot make a Surge move, nor can a unit within Engagement Range of an enemy unit, and a unit can make only one Surge move per phase."
+          "description": "Once an enemy unit finishes a move within 8\" of this unit in your opponent's Movement phase, this unit, if unengaged, may react with one of these:\n• Move up to D3+3\" as a normal move.\n• Move up to D6\" as a surge move.\n• Shoot at that enemy unit with snap shooting."
         },
         {
           "name": "Decisive Command",
-          "description": "The next Order this model issues can go to one eligible friendly unit within 12\" of it; if it is the first Order a unit from your army has issued this Command phase, it also reaches every other eligible friendly unit within 6\" of the unit it was issued to."
+          "description": "Once per battle round for your whole army, as this model gives a friendly unit an Order, every other eligible unit within 6\" of that unit can receive the same Order as well."
         },
         {
           "name": "Inspiring Hero (Aura)",
-          "description": "Battle-shock tests and Leadership tests taken for a friendly Astra Militarum unit within 6\" of this model can be re-rolled."
+          "description": "Each of your Astra Militarum units can re-roll its Leadership rolls while it is within 6\" of this model."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -11241,7 +11264,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 110
+          "points": 130
         }
       ],
       "attachTo": [
@@ -12244,7 +12267,7 @@
         },
         {
           "name": "Attached Leaders",
-          "description": "Up to two Leader units can be attached to this unit, as long as no more than one of them is a Command Squad unit. If this Bodyguard unit is then destroyed, the Leader units it had attached split off into separate units again, keeping their original Starting Strengths."
+          "description": "Two Leader units at most can be attached to this unit, and only one of them may be a Command Squad unit."
         }
       ],
       "composition": {
@@ -12851,11 +12874,11 @@
       "pricing": [
         {
           "models": 10,
-          "points": 70
+          "points": 65
         },
         {
           "models": 20,
-          "points": 135
+          "points": 130
         }
       ],
       "attachTo": []
@@ -12937,7 +12960,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -15132,7 +15155,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Fights First",
@@ -16382,7 +16405,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Orders",
@@ -17268,7 +17291,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 115
+          "points": 105
         }
       ],
       "attachTo": []
@@ -17561,7 +17584,7 @@
         },
         {
           "models": 2,
-          "points": 140
+          "points": 130
         }
       ],
       "attachTo": []
@@ -19327,7 +19350,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Leader",
@@ -20824,7 +20847,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Deadly Demise D3",
@@ -20833,6 +20856,10 @@
         {
           "name": "Orders",
           "description": "Up to 2 Orders can come from this OFFICER, and they can go only to Squadron units."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -21235,7 +21262,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 195
+          "points": 180
         }
       ],
       "attachTo": []
@@ -24077,7 +24104,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -24094,6 +24121,10 @@
         {
           "name": "Leading the Charge",
           "description": "After a Charge move by this model's unit, the melee weapons of its models have [DEVASTATING WOUNDS] for the rest of the turn."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -24226,10 +24257,6 @@
       ],
       "abilities": [
         {
-          "name": "The Lord Solar",
-          "description": "At the start of your Command phase, you gain 1CP while this model is on the battlefield."
-        },
-        {
           "name": "The Collegiate Astrolex",
           "description": "Once both players have deployed their armies, you can redeploy up to three Astra Militarum units from your army, and any of them may go into Strategic Reserves as you do, even if the usual limit on units there has already been reached."
         },
@@ -24239,7 +24266,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -24252,6 +24279,14 @@
         {
           "name": "Orders",
           "description": "Up to 3 Orders can be issued by this OFFICER, each one to a Regiment, Squadron or Titanic unit."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -28208,7 +28243,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Deep Strike",
@@ -28597,7 +28632,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 90
         }
       ],
       "attachTo": [
@@ -32055,7 +32090,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 260
+          "points": 245
         }
       ],
       "attachTo": []
@@ -32230,7 +32265,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Deadly Demise D6",
@@ -32239,6 +32274,10 @@
         {
           "name": "Orders",
           "description": "Up to 2 Orders can come from this OFFICER, and they can go only to Squadron units."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -32467,7 +32506,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 290
+          "points": 275
         }
       ],
       "attachTo": []
@@ -33746,7 +33785,7 @@
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Feel No Pain 6+",
@@ -38273,7 +38312,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 75
+          "points": 70
         },
         {
           "models": 10,
@@ -38535,16 +38574,12 @@
           "description": "While this model leads a unit, two different Orders can affect that unit at once."
         },
         {
-          "name": "Tactical Genius",
-          "description": "Once per battle round, if a friendly Regiment unit is targeted with a Stratagem while within 12\" of one of your units with this ability, that unit can use this ability to make that use of the Stratagem cost 1CP less."
-        },
-        {
           "name": "Leader",
           "description": "This model can lead any one of these units:\n• Cadian Shock Troops\n• Kasrkin"
         },
         {
           "name": "Voice Of Command",
-          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders, and a unit that becomes Battle-shocked loses the Order it holds.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
+          "description": "With Astra Militarum as your Army Faction, Officer models that have this ability give Orders. An Officer's datasheet says how many it can give each battle round and to which units. To give one, choose an Order from the list below and an eligible friendly unit within 6\" of the Officer. Officers give Orders in your Command phase, and also as a phase ends if they were set up on the battlefield or left a Transport during it.\nAn Order lasts on its unit until your next Command phase starts. A unit holds one Order at a time unless a rule says otherwise, and a newer Order takes the place of the older. Battle-shocked units cannot be given Orders.\nWithin a unit, an Order helps its Astra Militarum models only.\nMOVE! MOVE! MOVE!\nThis unit's models get +3\" to their Move characteristic.\nFIX BAYONETS!\nThe melee weapons of this unit's models improve their Weapon Skill by 1.\nTAKE AIM!\nThe ranged weapons of this unit's models improve their Ballistic Skill by 1.\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nThe Rapid Fire weapons of this unit's models get +1 to their Attacks characteristic.\nTAKE COVER!\nThe Save characteristic of this unit's models improves by 1, though never past 3+.\nDUTY AND HONOUR!\nThe models in this unit improve their Leadership and Objective Control characteristics by 1."
         },
         {
           "name": "Invulnerable Save",
@@ -38553,6 +38588,14 @@
         {
           "name": "Orders",
           "description": "Up to 3 Orders can come from this OFFICER, and they can go only to Regiment units."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -38596,7 +38639,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 85
+          "points": 70
         }
       ],
       "attachTo": [

@@ -1,0 +1,19 @@
+{
+  "aeldari": {
+    "detachment": "Devoted of Ynnead",
+    "label": "Ynnari",
+    "keywords": [
+      "Ynnari"
+    ],
+    "excludeKeywords": [
+      "Asuryani"
+    ],
+    "requires": {
+      "units": [
+        "Yvraine",
+        "The Yncarne"
+      ],
+      "warlord": true
+    }
+  }
+}

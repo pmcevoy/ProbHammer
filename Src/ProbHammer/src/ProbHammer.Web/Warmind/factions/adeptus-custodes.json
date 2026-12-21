@@ -1,8 +1,8 @@
 {
   "id": "adeptus-custodes",
   "name": "Adeptus Custodes",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:10.457Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.133Z",
   "armyRules": [
     {
       "name": "Martial Ka'tah",
@@ -588,7 +588,7 @@
         },
         {
           "name": "Superior Creation",
-          "points": 30,
+          "points": 35,
           "text": "ADEPTUS CUSTODES INFANTRY model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ returns this model to the battlefield, unengaged, as near as it can be to the spot where it fell and with 3 wounds remaining.",
           "restrictedTo": [
             "adeptus custodes infantry -anathema_psykana"
@@ -678,7 +678,7 @@
           "cost": 1,
           "turn": "your",
           "when": "Your Command phase.",
-          "effect": "Your unit splits into separate units of one model each, and every new unit has a starting strength of 1.",
+          "effect": "Your unit keeps a single model (a CHARACTER model, if it is an attached unit). Every other model splits away to stand as a new unit of one. Your original unit and each new one has a starting strength of 1. A 'once per battle' ability the original unit already spent is spent for each new unit too.\nPersisting effects on your original unit stay with it alone (if an enemy Blade Champion marked your unit, the mark stays on your original unit only). No model regains wounds it had lost, and Enhancements stay with the models carrying them. A model that was your WARLORD stays your WARLORD, whichever one of the units it ends up in.",
           "target": "One friendly ADEPTUS CUSTODES TERMINATOR unit of 2+ models.",
           "category": "Lions of the Emperor"
         },
@@ -761,7 +761,7 @@
         },
         {
           "name": "Augury Uplink",
-          "points": 30,
+          "points": 40,
           "text": "ADEPTUS CUSTODES DREADNOUGHT model only. One per army. This model gains Feel No Pain 5+.",
           "restrictedTo": [
             "adeptus custodes dreadnought -anathema_psykana"
@@ -1141,7 +1141,7 @@
       "pricing": [
         {
           "models": 2,
-          "points": 260
+          "points": 250
         }
       ],
       "attachTo": []
@@ -1795,7 +1795,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 285
+          "points": 270
         }
       ],
       "attachTo": []
@@ -2092,7 +2092,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 175
+          "points": 165
         }
       ],
       "attachTo": [
@@ -2710,7 +2710,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 220
+          "points": 230
         }
       ],
       "attachTo": []
@@ -2924,7 +2924,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 225
+          "points": 210
         }
       ],
       "attachTo": []
@@ -3074,7 +3074,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 240
+          "points": 230
         }
       ],
       "attachTo": []
@@ -3424,11 +3424,11 @@
       "pricing": [
         {
           "models": 2,
-          "points": 200
+          "points": 190
         },
         {
           "models": 3,
-          "points": 295
+          "points": 285
         }
       ],
       "attachTo": []
@@ -4024,7 +4024,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 125
         }
       ],
       "attachTo": []
@@ -4821,7 +4821,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 185
+          "points": 175
         }
       ],
       "attachTo": [
@@ -5392,7 +5392,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 280
+          "points": 290
         }
       ],
       "attachTo": []
@@ -5538,7 +5538,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 265
+          "points": 280
         }
       ],
       "attachTo": [
@@ -6815,7 +6815,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 240
+          "points": 230
         }
       ],
       "attachTo": []
@@ -6984,7 +6984,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 275
+          "points": 260
         }
       ],
       "attachTo": []
@@ -7121,7 +7121,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 255
+          "points": 230
         }
       ],
       "attachTo": []

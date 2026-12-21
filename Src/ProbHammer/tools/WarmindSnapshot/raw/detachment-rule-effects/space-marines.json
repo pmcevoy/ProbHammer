@@ -1,0 +1,36 @@
+{
+  "Blade of Ultramar": [
+    {
+      "label": "Devastator Doctrine",
+      "ruleName": "Mastered Doctrines",
+      "forText": "pick one Combat Doctrine",
+      "exclusiveKey": "combat-doctrine",
+      "phases": [
+        "shooting"
+      ],
+      "specs": [
+        {
+          "side": "attack",
+          "scopeKind": "ranged",
+          "addKeywords": [
+            "Assault"
+          ],
+          "assumes": [
+            "Devastator Doctrine active this round: the unit may shoot in a turn in which it Advanced"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Tactical Doctrine",
+      "ruleName": "Mastered Doctrines",
+      "forText": "pick one Combat Doctrine",
+      "exclusiveKey": "combat-doctrine",
+      "phases": [
+        "shooting"
+      ],
+      "waivesFallBack": true,
+      "specs": []
+    }
+  ]
+}

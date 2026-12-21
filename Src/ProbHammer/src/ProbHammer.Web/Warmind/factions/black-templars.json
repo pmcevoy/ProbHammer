@@ -1,12 +1,12 @@
 {
   "id": "black-templars",
   "name": "Black Templars",
-  "version": "1.6",
-  "generatedAt": "2026-12-07T01:54:25.553Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.367Z",
   "armyRules": [
     {
       "name": "Heirs of Sigismund",
-      "description": "• An ADEPTUS ASTARTES unit whose datasheet has a second Faction keyword belongs to the Chapter that keyword names (HIGH MARSHAL HELBRECHT has both ADEPTUS ASTARTES and BLACK TEMPLARS, so that unit is a Black Templar).\n• All the units in your army must come from a single Chapter.\n• Instead of the Oath of Moment army rule, ADEPTUS ASTARTES units from your army have the Templar Vows army rule.\n• The 1st Company Task Force detachment is not available to your army, which also includes no ADEPTUS ASTARTES PSYKER models and none of these units in their Space Marines codex versions: GLADIATOR LANCER; GLADIATOR REAPER; GLADIATOR VALIANT; IMPULSOR; LAND RAIDER CRUSADER; REPULSOR; REPULSOR EXECUTIONER; STERNGUARD VETERAN SQUAD; TERMINATOR SQUAD."
+      "description": "• ADEPTUS ASTARTES PSYKER models can never be part of your army.\n• Your army has datasheets of its own for these units and fields those, never the ones in Codex: Space Marines: GLADIATOR LANCER; GLADIATOR REAPER; GLADIATOR VALIANT; IMPULSOR; REPULSOR; REPULSOR EXECUTIONER."
     },
     {
       "name": "Combat Doctrines",
@@ -105,6 +105,12 @@
           "text": "ADEPTUS ASTARTES model only. 5+ InvSv applies to this unit.",
           "restrictedTo": [
             "adeptus astartes"
+          ],
+          "grants": [
+            {
+              "name": "Invulnerable Save 5+",
+              "description": "This model has a 5+ invulnerable save."
+            }
           ]
         },
         {
@@ -122,6 +128,12 @@
           "text": "ADEPTUS ASTARTES model only. Scouts 6\" is gained by this unit.",
           "restrictedTo": [
             "adeptus astartes"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 6\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         }
       ],
@@ -132,7 +144,7 @@
       "rules": [
         {
           "name": "Purge and Sanctify",
-          "description": "When a friendly CRUSADER SQUAD unit is selected for a surge move, you can select the closest objective marker instead of a surge target. If you do:\n• That move must end with each model in that unit as close as it can get to that objective marker.\n• That move cannot end with any model of that unit within Engagement Range of an enemy unit."
+          "description": "A friendly CRUSADER SQUAD unit making a surge move may head for the objective nearest to it in place of a surge target; every model of the unit then finishes that move as near that objective as it can.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the BLACK TEMPLARS can be part of your army."
         }
       ],
       "stratagems": [
@@ -292,6 +304,12 @@
           "text": "GRAVIS model only. The bearer’s unit gains Scouts 5\".",
           "restrictedTo": [
             "gravis"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 5\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 5\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         },
         {
@@ -503,7 +521,7 @@
       "enhancements": [
         {
           "name": "Imperium's Sword",
-          "points": 20,
+          "points": 30,
           "text": "ADEPTUS ASTARTES model only. The equipped model carries this weapon:\nImperium’s Sword: A 6 and WS 2+ in melee, with S 7, AP -3 and D 3.",
           "restrictedTo": [
             "adeptus astartes"
@@ -526,7 +544,7 @@
       "upgrades": [
         {
           "name": "Furious Assault",
-          "points": 10,
+          "points": 15,
           "text": "ADEPTUS ASTARTES INFANTRY unit only. Melee attacks by the bearer’s unit gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE].",
           "restrictedTo": [
             "adeptus astartes infantry"
@@ -757,6 +775,12 @@
           "text": "TACTICUS model only. The bearer’s unit gains Scouts 6\".",
           "restrictedTo": [
             "tacticus"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 6\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         }
       ],
@@ -1149,6 +1173,12 @@
           "text": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). The bearer’s unit:\n• Has 5+ InSv.\n• Heals 1 wound at the end of your Command phase.",
           "restrictedTo": [
             "adeptus astartes vehicle -dedicated_transport -fly -walker"
+          ],
+          "grants": [
+            {
+              "name": "Invulnerable Save 5+",
+              "description": "This model has a 5+ invulnerable save."
+            }
           ]
         },
         {
@@ -1170,7 +1200,7 @@
         },
         {
           "name": "Deathwatch Allies",
-          "description": "Although DEATHWATCH units are drawn from another Chapter to the rest of your army, your army can include them, to a total of 500 points.\n• Your WARLORD cannot be a DEATHWATCH model.\n• A friendly KILL TEAM unit can be given no Enhancement other than those this Detachment offers.\n• A CHARACTER unit that joins a DEATHWATCH unit counts towards that 500 points, since you attach it while you muster your army. A DEDICATED TRANSPORT does not count towards it, unless it is a Corvus Blackstar."
+          "description": "Your army may hold one DEATHWATCH KILL TEAM unit and one DEATHWATCH CHARACTER unit at most, though their Chapter faction keyword differs from the rest of your army's.\n• Unless a rule says otherwise, no DEATHWATCH model can be picked as your WARLORD as you muster your army.\n• The only Enhancements a DEATHWATCH unit can hold are this Detachment's.\nThe Space Marine Chapters army rule, and the Chapter restrictions a detachment prints, both give way to this rule."
         }
       ],
       "stratagems": [
@@ -1260,7 +1290,6 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
-            "Close-quarters",
             "Twin-linked"
           ]
         },
@@ -1407,7 +1436,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1505,7 +1533,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1554,11 +1581,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -1937,7 +1964,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 95
         }
       ],
       "attachTo": [
@@ -3146,11 +3173,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 160
         }
       ],
       "attachTo": []
@@ -3523,11 +3550,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 90
         },
         {
           "models": 10,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -5430,7 +5457,7 @@
           "skill": "3+",
           "s": "12",
           "ap": "-3",
-          "d": "D6+1",
+          "d": "D3+3",
           "keywords": []
         },
         {
@@ -5596,7 +5623,7 @@
                         "skill": "3+",
                         "s": "12",
                         "ap": "-3",
-                        "d": "D6+1",
+                        "d": "D3+3",
                         "keywords": []
                       }
                     ]
@@ -7394,11 +7421,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -9396,6 +9423,16 @@
               "master-crafted power weapon"
             ],
             "model": "Captain on Bike"
+          },
+          {
+            "from": [
+              "bolt pistol and Astartes chainsword"
+            ],
+            "to": [
+              "heavy bolt pistol",
+              "master-crafted power weapon"
+            ],
+            "model": "Captain on Bike"
           }
         ]
       },
@@ -10269,7 +10306,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 65
         }
       ],
       "attachTo": [
@@ -11533,7 +11570,7 @@
         },
         {
           "name": "Faithful Cenobytes",
-          "description": "Should this unit's Chaplain Grimaldus model be destroyed, the Cenobyte Servitor models left in the unit are destroyed with it. The transport capacity a Cenobyte Servitor model of this unit takes up is 0."
+          "description": "The transport capacity a Cenobyte Servitor model of this unit takes up is 0."
         },
         {
           "name": "Banner of the Emperor Victorious",
@@ -11639,7 +11676,7 @@
       "pricing": [
         {
           "models": 4,
-          "points": 120
+          "points": 110
         }
       ],
       "attachTo": [
@@ -11862,6 +11899,7 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
+            "Assault",
             "Rapid Fire 2",
             "Twin-linked"
           ]
@@ -11933,6 +11971,7 @@
                 "ap": "-1",
                 "d": "1",
                 "keywords": [
+                  "Assault",
                   "Rapid Fire 2",
                   "Twin-linked"
                 ]
@@ -11959,7 +11998,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -14425,7 +14464,7 @@
       "pricing": [
         {
           "models": 4,
-          "points": 125
+          "points": 135
         }
       ],
       "attachTo": []
@@ -19593,7 +19632,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 100
+          "points": 110
         },
         {
           "models": 6,
@@ -20004,6 +20043,13 @@
             "to": [
               "hand flamer"
             ],
+            "model": "Execrator"
+          },
+          {
+            "from": [
+              "Crozius Arcanum"
+            ],
+            "to": [],
             "model": "Execrator"
           }
         ]
@@ -23021,7 +23067,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 125
+          "points": 115
         }
       ],
       "attachTo": [
@@ -23480,19 +23526,6 @@
           ]
         },
         {
-          "name": "Ironhail Skytalon Array",
-          "kind": "ranged",
-          "range": "36\"",
-          "a": "6",
-          "skill": "3+",
-          "s": "4",
-          "ap": "-1",
-          "d": "1",
-          "keywords": [
-            "Rapid Fire 6"
-          ]
-        },
-        {
           "name": "Storm Bolters",
           "kind": "ranged",
           "range": "24\"",
@@ -23682,25 +23715,6 @@
                     ]
                   },
                   {
-                    "name": "ironhail skytalon array",
-                    "weapons": [
-                      {
-                        "name": "Ironhail Skytalon Array",
-                        "kind": "ranged",
-                        "range": "36\"",
-                        "a": "6",
-                        "skill": "3+",
-                        "s": "4",
-                        "ap": "-1",
-                        "d": "1",
-                        "keywords": [
-                          "Rapid Fire 6"
-                        ]
-                      }
-                    ],
-                    "text": "Give this model any one of these: 1 Shield Dome, 1 Orbital Comms Array, 1 Bellicatus Missile Array or 1 Ironhail Skytalon Array."
-                  },
-                  {
                     "name": "shield dome",
                     "weapons": [],
                     "text": "Give this model any one of these: 1 Shield Dome, 1 Orbital Comms Array, 1 Bellicatus Missile Array or 1 Ironhail Skytalon Array.",
@@ -23764,7 +23778,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 90
         }
       ],
       "attachTo": []
@@ -24262,7 +24276,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 90
+          "points": 95
         },
         {
           "models": 10,
@@ -25328,11 +25342,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 150
         }
       ],
       "attachTo": []
@@ -25407,7 +25421,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -25476,7 +25490,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -25790,7 +25804,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "attachTo": []
@@ -27996,7 +28010,7 @@
           "skill": "3+",
           "s": "10",
           "ap": "-3",
-          "d": "D3+3",
+          "d": "D3+2",
           "keywords": [
             "Melta 3"
           ]
@@ -28156,7 +28170,7 @@
                         "skill": "3+",
                         "s": "10",
                         "ap": "-3",
-                        "d": "D3+3",
+                        "d": "D3+2",
                         "keywords": [
                           "Melta 3"
                         ]
@@ -28198,7 +28212,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 230
+          "points": 220
         }
       ],
       "attachTo": []
@@ -29644,7 +29658,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "attachTo": []
@@ -29855,13 +29869,20 @@
               "pyrecannon"
             ],
             "model": "Land Speeder"
+          },
+          {
+            "from": [
+              "multi-melta"
+            ],
+            "to": [],
+            "model": "Land Speeder"
           }
         ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "attachTo": []
@@ -33181,7 +33202,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -33250,7 +33271,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -33400,7 +33421,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -33477,11 +33498,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 80
+          "points": 90
         },
         {
           "models": 6,
-          "points": 160
+          "points": 180
         }
       ],
       "attachTo": []
@@ -35044,7 +35065,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 180
         }
       ],
       "attachTo": []
@@ -36162,6 +36183,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -37339,7 +37366,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 190
+          "points": 200
         }
       ],
       "attachTo": []
@@ -37655,7 +37682,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 265
+          "points": 270
         }
       ],
       "attachTo": []
@@ -37816,7 +37843,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "attachTo": []
@@ -41332,6 +41359,13 @@
             ],
             "to": [],
             "model": "Sternguard Veteran"
+          },
+          {
+            "from": [
+              "artificer firearm"
+            ],
+            "to": [],
+            "model": "Sternguard Veteran"
           }
         ]
       },
@@ -42174,7 +42208,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 155
         }
       ],
       "attachTo": []
@@ -43713,19 +43747,19 @@
       "pricing": [
         {
           "models": 4,
-          "points": 115
+          "points": 105
         },
         {
           "models": 5,
-          "points": 140
+          "points": 130
         },
         {
           "models": 9,
-          "points": 250
+          "points": 235
         },
         {
           "models": 10,
-          "points": 275
+          "points": 260
         }
       ],
       "attachTo": []
@@ -46152,7 +46186,7 @@
         },
         {
           "models": 10,
-          "points": 340
+          "points": 360
         }
       ],
       "attachTo": []
@@ -46649,7 +46683,7 @@
         },
         {
           "models": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "attachTo": []
@@ -47500,7 +47534,7 @@
       "statlines": [
         {
           "label": "Thunderhawk Gunship",
-          "M": "20\"",
+          "M": "14\"",
           "T": "12",
           "Sv": "2+",
           "W": "30",
@@ -47589,7 +47623,7 @@
       "abilities": [
         {
           "name": "Aerial Assault",
-          "description": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn."
+          "description": "Once this model completes a Normal move in your Movement phase, any unit aboard whose models all have Deep Strike can leave it by an assault disembark move."
         },
         {
           "name": "Damaged: 1-10 wounds remaining",
@@ -49104,17 +49138,53 @@
               "heavy bolt pistol"
             ],
             "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
           }
         ]
       },
       "pricing": [
         {
           "models": 5,
-          "points": 110
+          "points": 100
         },
         {
           "models": 10,
-          "points": 220
+          "points": 210
         }
       ],
       "attachTo": []

@@ -47,7 +47,7 @@
   "ignores cover": {
     "title": "Ignores Cover",
     "kind": "weapon",
-    "text": "The target gets no benefit of cover against this attack, whether that cover came from terrain or from a rule such as Stealth."
+    "text": "The target gets no benefit of cover against this attack, from terrain or any other source. A unit with Stealth is the exception: this ability does nothing against it, so it keeps its cover."
   },
   "indirect fire": {
     "title": "Indirect Fire",

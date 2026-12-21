@@ -1,8 +1,8 @@
 {
   "id": "deathwatch",
   "name": "Deathwatch",
-  "version": "1.6",
-  "generatedAt": "2026-12-07T01:54:26.268Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.017Z",
   "armyRules": [
     {
       "name": "Space Marine Chapters",
@@ -47,7 +47,7 @@
         {
           "name": "Armour of Contempt",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "When a friendly ADEPTUS ASTARTES unit is targeted by an enemy unit in your opponent's Shooting phase or in the Fight phase.",
           "effect": "Until that enemy unit has made its attacks, any attack targeting your unit suffers -1 AP.",
           "target": "That ADEPTUS ASTARTES unit.",
@@ -151,7 +151,7 @@
         },
         {
           "name": "Deathwatch Allies",
-          "description": "Although DEATHWATCH units are drawn from another Chapter to the rest of your army, your army can include them, to a total of 500 points.\n• Your WARLORD cannot be a DEATHWATCH model.\n• A friendly KILL TEAM unit can be given no Enhancement other than those this Detachment offers.\n• A CHARACTER unit that joins a DEATHWATCH unit counts towards that 500 points, since you attach it while you muster your army. A DEDICATED TRANSPORT does not count towards it, unless it is a Corvus Blackstar."
+          "description": "Your army may hold one DEATHWATCH KILL TEAM unit and one DEATHWATCH CHARACTER unit at most, though their Chapter faction keyword differs from the rest of your army's.\n• Unless a rule says otherwise, no DEATHWATCH model can be picked as your WARLORD as you muster your army.\n• The only Enhancements a DEATHWATCH unit can hold are this Detachment's.\nThe Space Marine Chapters army rule, and the Chapter restrictions a detachment prints, both give way to this rule."
         }
       ],
       "stratagems": [
@@ -248,6 +248,12 @@
           "text": "GRAVIS model only. The bearer’s unit gains Scouts 5\".",
           "restrictedTo": [
             "gravis"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 5\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 5\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         },
         {
@@ -459,7 +465,7 @@
       "enhancements": [
         {
           "name": "Imperium's Sword",
-          "points": 20,
+          "points": 30,
           "text": "ADEPTUS ASTARTES model only. The equipped model carries this weapon:\nImperium’s Sword: A 6 and WS 2+ in melee, with S 7, AP -3 and D 3.",
           "restrictedTo": [
             "adeptus astartes"
@@ -482,7 +488,7 @@
       "upgrades": [
         {
           "name": "Furious Assault",
-          "points": 10,
+          "points": 15,
           "text": "ADEPTUS ASTARTES INFANTRY unit only. Melee attacks by the bearer’s unit gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE].",
           "restrictedTo": [
             "adeptus astartes infantry"
@@ -713,6 +719,12 @@
           "text": "TACTICUS model only. The bearer’s unit gains Scouts 6\".",
           "restrictedTo": [
             "tacticus"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 6\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         }
       ],
@@ -1105,6 +1117,12 @@
           "text": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). The bearer’s unit:\n• Has 5+ InSv.\n• Heals 1 wound at the end of your Command phase.",
           "restrictedTo": [
             "adeptus astartes vehicle -dedicated_transport -fly -walker"
+          ],
+          "grants": [
+            {
+              "name": "Invulnerable Save 5+",
+              "description": "This model has a 5+ invulnerable save."
+            }
           ]
         },
         {
@@ -1154,7 +1172,6 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
-            "Close-quarters",
             "Twin-linked"
           ]
         },
@@ -1301,7 +1318,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1399,7 +1415,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1448,11 +1463,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -1827,7 +1842,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 95
         }
       ],
       "attachTo": [
@@ -3032,11 +3047,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 160
         }
       ],
       "attachTo": []
@@ -3409,11 +3424,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 90
         },
         {
           "models": 10,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -3764,7 +3779,7 @@
           "skill": "3+",
           "s": "12",
           "ap": "-3",
-          "d": "D6+1",
+          "d": "D3+3",
           "keywords": []
         },
         {
@@ -3930,7 +3945,7 @@
                         "skill": "3+",
                         "s": "12",
                         "ap": "-3",
-                        "d": "D6+1",
+                        "d": "D3+3",
                         "keywords": []
                       }
                     ]
@@ -5516,11 +5531,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -7516,6 +7531,16 @@
               "master-crafted power weapon"
             ],
             "model": "Captain on Bike"
+          },
+          {
+            "from": [
+              "bolt pistol and Astartes chainsword"
+            ],
+            "to": [
+              "heavy bolt pistol",
+              "master-crafted power weapon"
+            ],
+            "model": "Captain on Bike"
           }
         ]
       },
@@ -9489,6 +9514,7 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
+            "Assault",
             "Rapid Fire 2",
             "Twin-linked"
           ]
@@ -9560,6 +9586,7 @@
                 "ap": "-1",
                 "d": "1",
                 "keywords": [
+                  "Assault",
                   "Rapid Fire 2",
                   "Twin-linked"
                 ]
@@ -9586,7 +9613,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -12052,7 +12079,7 @@
       "pricing": [
         {
           "models": 4,
-          "points": 125
+          "points": 135
         }
       ],
       "attachTo": []
@@ -13516,7 +13543,7 @@
           "range": "36\"",
           "a": "3",
           "skill": "3+",
-          "s": "9",
+          "s": "7",
           "ap": "-2",
           "d": "2",
           "keywords": [
@@ -13529,7 +13556,7 @@
           "range": "36\"",
           "a": "3",
           "skill": "3+",
-          "s": "10",
+          "s": "8",
           "ap": "-3",
           "d": "3",
           "keywords": [
@@ -13970,7 +13997,7 @@
                         "range": "36\"",
                         "a": "3",
                         "skill": "3+",
-                        "s": "9",
+                        "s": "7",
                         "ap": "-2",
                         "d": "2",
                         "keywords": [
@@ -13983,7 +14010,7 @@
                         "range": "36\"",
                         "a": "3",
                         "skill": "3+",
-                        "s": "10",
+                        "s": "8",
                         "ap": "-3",
                         "d": "3",
                         "keywords": [
@@ -14107,7 +14134,136 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "storm bolter",
+              "power fist"
+            ],
+            "to": [
+              "storm bolter and power fist"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "power weapon"
+            ],
+            "to": [
+              "storm bolter and power weapon"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "chainfist"
+            ],
+            "to": [
+              "storm bolter and chainfist"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "power fist"
+            ],
+            "to": [
+              "storm bolter and power fist"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "power weapon"
+            ],
+            "to": [
+              "storm bolter and power weapon"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "chainfist"
+            ],
+            "to": [
+              "storm bolter and chainfist"
+            ],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "storm bolter"
+            ],
+            "to": [],
+            "model": "Deathwatch Terminator Sergeant"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "power fist"
+            ],
+            "to": [
+              "storm bolter and power fist"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "power weapon"
+            ],
+            "to": [
+              "storm bolter and power weapon"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "chainfist"
+            ],
+            "to": [
+              "storm bolter and chainfist"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "power fist"
+            ],
+            "to": [
+              "storm bolter and power fist"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "power weapon"
+            ],
+            "to": [
+              "storm bolter and power weapon"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "chainfist"
+            ],
+            "to": [
+              "storm bolter and chainfist"
+            ],
+            "model": "Deathwatch Terminators"
+          },
+          {
+            "from": [
+              "storm bolter"
+            ],
+            "to": [],
+            "model": "Deathwatch Terminators"
+          }
+        ]
       },
       "pricing": [
         {
@@ -14116,7 +14272,7 @@
         },
         {
           "models": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "attachTo": []
@@ -14891,6 +15047,82 @@
               "power weapon and storm shield"
             ],
             "model": "Deathwatch Veteran"
+          },
+          {
+            "from": [
+              "Boltgun",
+              "Power weapon"
+            ],
+            "to": [
+              "Boltgun & power weapon"
+            ],
+            "model": "Watch Sergeant"
+          },
+          {
+            "from": [
+              "Combi-weapon",
+              "Power weapon"
+            ],
+            "to": [
+              "Combi-weapon & power weapon"
+            ],
+            "model": "Watch Sergeant"
+          },
+          {
+            "from": [
+              "Boltgun",
+              "Xenophase blade"
+            ],
+            "to": [
+              "Boltgun & xenophase blade"
+            ],
+            "model": "Watch Sergeant"
+          },
+          {
+            "from": [
+              "Combi-weapon",
+              "Xenophase blade"
+            ],
+            "to": [
+              "Combi-weapon & xenophase blade"
+            ],
+            "model": "Watch Sergeant"
+          },
+          {
+            "from": [
+              "Boltgun"
+            ],
+            "to": [
+              "Boltgun & power weapon"
+            ],
+            "model": "Watch Sergeant"
+          },
+          {
+            "from": [
+              "Combi-weapon"
+            ],
+            "to": [
+              "Combi-weapon & power weapon"
+            ],
+            "model": "Watch Sergeant"
+          },
+          {
+            "from": [
+              "Power weapon"
+            ],
+            "to": [
+              "Boltgun & power weapon"
+            ],
+            "model": "Watch Sergeant"
+          },
+          {
+            "from": [
+              "Xenophase blade"
+            ],
+            "to": [
+              "Boltgun & xenophase blade"
+            ],
+            "model": "Watch Sergeant"
           }
         ]
       },
@@ -18037,7 +18269,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 100
+          "points": 110
         },
         {
           "models": 6,
@@ -22652,7 +22884,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 90
         }
       ],
       "attachTo": []
@@ -23150,7 +23382,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 90
+          "points": 95
         },
         {
           "models": 10,
@@ -24724,11 +24956,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 150
         }
       ],
       "attachTo": []
@@ -24803,7 +25035,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -24872,7 +25104,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -25186,7 +25418,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "attachTo": []
@@ -27389,7 +27621,7 @@
           "skill": "3+",
           "s": "10",
           "ap": "-3",
-          "d": "D3+3",
+          "d": "D3+2",
           "keywords": [
             "Melta 3"
           ]
@@ -27549,7 +27781,7 @@
                         "skill": "3+",
                         "s": "10",
                         "ap": "-3",
-                        "d": "D3+3",
+                        "d": "D3+2",
                         "keywords": [
                           "Melta 3"
                         ]
@@ -27591,7 +27823,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 230
+          "points": 220
         }
       ],
       "attachTo": []
@@ -29037,7 +29269,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "attachTo": []
@@ -29248,13 +29480,20 @@
               "pyrecannon"
             ],
             "model": "Land Speeder"
+          },
+          {
+            "from": [
+              "multi-melta"
+            ],
+            "to": [],
+            "model": "Land Speeder"
           }
         ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "attachTo": []
@@ -30681,7 +30920,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -31417,7 +31656,7 @@
           "skill": "3+",
           "s": "8",
           "ap": "-4",
-          "d": "D3",
+          "d": "D6",
           "keywords": [
             "Melta 2",
             "Pistol"
@@ -31508,7 +31747,7 @@
       "abilities": [
         {
           "name": "Might of Heroes (Psychic)",
-          "description": "While this model leads a unit, improve by 1 the Armour Penetration characteristic of melee weapons equipped by models in that unit."
+          "description": "While this model leads a unit, improve by 1 the Strength and Armour Penetration characteristics of melee weapons equipped by models in that unit."
         },
         {
           "name": "Leader",
@@ -31688,7 +31927,7 @@
                         "skill": "3+",
                         "s": "8",
                         "ap": "-4",
-                        "d": "D3",
+                        "d": "D6",
                         "keywords": [
                           "Melta 2",
                           "Pistol"
@@ -33641,7 +33880,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -33710,7 +33949,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -33860,7 +34099,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -33937,11 +34176,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 80
+          "points": 90
         },
         {
           "models": 6,
-          "points": 160
+          "points": 180
         }
       ],
       "attachTo": []
@@ -35504,7 +35743,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 180
         }
       ],
       "attachTo": []
@@ -36622,6 +36861,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -37224,7 +37469,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 190
+          "points": 200
         }
       ],
       "attachTo": []
@@ -37499,7 +37744,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 260
+          "points": 270
         }
       ],
       "attachTo": []
@@ -37660,7 +37905,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "attachTo": []
@@ -40044,6 +40289,13 @@
             ],
             "to": [],
             "model": "Sternguard Veteran"
+          },
+          {
+            "from": [
+              "artificer firearm"
+            ],
+            "to": [],
+            "model": "Sternguard Veteran"
           }
         ]
       },
@@ -40886,7 +41138,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 155
         }
       ],
       "attachTo": []
@@ -42444,8 +42696,8 @@
           {
             "name": "Kill Team Heavy Intercessor w/ Jump Pack",
             "statline": "Kill Team Heavy Intercessor w/ Jump Pack",
-            "min": 4,
-            "max": 4,
+            "min": 5,
+            "max": 5,
             "fixedWeapons": [
               {
                 "name": "Ceramite Fists",
@@ -42528,8 +42780,8 @@
           {
             "name": "Kill Team Intercessor w/ Jump Pack",
             "statline": "Kill Team Intercessor w/ Jump Pack",
-            "min": 5,
-            "max": 5,
+            "min": 4,
+            "max": 4,
             "fixedWeapons": [
               {
                 "name": "Chainsword",
@@ -44485,7 +44737,7 @@
       "statlines": [
         {
           "label": "Thunderhawk Gunship",
-          "M": "20\"",
+          "M": "14\"",
           "T": "12",
           "Sv": "2+",
           "W": "30",
@@ -44574,7 +44826,7 @@
       "abilities": [
         {
           "name": "Aerial Assault",
-          "description": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn."
+          "description": "Once this model completes a Normal move in your Movement phase, any unit aboard whose models all have Deep Strike can leave it by an assault disembark move."
         },
         {
           "name": "Damaged: 1-10 wounds remaining",
@@ -46089,17 +46341,53 @@
               "heavy bolt pistol"
             ],
             "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
           }
         ]
       },
       "pricing": [
         {
           "models": 5,
-          "points": 110
+          "points": 100
         },
         {
           "models": 10,
-          "points": 220
+          "points": 210
         }
       ],
       "attachTo": []
@@ -48383,7 +48671,7 @@
         },
         {
           "models": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "attachTo": []
@@ -49144,7 +49432,7 @@
         },
         {
           "models": 10,
-          "points": 340
+          "points": 360
         }
       ],
       "attachTo": []

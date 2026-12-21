@@ -1,0 +1,1312 @@
+{
+  "armyRules": [
+    {
+      "id": "army:gate of infinity",
+      "name": "Gate of Infinity",
+      "text": "With GREY KNIGHTS as your Army Faction, when your opponent's Fight phase ends you may pick some of your units on the battlefield, provided no enemy unit is within Engagement Range of any of their models and each model in them has this ability. How many depends on the battle size:\n• Incursion: 2 units at most\n• Strike Force: 3 units at most\n• Onslaught: 4 units at most\nThose units go into Strategic Reserves, and in your next Movement phase (your first turn included) each can make an ingress move.",
+      "phase": "fight",
+      "turn": "opponent",
+      "source": "army",
+      "timing": "end",
+      "ruleId": "ar_5qcv8rmb"
+    }
+  ],
+  "detachments": {
+    "Augurium Task Force": [
+      {
+        "id": "detachment:prescient redeployment",
+        "name": "Prescient Redeployment",
+        "text": "From battle round two onwards, at the start of your Movement phase, you may pick one of your Grey Knights units on the battlefield that Gate of Infinity could have chosen, remove it, then place it into Strategic Reserves, provided Gate of Infinity left some of its slots unused at the end of your opponent's last turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "ruleId": "dr_83dkh6tc"
+      }
+    ],
+    "Banishers": [
+      {
+        "id": "detachment:channelled force",
+        "name": "Channelled Force",
+        "text": "When one of your Grey Knights units is picked to fight, it may take a Leadership test. On a pass, choose one rule for the unit to have until the end of the phase:\n- Its models' [PSYCHIC] melee weapons also have [SUSTAINED HITS 1].\n- Its models' [PSYCHIC] melee weapons also have [LETHAL HITS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "prompt": "choice",
+        "ruleId": "dr_txhz382y"
+      }
+    ],
+    "Fires of Purgation": [
+      {
+        "id": "detachment:searing soulflame",
+        "name": "Searing Soulflame",
+        "text": "In your Shooting phase, each time a friendly Purgation Squad unit pins an enemy unit with its Righteous Persecution ability, that enemy unit must immediately make a battle-shock roll at -1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "units": [
+            "Purgation Squad"
+          ]
+        },
+        "prompt": "reminder",
+        "ruleId": "dr_m7kwg8hq"
+      }
+    ],
+    "Hallowed Conclave": [
+      {
+        "id": "detachment:duty before all",
+        "name": "Duty Before All",
+        "text": "Even in a turn when they Fell Back, your Grey Knights Terminator units can shoot and declare a charge.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Terminator"
+          ]
+        },
+        "ruleId": "dr_5xz23624"
+      },
+      {
+        "id": "detachment:duty before all:charge",
+        "name": "Duty Before All",
+        "text": "Even in a turn when they Fell Back, your Grey Knights Terminator units can shoot and declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Terminator"
+          ]
+        },
+        "ruleId": "dr_5xz23624"
+      }
+    ],
+    "Immaterial Interdiction": [
+      {
+        "id": "detachment:echojump",
+        "name": "Echojump",
+        "text": "In your Shooting phase, once a friendly Interceptor Squad unit has shot, you may use this ability:\n• That unit's Personal Teleporters ability is unavailable to it.\n• That unit may make a surge move of up to D6+1\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "units": [
+            "Interceptor Squad"
+          ]
+        },
+        "ruleId": "dr_rkrt4jh2"
+      }
+    ],
+    "Crowe's Sanctifiers": [
+      {
+        "id": "detachment:strike from the warp",
+        "name": "Strike from the Warp",
+        "text": "• Once a friendly CROWE'S SANCTIFIERS unit that made an ingress move this turn finishes a charge move, you can pick one enemy unit it is engaged with: that unit takes a battle-shock roll.\n• Combat Patrol battles only: the friendly units listed here begin in strategic reserves, arrive no earlier than the battle round given, and are then set up entirely inside your deployment zone.\n  ◦ BROTHERHOOD TERMINATOR SQUAD: Battle round 2.\n  ◦ VENERABLE DREADNOUGHT: Battle round 3.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "units": {
+    "brother captain": [
+      {
+        "id": "unit:brother captain:hammerhand psychic:standing",
+        "name": "Hammerhand (Psychic)",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Brother-Captain",
+        "ruleId": "ab_rv32vmx6"
+      },
+      {
+        "id": "unit:brother captain:eye of judgement psychic:standing",
+        "name": "Eye of Judgement (Psychic)",
+        "text": "Each time this model makes an attack, you can re-roll that attack’s Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brother-Captain",
+        "ruleId": "ab_g334bf6j"
+      },
+      {
+        "id": "unit:brother captain:eye of judgement psychic:standing:fight",
+        "name": "Eye of Judgement (Psychic)",
+        "text": "Each time this model makes an attack, you can re-roll that attack’s Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Brother-Captain",
+        "ruleId": "ab_g334bf6j"
+      }
+    ],
+    "brother captain stern": [
+      {
+        "id": "unit:brother captain stern:exemplar of the silvered host:standing",
+        "name": "Exemplar of the Silvered Host",
+        "text": "While this model leads a unit, each time a melee attack by a model in that unit scores a Critical Wound, the target suffers 1 mortal wound on top of any normal damage.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Brother-Captain Stern",
+        "ruleId": "ab_bhvzb2g3"
+      },
+      {
+        "id": "unit:brother captain stern:strands of fate psychic:standing",
+        "name": "Strands of Fate (Psychic)",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Brother-Captain Stern",
+        "ruleId": "ab_hnjw97rb"
+      },
+      {
+        "id": "unit:brother captain stern:strands of fate psychic:standing:fight",
+        "name": "Strands of Fate (Psychic)",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Brother-Captain Stern",
+        "ruleId": "ab_hnjw97rb"
+      }
+    ],
+    "brotherhood champion": [
+      {
+        "id": "unit:brotherhood champion:clarion of haste psychic:standing",
+        "name": "Clarion of Haste (Psychic)",
+        "text": "While this model leads a unit, having Advanced in a turn does not stop that unit from being eligible to declare a charge.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brotherhood Champion",
+        "ruleId": "ab_q9mxkjtf"
+      },
+      {
+        "id": "unit:brotherhood champion:clarion of haste psychic:standing:charge",
+        "name": "Clarion of Haste (Psychic)",
+        "text": "While this model leads a unit, having Advanced in a turn does not stop that unit from being eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brotherhood Champion",
+        "ruleId": "ab_q9mxkjtf"
+      }
+    ],
+    "brotherhood chaplain": [
+      {
+        "id": "unit:brotherhood chaplain:zealous path:standing",
+        "name": "Zealous Path",
+        "text": "While this model leads a unit, that unit's Charge rolls can be re-rolled.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brotherhood Chaplain",
+        "ruleId": "ab_vvf353t2"
+      },
+      {
+        "id": "unit:brotherhood chaplain:litanies of sanctity",
+        "name": "Litanies of Sanctity",
+        "text": "Once per battle, at the start of any phase, you can choose one friendly Grey Knights unit within 12\" of this model that is Battle-shocked: it stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brotherhood Chaplain",
+        "ruleId": "ab_d7xk3qt5",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "brotherhood librarian": [
+      {
+        "id": "unit:brotherhood librarian:haloed in soulfire psychic:standing",
+        "name": "Haloed in Soulfire (Psychic)",
+        "text": "While this model leads a unit, a ranged attack can target that unit only from an attacking model within 18\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Brotherhood Librarian",
+        "ruleId": "ab_psc3mgp9"
+      },
+      {
+        "id": "unit:brotherhood librarian:sanctic hood:standing",
+        "name": "Sanctic Hood",
+        "text": "While this model leads a unit, models in that unit gain the Feel No Pain 4+ ability against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Brotherhood Librarian",
+        "ruleId": "ab_ytpyvwrn"
+      }
+    ],
+    "brotherhood techmarine": [
+      {
+        "id": "unit:brotherhood techmarine:guardians of the machine",
+        "name": "Guardians of the Machine",
+        "text": "Whenever an enemy unit's Charge move ends within 6\" of this unit while it is engaged with a friendly Grey Knights Vehicle unit (one or more), the Heroic Intervention Stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brotherhood Techmarine",
+        "ruleId": "ab_fnb4vw2j"
+      },
+      {
+        "id": "unit:brotherhood techmarine:blessing of the omnissiah",
+        "name": "Blessing of the Omnissiah",
+        "text": "In your Command phase, you can pick up to one friendly Grey Knights Vehicle model within 3\" of this model. It regains up to D3 lost wounds, and until your next Command phase starts, add 1 to the Hit roll for every attack it makes. No model can be picked for this ability more than once per turn.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brotherhood Techmarine",
+        "ruleId": "ab_hc67gfr7"
+      }
+    ],
+    "brotherhood terminator squad": [
+      {
+        "id": "unit:brotherhood terminator squad:force edge psychic:standing",
+        "name": "Force Edge (Psychic)",
+        "text": "Each time a model in this unit makes a melee attack targeting a unit (excluding Vehicles and Monsters), improve the Armour Penetration characteristic of that attack by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Brotherhood Terminator Squad",
+        "ruleId": "ab_cn5pq3yc"
+      },
+      {
+        "id": "unit:brotherhood terminator squad:apothecary s narthecium",
+        "name": "Apothecary's Narthecium",
+        "text": "In your Command phase, while the equipped model is alive, 1 destroyed model (excluding CHARACTERS) can be returned to its unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brotherhood Terminator Squad",
+        "battlegear": "Apothecary's narthecium",
+        "ruleId": "ab_kvcxzvtn"
+      }
+    ],
+    "castellan crowe": [
+      {
+        "id": "unit:castellan crowe:foresight psychic:standing",
+        "name": "Foresight (Psychic)",
+        "text": "Each time this model makes an attack targeting a Character unit, you can re-roll the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Castellan Crowe",
+        "ruleId": "ab_ppgkjf6b"
+      },
+      {
+        "id": "unit:castellan crowe:foresight psychic:standing:fight",
+        "name": "Foresight (Psychic)",
+        "text": "Each time this model makes an attack targeting a Character unit, you can re-roll the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Castellan Crowe",
+        "ruleId": "ab_ppgkjf6b"
+      }
+    ],
+    "grand master": [
+      {
+        "id": "unit:grand master:might of titan psychic",
+        "name": "Might of Titan (Psychic)",
+        "text": "At the start of the Fight phase, once per battle, this model can call on the might of Titan. If it does, add 3 to the Attacks and Strength characteristics of its melee weapons until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Grand Master",
+        "ruleId": "ab_x3qp43wh",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:grand master:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:grand master:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:grand master:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:grand master:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:grand master:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "grand master in nemesis dreadknight": [
+      {
+        "id": "unit:grand master in nemesis dreadknight:surge of wrath psychic",
+        "name": "Surge of Wrath (Psychic)",
+        "text": "Whenever this model makes a melee attack targeting a Monster or Vehicle unit, you can re-roll its Hit roll, its Wound roll and its Damage roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master in Nemesis Dreadknight",
+        "ruleId": "ab_mf472g45"
+      },
+      {
+        "id": "unit:grand master in nemesis dreadknight:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master in Nemesis Dreadknight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:grand master in nemesis dreadknight:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master in Nemesis Dreadknight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:grand master in nemesis dreadknight:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master in Nemesis Dreadknight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:grand master in nemesis dreadknight:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master in Nemesis Dreadknight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:grand master in nemesis dreadknight:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master in Nemesis Dreadknight",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "grand master voldus": [
+      {
+        "id": "unit:grand master voldus:sanctuary psychic:defence",
+        "name": "Sanctuary (Psychic)",
+        "text": "• This unit has the Stealth ability.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Grand Master Voldus",
+        "ruleId": "ab_9wb4xhzh"
+      },
+      {
+        "id": "unit:grand master voldus:sanctuary psychic:defence:fight",
+        "name": "Sanctuary (Psychic)",
+        "text": "• This unit has the Stealth ability.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master Voldus",
+        "ruleId": "ab_9wb4xhzh"
+      },
+      {
+        "id": "unit:grand master voldus:hammer aflame psychic",
+        "name": "Hammer Aflame (Psychic)",
+        "text": "Whenever this model's unit is picked to fight, you can choose one enemy unit within Engagement Range of that unit and roll one D6: that enemy unit suffers 1 mortal wound on a 2-3, D3 mortal wounds on a 4-5, or D3+3 mortal wounds on a 6+.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grand Master Voldus",
+        "ruleId": "ab_p3nrmwn9"
+      }
+    ],
+    "grey knights dreadnought": [
+      {
+        "id": "unit:grey knights dreadnought:wisdom of the ancients aura:standing",
+        "name": "Wisdom of the Ancients (Aura)",
+        "text": "Attacks made by a friendly Grey Knights Infantry unit within 6\" of this model can re-roll every Hit roll of 1 and every Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grey Knights Dreadnought",
+        "ruleId": "ab_9vvfqz3z"
+      },
+      {
+        "id": "unit:grey knights dreadnought:wisdom of the ancients aura:standing:fight",
+        "name": "Wisdom of the Ancients (Aura)",
+        "text": "Attacks made by a friendly Grey Knights Infantry unit within 6\" of this model can re-roll every Hit roll of 1 and every Wound roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grey Knights Dreadnought",
+        "ruleId": "ab_9vvfqz3z"
+      }
+    ],
+    "grey knights relic razorback": [
+      {
+        "id": "unit:grey knights relic razorback:fire support",
+        "name": "Fire Support",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. For the rest of the phase, whenever a friendly unit that disembarked from this TRANSPORT during this turn makes an attack targeting that unit, it can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grey Knights Relic Razorback",
+        "ruleId": "ab_vvmdsxc9"
+      }
+    ],
+    "grey knights thunderhawk gunship": [
+      {
+        "id": "unit:grey knights thunderhawk gunship:aerial assault",
+        "name": "Aerial Assault",
+        "text": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grey Knights Thunderhawk Gunship",
+        "ruleId": "ab_6fvxzz5t"
+      },
+      {
+        "id": "unit:grey knights thunderhawk gunship:thunderhawk cluster bombs",
+        "name": "Thunderhawk Cluster Bombs",
+        "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grey Knights Thunderhawk Gunship",
+        "battlegear": "Thunderhawk cluster bombs",
+        "ruleId": "ab_ntxpz9pw"
+      }
+    ],
+    "interceptor squad": [
+      {
+        "id": "unit:interceptor squad:personal teleporters",
+        "name": "Personal Teleporters",
+        "text": "In your Shooting phase, once this unit has shot, it can move as though it were your Movement phase, making a Normal move of up to 6\", as long as no enemy unit is within its Engagement Range. If it moves this way, it cannot declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Interceptor Squad",
+        "ruleId": "ab_3n79vyzp"
+      }
+    ],
+    "kaldor draigo": [
+      {
+        "id": "unit:kaldor draigo:one with the warp psychic",
+        "name": "One With the Warp (Psychic)",
+        "text": "Once per battle, a charge declared by this model's unit in the turn it arrived through Deep Strike or Teleport Assault adds 3 to the Charge roll.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kaldor Draigo",
+        "ruleId": "ab_p7pps8qs",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "land raider": [
+      {
+        "id": "unit:land raider:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "land raider crusader": [
+      {
+        "id": "unit:land raider crusader:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Crusader",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "land raider redeemer": [
+      {
+        "id": "unit:land raider redeemer:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Redeemer",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "nemesis dreadknight": [
+      {
+        "id": "unit:nemesis dreadknight:indomitable spirit psychic",
+        "name": "Indomitable Spirit (Psychic)",
+        "text": "This model stays eligible to shoot and to declare a charge in a turn when it Advanced or Fell Back.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Nemesis Dreadknight",
+        "ruleId": "ab_cns764sn"
+      }
+    ],
+    "paladin squad": [
+      {
+        "id": "unit:paladin squad:attuned onslaught psychic:standing",
+        "name": "Attuned Onslaught (Psychic)",
+        "text": "Whenever this unit makes a Charge move, the melee weapons equipped by Paladin Squad models in it add 1 to their Damage characteristic until the end of the turn.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Paladin Squad",
+        "ruleId": "ab_4jn9crg8"
+      },
+      {
+        "id": "unit:paladin squad:apothecary s narthecium",
+        "name": "Apothecary's Narthecium",
+        "text": "In your Command phase, while the equipped model is alive, 1 destroyed model (excluding CHARACTERS) can be returned to its unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Paladin Squad",
+        "battlegear": "Apothecary's narthecium",
+        "ruleId": "ab_kvcxzvtn"
+      }
+    ],
+    "purgation squad": [
+      {
+        "id": "unit:purgation squad:righteous persecution",
+        "name": "Righteous Persecution",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit (excluding Monsters and Vehicles) that one or more of those attacks hit: it is pinned until the start of your next turn. A pinned unit has 2 subtracted from its Move characteristic and 2 subtracted from Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Purgation Squad",
+        "ruleId": "ab_n8639yft"
+      }
+    ],
+    "purifier squad": [
+      {
+        "id": "unit:purifier squad:sanctity of purpose:standing",
+        "name": "Sanctity of Purpose",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is within range of an objective marker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Purifier Squad",
+        "ruleId": "ab_hxywqn5g"
+      },
+      {
+        "id": "unit:purifier squad:sanctity of purpose:standing:fight",
+        "name": "Sanctity of Purpose",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Purifier Squad",
+        "ruleId": "ab_hxywqn5g"
+      }
+    ],
+    "razorback": [
+      {
+        "id": "unit:razorback:fire focus",
+        "name": "Fire Focus",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. Until the turn ends, whenever a friendly unit that disembarked from this TRANSPORT during this turn makes an attack targeting that unit, improve the Armour Penetration characteristic of that attack by 1. Each enemy unit can be chosen for this ability only once per turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Razorback",
+        "ruleId": "ab_rr9wwrmf"
+      }
+    ],
+    "servitors": [
+      {
+        "id": "unit:servitors:mindlock:standing",
+        "name": "Mindlock",
+        "text": "While a Brotherhood Techmarine model leads this unit, ranged and melee weapons equipped by Servitor models in it have their Ballistic Skill and Weapon Skill characteristics improved by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Servitors",
+        "ruleId": "ab_h88vjqt9"
+      }
+    ],
+    "stormhawk interceptor": [
+      {
+        "id": "unit:stormhawk interceptor:interceptor:standing",
+        "name": "Interceptor",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormhawk Interceptor",
+        "ruleId": "ab_zvgz77jd"
+      }
+    ],
+    "stormraven gunship": [
+      {
+        "id": "unit:stormraven gunship:armoured resilience:defence",
+        "name": "Armoured Resilience",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Stormraven Gunship",
+        "ruleId": "ab_9pf49ddf"
+      },
+      {
+        "id": "unit:stormraven gunship:armoured resilience:defence:fight",
+        "name": "Armoured Resilience",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Stormraven Gunship",
+        "ruleId": "ab_9pf49ddf"
+      }
+    ],
+    "stormtalon gunship": [
+      {
+        "id": "unit:stormtalon gunship:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that cannot Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormtalon Gunship",
+        "ruleId": "ab_58tpq4xz"
+      }
+    ],
+    "strike squad": [
+      {
+        "id": "unit:strike squad:sanctifying ritual psychic",
+        "name": "Sanctifying Ritual (Psychic)",
+        "text": "At the end of your Command phase, an objective marker you control that this unit is within range of stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Strike Squad",
+        "ruleId": "ab_n67r6t9n"
+      }
+    ],
+    "venerable dreadnought": [
+      {
+        "id": "unit:venerable dreadnought:guidance of the ancients psychic",
+        "name": "Guidance of the Ancients (Psychic)",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit that one or more of those attacks hit. Until the end of the phase, whenever a Grey Knights model of yours makes an attack against that unit, add 1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Venerable Dreadnought",
+        "ruleId": "ab_5m2pbfmq"
+      }
+    ],
+    "crowe s sanctifiers brotherhood terminator squad": [
+      {
+        "id": "unit:crowe s sanctifiers brotherhood terminator squad:force edge psychic:standing",
+        "name": "Force Edge (Psychic)",
+        "text": "Melee attacks this unit makes against any unit except a MONSTER/VEHICLE unit gain +1 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Crowe's Sanctifiers Brotherhood Terminator Squad"
+      }
+    ],
+    "crowe s sanctifiers strike squad": [
+      {
+        "id": "unit:crowe s sanctifiers strike squad:sanctifying ritual psychic:standing",
+        "name": "Sanctifying Ritual (Psychic)",
+        "text": "An objective this unit controls when your Command phase ends becomes secured.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Crowe's Sanctifiers Strike Squad"
+      }
+    ],
+    "crowe s sanctifiers venerable dreadnought": [
+      {
+        "id": "unit:crowe s sanctifiers venerable dreadnought:guidance of the ancients psychic",
+        "name": "Guidance of the Ancients (Psychic)",
+        "text": "After this unit shoots in your Shooting phase, you can pick one enemy unit its ranged attacks hit: ranged attacks that friendly GREY KNIGHTS models make against that unit get +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Crowe's Sanctifiers Venerable Dreadnought"
+      }
+    ],
+    "sanctifiers castellan crowe": [
+      {
+        "id": "unit:sanctifiers castellan crowe:foesight psychic:standing",
+        "name": "Foesight (Psychic)",
+        "text": "Against a CHARACTER unit, this unit can re-roll its hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sanctifiers Castellan Crowe"
+      },
+      {
+        "id": "unit:sanctifiers castellan crowe:foesight psychic:standing:fight",
+        "name": "Foesight (Psychic)",
+        "text": "Against a CHARACTER unit, this unit can re-roll its hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sanctifiers Castellan Crowe"
+      }
+    ]
+  },
+  "enhancements": {
+    "psychic celerity": [
+      {
+        "id": "enhancement:psychic celerity:standing",
+        "name": "Psychic Celerity",
+        "text": "This unit adds 1 to its Charge rolls.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Psychic Celerity",
+        "ruleId": "en_2dhjyp5k"
+      }
+    ],
+    "vigilance of titan": [
+      {
+        "id": "enhancement:vigilance of titan",
+        "name": "Vigilance of Titan",
+        "text": "At the start of your Shooting phase, you may pick one visible enemy unit within 12\" of this unit: its detection range is increased by 6\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Vigilance of Titan",
+        "ruleId": "en_pwv4fnt2"
+      }
+    ],
+    "doomseer s amulet": [
+      {
+        "id": "enhancement:doomseer s amulet",
+        "name": "Doomseer's Amulet",
+        "text": "Whenever the equipped model's unit is set up on the battlefield during your Reinforcements step, choose one enemy unit visible to the equipped model and within 12\" of it: that enemy unit takes a Battle-shock test at -1.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "prompt": "reminder",
+        "enhancement": "Doomseer's Amulet",
+        "ruleId": "en_6hvqvp5y"
+      }
+    ],
+    "grimoire of conjunctions": [
+      {
+        "id": "enhancement:grimoire of conjunctions:standing",
+        "name": "Grimoire of Conjunctions",
+        "text": "Once per battle, at the start of the Fight phase, the equipped model's melee weapons have +4 Strength until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Grimoire of Conjunctions",
+        "ruleId": "en_3tyrzpt3",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "one foot in the future": [
+      {
+        "id": "enhancement:one foot in the future",
+        "name": "One Foot in the Future",
+        "text": "This ability may be used when the equipped model's unit finishes an ingress move:\n• The unit makes a Normal move of up to D6\".\n• It cannot declare a charge for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "One Foot in the Future",
+        "ruleId": "en_8qftgj6x"
+      }
+    ],
+    "ephemeral tome": [
+      {
+        "id": "enhancement:ephemeral tome",
+        "name": "Ephemeral Tome",
+        "text": "At the start of your Shooting phase, the equipped model's unit can make a Normal move of up to D6\" if no enemy unit is within its Engagement Range; it then can't declare a charge this turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Ephemeral Tome",
+        "ruleId": "en_dfncqdgx"
+      }
+    ],
+    "pyresoul": [
+      {
+        "id": "enhancement:pyresoul",
+        "name": "Pyresoul",
+        "text": "Psychic. At the start of your Shooting phase, pick one enemy unit visible to and within 24\" of the equipped model: it suffers D3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Pyresoul",
+        "ruleId": "en_sy56yv6s"
+      }
+    ],
+    "sigil of the hunt": [
+      {
+        "id": "enhancement:sigil of the hunt",
+        "name": "Sigil of the Hunt",
+        "text": "In your Shooting phase, attacks by models in the equipped model's unit re-roll Hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Sigil of the Hunt",
+        "ruleId": "en_8rd7t4ng"
+      }
+    ],
+    "sixty sixth seal": [
+      {
+        "id": "enhancement:sixty sixth seal:standing",
+        "name": "Sixty-sixth Seal",
+        "text": "In your Shooting phase, attacks by models in the equipped model's unit improve their Armour Penetration by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Sixty-sixth Seal",
+        "ruleId": "en_8rxxnc5w"
+      }
+    ],
+    "banishing wave": [
+      {
+        "id": "enhancement:banishing wave",
+        "name": "Banishing Wave",
+        "text": "Psychic. Whenever the equipped model's unit arrives via Deep Strike, roll a D6 per enemy unit within 12\" of the equipped model: a 2-5 costs that unit 1 mortal wound, a 6 costs it D3.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Banishing Wave",
+        "ruleId": "en_gb58mrtb"
+      }
+    ],
+    "blinding aura": [
+      {
+        "id": "enhancement:blinding aura",
+        "name": "Blinding Aura",
+        "text": "Whenever the equipped model's unit arrives via Deep Strike, enemy units can't target it with the Fire Overwatch Stratagem until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Blinding Aura",
+        "ruleId": "en_3wrz633r"
+      }
+    ],
+    "purity of purpose": [
+      {
+        "id": "enhancement:purity of purpose:standing",
+        "name": "Purity of Purpose",
+        "text": "Whenever the equipped model's unit arrives via Deep Strike, its Charge rolls can be re-rolled until the end of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Purity of Purpose",
+        "ruleId": "en_23679bb5"
+      }
+    ],
+    "boons of deimos": [
+      {
+        "id": "upgrade:boons of deimos:standing",
+        "name": "Boons of Deimos",
+        "text": "This unit's ranged attacks get +2 Strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Boons of Deimos",
+        "ruleId": "up_hzdt8wfv"
+      }
+    ],
+    "eye of the augurium": [
+      {
+        "id": "enhancement:eye of the augurium",
+        "name": "Eye of the Augurium",
+        "text": "The Heroic Intervention Stratagem can be used on the equipped model's unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Eye of the Augurium",
+        "ruleId": "en_hmp84f2b"
+      }
+    ],
+    "inescapable judgement": [
+      {
+        "id": "enhancement:inescapable judgement:standing",
+        "name": "Inescapable Judgement",
+        "text": "Psychic. When an enemy unit Falls Back while within Engagement Range of the equipped model's unit, roll a D6: it suffers D3 mortal wounds on a 2-5, or D3+3 mortal wounds on a 6.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Inescapable Judgement",
+        "ruleId": "en_3d3jkqw7"
+      }
+    ],
+    "nemesis rounds": [
+      {
+        "id": "enhancement:nemesis rounds:standing",
+        "name": "Nemesis Rounds",
+        "text": "When the Fire Overwatch Stratagem targets the equipped model's unit, its attacks score a hit with any Hit roll that is an unmodified 5+.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Nemesis Rounds",
+        "ruleId": "en_5j8pbx5c"
+      },
+      {
+        "id": "enhancement:nemesis rounds:standing:charge",
+        "name": "Nemesis Rounds",
+        "text": "When the Fire Overwatch Stratagem targets the equipped model's unit, its attacks score a hit with any Hit roll that is an unmodified 5+.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Nemesis Rounds",
+        "ruleId": "en_5j8pbx5c"
+      }
+    ],
+    "sanctic reaper": [
+      {
+        "id": "enhancement:sanctic reaper:standing",
+        "name": "Sanctic Reaper",
+        "text": "The equipped model's melee weapons get +3 Attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Sanctic Reaper",
+        "ruleId": "en_bvyphnb2"
+      }
+    ],
+    "predestined coordinates": [
+      {
+        "id": "upgrade:predestined coordinates:standing",
+        "name": "Predestined Coordinates",
+        "text": "This unit may perform an ingress move as early as your first Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Predestined Coordinates",
+        "ruleId": "up_w424qzrx"
+      }
+    ],
+    "driven by duty": [
+      {
+        "id": "enhancement:driven by duty:standing",
+        "name": "Driven by Duty",
+        "text": "When the equipped model's unit Piles In or Consolidates, its models can go as far as 6\", not 3\".",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Driven by Duty",
+        "ruleId": "en_tgrbgwxc"
+      }
+    ],
+    "quickening foci": [
+      {
+        "id": "enhancement:quickening foci:standing",
+        "name": "Quickening Foci",
+        "text": "When the equipped model's unit disembarks from a Transport in your Movement phase, its Charge rolls can be re-rolled until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Quickening Foci",
+        "ruleId": "en_r2fwszr5"
+      },
+      {
+        "id": "enhancement:quickening foci:standing:charge",
+        "name": "Quickening Foci",
+        "text": "When the equipped model's unit disembarks from a Transport in your Movement phase, its Charge rolls can be re-rolled until the end of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Quickening Foci",
+        "ruleId": "en_r2fwszr5"
+      }
+    ],
+    "sigil of exigence": [
+      {
+        "id": "enhancement:sigil of exigence",
+        "name": "Sigil of Exigence",
+        "text": "Once per battle, when a ranged attack targets the equipped model's unit in your opponent's Shooting phase, that unit may leave the battlefield and be set up again anywhere more than 8\" horizontally from every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Sigil of Exigence",
+        "ruleId": "en_y2xz5d66",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "spiritus machina": [
+      {
+        "id": "enhancement:spiritus machina",
+        "name": "Spiritus Machina",
+        "text": "In your Shooting phase, if the equipped model's unit has disembarked from a Transport earlier this turn, its models' attacks can re-roll their Wound rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Spiritus Machina",
+        "ruleId": "en_pv6fdh8f"
+      }
+    ],
+    "paragon of sanctity": [
+      {
+        "id": "enhancement:paragon of sanctity",
+        "name": "Paragon of Sanctity",
+        "text": "Once per battle, at the start of any phase, the equipped model may pick one friendly Grey Knights unit visible to and within 18\" of it: that unit counts as within your army's Hallowed Ground until the end of the phase.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Paragon of Sanctity",
+        "ruleId": "en_strg8d3n",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:paragon of sanctity:movement",
+        "name": "Paragon of Sanctity",
+        "text": "Once per battle, at the start of any phase, the equipped model may pick one friendly Grey Knights unit visible to and within 18\" of it: that unit counts as within your army's Hallowed Ground until the end of the phase.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Paragon of Sanctity",
+        "ruleId": "en_strg8d3n",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:paragon of sanctity:shooting",
+        "name": "Paragon of Sanctity",
+        "text": "Once per battle, at the start of any phase, the equipped model may pick one friendly Grey Knights unit visible to and within 18\" of it: that unit counts as within your army's Hallowed Ground until the end of the phase.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Paragon of Sanctity",
+        "ruleId": "en_strg8d3n",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:paragon of sanctity:charge",
+        "name": "Paragon of Sanctity",
+        "text": "Once per battle, at the start of any phase, the equipped model may pick one friendly Grey Knights unit visible to and within 18\" of it: that unit counts as within your army's Hallowed Ground until the end of the phase.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Paragon of Sanctity",
+        "ruleId": "en_strg8d3n",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "enhancement:paragon of sanctity:fight",
+        "name": "Paragon of Sanctity",
+        "text": "Once per battle, at the start of any phase, the equipped model may pick one friendly Grey Knights unit visible to and within 18\" of it: that unit counts as within your army's Hallowed Ground until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Paragon of Sanctity",
+        "ruleId": "en_strg8d3n",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "radiant champion": [
+      {
+        "id": "enhancement:radiant champion:standing",
+        "name": "Radiant Champion",
+        "text": "The equipped model's melee weapons have [PRECISION], and while it's wholly within your army's Hallowed Ground, every melee wound it scores deals the target 1 mortal wound on top of the normal damage.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Radiant Champion",
+        "ruleId": "en_dn8hhtny"
+      }
+    ],
+    "purifying force": [
+      {
+        "id": "enhancement:purifying force",
+        "name": "Purifying Force",
+        "text": "(Once per battle, per army) As this unit is picked to fight after making a charge move this turn, this ability can give its melee attacks [LETHAL HITS].",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Purifying Force"
+      }
+    ],
+    "sanctified auspexes": [
+      {
+        "id": "enhancement:sanctified auspexes",
+        "name": "Sanctified Auspexes",
+        "text": "One hit roll for this unit's ranged attacks can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Sanctified Auspexes"
+      }
+    ]
+  }
+}

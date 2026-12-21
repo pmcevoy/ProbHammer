@@ -1,12 +1,16 @@
 {
   "id": "tau-empire",
   "name": "T’au Empire",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.785Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.389Z",
   "armyRules": [
     {
       "name": "For The Greater Good",
       "description": "If T'au Empire is your Army Faction, units with this ability can be declared Observer units at the start of your Shooting phase.\n\nDuring that phase, each of your Observer units that is eligible to shoot but hasn't yet been picked to shoot (Fortifications and Battle-shocked units can't do this) may mark one visible enemy unit as its Spotted unit for the rest of the phase. A given enemy unit can only be Spotted once per phase.\n\nYour units with this ability (other than the Observers themselves) count as Guided units whenever they target a Spotted unit.\n\nFor the rest of the phase, attacks made by Guided models against a Spotted unit improve their Ballistic Skill by 1, and if the Observer that Spotted the target has the Markerlight keyword, those attacks also gain [IGNORES COVER]."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -72,16 +76,16 @@
       "rules": [
         {
           "name": "Integrated Command Structure",
-          "description": "Every friendly Kroot and Vespid Stingwings unit has this ability:\n\nHarnessed Alien Instincts: In your Shooting phase, this unit may choose one enemy unit it can see within 12\" and prey-mark it; a prey-marked unit gets +3\" detection range.\n\nEvery friendly Ghostkeel Battlesuit and Stealth Battlesuits unit has this ability:\n\nLocalised Stealth Projectors (Aura): A friendly Kroot or Vespid Stingwings unit within 6\" of this unit is not revealed by shooting; it stays hidden after those attacks.\n\nThis detachment carries the AUXILIARY tag; no other AUXILIARY detachment can be taken alongside it."
+          "description": "Every friendly Kroot and Vespid Stingwings unit has this ability:\n\nHarnessed Alien Instincts: Each Shooting phase of yours, this unit can prey-mark one visible enemy unit up to 24\" away; a prey-marked unit's detection range grows by 3\".\n\nEvery friendly Ghostkeel Battlesuit, Pathfinder Team and Stealth Battlesuits unit has this ability:\n\nLocalised Stealth Projectors (Aura): Shooting does not reveal your Kroot or Vespid Stingwings units while they are within 9\" of this unit; they stay hidden after making those attacks.\n\nIt counts as an AUXILIARIES detachment: your army can take no other detachment with that tag."
         }
       ],
       "stratagems": [
         {
           "name": "Experimental Modifications",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or either player's Fight phase, as a friendly KROOT/VESPID STINGWINGS unit is chosen to attack.",
-          "effect": "Your unit's attacks get +1 Armour Penetration.",
+          "effect": "Your unit's attacks get +1 Armour Penetration and +1 Strength.",
           "target": "That KROOT/VESPID STINGWINGS unit.",
           "category": "Auxiliary Cadre"
         },
@@ -89,7 +93,7 @@
           "name": "Alien Expertise",
           "cost": 1,
           "turn": "your",
-          "when": "Your Movement phase, as one of your KROOT/VESPID STINGWINGS units is chosen to Advance.",
+          "when": "Your Movement phase, as one of your KROOT/VESPID STINGWINGS units finishes an advance move.",
           "effect": "That move doesn't stop your unit from declaring a charge.",
           "target": "That KROOT/VESPID STINGWINGS unit.",
           "category": "Auxiliary Cadre"
@@ -227,7 +231,7 @@
           "cost": 1,
           "turn": "opponent",
           "when": "Your opponent's Charge phase, as soon as an enemy unit has named the target of its charge.",
-          "effect": "The charging enemy unit immediately takes a Battle-shock test, and its Charge rolls suffer a -2 penalty for the rest of the phase. Restrictions: Not a unit that is already within Engagement Range of one or more enemy units.",
+          "effect": "Until the phase ends, the charging enemy unit has -1 to its Charge rolls, and it must take a Battle-shock test at once. Restrictions: Not a unit that already has an enemy unit within its Engagement Range.",
           "target": "One of your T'AU EMPIRE GRENADES units that was chosen as a target of that charge.",
           "category": "Wargear"
         },
@@ -2449,7 +2453,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 50
+          "points": 40
         }
       ],
       "attachTo": [
@@ -2526,10 +2530,6 @@
           "description": "While this model leads a unit, attacks made by that unit's models against an enemy unit within 9\" get +1 to the Wound roll."
         },
         {
-          "name": "Puretide's Teachings",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Leader",
           "description": "This model can lead any one of these units:\n• Crisis Battlesuits\n• Crisis Fireknife Battlesuits\n• Crisis Starscythe Battlesuits\n• Crisis Sunforge Battlesuits"
         },
@@ -2548,6 +2548,14 @@
         {
           "name": "Independent Power",
           "description": "COMMANDER FARSIGHT and Ethereal units cannot be in the same army: with him in it, no ETHEREAL unit may join, and with any ETHEREAL unit in it, he may not."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -2789,6 +2797,10 @@
         {
           "name": "For The Greater Good",
           "description": "If T'au Empire is your Army Faction, units with this ability can be declared Observer units at the start of your Shooting phase.\n\nDuring that phase, each of your Observer units that is eligible to shoot but hasn't yet been picked to shoot (Fortifications and Battle-shocked units can't do this) may mark one visible enemy unit as its Spotted unit for the rest of the phase. A given enemy unit can only be Spotted once per phase.\n\nYour units with this ability (other than the Observers themselves) count as Guided units whenever they target a Spotted unit.\n\nFor the rest of the phase, attacks made by Guided models against a Spotted unit improve their Ballistic Skill by 1, and if the Observer that Spotted the target has the Markerlight keyword, those attacks also gain [IGNORES COVER]."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -3624,6 +3636,10 @@
         {
           "name": "For The Greater Good",
           "description": "If T'au Empire is your Army Faction, units with this ability can be declared Observer units at the start of your Shooting phase.\n\nDuring that phase, each of your Observer units that is eligible to shoot but hasn't yet been picked to shoot (Fortifications and Battle-shocked units can't do this) may mark one visible enemy unit as its Spotted unit for the rest of the phase. A given enemy unit can only be Spotted once per phase.\n\nYour units with this ability (other than the Observers themselves) count as Guided units whenever they target a Spotted unit.\n\nFor the rest of the phase, attacks made by Guided models against a Spotted unit improve their Ballistic Skill by 1, and if the Observer that Spotted the target has the Markerlight keyword, those attacks also gain [IGNORES COVER]."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -3986,6 +4002,10 @@
         {
           "name": "For The Greater Good",
           "description": "If T'au Empire is your Army Faction, units with this ability can be declared Observer units at the start of your Shooting phase.\n\nDuring that phase, each of your Observer units that is eligible to shoot but hasn't yet been picked to shoot (Fortifications and Battle-shocked units can't do this) may mark one visible enemy unit as its Spotted unit for the rest of the phase. A given enemy unit can only be Spotted once per phase.\n\nYour units with this ability (other than the Observers themselves) count as Guided units whenever they target a Spotted unit.\n\nFor the rest of the phase, attacks made by Guided models against a Spotted unit improve their Ballistic Skill by 1, and if the Observer that Spotted the target has the Markerlight keyword, those attacks also gain [IGNORES COVER]."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -6300,7 +6320,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 50
+          "points": 40
         }
       ],
       "attachTo": [
@@ -8516,7 +8536,7 @@
           "range": "Melee",
           "a": "3",
           "skill": "3+",
-          "s": "4",
+          "s": "5",
           "ap": "0",
           "d": "1",
           "keywords": []
@@ -8612,7 +8632,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "0",
                 "d": "1",
                 "keywords": []
@@ -8919,10 +8939,6 @@
           "description": "This model can lead any one of these units:\n• Kroot Carnivores\n• Kroot Farstalkers"
         },
         {
-          "name": "War Leader",
-          "description": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less."
-        },
-        {
           "name": "Infiltrators",
           "description": "When every model in this unit has this ability, it can be set up during deployment wherever it is more than 8\" horizontally away from your opponent's deployment zone and from all enemy units."
         },
@@ -8933,6 +8949,10 @@
         {
           "name": "Stealth",
           "description": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -9055,7 +9075,7 @@
       ],
       "weapons": [
         {
-          "name": "Close combat weapon",
+          "name": "Hunting blades",
           "kind": "melee",
           "range": "Melee",
           "a": "3",
@@ -9082,7 +9102,7 @@
           ]
         },
         {
-          "name": "Krootox fists",
+          "name": "Rampager fists",
           "kind": "melee",
           "range": "Melee",
           "a": "4",
@@ -9129,7 +9149,7 @@
                 ]
               },
               {
-                "name": "Close combat weapon",
+                "name": "Hunting blades",
                 "kind": "melee",
                 "range": "Melee",
                 "a": "3",
@@ -9142,7 +9162,7 @@
                 ]
               },
               {
-                "name": "Krootox fists",
+                "name": "Rampager fists",
                 "kind": "melee",
                 "range": "Melee",
                 "a": "4",
@@ -11368,7 +11388,7 @@
       "abilities": [
         {
           "name": "Aerial Disengagement",
-          "description": "Once per turn, when a Normal, Advance or Fall Back move by an enemy unit ends within 8\" of this unit, this unit can respond with a Normal move of up to 6\", so long as its Engagement Range holds no enemy unit."
+          "description": "In your opponent's Movement phase, whenever a Normal, Advance or Fall Back move leaves an enemy unit within 8\" of this unit, this unit can respond with a Normal move of up to 6\", so long as its Engagement Range holds no enemy unit."
         },
         {
           "name": "Infiltrators",
@@ -11824,7 +11844,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -12937,7 +12957,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 375
+          "points": 360
         }
       ],
       "attachTo": []
@@ -13254,7 +13274,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 70
+          "points": 65
         }
       ],
       "attachTo": []
@@ -13662,7 +13682,7 @@
         },
         {
           "name": "Super-Heavy Walker",
-          "description": "Whenever a model with this ability makes a Normal, Advance or Fall Back move, models (excluding Titanic models) and terrain features no taller than 4\" are no obstacle to it."
+          "description": "On a normal, advance or fall-back move, this unit's models can pass through enemy models other than TITANIC models (MONSTER and VEHICLE models included) and move horizontally through any part of a terrain feature 4\" tall or less. Before such a move, you can also give all of its models MOBILE until the move is over; if you do, roll one D6 once it ends, and on a 1 the unit suffers D3 mortal wounds."
         },
         {
           "name": "Invulnerable Save",
@@ -14444,7 +14464,7 @@
       "pricing": [
         {
           "models": 2,
-          "points": 240
+          "points": 250
         }
       ],
       "attachTo": []

@@ -1,8 +1,8 @@
 {
   "id": "dark-angels",
   "name": "Dark Angels",
-  "version": "1.6",
-  "generatedAt": "2026-12-07T01:54:26.039Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.811Z",
   "armyRules": [
     {
       "name": "Space Marine Chapters",
@@ -27,7 +27,7 @@
       "rules": [
         {
           "name": "Dutiful Tenacity",
-          "description": "Whenever an attack whose S beats the T of a friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit is aimed at it, that attack takes -1 to its wound roll."
+          "description": "Whenever an attack whose S beats the T of a friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit is aimed at it, that attack takes -1 to its wound roll.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the DARK ANGELS can be part of your army."
         }
       ],
       "stratagems": [
@@ -127,7 +127,7 @@
       "rules": [
         {
           "name": "Vowed Target",
-          "description": "In your Command phase you may use this ability. Doing so names one objective as your vowed objective, and it stays so until your next Command phase begins.\n• When a friendly DEATHWING INFANTRY unit attacks an enemy unit standing within range of your vowed objective, those attacks take +1 to their wound rolls."
+          "description": "In each of your Command phases, you may name one objective as your vowed objective; it keeps that status until your next Command phase begins.\n• When a friendly DEATHWING INFANTRY unit attacks an enemy unit standing within range of your vowed objective, those attacks take +1 to their wound rolls.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the DARK ANGELS can be part of your army."
         }
       ],
       "stratagems": [
@@ -184,7 +184,7 @@
       "rules": [
         {
           "name": "Black-Winged Vigilance",
-          "description": "Ranged attacks made by friendly RAVENWING FLY units have [IGNORES COVER].\nFriendly OUTRIDER SQUAD units have the BATTLELINE keyword."
+          "description": "Ranged weapons carried by friendly RAVENWING FLY units have [IGNORES COVER].\nOUTRIDER SQUAD units in your army gain the BATTLELINE keyword.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the DARK ANGELS can be part of your army."
         }
       ],
       "stratagems": [
@@ -280,6 +280,12 @@
           "text": "GRAVIS model only. The bearer’s unit gains Scouts 5\".",
           "restrictedTo": [
             "gravis"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 5\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 5\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         },
         {
@@ -491,7 +497,7 @@
       "enhancements": [
         {
           "name": "Imperium's Sword",
-          "points": 20,
+          "points": 30,
           "text": "ADEPTUS ASTARTES model only. The equipped model carries this weapon:\nImperium’s Sword: A 6 and WS 2+ in melee, with S 7, AP -3 and D 3.",
           "restrictedTo": [
             "adeptus astartes"
@@ -514,7 +520,7 @@
       "upgrades": [
         {
           "name": "Furious Assault",
-          "points": 10,
+          "points": 15,
           "text": "ADEPTUS ASTARTES INFANTRY unit only. Melee attacks by the bearer’s unit gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE].",
           "restrictedTo": [
             "adeptus astartes infantry"
@@ -745,6 +751,12 @@
           "text": "TACTICUS model only. The bearer’s unit gains Scouts 6\".",
           "restrictedTo": [
             "tacticus"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 6\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         }
       ],
@@ -1137,6 +1149,12 @@
           "text": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). The bearer’s unit:\n• Has 5+ InSv.\n• Heals 1 wound at the end of your Command phase.",
           "restrictedTo": [
             "adeptus astartes vehicle -dedicated_transport -fly -walker"
+          ],
+          "grants": [
+            {
+              "name": "Invulnerable Save 5+",
+              "description": "This model has a 5+ invulnerable save."
+            }
           ]
         },
         {
@@ -1158,7 +1176,7 @@
         },
         {
           "name": "Deathwatch Allies",
-          "description": "Although DEATHWATCH units are drawn from another Chapter to the rest of your army, your army can include them, to a total of 500 points.\n• Your WARLORD cannot be a DEATHWATCH model.\n• A friendly KILL TEAM unit can be given no Enhancement other than those this Detachment offers.\n• A CHARACTER unit that joins a DEATHWATCH unit counts towards that 500 points, since you attach it while you muster your army. A DEDICATED TRANSPORT does not count towards it, unless it is a Corvus Blackstar."
+          "description": "Your army may hold one DEATHWATCH KILL TEAM unit and one DEATHWATCH CHARACTER unit at most, though their Chapter faction keyword differs from the rest of your army's.\n• Unless a rule says otherwise, no DEATHWATCH model can be picked as your WARLORD as you muster your army.\n• The only Enhancements a DEATHWATCH unit can hold are this Detachment's.\nThe Space Marine Chapters army rule, and the Chapter restrictions a detachment prints, both give way to this rule."
         }
       ],
       "stratagems": [
@@ -1248,7 +1266,6 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
-            "Close-quarters",
             "Twin-linked"
           ]
         },
@@ -1395,7 +1412,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1493,7 +1509,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1542,11 +1557,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -1925,7 +1940,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 95
         }
       ],
       "attachTo": [
@@ -3308,11 +3323,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 160
         }
       ],
       "attachTo": []
@@ -3685,11 +3700,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 90
         },
         {
           "models": 10,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -5592,7 +5607,7 @@
           "skill": "3+",
           "s": "12",
           "ap": "-3",
-          "d": "D6+1",
+          "d": "D3+3",
           "keywords": []
         },
         {
@@ -5758,7 +5773,7 @@
                         "skill": "3+",
                         "s": "12",
                         "ap": "-3",
-                        "d": "D6+1",
+                        "d": "D3+3",
                         "keywords": []
                       }
                     ]
@@ -7854,11 +7869,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -9861,6 +9876,16 @@
               "master-crafted power weapon"
             ],
             "model": "Captain on Bike"
+          },
+          {
+            "from": [
+              "bolt pistol and Astartes chainsword"
+            ],
+            "to": [
+              "heavy bolt pistol",
+              "master-crafted power weapon"
+            ],
+            "model": "Captain on Bike"
           }
         ]
       },
@@ -11841,6 +11866,7 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
+            "Assault",
             "Rapid Fire 2",
             "Twin-linked"
           ]
@@ -11912,6 +11938,7 @@
                 "ap": "-1",
                 "d": "1",
                 "keywords": [
+                  "Assault",
                   "Rapid Fire 2",
                   "Twin-linked"
                 ]
@@ -11938,7 +11965,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -14407,7 +14434,7 @@
       "pricing": [
         {
           "models": 4,
-          "points": 125
+          "points": 135
         }
       ],
       "attachTo": []
@@ -16928,10 +16955,6 @@
           "description": "An attack made by a model in this unit can ignore any or all modifiers to its Ballistic Skill characteristic, to its Weapon Skill characteristic and to its Hit roll."
         },
         {
-          "name": "Teleport Homer (Once per battle, per unit)",
-          "description": "Before the battle begins, you can put one Teleport Homer token for this unit anywhere on the battlefield. While it is there:\n• When this unit is the target of the Rapid Ingress stratagem, you can spend the token: that use costs -1 CP, and the unit has to arrive within 3\" of the token and not within 8\" of any enemy unit. The token then leaves the battlefield.\n• If an enemy unit finishes a move within 1\" of the token, the token leaves the battlefield."
-        },
-        {
           "name": "Watcher in the Dark",
           "description": "Once per battle, in any phase, this unit can call on a Watcher in the Dark as soon as a mortal wound has been allocated to an Adeptus Astartes model in it. If it does, until the end of the phase, the unit's models have the Feel No Pain 4+ ability against mortal wounds."
         },
@@ -17260,7 +17283,7 @@
         },
         {
           "models": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "attachTo": []
@@ -20498,7 +20521,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 100
+          "points": 110
         },
         {
           "models": 6,
@@ -24360,7 +24383,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 90
         }
       ],
       "attachTo": []
@@ -24858,7 +24881,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 90
+          "points": 95
         },
         {
           "models": 10,
@@ -26070,11 +26093,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 150
         }
       ],
       "attachTo": []
@@ -26150,7 +26173,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -26219,7 +26242,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -26533,7 +26556,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "attachTo": []
@@ -28742,7 +28765,7 @@
           "skill": "3+",
           "s": "10",
           "ap": "-3",
-          "d": "D3+3",
+          "d": "D3+2",
           "keywords": [
             "Melta 3"
           ]
@@ -28902,7 +28925,7 @@
                         "skill": "3+",
                         "s": "10",
                         "ap": "-3",
-                        "d": "D3+3",
+                        "d": "D3+2",
                         "keywords": [
                           "Melta 3"
                         ]
@@ -28944,7 +28967,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 230
+          "points": 220
         }
       ],
       "attachTo": []
@@ -30391,7 +30414,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "attachTo": []
@@ -30603,13 +30626,20 @@
               "pyrecannon"
             ],
             "model": "Land Speeder"
+          },
+          {
+            "from": [
+              "multi-melta"
+            ],
+            "to": [],
+            "model": "Land Speeder"
           }
         ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "attachTo": []
@@ -31591,7 +31621,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 150
+          "points": 160
         }
       ],
       "attachTo": []
@@ -32561,7 +32591,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -33302,7 +33332,7 @@
           "skill": "3+",
           "s": "8",
           "ap": "-4",
-          "d": "D3",
+          "d": "D6",
           "keywords": [
             "Melta 2",
             "Pistol"
@@ -33393,7 +33423,7 @@
       "abilities": [
         {
           "name": "Might of Heroes (Psychic)",
-          "description": "While this model leads a unit, improve by 1 the Armour Penetration characteristic of melee weapons equipped by models in that unit."
+          "description": "While this model leads a unit, improve by 1 the Strength and Armour Penetration characteristics of melee weapons equipped by models in that unit."
         },
         {
           "name": "Leader",
@@ -33573,7 +33603,7 @@
                         "skill": "3+",
                         "s": "8",
                         "ap": "-4",
-                        "d": "D3",
+                        "d": "D6",
                         "keywords": [
                           "Melta 2",
                           "Pistol"
@@ -34611,7 +34641,7 @@
           "W": "16",
           "Ld": "5+",
           "OC": "4",
-          "InvSv": "3+"
+          "InvSv": "4+"
         }
       ],
       "weapons": [
@@ -34672,7 +34702,7 @@
       "abilities": [
         {
           "name": "Dark Angels Bodyguard",
-          "description": "This unit has Lone Operative for as long as it stands within 3\" of a friendly DARK ANGELS INFANTRY unit."
+          "description": "Lone Operative applies to this unit for as long as any friendly ADEPTUS ASTARTES INFANTRY unit stands within 3\" of it."
         },
         {
           "name": "Master Strategist",
@@ -34684,11 +34714,7 @@
         },
         {
           "name": "The Emperor's Shield",
-          "description": "An attack aimed at this unit whose S beats this unit’s T takes -1 to its wound roll."
-        },
-        {
-          "name": "The Watchers",
-          "description": "Against mortal wounds and psychic attacks, this unit has Feel No Pain 4+."
+          "description": "• If an attack on this unit has a higher S than this unit's T, its Wound roll gets -1.\n• (Once per battle, per army) As attacks are allocated to this model, it can gain a 3+ InSv."
         },
         {
           "name": "Mist-wreathed Shadow Realms",
@@ -34696,11 +34722,11 @@
         },
         {
           "name": "Martial Exemplar (Aura)",
-          "description": "Any friendly DARK ANGELS unit standing within 6\" of this unit may, with its melee attacks:\n• Re-roll hit rolls of 1.\n• Re-roll wound rolls of 1."
+          "description": "Each friendly ADEPTUS ASTARTES unit within 6\" of this unit can re-roll hit rolls of 1 and wound rolls of 1 for its melee attacks."
         },
         {
           "name": "No Hiding From the Watchers (Aura)",
-          "description": "Any friendly DARK ANGELS unit standing within 6\" of this unit gains Feel No Pain 5+ against psychic attacks and mortal wounds."
+          "description": "Each friendly ADEPTUS ASTARTES unit within 6\" of this unit gets Feel No Pain 5+ against mortal wounds and psychic attacks."
         },
         {
           "name": "Supreme Commander",
@@ -34724,7 +34750,7 @@
         },
         {
           "name": "Invulnerable Save",
-          "description": "3+"
+          "description": "4+"
         }
       ],
       "composition": {
@@ -34797,7 +34823,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 415
+          "points": 385
         }
       ],
       "attachTo": []
@@ -35900,7 +35926,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 200
+          "points": 210
         }
       ],
       "attachTo": []
@@ -35976,7 +36002,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -36045,7 +36071,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -36195,7 +36221,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -36272,11 +36298,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 80
+          "points": 90
         },
         {
           "models": 6,
-          "points": 160
+          "points": 180
         }
       ],
       "attachTo": []
@@ -38103,7 +38129,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 115
+          "points": 135
         }
       ],
       "attachTo": [
@@ -38121,7 +38147,6 @@
         "Fly",
         "Vehicle",
         "Aircraft",
-        "Dark Talon",
         "Ravenwing",
         "Ravenwing Dark Talon"
       ],
@@ -38337,11 +38362,7 @@
       "abilities": [
         {
           "name": "Icon of Old Caliban (Aura)",
-          "description": "A friendly DARK ANGELS unit within 6\" of this model has Stealth on its models."
-        },
-        {
-          "name": "Shrouded Advance",
-          "description": "Ranged attacks can target this model only from an attacking model within 15\"."
+          "description": "Stealth is given to the models of every friendly ADEPTUS ASTARTES unit standing within 6\" of this model."
         },
         {
           "name": "Deadly Demise D3",
@@ -38354,6 +38375,10 @@
         {
           "name": "Combat Doctrines",
           "description": "Select one combat doctrine below at the start of your Command phase. The doctrine you pick stays active until your next Command phase begins, for every friendly ADEPTUS ASTARTES unit carrying this ability.\n\nASSAULT DOCTRINE\nThis unit stays eligible to declare a charge in a turn in which it made an advance move.\n\nDEVASTATOR DOCTRINE\nThis unit’s ranged attacks have [ASSAULT].\n\nTACTICAL DOCTRINE\nThis unit stays eligible to shoot and eligible to declare a charge in a turn in which it made a fall-back move.\n\nExcept where a rule says otherwise, each combat doctrine can be selected once per battle, and a unit can have only one combat doctrine active at a time: a rule that makes a doctrine active for a unit ends whichever doctrine that unit had before."
+        },
+        {
+          "name": "Lone Operative 15\"",
+          "description": "Enemy models more than 15\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 15\". Neither applies while it is part of an Attached unit."
         },
         {
           "name": "Invulnerable Save",
@@ -38434,7 +38459,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 80
+          "points": 110
         }
       ],
       "attachTo": []
@@ -39222,7 +39247,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 180
         }
       ],
       "attachTo": []
@@ -40341,6 +40366,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -41479,7 +41510,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 190
+          "points": 200
         }
       ],
       "attachTo": []
@@ -41755,7 +41786,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 260
+          "points": 270
         }
       ],
       "attachTo": []
@@ -41916,7 +41947,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "attachTo": []
@@ -45626,6 +45657,13 @@
             ],
             "to": [],
             "model": "Sternguard Veteran"
+          },
+          {
+            "from": [
+              "artificer firearm"
+            ],
+            "to": [],
+            "model": "Sternguard Veteran"
           }
         ]
       },
@@ -46472,7 +46510,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 155
         }
       ],
       "attachTo": []
@@ -50103,7 +50141,7 @@
         },
         {
           "models": 10,
-          "points": 340
+          "points": 360
         }
       ],
       "attachTo": []
@@ -50601,7 +50639,7 @@
         },
         {
           "models": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "attachTo": []
@@ -51453,7 +51491,7 @@
       "statlines": [
         {
           "label": "Thunderhawk Gunship",
-          "M": "20\"",
+          "M": "14\"",
           "T": "12",
           "Sv": "2+",
           "W": "30",
@@ -51542,7 +51580,7 @@
       "abilities": [
         {
           "name": "Aerial Assault",
-          "description": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn."
+          "description": "Once this model completes a Normal move in your Movement phase, any unit aboard whose models all have Deep Strike can leave it by an assault disembark move."
         },
         {
           "name": "Damaged: 1-10 wounds remaining",
@@ -53059,17 +53097,53 @@
               "heavy bolt pistol"
             ],
             "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
           }
         ]
       },
       "pricing": [
         {
           "models": 5,
-          "points": 110
+          "points": 100
         },
         {
           "models": 10,
-          "points": 220
+          "points": 210
         }
       ],
       "attachTo": []

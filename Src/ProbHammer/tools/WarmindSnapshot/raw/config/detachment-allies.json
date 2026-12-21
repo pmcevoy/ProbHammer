@@ -1,0 +1,42 @@
+{
+  "death-guard": {
+    "label": "Plague Legions",
+    "detachment": "Tallyband Summoners",
+    "caps": [
+      500,
+      500,
+      1000,
+      1500
+    ]
+  },
+  "thousand-sons": {
+    "label": "Scintillating Legions",
+    "detachment": "Changehost of Deceit",
+    "caps": [
+      500,
+      500,
+      1000,
+      1500
+    ]
+  },
+  "world-eaters": {
+    "label": "Blood Legions",
+    "detachment": "Khorne Daemonkin",
+    "caps": [
+      500,
+      500,
+      1000,
+      1500
+    ]
+  },
+  "emperors-children": {
+    "label": "Legions of Excess",
+    "detachment": "Carnival of Excess",
+    "caps": [
+      500,
+      500,
+      1000,
+      1500
+    ]
+  }
+}

@@ -1,0 +1,1108 @@
+{
+  "armyRules": [
+    {
+      "id": "army:prioritised efficiency",
+      "name": "Prioritised Efficiency",
+      "text": "With LEAGUES OF VOTANN as your Army Faction, every LEAGUES OF VOTANN unit in your army always holds one of two abilities, Hostile Acquisition or Fortify Takeover, picked by your Yield points (YP):\n• From the start of the battle until your first Command phase begins, your units hold Hostile Acquisition.\n• Each time your Command phase ends, your units take Hostile Acquisition if you have under 7YP, or Fortify Takeover if you have 7YP or more, and keep it until your next Command phase begins.",
+      "phase": "command",
+      "turn": "your",
+      "source": "army",
+      "timing": "end",
+      "prompt": "reminder",
+      "ruleId": "ar_dz5qfmqr"
+    }
+  ],
+  "detachments": {
+    "Hearthfyre Arsenal": [
+      {
+        "id": "detachment:optimal application",
+        "name": "Optimal Application",
+        "text": "• Each objective marker you control outside your deployment zone earns you 1YP when your Command phase ends.\n• Hit rolls of 1 can be re-rolled for attacks made by your BRÔKHYR, IRONKIN STEELJACKS and ARKANYST EVALUATOR units.\n• Spending 1YP as one of your LEAGUES OF VOTANN units is picked to shoot in your Shooting phase lets that unit re-roll Hit rolls of 1 for its attacks.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "end",
+        "prompt": "choice",
+        "lines": [
+          0
+        ],
+        "ruleId": "dr_6r5x5fhk"
+      },
+      {
+        "id": "detachment:optimal application:shooting",
+        "name": "Optimal Application",
+        "text": "• Each objective marker you control outside your deployment zone earns you 1YP when your Command phase ends.\n• Hit rolls of 1 can be re-rolled for attacks made by your BRÔKHYR, IRONKIN STEELJACKS and ARKANYST EVALUATOR units.\n• Spending 1YP as one of your LEAGUES OF VOTANN units is picked to shoot in your Shooting phase lets that unit re-roll Hit rolls of 1 for its attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "prompt": "choice",
+        "lines": [
+          2
+        ],
+        "ruleId": "dr_6r5x5fhk"
+      }
+    ],
+    "Mercenary Oathband": [
+      {
+        "id": "detachment:ruthless reinvestment",
+        "name": "Ruthless Reinvestment",
+        "text": "Your Leagues of Votann units only have the Hostile Acquisition or Fortify Takeover abilities as this rule describes. They begin the battle with Hostile Acquisition. At the end of your Command phase, you may spend 3YP to swap: your units trade Hostile Acquisition for Fortify Takeover, or vice versa.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "end",
+        "prompt": "choice",
+        "ruleId": "dr_78x6nsyy"
+      }
+    ],
+    "Persecution Prospect": [
+      {
+        "id": "detachment:assailed from every angle",
+        "name": "Assailed From Every Angle",
+        "text": "Your HERNKYN units have this ability:\n\nGuerrilla Adepts: After this unit shoots in your Shooting phase, one enemy unit it hit becomes assailed. [IGNORES COVER] applies to every ranged attack your LEAGUES OF VOTANN units make against an assailed unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "prompt": "choice",
+        "ruleId": "dr_fjtjxkjj"
+      }
+    ]
+  },
+  "units": {
+    "arkanyst evaluator": [
+      {
+        "id": "unit:arkanyst evaluator:resource transmutation",
+        "name": "Resource Transmutation",
+        "text": "Once per turn, in your Shooting phase, as one model with this ability is picked to shoot, you can spend 1YP to use it: until the end of the phase, its ranged weapons have the [Sustained Hits 1] ability, and once it has shot, up to 2YP can be gained if its attacks destroyed at least one enemy unit this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Arkanyst Evaluator",
+        "ruleId": "ab_p4fxrt66",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "berehk stornbr w": [
+      {
+        "id": "unit:berehk stornbr w:break the foe:standing",
+        "name": "Break the Foe",
+        "text": "Melee weapons equipped by models in this unit gain the [Sustained Hits 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Berehk Stornbröw",
+        "ruleId": "ab_2xrmgcnm"
+      },
+      {
+        "id": "unit:berehk stornbr w:relentless avalanche",
+        "name": "Relentless Avalanche",
+        "text": "The Heroic Intervention Stratagem can target this unit regardless of any other uses of it this phase. When it does:\n• That use costs 1CP less.\n• That use doesn't stop other units being targeted with it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Berehk Stornbröw",
+        "ruleId": "ab_4s9vbm29"
+      }
+    ],
+    "br khyr iron master": [
+      {
+        "id": "unit:br khyr iron master:multi spectral visor",
+        "name": "Multi-spectral Visor",
+        "text": "Ranged attacks made by this unit's models can re-roll every Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brôkhyr Iron-Master",
+        "ruleId": "ab_4nnhywp8"
+      },
+      {
+        "id": "unit:br khyr iron master:forgewrought expertise",
+        "name": "Forgewrought Expertise",
+        "text": "When your Movement phase ends, pick a friendly Leagues of Votann Vehicle, Exoframe or Ironkin Steeljacks unit within 3\" of this model to repair: one of its models gets back up to D3 lost wounds (or up to 3, if an Ironkin Assistant model is part of this model's unit). A unit can be repaired no more than once per turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Brôkhyr Iron-Master",
+        "ruleId": "ab_3r4p9xzb"
+      }
+    ],
+    "br khyr thunderkyn": [
+      {
+        "id": "unit:br khyr thunderkyn:breaching fire",
+        "name": "Breaching Fire",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit that one or more of those attacks hit. Until the start of your next Shooting phase, that unit cannot have the Benefit of Cover.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brôkhyr Thunderkyn",
+        "ruleId": "ab_gtqk9www"
+      },
+      {
+        "id": "unit:br khyr thunderkyn:conversion:standing",
+        "name": "Conversion",
+        "text": "An unmodified Hit roll of 4+ counts as a Critical Hit each time this weapon attacks an enemy unit more than 12\" away.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brôkhyr Thunderkyn",
+        "ruleId": "ab_4pggkbrx"
+      }
+    ],
+    "buri aegnirssen": [
+      {
+        "id": "unit:buri aegnirssen:grudge fuelled fortitude:standing",
+        "name": "Grudge-fuelled Fortitude",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Buri Aegnirssen",
+        "ruleId": "ab_g689z75z"
+      },
+      {
+        "id": "unit:buri aegnirssen:grudge fuelled fortitude:standing:fight",
+        "name": "Grudge-fuelled Fortitude",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Buri Aegnirssen",
+        "ruleId": "ab_g689z75z"
+      },
+      {
+        "id": "unit:buri aegnirssen:unhinged vengeance",
+        "name": "Unhinged Vengeance",
+        "text": "In your opponent's Shooting phase, once an enemy unit has shot, this unit may make a surge move of up to D6+2\" if those attacks cost this model one or more wounds.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Buri Aegnirssen",
+        "ruleId": "ab_926c4pw8"
+      },
+      {
+        "id": "unit:buri aegnirssen:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Buri Aegnirssen",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:buri aegnirssen:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Buri Aegnirssen",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "cthonian beserks": [
+      {
+        "id": "unit:cthonian beserks:cyberstimms:standing",
+        "name": "Cyberstimms",
+        "text": "Whenever a melee attack destroys a model in this unit before that model has fought this phase, roll one D6, and add 1 if your army has Fortify Takeover; on a 4+, it stays in play to fight once the attacking unit has finished its attacks, and only then is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Cthonian Beserks",
+        "ruleId": "ab_vyt8kbyr"
+      },
+      {
+        "id": "unit:cthonian beserks:subterranean explosives",
+        "name": "Subterranean Explosives",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit (excluding Monsters and Vehicles) that its mole grenade launcher hit with one or more of those attacks: the Fire Overwatch Stratagem cannot target that unit until the start of your next Shooting phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cthonian Beserks",
+        "ruleId": "ab_pvpjc2qx"
+      }
+    ],
+    "cthonian earthshakers": [
+      {
+        "id": "unit:cthonian earthshakers:geomantic hunters",
+        "name": "Geomantic Hunters",
+        "text": "Up to twice per battle, as this unit is selected to shoot in your Shooting phase, it can use this ability: until the end of the phase, the Wound roll can be re-rolled for each attack a model in this unit makes with its breacher ordnance.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cthonian Earthshakers",
+        "ruleId": "ab_m8sjr7y3"
+      },
+      {
+        "id": "unit:cthonian earthshakers:destabilising quakes",
+        "name": "Destabilising Quakes",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit that its tremor shells hit with one or more of those attacks: it must take a Battle-shock test with 1 subtracted from the result.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cthonian Earthshakers",
+        "ruleId": "ab_6vpf9dty"
+      }
+    ],
+    "einhyr champion": [
+      {
+        "id": "unit:einhyr champion:exemplar of the einhyr:standing",
+        "name": "Exemplar of the Einhyr",
+        "text": "While this model leads a unit, add 1 to Advance and Charge rolls made for it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Einhyr Champion",
+        "ruleId": "ab_vtjxbtjh"
+      },
+      {
+        "id": "unit:einhyr champion:exemplar of the einhyr:standing:charge",
+        "name": "Exemplar of the Einhyr",
+        "text": "While this model leads a unit, add 1 to Advance and Charge rolls made for it.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Einhyr Champion",
+        "ruleId": "ab_vtjxbtjh"
+      },
+      {
+        "id": "unit:einhyr champion:mass driver accelerators",
+        "name": "Mass Driver Accelerators",
+        "text": "Whenever this model ends a Charge move, you can choose one enemy unit within Engagement Range of it and roll one D6: that unit suffers D3 mortal wounds on a 2-5, or D3+3 mortal wounds on a 6.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Einhyr Champion",
+        "ruleId": "ab_nyzcf5d8"
+      }
+    ],
+    "einhyr hearthguard": [
+      {
+        "id": "unit:einhyr hearthguard:decisive destruction",
+        "name": "Decisive Destruction",
+        "text": "Ranged attacks made by this unit's models against the closest eligible target can re-roll every Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Einhyr Hearthguard",
+        "ruleId": "ab_tvg2xrvf"
+      }
+    ],
+    "grimnyr": [
+      {
+        "id": "unit:grimnyr:grimnyr s regard",
+        "name": "Grimnyr's Regard",
+        "text": "Once per battle, at the start of any phase, you can choose one friendly Leagues of Votann unit within 12\" of this unit’s Grimnyr model that is Battle-shocked: it stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grimnyr",
+        "ruleId": "ab_mwxww366",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "hearthkyn warriors": [
+      {
+        "id": "unit:hearthkyn warriors:luck has need keeps toil earns",
+        "name": "Luck Has, Need Keeps, Toil Earns",
+        "text": "At the end of your Command phase, an objective marker you control that this unit is within range of stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Hearthkyn Warriors",
+        "ruleId": "ab_pzh5h3cq"
+      },
+      {
+        "id": "unit:hearthkyn warriors:pan spectral scanning",
+        "name": "Pan-spectral Scanning",
+        "text": "Ranged attacks made by this unit's models can re-roll every Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hearthkyn Warriors",
+        "ruleId": "ab_y9f398y7"
+      }
+    ],
+    "hekaton land fortress": [
+      {
+        "id": "unit:hekaton land fortress:multicog targeting",
+        "name": "MultiCOG Targeting",
+        "text": "This model's ranged attacks can ignore any or all modifiers to their Ballistic Skill, and to their Hit rolls as well.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hekaton Land Fortress",
+        "ruleId": "ab_t75nr66y"
+      },
+      {
+        "id": "unit:hekaton land fortress:pan spectral scanner",
+        "name": "Pan Spectral Scanner",
+        "text": "Each time a model in the equipped model's unit makes a ranged attack, re-roll a Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hekaton Land Fortress",
+        "ruleId": "ab_mprvm3mc"
+      },
+      {
+        "id": "unit:hekaton land fortress:conversion:standing",
+        "name": "Conversion",
+        "text": "Each time this weapon attacks an enemy unit outside 12\" of the equipped model, an unmodified successful Hit roll of 4+ counts as a Critical Hit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hekaton Land Fortress",
+        "ruleId": "ab_zdz4kyqg"
+      },
+      {
+        "id": "unit:hekaton land fortress:conversion:standing:fight",
+        "name": "Conversion",
+        "text": "Each time this weapon attacks an enemy unit outside 12\" of the equipped model, an unmodified successful Hit roll of 4+ counts as a Critical Hit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hekaton Land Fortress",
+        "ruleId": "ab_zdz4kyqg"
+      }
+    ],
+    "hernkyn pioneers": [
+      {
+        "id": "unit:hernkyn pioneers:outflanking mag riders:standing",
+        "name": "Outflanking Mag-Riders",
+        "text": "At the end of your opponent's turn, this unit can leave the battlefield for Strategic Reserves, as long as no enemy unit is within its Engagement Range and it is wholly within 9\" of at least one battlefield edge.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hernkyn Pioneers",
+        "ruleId": "ab_8s6p2q85"
+      },
+      {
+        "id": "unit:hernkyn pioneers:pan spectral scanner",
+        "name": "Pan-spectral Scanner",
+        "text": "Each time a model in the equipped model's unit makes a ranged attack, re-roll a Hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hernkyn Pioneers",
+        "ruleId": "ab_zxgc6rt5"
+      },
+      {
+        "id": "unit:hernkyn pioneers:rollbar searchlight",
+        "name": "Rollbar Searchlight",
+        "text": "Ranged attacks made by models in the equipped model's unit can ignore any or all modifiers to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hernkyn Pioneers",
+        "battlegear": "Rollbar searchlight",
+        "ruleId": "ab_f6rwwg68"
+      }
+    ],
+    "hernkyn yaegirs": [
+      {
+        "id": "unit:hernkyn yaegirs:pragmatic hunters",
+        "name": "Pragmatic Hunters",
+        "text": "When an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit may make a Normal move of up to D6\" unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hernkyn Yaegirs",
+        "ruleId": "ab_mnjrycbq"
+      }
+    ],
+    "ironkin steeljacks with heavy volkanite disintegrators": [
+      {
+        "id": "unit:ironkin steeljacks with heavy volkanite disintegrators:purge response:standing",
+        "name": "Purge Response",
+        "text": "Each time the Fire Overwatch Stratagem targets this unit, its hits come on unmodified Hit rolls of 5+, or of 4+ instead while your units have Fortify Takeover.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+        "ruleId": "ab_5cvc5mgs"
+      },
+      {
+        "id": "unit:ironkin steeljacks with heavy volkanite disintegrators:purge response:standing:charge",
+        "name": "Purge Response",
+        "text": "Each time the Fire Overwatch Stratagem targets this unit, its hits come on unmodified Hit rolls of 5+, or of 4+ instead while your units have Fortify Takeover.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+        "ruleId": "ab_5cvc5mgs"
+      },
+      {
+        "id": "unit:ironkin steeljacks with heavy volkanite disintegrators:preymark crest:standing",
+        "name": "Preymark Crest",
+        "text": "Whenever a model in this unit makes an attack, if its target is an enemy unit within range of one or more objective markers and it scores a Critical Wound, that attack has [PRECISION].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+        "ruleId": "ab_6qycgv76"
+      },
+      {
+        "id": "unit:ironkin steeljacks with heavy volkanite disintegrators:preymark crest:standing:fight",
+        "name": "Preymark Crest",
+        "text": "Whenever a model in this unit makes an attack, if its target is an enemy unit within range of one or more objective markers and it scores a Critical Wound, that attack has [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+        "ruleId": "ab_6qycgv76"
+      }
+    ],
+    "ironkin steeljacks with melee weapons": [
+      {
+        "id": "unit:ironkin steeljacks with melee weapons:merciless eradication",
+        "name": "Merciless Eradication",
+        "text": "Whenever an enemy unit (excluding Monsters and Vehicles) Falls Back from within Engagement Range of this unit, each of its models must take a Desperate Escape test, with 1 subtracted from each test if that unit is Battle-shocked.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ironkin Steeljacks with Melee Weapons",
+        "ruleId": "ab_dj2z2n4p"
+      },
+      {
+        "id": "unit:ironkin steeljacks with melee weapons:preymark crest:standing",
+        "name": "Preymark Crest",
+        "text": "Whenever a model in this unit makes an attack, if its target is an enemy unit within range of one or more objective markers and it scores a Critical Wound, that attack has [PRECISION].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ironkin Steeljacks with Melee Weapons",
+        "ruleId": "ab_6qycgv76"
+      },
+      {
+        "id": "unit:ironkin steeljacks with melee weapons:preymark crest:standing:fight",
+        "name": "Preymark Crest",
+        "text": "Whenever a model in this unit makes an attack, if its target is an enemy unit within range of one or more objective markers and it scores a Critical Wound, that attack has [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ironkin Steeljacks with Melee Weapons",
+        "ruleId": "ab_6qycgv76"
+      }
+    ],
+    "k hl": [
+      {
+        "id": "unit:k hl:kindred hero:standing",
+        "name": "Kindred Hero",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kâhl",
+        "ruleId": "ab_nwhc5s4w"
+      },
+      {
+        "id": "unit:k hl:kindred hero:standing:fight",
+        "name": "Kindred Hero",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kâhl",
+        "ruleId": "ab_nwhc5s4w"
+      }
+    ],
+    "kapricus carrier": [
+      {
+        "id": "unit:kapricus carrier:scanner uplinks",
+        "name": "Scanner Uplinks",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit (excluding Monsters and Vehicles) hit by at least one of those attacks: it is suppressed until the start of your next turn, and each attack its models make has 1 subtracted from the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kapricus Carrier",
+        "ruleId": "ab_2yx9pjr6"
+      }
+    ],
+    "kapricus defenders": [
+      {
+        "id": "unit:kapricus defenders:opportunistic manoeuvre",
+        "name": "Opportunistic Manoeuvre",
+        "text": "Once this unit has shot in your Shooting phase, it may make a Normal move of up to D6\"; doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kapricus Defenders",
+        "ruleId": "ab_xmqtkc6g"
+      }
+    ],
+    "memnyr strategist": [
+      {
+        "id": "unit:memnyr strategist:computational mastermind",
+        "name": "Computational Mastermind",
+        "text": "At the end of your Command phase, before working out whether your units have Fortify Takeover or Hostile Acquisition, every objective marker in your control with one or more models that have this ability within range of it lets you spend 1YP, or gain 1YP.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Memnyr Strategist",
+        "ruleId": "ab_hq82xww8"
+      },
+      {
+        "id": "unit:memnyr strategist:predictive guidance",
+        "name": "Predictive Guidance",
+        "text": "Once per battle round, when the Fire Overwatch or Heroic Intervention Stratagem targets this unit, this ability may be used to make that use cost 1CP less.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Memnyr Strategist",
+        "ruleId": "ab_ghf75hjv",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "sagitaur": [
+      {
+        "id": "unit:sagitaur:blistering advance",
+        "name": "Blistering Advance",
+        "text": "Units may disembark from this TRANSPORT once it has Advanced; a unit that does counts as having made a Normal move in that phase and cannot declare a charge that turn, but is otherwise free to act for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sagitaur",
+        "ruleId": "ab_kd57hkw4"
+      }
+    ],
+    "thar the destined": [
+      {
+        "id": "unit:thar the destined:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "ûthar the Destined",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:thar the destined:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "ûthar the Destined",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:thar the destined:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "ûthar the Destined",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:thar the destined:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "ûthar the Destined",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:thar the destined:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "ûthar the Destined",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "bane slayer s bulwark brokhyr thunderkyn": [
+      {
+        "id": "unit:bane slayer s bulwark brokhyr thunderkyn:breaching fire",
+        "name": "Breaching Fire",
+        "text": "After this unit shoots in your Shooting phase, you can pick one enemy unit those attacks hit: ranged attacks that friendly LEAGUES OF VOTANN units make against it have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bane Slayer's Bulwark Brokhyr Thunderkyn"
+      }
+    ],
+    "bane slayer s bulwark einhyr hearthguard": [
+      {
+        "id": "unit:bane slayer s bulwark einhyr hearthguard:decisive destruction",
+        "name": "Decisive Destruction:",
+        "text": "Against the closest eligible target, this unit may re-roll ranged hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bane-Slayer's Bulwark Einhyr Hearthguard"
+      }
+    ],
+    "bane slayer s bulwark hearthkyn warriors": [
+      {
+        "id": "unit:bane slayer s bulwark hearthkyn warriors:panspectral scanning",
+        "name": "Panspectral Scanning",
+        "text": "This unit may re-roll ranged hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bane-Slayer's Bulwark Hearthkyn Warriors"
+      }
+    ],
+    "vynn bane slayer": [
+      {
+        "id": "unit:vynn bane slayer:fast firing targeters:standing",
+        "name": "Fast-firing Targeters",
+        "text": "Ranged attacks by this unit gain [ASSAULT].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vynn Bane-Slayer"
+      }
+    ]
+  },
+  "enhancements": {
+    "saturation rounds": [
+      {
+        "id": "upgrade:saturation rounds:standing",
+        "name": "Saturation Rounds",
+        "text": "This unit's ranged attacks gain [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Saturation Rounds",
+        "ruleId": "up_qvwckxjn"
+      }
+    ],
+    "precursive judgement": [
+      {
+        "id": "enhancement:precursive judgement:standing",
+        "name": "Precursive Judgement",
+        "text": "While the equipped model's unit is wholly within 6\" of a friendly Leagues of Votann Transport, the Fire Overwatch Stratagem costs it 0CP and hits on unmodified 5+.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Precursive Judgement",
+        "ruleId": "en_5dw3h499"
+      },
+      {
+        "id": "enhancement:precursive judgement:standing:charge",
+        "name": "Precursive Judgement",
+        "text": "While the equipped model's unit is wholly within 6\" of a friendly Leagues of Votann Transport, the Fire Overwatch Stratagem costs it 0CP and hits on unmodified 5+.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Precursive Judgement",
+        "ruleId": "en_5dw3h499"
+      }
+    ],
+    "tactical alchemy": [
+      {
+        "id": "enhancement:tactical alchemy",
+        "name": "Tactical Alchemy",
+        "text": "In your Command phase, while the equipped model's unit is in range of an objective marker you control beyond your deployment zone, you may spend 1YP to roll a D6, and you gain 1CP on a 4+.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Tactical Alchemy",
+        "ruleId": "en_wwhdfgwn"
+      }
+    ],
+    "triv rg cyber implant": [
+      {
+        "id": "enhancement:triv rg cyber implant:standing",
+        "name": "Trivärg Cyber Implant",
+        "text": "When the equipped model's unit shoots, its ranged weapons have [SUSTAINED HITS 2] for that phase if it disembarked earlier this turn or you pay 2YP.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Trivärg Cyber Implant",
+        "ruleId": "en_yb966k7t"
+      },
+      {
+        "id": "enhancement:triv rg cyber implant:standing:shooting",
+        "name": "Trivärg Cyber Implant",
+        "text": "When the equipped model's unit shoots, its ranged weapons have [SUSTAINED HITS 2] for that phase if it disembarked earlier this turn or you pay 2YP.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Trivärg Cyber Implant",
+        "ruleId": "en_yb966k7t"
+      }
+    ],
+    "multiwave system jammer": [
+      {
+        "id": "enhancement:multiwave system jammer:standing",
+        "name": "Multiwave System Jammer",
+        "text": "Once per battle, in your Movement phase, treat the battle round as one higher when setting up a friendly Cthonian unit from Reserves. It works only while the equipped model is on the battlefield.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Multiwave System Jammer",
+        "ruleId": "en_v9xk2sdt",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "piledriver": [
+      {
+        "id": "enhancement:piledriver:standing",
+        "name": "Piledriver",
+        "text": "When the equipped model's unit fights, you may spend up to 2YP: its melee weapons get that much extra Damage for the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Piledriver",
+        "ruleId": "en_5m3pp7vd"
+      }
+    ],
+    "pan spectral lockons": [
+      {
+        "id": "upgrade:pan spectral lockons",
+        "name": "Pan-spectral Lockons",
+        "text": "In your Shooting phase, you may pick one visible enemy unit within 12\" of this unit; that unit is spotted:\n• A spotted unit's detection range is increased by 3\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Pan-spectral Lockons",
+        "ruleId": "up_cyttjz6p"
+      }
+    ],
+    "high k hl": [
+      {
+        "id": "enhancement:high k hl",
+        "name": "High Kâhl",
+        "text": "Should a melee attack destroy a model in the equipped model's unit before it has fought, roll a D6: on a 4+, it stays in play and fights once the attacking unit's attacks are done, and only then is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "High Kâhl",
+        "ruleId": "en_yz2fcgdh"
+      },
+      {
+        "id": "enhancement:high k hl:standing",
+        "name": "High Kâhl",
+        "text": "In the Fight phase, if a model in this unit is destroyed while this unit has yet to be selected to fight, roll a D6: on a 4+, the model remains on the battlefield until this unit has fought or the phase is over, whichever happens first, and is removed then.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "High Kâhl",
+        "ruleId": "en_nthvyph6"
+      },
+      {
+        "id": "enhancement:high k hl:standing:fight",
+        "name": "High Kâhl",
+        "text": "In the Fight phase, if a model in this unit is destroyed while this unit has yet to be selected to fight, roll a D6: on a 4+, the model remains on the battlefield until this unit has fought or the phase is over, whichever happens first, and is removed then.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "High Kâhl",
+        "ruleId": "en_nthvyph6"
+      }
+    ],
+    "quake multigenerator": [
+      {
+        "id": "enhancement:quake multigenerator",
+        "name": "Quake Multigenerator",
+        "text": "In your Shooting phase, after the equipped model shoots, pick one enemy unit it hit (Titanic units excluded): it's suppressed until the start of your next turn. A suppressed unit's attacks suffer -1 to their Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Quake Multigenerator",
+        "ruleId": "en_qm78ys34"
+      }
+    ],
+    "graviton vault": [
+      {
+        "id": "enhancement:graviton vault",
+        "name": "Graviton Vault",
+        "text": "Whenever this unit finishes its attacks, in any phase, it can suppress one enemy unit it hit; until your next Command phase starts, a suppressed unit subtracts 1 from its Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "prompt": "choice",
+        "enhancement": "Graviton Vault",
+        "ruleId": "en_zqkv79df"
+      },
+      {
+        "id": "enhancement:graviton vault:fight",
+        "name": "Graviton Vault",
+        "text": "Whenever this unit finishes its attacks, in any phase, it can suppress one enemy unit it hit; until your next Command phase starts, a suppressed unit subtracts 1 from its Hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "prompt": "choice",
+        "enhancement": "Graviton Vault",
+        "ruleId": "en_zqkv79df"
+      }
+    ],
+    "mantle of elders": [
+      {
+        "id": "enhancement:mantle of elders:standing",
+        "name": "Mantle of Elders",
+        "text": "Ranged attacks made by this unit have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Mantle of Elders",
+        "ruleId": "en_cnbd8j5f"
+      }
+    ],
+    "asset manipulator": [
+      {
+        "id": "enhancement:asset manipulator",
+        "name": "Asset Manipulator",
+        "text": "At the start of the Command phase, you may spend 3YP: until the end of the turn, enemy units within 3\" of the equipped model have their models' Objective Control reduced by 1.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Asset Manipulator",
+        "ruleId": "en_55hqj63q"
+      }
+    ],
+    "etacarn sb9 targeting implant": [
+      {
+        "id": "enhancement:etacarn sb9 targeting implant",
+        "name": "Etacarn SB9 Targeting Implant",
+        "text": "Attacks by models in the equipped model's unit re-roll Hit rolls of 1, and whenever that unit is picked to shoot or fight, you may spend 3YP to give its attacks [SUSTAINED HITS 1] until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Etacarn SB9 Targeting Implant",
+        "ruleId": "en_qsw9rs5p"
+      },
+      {
+        "id": "enhancement:etacarn sb9 targeting implant:fight",
+        "name": "Etacarn SB9 Targeting Implant",
+        "text": "Attacks by models in the equipped model's unit re-roll Hit rolls of 1, and whenever that unit is picked to shoot or fight, you may spend 3YP to give its attacks [SUSTAINED HITS 1] until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Etacarn SB9 Targeting Implant",
+        "ruleId": "en_qsw9rs5p"
+      }
+    ],
+    "mercenary prospector": [
+      {
+        "id": "enhancement:mercenary prospector:kill",
+        "name": "Mercenary Prospector",
+        "text": "You gain 2YP whenever the equipped model's unit destroys an enemy unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Mercenary Prospector",
+        "ruleId": "en_nwk8g44q"
+      },
+      {
+        "id": "enhancement:mercenary prospector:kill:fight",
+        "name": "Mercenary Prospector",
+        "text": "You gain 2YP whenever the equipped model's unit destroys an enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Mercenary Prospector",
+        "ruleId": "en_nwk8g44q"
+      }
+    ],
+    "metaphysical brokerage": [
+      {
+        "id": "enhancement:metaphysical brokerage:standing",
+        "name": "Metaphysical Brokerage",
+        "text": "At the end of your turn, if the equipped model is on the battlefield and this turn brought you less than 3YP, you gain YP to make up the shortfall.",
+        "phase": "end",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Metaphysical Brokerage",
+        "ruleId": "en_5p927snw"
+      }
+    ],
+    "ancestral crest": [
+      {
+        "id": "enhancement:ancestral crest",
+        "name": "Ancestral Crest",
+        "text": "Once per turn, when the Command Re-roll Stratagem targets the equipped model's unit, you can spend 1YP to lower that use's CP cost by 1.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Ancestral Crest",
+        "ruleId": "en_8n2qhqvy",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "dead reckoning": [
+      {
+        "id": "enhancement:dead reckoning:standing",
+        "name": "Dead Reckoning",
+        "text": "At the end of the turn, if no YP was spent that turn and the equipped model is on the battlefield, you gain 1YP.",
+        "phase": "end",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Dead Reckoning",
+        "ruleId": "en_8qqhdxwr"
+      }
+    ],
+    "iron ambassador": [
+      {
+        "id": "enhancement:iron ambassador",
+        "name": "Iron Ambassador",
+        "text": "Once per battle, when the equipped model's unit shoots, you may spend up to 3YP: its ranged weapons get that much extra Damage for the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Iron Ambassador",
+        "ruleId": "en_2h3hmhw8",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "oathbound speculator": [
+      {
+        "id": "enhancement:oathbound speculator",
+        "name": "Oathbound Speculator",
+        "text": "The equipped model's unit re-rolls Wound rolls of 1, and when it shoots or fights, you may spend 3YP to add 1 to its Wound rolls for that phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Oathbound Speculator",
+        "ruleId": "en_cnzvjjsv"
+      },
+      {
+        "id": "enhancement:oathbound speculator:fight",
+        "name": "Oathbound Speculator",
+        "text": "The equipped model's unit re-rolls Wound rolls of 1, and when it shoots or fights, you may spend 3YP to add 1 to its Wound rolls for that phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Oathbound Speculator",
+        "ruleId": "en_cnzvjjsv"
+      }
+    ],
+    "nomad strategist": [
+      {
+        "id": "enhancement:nomad strategist",
+        "name": "Nomad Strategist",
+        "text": "Once per battle, at the end of your opponent's Fight phase, if the equipped model is on the battlefield, you may spend up to 4YP to place one Hernkyn unit into Strategic Reserves (plus one more per 2YP spent). A unit within Engagement Range of an enemy unit that is not assailed can't be picked.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Nomad Strategist",
+        "ruleId": "en_2553x3xt",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "surgical saboteur": [
+      {
+        "id": "enhancement:surgical saboteur",
+        "name": "Surgical Saboteur",
+        "text": "After the equipped model's unit shoots in your Shooting phase, choose an enemy unit that took at least one hit from it: that unit is assailed.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Surgical Saboteur",
+        "ruleId": "en_55mjg4v5"
+      }
+    ],
+    "indomitable exemplar": [
+      {
+        "id": "enhancement:indomitable exemplar:standing",
+        "name": "Indomitable Exemplar",
+        "text": "If this model is destroyed in the Fight phase before its unit has been picked to fight that phase, roll one D6. On a 2+, leave the model on the battlefield; it is removed once its unit has fought or as the phase ends, whichever happens first.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Indomitable Exemplar"
+      },
+      {
+        "id": "enhancement:indomitable exemplar:standing:fight",
+        "name": "Indomitable Exemplar",
+        "text": "If this model is destroyed in the Fight phase before its unit has been picked to fight that phase, roll one D6. On a 2+, leave the model on the battlefield; it is removed once its unit has fought or as the phase ends, whichever happens first.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Indomitable Exemplar"
+      }
+    ],
+    "br khyr barrage": [
+      {
+        "id": "enhancement:br khyr barrage",
+        "name": "Brôkhyr Barrage",
+        "text": "• Ranged attacks by this unit gain [IGNORES COVER].\n• After this unit shoots in your Shooting phase, you can pick one enemy unit its ranged attacks hit: it takes a battle-shock roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Brôkhyr Barrage"
+      }
+    ]
+  }
+}

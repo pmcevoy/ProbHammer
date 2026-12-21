@@ -1,8 +1,8 @@
 {
   "id": "blood-angels",
   "name": "Blood Angels",
-  "version": "1.6",
-  "generatedAt": "2026-12-07T01:54:25.716Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.515Z",
   "armyRules": [
     {
       "name": "Space Marine Chapters",
@@ -27,14 +27,14 @@
       "rules": [
         {
           "name": "Legacy of the Angel",
-          "description": "BLOOD ANGELS CHARACTER units:\n• These units can re-roll hit rolls of 1.\n• These units can re-roll wound rolls of 1."
+          "description": "Hit rolls of 1 can be re-rolled by your ADEPTUS ASTARTES CHARACTER units, which can also re-roll wound rolls of 1.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the BLOOD ANGELS can be part of your army."
         }
       ],
       "stratagems": [
         {
           "name": "Focused Fury",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Fight phase, when you select a friendly ADEPTUS ASTARTES unit to fight.",
           "effect": "Your unit's melee attacks:\n• Gain [LETHAL HITS].\n• Or: gain both [LETHAL HITS] and [LANCE] if your unit is a CHARACTER unit.",
           "target": "That ADEPTUS ASTARTES unit.",
@@ -109,6 +109,12 @@
           "text": "ADEPTUS ASTARTES model only. The Scouts 6\" ability applies to this unit.",
           "restrictedTo": [
             "adeptus astartes"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 6\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         },
         {
@@ -127,7 +133,7 @@
       "rules": [
         {
           "name": "Wrath of Angels",
-          "description": "SANGUINARY GUARD units have the tactical doctrine active on top of any other combat doctrine."
+          "description": "SANGUINARY GUARD units benefit from the tactical doctrine at all times, alongside whichever other combat doctrine is in effect.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the BLOOD ANGELS can be part of your army."
         }
       ],
       "stratagems": [
@@ -184,7 +190,7 @@
       "rules": [
         {
           "name": "Sanguinius' Fury",
-          "description": "Friendly DEATH COMPANY units have the following:\n• The assault doctrine becomes active for this unit at the start of every phase.\n• This unit cannot have the devastator/tactical doctrine active."
+          "description": "These apply to friendly DEATH COMPANY units:\n• Each phase opens with the assault doctrine active for the unit.\n• The devastator and tactical doctrines are never active for the unit.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the BLOOD ANGELS can be part of your army."
         }
       ],
       "stratagems": [
@@ -280,6 +286,12 @@
           "text": "GRAVIS model only. The bearer’s unit gains Scouts 5\".",
           "restrictedTo": [
             "gravis"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 5\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 5\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         },
         {
@@ -491,7 +503,7 @@
       "enhancements": [
         {
           "name": "Imperium's Sword",
-          "points": 20,
+          "points": 30,
           "text": "ADEPTUS ASTARTES model only. The equipped model carries this weapon:\nImperium’s Sword: A 6 and WS 2+ in melee, with S 7, AP -3 and D 3.",
           "restrictedTo": [
             "adeptus astartes"
@@ -514,7 +526,7 @@
       "upgrades": [
         {
           "name": "Furious Assault",
-          "points": 10,
+          "points": 15,
           "text": "ADEPTUS ASTARTES INFANTRY unit only. Melee attacks by the bearer’s unit gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE].",
           "restrictedTo": [
             "adeptus astartes infantry"
@@ -745,6 +757,12 @@
           "text": "TACTICUS model only. The bearer’s unit gains Scouts 6\".",
           "restrictedTo": [
             "tacticus"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 6\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         }
       ],
@@ -1137,6 +1155,12 @@
           "text": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). The bearer’s unit:\n• Has 5+ InSv.\n• Heals 1 wound at the end of your Command phase.",
           "restrictedTo": [
             "adeptus astartes vehicle -dedicated_transport -fly -walker"
+          ],
+          "grants": [
+            {
+              "name": "Invulnerable Save 5+",
+              "description": "This model has a 5+ invulnerable save."
+            }
           ]
         },
         {
@@ -1158,7 +1182,7 @@
         },
         {
           "name": "Deathwatch Allies",
-          "description": "Although DEATHWATCH units are drawn from another Chapter to the rest of your army, your army can include them, to a total of 500 points.\n• Your WARLORD cannot be a DEATHWATCH model.\n• A friendly KILL TEAM unit can be given no Enhancement other than those this Detachment offers.\n• A CHARACTER unit that joins a DEATHWATCH unit counts towards that 500 points, since you attach it while you muster your army. A DEDICATED TRANSPORT does not count towards it, unless it is a Corvus Blackstar."
+          "description": "Your army may hold one DEATHWATCH KILL TEAM unit and one DEATHWATCH CHARACTER unit at most, though their Chapter faction keyword differs from the rest of your army's.\n• Unless a rule says otherwise, no DEATHWATCH model can be picked as your WARLORD as you muster your army.\n• The only Enhancements a DEATHWATCH unit can hold are this Detachment's.\nThe Space Marine Chapters army rule, and the Chapter restrictions a detachment prints, both give way to this rule."
         }
       ],
       "stratagems": [
@@ -1248,7 +1272,6 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
-            "Close-quarters",
             "Twin-linked"
           ]
         },
@@ -1395,7 +1418,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1493,7 +1515,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1542,11 +1563,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -1923,7 +1944,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 95
         }
       ],
       "attachTo": [
@@ -3130,11 +3151,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 160
         }
       ],
       "attachTo": []
@@ -3507,11 +3528,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 90
         },
         {
           "models": 10,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -5526,7 +5547,7 @@
           "skill": "3+",
           "s": "12",
           "ap": "-3",
-          "d": "D6+1",
+          "d": "D3+3",
           "keywords": []
         },
         {
@@ -5692,7 +5713,7 @@
                         "skill": "3+",
                         "s": "12",
                         "ap": "-3",
-                        "d": "D6+1",
+                        "d": "D3+3",
                         "keywords": []
                       }
                     ]
@@ -6346,7 +6367,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "attachTo": []
@@ -7816,11 +7837,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -10196,6 +10217,16 @@
               "master-crafted power weapon"
             ],
             "model": "Captain on Bike"
+          },
+          {
+            "from": [
+              "bolt pistol and Astartes chainsword"
+            ],
+            "to": [
+              "heavy bolt pistol",
+              "master-crafted power weapon"
+            ],
+            "model": "Captain on Bike"
           }
         ]
       },
@@ -12342,6 +12373,7 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
+            "Assault",
             "Rapid Fire 2",
             "Twin-linked"
           ]
@@ -12413,6 +12445,7 @@
                 "ap": "-1",
                 "d": "1",
                 "keywords": [
+                  "Assault",
                   "Rapid Fire 2",
                   "Twin-linked"
                 ]
@@ -12439,7 +12472,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -13086,7 +13119,8 @@
           "d": "2",
           "keywords": [
             "Assault",
-            "Close-Quarters"
+            "Close-Quarters",
+            "Hazardous"
           ]
         },
         {
@@ -13220,7 +13254,8 @@
                 "d": "2",
                 "keywords": [
                   "Assault",
-                  "Close-Quarters"
+                  "Close-Quarters",
+                  "Hazardous"
                 ]
               }
             ],
@@ -13232,7 +13267,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 175
+          "points": 160
         }
       ],
       "attachTo": []
@@ -14832,7 +14867,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 130
         }
       ],
       "attachTo": [
@@ -15290,7 +15325,7 @@
       "pricing": [
         {
           "models": 4,
-          "points": 125
+          "points": 135
         }
       ],
       "attachTo": []
@@ -16895,6 +16930,7 @@
           "ap": "-1",
           "d": "2",
           "keywords": [
+            "Rapid Fire 2",
             "Sustained Hits 1",
             "Twin-linked"
           ]
@@ -16997,6 +17033,7 @@
                         "ap": "-1",
                         "d": "2",
                         "keywords": [
+                          "Rapid Fire 2",
                           "Sustained Hits 1",
                           "Twin-linked"
                         ]
@@ -20522,17 +20559,127 @@
               "power weapon"
             ],
             "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "hand flamer and astartes chainsword"
+            ],
+            "to": [
+              "hand flamer",
+              "chainsword"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "hand flamer and power fist"
+            ],
+            "to": [
+              "hand flamer",
+              "power fist"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "hand flamer and power weapon"
+            ],
+            "to": [
+              "hand flamer",
+              "power weapon"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "heavy bolt pistol and power fist"
+            ],
+            "to": [
+              "heavy bolt pistol",
+              "power fist"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "heavy bolt pistol and power weapon"
+            ],
+            "to": [
+              "heavy bolt pistol",
+              "power weapon"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "inferno pistol and astartes chainsword"
+            ],
+            "to": [
+              "inferno pistol",
+              "chainsword"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "inferno pistol and power fist"
+            ],
+            "to": [
+              "inferno pistol",
+              "power fist"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "inferno pistol and power weapon"
+            ],
+            "to": [
+              "inferno pistol",
+              "power weapon"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "plasma pistol and astartes chainsword"
+            ],
+            "to": [
+              "plasma pistol",
+              "chainsword"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "plasma pistol and power fist"
+            ],
+            "to": [
+              "plasma pistol",
+              "power fist"
+            ],
+            "model": "Death Company Marine"
+          },
+          {
+            "from": [
+              "plasma pistol and power weapon"
+            ],
+            "to": [
+              "plasma pistol",
+              "power weapon"
+            ],
+            "model": "Death Company Marine"
           }
         ]
       },
       "pricing": [
         {
           "models": 5,
-          "points": 130
+          "points": 120
         },
         {
           "models": 10,
-          "points": 260
+          "points": 240
         }
       ],
       "attachTo": []
@@ -23905,7 +24052,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 100
+          "points": 110
         },
         {
           "models": 6,
@@ -28049,7 +28196,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 90
         }
       ],
       "attachTo": []
@@ -28547,7 +28694,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 90
+          "points": 95
         },
         {
           "models": 10,
@@ -29613,11 +29760,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 150
         }
       ],
       "attachTo": []
@@ -29692,7 +29839,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -29761,7 +29908,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -30075,7 +30222,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "attachTo": []
@@ -32279,7 +32426,7 @@
           "skill": "3+",
           "s": "10",
           "ap": "-3",
-          "d": "D3+3",
+          "d": "D3+2",
           "keywords": [
             "Melta 3"
           ]
@@ -32439,7 +32586,7 @@
                         "skill": "3+",
                         "s": "10",
                         "ap": "-3",
-                        "d": "D3+3",
+                        "d": "D3+2",
                         "keywords": [
                           "Melta 3"
                         ]
@@ -32481,7 +32628,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 230
+          "points": 220
         }
       ],
       "attachTo": []
@@ -33927,7 +34074,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "attachTo": []
@@ -34138,13 +34285,20 @@
               "pyrecannon"
             ],
             "model": "Land Speeder"
+          },
+          {
+            "from": [
+              "multi-melta"
+            ],
+            "to": [],
+            "model": "Land Speeder"
           }
         ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "attachTo": []
@@ -36145,7 +36299,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -36881,7 +37035,7 @@
           "skill": "3+",
           "s": "8",
           "ap": "-4",
-          "d": "D3",
+          "d": "D6",
           "keywords": [
             "Melta 2",
             "Pistol"
@@ -36972,7 +37126,7 @@
       "abilities": [
         {
           "name": "Might of Heroes (Psychic)",
-          "description": "While this model leads a unit, improve by 1 the Armour Penetration characteristic of melee weapons equipped by models in that unit."
+          "description": "While this model leads a unit, improve by 1 the Strength and Armour Penetration characteristics of melee weapons equipped by models in that unit."
         },
         {
           "name": "Leader",
@@ -37152,7 +37306,7 @@
                         "skill": "3+",
                         "s": "8",
                         "ap": "-4",
-                        "d": "D3",
+                        "d": "D6",
                         "keywords": [
                           "Melta 2",
                           "Pistol"
@@ -39106,7 +39260,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -39175,7 +39329,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -39325,7 +39479,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -39402,11 +39556,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 80
+          "points": 90
         },
         {
           "models": 6,
-          "points": 160
+          "points": 180
         }
       ],
       "attachTo": []
@@ -40969,7 +41123,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 180
         }
       ],
       "attachTo": []
@@ -42087,6 +42241,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -43223,7 +43383,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 190
+          "points": 200
         }
       ],
       "attachTo": []
@@ -43498,7 +43658,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 260
+          "points": 270
         }
       ],
       "attachTo": []
@@ -43659,7 +43819,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "attachTo": []
@@ -44045,7 +44205,7 @@
         },
         {
           "models": 6,
-          "points": 275
+          "points": 290
         }
       ],
       "attachTo": []
@@ -44105,7 +44265,7 @@
       ],
       "abilities": [
         {
-          "name": "Narthecium",
+          "name": "Narthecium (Once per turn, per unit)",
           "description": "This unit heals D3+1 wounds during your Command phase."
         },
         {
@@ -47626,6 +47786,13 @@
             ],
             "to": [],
             "model": "Sternguard Veteran"
+          },
+          {
+            "from": [
+              "artificer firearm"
+            ],
+            "to": [],
+            "model": "Sternguard Veteran"
           }
         ]
       },
@@ -48468,7 +48635,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 155
         }
       ],
       "attachTo": []
@@ -52094,7 +52261,7 @@
         },
         {
           "models": 10,
-          "points": 340
+          "points": 360
         }
       ],
       "attachTo": []
@@ -52591,7 +52758,7 @@
         },
         {
           "models": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "attachTo": []
@@ -53280,7 +53447,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 120
+          "points": 110
         }
       ],
       "attachTo": []
@@ -53552,7 +53719,7 @@
       "statlines": [
         {
           "label": "Thunderhawk Gunship",
-          "M": "20\"",
+          "M": "14\"",
           "T": "12",
           "Sv": "2+",
           "W": "30",
@@ -53641,7 +53808,7 @@
       "abilities": [
         {
           "name": "Aerial Assault",
-          "description": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn."
+          "description": "Once this model completes a Normal move in your Movement phase, any unit aboard whose models all have Deep Strike can leave it by an assault disembark move."
         },
         {
           "name": "Damaged: 1-10 wounds remaining",
@@ -55325,17 +55492,53 @@
               "heavy bolt pistol"
             ],
             "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
           }
         ]
       },
       "pricing": [
         {
           "models": 5,
-          "points": 110
+          "points": 100
         },
         {
           "models": 10,
-          "points": 220
+          "points": 210
         }
       ],
       "attachTo": []
@@ -57311,6 +57514,146 @@
         }
       ],
       "attachTo": []
+    },
+    {
+      "id": "codex-blood-angels-chaplain-with-jump-pack",
+      "name": "Blood Angels Chaplain with Jump Pack",
+      "role": "Character",
+      "keywords": [
+        "Infantry",
+        "Chaplain",
+        "Character",
+        "Explosives",
+        "Fly",
+        "Imperium",
+        "Jump Pack",
+        "Tacticus",
+        "Blood Angels Chaplain with Jump Pack"
+      ],
+      "factionKeywords": [
+        "Adeptus Astartes",
+        "Blood Angels"
+      ],
+      "statlines": [
+        {
+          "label": "Blood Angels Chaplain with Jump Pack",
+          "M": "12\"",
+          "T": "5",
+          "Sv": "3+",
+          "W": "4",
+          "Ld": "5+",
+          "OC": "1",
+          "InvSv": "4+"
+        }
+      ],
+      "weapons": [
+        {
+          "name": "Inferno Pistol",
+          "kind": "ranged",
+          "range": "9\"",
+          "a": "1",
+          "skill": "3+",
+          "s": "8",
+          "ap": "-3",
+          "d": "D3+2",
+          "keywords": [
+            "Melta 1",
+            "Close-quarters"
+          ]
+        },
+        {
+          "name": "Crozius Arcanum",
+          "kind": "melee",
+          "range": "Melee",
+          "a": "5",
+          "skill": "2+",
+          "s": "6",
+          "ap": "-1",
+          "d": "2",
+          "keywords": [
+            "Cleave 1"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Litany of Hate",
+          "description": "The melee attacks of this unit have [LANCE]."
+        },
+        {
+          "name": "Exhortation of Rage",
+          "description": "The melee attacks of this unit can re-roll wound rolls while it is at or below half-strength."
+        },
+        {
+          "name": "Combat Doctrines",
+          "description": "Select one combat doctrine below at the start of your Command phase. The doctrine you pick stays active until your next Command phase begins, for every friendly ADEPTUS ASTARTES unit carrying this ability.\n\nASSAULT DOCTRINE\nThis unit stays eligible to declare a charge in a turn in which it made an advance move.\n\nDEVASTATOR DOCTRINE\nThis unit’s ranged attacks have [ASSAULT].\n\nTACTICAL DOCTRINE\nThis unit stays eligible to shoot and eligible to declare a charge in a turn in which it made a fall-back move.\n\nExcept where a rule says otherwise, each combat doctrine can be selected once per battle, and a unit can have only one combat doctrine active at a time: a rule that makes a doctrine active for a unit ends whichever doctrine that unit had before."
+        },
+        {
+          "name": "Deep Strike",
+          "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Leader",
+          "description": "This model can lead any one of these units:\n• Assault Intercessors with Jump Packs\n• Assault Squad with Jump Packs\n• Death Company Marines with Jump Packs\n• Vanguard Veteran Squad with Jump Packs"
+        },
+        {
+          "name": "Invulnerable Save",
+          "description": "4+"
+        }
+      ],
+      "composition": {
+        "models": [
+          {
+            "name": "Blood Angels Chaplain with Jump Pack",
+            "statline": "Blood Angels Chaplain with Jump Pack",
+            "min": 1,
+            "max": 1,
+            "fixedWeapons": [
+              {
+                "name": "Inferno Pistol",
+                "kind": "ranged",
+                "range": "9\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "8",
+                "ap": "-3",
+                "d": "D3+2",
+                "keywords": [
+                  "Melta 1",
+                  "Close-quarters"
+                ]
+              },
+              {
+                "name": "Crozius Arcanum",
+                "kind": "melee",
+                "range": "Melee",
+                "a": "5",
+                "skill": "2+",
+                "s": "6",
+                "ap": "-1",
+                "d": "2",
+                "keywords": [
+                  "Cleave 1"
+                ]
+              }
+            ],
+            "weaponGroups": []
+          }
+        ],
+        "optionMigrations": []
+      },
+      "pricing": [
+        {
+          "models": 1,
+          "points": 75
+        }
+      ],
+      "attachTo": [
+        "Assault Intercessors with Jump Packs",
+        "Assault Squad with Jump Packs",
+        "Death Company Marines with Jump Packs",
+        "Vanguard Veteran Squad with Jump Packs"
+      ]
     }
   ]
 }

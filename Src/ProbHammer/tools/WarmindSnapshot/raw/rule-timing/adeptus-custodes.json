@@ -1,0 +1,1912 @@
+{
+  "armyRules": [
+    {
+      "id": "army:martial ka tah",
+      "name": "Martial Ka'tah",
+      "text": "Every friendly ADEPTUS CUSTODES unit with this ability is readied at the start of your Command phase. A readied unit can use one of the ka'tah abilities below, at the moment that ability names; using one ends the unit's readied state.\n\nCONSERVAI\nYour Command phase, on one readied friendly unit. Until the turn ends, that unit can start an action while it is engaged or battle-shocked, and starting an action does not stop it from shooting.\n\nCALISTUS\nYour Movement phase, as a readied friendly unit is picked to move. On a normal, advance or fall-back move, that unit can pass through models of any type.\n\nSALVUS\nYour Shooting phase, as a readied friendly unit is picked to shoot. That unit can ignore anything that modifies its BS, its hit rolls or its wound rolls.\n\nDACATARAI\nThe start of the Fight phase, on one readied friendly unit. Against any enemy unit other than a MONSTER/VEHICLE unit, that unit's melee attacks can re-roll every hit roll of 1.\n\nKAPTARIS\nThe start of the Fight phase, on one readied friendly unit. Any melee attack aimed at that unit has -1 to its hit roll.\n\nRENDAX\nThe Fight phase, as a readied friendly unit is picked to fight. That unit's melee attacks gain [LETHAL HITS: MONSTER/VEHICLE].\n\nFAVOURED KA'TAH\nA detachment tagged 'Unique: Shield Host' names one ka'tah ability as its favoured ability. If your army includes such a detachment, that ability also gives the extra effect the detachment describes.\nFor instance, if a detachment favours Rendax, a unit that uses Rendax gets both what Rendax does and the extra effect that detachment lists for it.",
+      "phase": "command",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "prompt": "choice",
+      "ruleId": "ar_hg7xcg5p"
+    },
+    {
+      "id": "army:martial ka tah:movement",
+      "name": "Martial Ka'tah",
+      "text": "Every friendly ADEPTUS CUSTODES unit with this ability is readied at the start of your Command phase. A readied unit can use one of the ka'tah abilities below, at the moment that ability names; using one ends the unit's readied state.\n\nCONSERVAI\nYour Command phase, on one readied friendly unit. Until the turn ends, that unit can start an action while it is engaged or battle-shocked, and starting an action does not stop it from shooting.\n\nCALISTUS\nYour Movement phase, as a readied friendly unit is picked to move. On a normal, advance or fall-back move, that unit can pass through models of any type.\n\nSALVUS\nYour Shooting phase, as a readied friendly unit is picked to shoot. That unit can ignore anything that modifies its BS, its hit rolls or its wound rolls.\n\nDACATARAI\nThe start of the Fight phase, on one readied friendly unit. Against any enemy unit other than a MONSTER/VEHICLE unit, that unit's melee attacks can re-roll every hit roll of 1.\n\nKAPTARIS\nThe start of the Fight phase, on one readied friendly unit. Any melee attack aimed at that unit has -1 to its hit roll.\n\nRENDAX\nThe Fight phase, as a readied friendly unit is picked to fight. That unit's melee attacks gain [LETHAL HITS: MONSTER/VEHICLE].\n\nFAVOURED KA'TAH\nA detachment tagged 'Unique: Shield Host' names one ka'tah ability as its favoured ability. If your army includes such a detachment, that ability also gives the extra effect the detachment describes.\nFor instance, if a detachment favours Rendax, a unit that uses Rendax gets both what Rendax does and the extra effect that detachment lists for it.",
+      "phase": "movement",
+      "turn": "your",
+      "source": "army",
+      "prompt": "choice",
+      "ruleId": "ar_hg7xcg5p"
+    },
+    {
+      "id": "army:martial ka tah:shooting",
+      "name": "Martial Ka'tah",
+      "text": "Every friendly ADEPTUS CUSTODES unit with this ability is readied at the start of your Command phase. A readied unit can use one of the ka'tah abilities below, at the moment that ability names; using one ends the unit's readied state.\n\nCONSERVAI\nYour Command phase, on one readied friendly unit. Until the turn ends, that unit can start an action while it is engaged or battle-shocked, and starting an action does not stop it from shooting.\n\nCALISTUS\nYour Movement phase, as a readied friendly unit is picked to move. On a normal, advance or fall-back move, that unit can pass through models of any type.\n\nSALVUS\nYour Shooting phase, as a readied friendly unit is picked to shoot. That unit can ignore anything that modifies its BS, its hit rolls or its wound rolls.\n\nDACATARAI\nThe start of the Fight phase, on one readied friendly unit. Against any enemy unit other than a MONSTER/VEHICLE unit, that unit's melee attacks can re-roll every hit roll of 1.\n\nKAPTARIS\nThe start of the Fight phase, on one readied friendly unit. Any melee attack aimed at that unit has -1 to its hit roll.\n\nRENDAX\nThe Fight phase, as a readied friendly unit is picked to fight. That unit's melee attacks gain [LETHAL HITS: MONSTER/VEHICLE].\n\nFAVOURED KA'TAH\nA detachment tagged 'Unique: Shield Host' names one ka'tah ability as its favoured ability. If your army includes such a detachment, that ability also gives the extra effect the detachment describes.\nFor instance, if a detachment favours Rendax, a unit that uses Rendax gets both what Rendax does and the extra effect that detachment lists for it.",
+      "phase": "shooting",
+      "turn": "your",
+      "source": "army",
+      "prompt": "choice",
+      "ruleId": "ar_hg7xcg5p"
+    },
+    {
+      "id": "army:martial ka tah:fight",
+      "name": "Martial Ka'tah",
+      "text": "Every friendly ADEPTUS CUSTODES unit with this ability is readied at the start of your Command phase. A readied unit can use one of the ka'tah abilities below, at the moment that ability names; using one ends the unit's readied state.\n\nCONSERVAI\nYour Command phase, on one readied friendly unit. Until the turn ends, that unit can start an action while it is engaged or battle-shocked, and starting an action does not stop it from shooting.\n\nCALISTUS\nYour Movement phase, as a readied friendly unit is picked to move. On a normal, advance or fall-back move, that unit can pass through models of any type.\n\nSALVUS\nYour Shooting phase, as a readied friendly unit is picked to shoot. That unit can ignore anything that modifies its BS, its hit rolls or its wound rolls.\n\nDACATARAI\nThe start of the Fight phase, on one readied friendly unit. Against any enemy unit other than a MONSTER/VEHICLE unit, that unit's melee attacks can re-roll every hit roll of 1.\n\nKAPTARIS\nThe start of the Fight phase, on one readied friendly unit. Any melee attack aimed at that unit has -1 to its hit roll.\n\nRENDAX\nThe Fight phase, as a readied friendly unit is picked to fight. That unit's melee attacks gain [LETHAL HITS: MONSTER/VEHICLE].\n\nFAVOURED KA'TAH\nA detachment tagged 'Unique: Shield Host' names one ka'tah ability as its favoured ability. If your army includes such a detachment, that ability also gives the extra effect the detachment describes.\nFor instance, if a detachment favours Rendax, a unit that uses Rendax gets both what Rendax does and the extra effect that detachment lists for it.",
+      "phase": "fight",
+      "turn": "either",
+      "source": "army",
+      "timing": "start",
+      "prompt": "choice",
+      "ruleId": "ar_hg7xcg5p"
+    }
+  ],
+  "detachments": {
+    "Guardians of the Throne": [
+      {
+        "id": "detachment:martial mastery",
+        "name": "Martial Mastery",
+        "text": "As a friendly ADEPTUS CUSTODES unit is selected to fight in the Fight phase, choose what its melee attacks gain:\n• [SUSTAINED HITS 1].\n• Or: [LETHAL HITS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_9phst49d"
+      }
+    ],
+    "Aquilan Shield": [
+      {
+        "id": "detachment:favoured ka tah salvus",
+        "name": "Favoured Ka'tah: Salvus",
+        "text": "While your unit uses Salvus, its ranged attacks also have +6\" R.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ],
+          "excludeKeywords": [
+            "Grav-Assault"
+          ]
+        },
+        "ruleId": "dr_tz7q8kwc"
+      }
+    ],
+    "Dread Host": [
+      {
+        "id": "detachment:favoured ka tah dacatarai",
+        "name": "Favoured Ka'tah: Dacatarai",
+        "text": "While your unit uses Dacatarai, an enemy unit engaged with it has -2\" on any pile-in/consolidation move it makes.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ],
+          "excludeKeywords": [
+            "Grav-Assault"
+          ]
+        },
+        "ruleId": "dr_3bh68d2w"
+      }
+    ],
+    "Emissaries Imperatus": [
+      {
+        "id": "detachment:heralds of the throne",
+        "name": "Heralds of the Throne",
+        "text": "Fights First applies to every friendly ADEPTUS CUSTODES unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ]
+        },
+        "ruleId": "dr_rbz87qnv"
+      },
+      {
+        "id": "detachment:favoured ka tah conservai",
+        "name": "Favoured Ka'tah: Conservai",
+        "text": "While your unit uses Conservai, it keeps its eligibility to start an action for the rest of the turn even after it is selected for an advance/fall-back move.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ],
+          "excludeKeywords": [
+            "Grav-Assault"
+          ]
+        },
+        "ruleId": "dr_hrcj9jx2"
+      }
+    ],
+    "Emperor's Chosen": [
+      {
+        "id": "detachment:magna imperator",
+        "name": "Magna Imperator",
+        "text": "As a friendly ADEPTUS CUSTODES unit is selected to attack, one hit roll and one wound roll among its attacks can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ]
+        },
+        "ruleId": "dr_yr95v2x5"
+      },
+      {
+        "id": "detachment:magna imperator:fight",
+        "name": "Magna Imperator",
+        "text": "As a friendly ADEPTUS CUSTODES unit is selected to attack, one hit roll and one wound roll among its attacks can be re-rolled.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ]
+        },
+        "ruleId": "dr_yr95v2x5"
+      },
+      {
+        "id": "detachment:favoured ka tah rendax",
+        "name": "Favoured Ka'tah: Rendax",
+        "text": "While your unit uses Rendax, you can also pick one enemy MONSTER/VEHICLE unit it is engaged with and roll one D6:\n• 1-2: 1 mortal wound on that enemy unit.\n• 3-5: D3 mortal wounds on that enemy unit.\n• 6: 3 mortal wounds on that enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ],
+          "excludeKeywords": [
+            "Grav-Assault"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_2rsgqd5p"
+      }
+    ],
+    "Shadowkeepers": [
+      {
+        "id": "detachment:favoured ka tah kaptaris",
+        "name": "Favoured Ka'tah: Kaptaris",
+        "text": "While your unit uses Kaptaris, one enemy unit engaged with it can also be picked to make a battle-shock roll with -1 to it; no enemy unit can be picked for this more than once per phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ],
+          "excludeKeywords": [
+            "Grav-Assault"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_r73jxwtz"
+      }
+    ],
+    "Solar Watch": [
+      {
+        "id": "detachment:favoured ka tah calistus",
+        "name": "Favoured Ka'tah: Calistus",
+        "text": "While your unit uses Calistus, it also has +2\" M.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ],
+          "excludeKeywords": [
+            "Grav-Assault"
+          ]
+        },
+        "ruleId": "dr_xmrtgd8k"
+      }
+    ],
+    "Auric Champions": [
+      {
+        "id": "detachment:assemblage of might",
+        "name": "Assemblage of Might",
+        "text": "In your Command phase you can name one enemy unit as a dreadful foe unit until your next Command phase starts. Friendly ADEPTUS CUSTODES CHARACTER models get +1 to wound rolls for their attacks against that dreadful foe unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Adeptus Custodes"
+          ],
+          "keywords": [
+            "Character"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_27d5zckd"
+      }
+    ],
+    "Lions of the Emperor": [
+      {
+        "id": "detachment:on gilded wings",
+        "name": "On Gilded Wings",
+        "text": "At the end of your opponent's Fight phase, any friendly ADEPTUS CUSTODES TERMINATOR unit that is unengaged can be placed in strategic reserves.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "detachment",
+        "timing": "end",
+        "appliesTo": {
+          "keywords": [
+            "Terminator"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_434sf2nz"
+      }
+    ],
+    "Null Maiden Vigil": [
+      {
+        "id": "detachment:silent sisterhood",
+        "name": "Silent Sisterhood",
+        "text": "• A friendly ANATHEMA PSYKANA CHARACTER model can be selected as your WARLORD when you muster your army.\n• Friendly PROSECUTOR SQUAD units have the BATTLELINE keyword.\n• Friendly ANATHEMA PSYKANA units gain this ability:\nCreeping Dread (Aura): During your opponent's Command phase, in its Battle-shock step, a battle-shock roll with a -1 modifier is made by each enemy unit that is within 12\" of this unit and is a PSYKER unit/below starting strength.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Anathema Psykana"
+          ]
+        },
+        "prompt": "reminder",
+        "lines": [
+          2,
+          3
+        ],
+        "ruleId": "dr_d9jd3rj4"
+      }
+    ],
+    "Aquilan Talon": [
+      {
+        "id": "detachment:resolute stride",
+        "name": "Resolute Stride",
+        "text": "Each friendly ADEPTUS CUSTODES AQUILAN TALON unit making a consolidation move:\n• Can go up to 4\" on that move.\n• Can use any consolidation mode, ignoring the Before Moving restrictions of that move.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "detachment"
+      }
+    ],
+    "Aquilan Wing": [
+      {
+        "id": "detachment:indomitable avatars",
+        "name": "Indomitable Avatars",
+        "text": "During your Command phase, one friendly ADEPTUS CUSTODES AQUILAN WING unit of your choice can be given +1 OC, which lasts until the next Command phase of yours starts.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment"
+      }
+    ],
+    "Tristraen's Gilded Blades": [
+      {
+        "id": "detachment:fearless and unrelenting",
+        "name": "Fearless and Unrelenting",
+        "text": "• (Once per turn, per army) A battle-shock roll for one friendly TRISTRAEN'S GILDED BLADES unit may be re-rolled.\n• Combat Patrol battles only: the friendly units listed here begin in strategic reserves, arrive no earlier than the battle round given, and are then set up entirely inside your deployment zone.\n  ◦ GILDED BLADES CUSTODIAN WARDENS: Battle round 2.\n  ◦ GILDED BLADES ALLARUS CUSTODIANS: Battle round 3.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "units": {
+    "gyrfalcon jetbike sodality": [
+      {
+        "id": "unit:gyrfalcon jetbike sodality:death blow:standing",
+        "name": "Death Blow",
+        "text": "Melee attacks made by this unit have +1 AP if it made a charge move this turn.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gyrfalcon Jetbike Sodality",
+        "ruleId": "ab_g7ww8x6n"
+      }
+    ],
+    "aleya": [
+      {
+        "id": "unit:aleya:tactical perception",
+        "name": "Tactical Perception",
+        "text": "This unit has Fights First.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aleya",
+        "ruleId": "ab_ddrmnk7c"
+      },
+      {
+        "id": "unit:aleya:tenacious spirit:standing",
+        "name": "Tenacious Spirit",
+        "text": "Attacks made by this unit have:\n• +1 to hit rolls while it is below starting strength.\n• +1 to wound rolls while it is below half-strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aleya",
+        "ruleId": "ab_8th6gjj5"
+      }
+    ],
+    "allarus custodians": [
+      {
+        "id": "unit:allarus custodians:slayer of tyrants:standing",
+        "name": "Slayer of Tyrants",
+        "text": "Melee attacks this unit makes have +1 to wound rolls where the target's T is higher than this unit's T.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Allarus Custodians",
+        "ruleId": "ab_n8rc5d3z"
+      }
+    ],
+    "anathema psykana rhino": [
+      {
+        "id": "unit:anathema psykana rhino:assault vehicle",
+        "name": "Assault Vehicle",
+        "text": "In your Movement phase, after this unit makes an advance move, the units inside it can get out with a shock disembark move (Special Move Types, page 91).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Anathema Psykana Rhino",
+        "ruleId": "ab_p6fm8qj4"
+      },
+      {
+        "id": "unit:anathema psykana rhino:special move types",
+        "name": "Special Move Types",
+        "text": "SHOCK DISEMBARK MOVE\nLets a unit get out of its TRANSPORT when another rule allows it. The unit must be inside a TRANSPORT that is on the battlefield, and must not have got in during this phase.\nSet the unit up as Set Up describes (Core Rules, 03.02), with every model wholly within 3\" of that TRANSPORT.\nThe unit cannot declare a charge for the rest of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Anathema Psykana Rhino",
+        "ruleId": "ab_v67sdm9d"
+      }
+    ],
+    "aquilon terminators with solarite power gauntlets": [
+      {
+        "id": "unit:aquilon terminators with solarite power gauntlets:dread foe:standing",
+        "name": "Dread Foe",
+        "text": "Melee attacks made by this unit have +1 AP (excluding attacks targeting MONSTER and VEHICLE units).",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aquilon Terminators with Solarite Power Gauntlets",
+        "ruleId": "ab_8bqzrnzy"
+      }
+    ],
+    "ares gunship": [
+      {
+        "id": "unit:ares gunship:infernus firebombs",
+        "name": "Infernus Firebombs",
+        "text": "At the end of your opponent's Fight phase, pick one visible enemy unit within 24\" of this unit (excluding Lone Operative and AIRCRAFT units):\n• [IGNORES COVER] applies to ranged attacks against that enemy unit until your next turn ends.\n• For each model in that enemy unit, roll one D6:\n  ◦ Every 6 costs that enemy unit 1 mortal wound (6 mortal wounds at most).",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Ares Gunship",
+        "ruleId": "ab_t7rw397t"
+      }
+    ],
+    "blade champion": [
+      {
+        "id": "unit:blade champion:swift onslaught:standing",
+        "name": "Swift Onslaught",
+        "text": "Advance rolls and charge rolls can both be re-rolled for this unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Blade Champion",
+        "ruleId": "ab_mp96nkkk"
+      },
+      {
+        "id": "unit:blade champion:swift onslaught:standing:charge",
+        "name": "Swift Onslaught",
+        "text": "Advance rolls and charge rolls can both be re-rolled for this unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Blade Champion",
+        "ruleId": "ab_mp96nkkk"
+      },
+      {
+        "id": "unit:blade champion:sword of the throne",
+        "name": "Sword of the Throne",
+        "text": "At the start of the first battle round, pick one enemy unit as this model's mark:\n• Attacks this model makes against its mark have +1 to wound rolls.\n• Whenever the mark is destroyed, pick one enemy unit as the new mark.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Blade Champion",
+        "ruleId": "ab_mjthpsfs"
+      }
+    ],
+    "caladius grav tank": [
+      {
+        "id": "unit:caladius grav tank:destructor optics:standing",
+        "name": "Destructor Optics",
+        "text": "Ranged attacks made by this unit have +1 AP (excluding attacks targeting MONSTER and VEHICLE units).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Caladius Grav-tank",
+        "ruleId": "ab_4k2kvp7z"
+      }
+    ],
+    "contemptor achillus dreadnought": [
+      {
+        "id": "unit:contemptor achillus dreadnought:unyielding ancient:defence",
+        "name": "Unyielding Ancient",
+        "text": "Any attack aimed at this unit has -1 to wound rolls if its S exceeds this unit's T.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Contemptor-Achillus Dreadnought",
+        "ruleId": "ab_rtmxk7cr"
+      },
+      {
+        "id": "unit:contemptor achillus dreadnought:unyielding ancient:defence:fight",
+        "name": "Unyielding Ancient",
+        "text": "Any attack aimed at this unit has -1 to wound rolls if its S exceeds this unit's T.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Contemptor-Achillus Dreadnought",
+        "ruleId": "ab_rtmxk7cr"
+      }
+    ],
+    "contemptor galatus dreadnought": [
+      {
+        "id": "unit:contemptor galatus dreadnought:unyielding ancient:defence",
+        "name": "Unyielding Ancient",
+        "text": "Any attack aimed at this unit has -1 to wound rolls if its S exceeds this unit's T.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Contemptor-Galatus Dreadnought",
+        "ruleId": "ab_rtmxk7cr"
+      },
+      {
+        "id": "unit:contemptor galatus dreadnought:unyielding ancient:defence:fight",
+        "name": "Unyielding Ancient",
+        "text": "Any attack aimed at this unit has -1 to wound rolls if its S exceeds this unit's T.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Contemptor-Galatus Dreadnought",
+        "ruleId": "ab_rtmxk7cr"
+      }
+    ],
+    "coronus grav carrier": [
+      {
+        "id": "unit:coronus grav carrier:repulsor suspensor technology once per phase per unit",
+        "name": "Repulsor Suspensor Technology (Once per phase, per unit)",
+        "text": "In your opponent's Shooting phase, once an enemy unit has shot, if those attacks cost this unit a wound and it is unengaged, it can make a normal move of up to D6\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Coronus Grav-carrier",
+        "ruleId": "ab_py7gggnk"
+      },
+      {
+        "id": "unit:coronus grav carrier:assault vehicle",
+        "name": "Assault Vehicle",
+        "text": "In your Movement phase, after this unit makes an advance move, the units inside it can get out with a shock disembark move (Special Move Types, page 91).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Coronus Grav-carrier",
+        "ruleId": "ab_p6fm8qj4"
+      },
+      {
+        "id": "unit:coronus grav carrier:special move types",
+        "name": "Special Move Types",
+        "text": "SHOCK DISEMBARK MOVE\nLets a unit get out of its TRANSPORT when another rule allows it. The unit must be inside a TRANSPORT that is on the battlefield, and must not have got in during this phase.\nSet the unit up as Set Up describes (Core Rules, 03.02), with every model wholly within 3\" of that TRANSPORT.\nThe unit cannot declare a charge for the rest of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Coronus Grav-carrier",
+        "ruleId": "ab_v67sdm9d"
+      }
+    ],
+    "custodian guard sodality": [
+      {
+        "id": "unit:custodian guard sodality:impenetrable defence:standing",
+        "name": "Impenetrable Defence",
+        "text": "While either of these is true, attacks made by this unit have [SUSTAINED HITS 1: non-MONSTER/VEHICLE]:\n• This unit is within range of an objective.\n• Their target is within range of an objective.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Custodian Guard Sodality",
+        "ruleId": "ab_dvx83ry2"
+      },
+      {
+        "id": "unit:custodian guard sodality:impenetrable defence:standing:fight",
+        "name": "Impenetrable Defence",
+        "text": "While either of these is true, attacks made by this unit have [SUSTAINED HITS 1: non-MONSTER/VEHICLE]:\n• This unit is within range of an objective.\n• Their target is within range of an objective.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Custodian Guard Sodality",
+        "ruleId": "ab_dvx83ry2"
+      }
+    ],
+    "custodian guard sodality with adrasite spears": [
+      {
+        "id": "unit:custodian guard sodality with adrasite spears:stand vigil:standing",
+        "name": "Stand Vigil",
+        "text": "Attacks made by this unit can:\n• Re-roll every wound roll of 1.\n• Or: Re-roll any wound roll, while this unit is within range of an objective.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Custodian Guard Sodality with Adrasite Spears",
+        "ruleId": "ab_3btf7xvr"
+      },
+      {
+        "id": "unit:custodian guard sodality with adrasite spears:stand vigil:standing:fight",
+        "name": "Stand Vigil",
+        "text": "Attacks made by this unit can:\n• Re-roll every wound roll of 1.\n• Or: Re-roll any wound roll, while this unit is within range of an objective.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Custodian Guard Sodality with Adrasite Spears",
+        "ruleId": "ab_3btf7xvr"
+      }
+    ],
+    "custodian wardens": [
+      {
+        "id": "unit:custodian wardens:living fortress:defence",
+        "name": "Living Fortress",
+        "text": "Attacks targeting this unit have -1 AP.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Custodian Wardens",
+        "ruleId": "ab_zk8q9dc5"
+      },
+      {
+        "id": "unit:custodian wardens:living fortress:defence:fight",
+        "name": "Living Fortress",
+        "text": "Attacks targeting this unit have -1 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Custodian Wardens",
+        "ruleId": "ab_zk8q9dc5"
+      }
+    ],
+    "knight centura": [
+      {
+        "id": "unit:knight centura:seeker s instincts:standing",
+        "name": "Seeker's Instincts",
+        "text": "• This unit has +2\" M.\n• Advance rolls and charge rolls can be re-rolled for this unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight-Centura",
+        "ruleId": "ab_hqg7mtdw"
+      },
+      {
+        "id": "unit:knight centura:seeker s instincts:standing:charge",
+        "name": "Seeker's Instincts",
+        "text": "• This unit has +2\" M.\n• Advance rolls and charge rolls can be re-rolled for this unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Knight-Centura",
+        "ruleId": "ab_hqg7mtdw"
+      },
+      {
+        "id": "unit:knight centura:corner the quarry:standing",
+        "name": "Corner the Quarry",
+        "text": "An enemy unit engaged with this unit that makes a fall-back move has to use the desperate escape mode, unless it is a MONSTER/VEHICLE unit; a battle-shocked enemy unit also has -1 to those hazard rolls.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Knight-Centura",
+        "ruleId": "ab_346cs4rn"
+      }
+    ],
+    "orion assault dropship": [
+      {
+        "id": "unit:orion assault dropship:assault dropship",
+        "name": "Assault Dropship",
+        "text": "In your Movement phase, when a friendly ADEPTUS CUSTODES unit disembarks from this unit with a tactical disembark move and is afterwards selected to make an advance move, that advance move leaves it eligible to declare a charge all the same.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Orion Assault Dropship",
+        "ruleId": "ab_qvf33jcp"
+      }
+    ],
+    "pallas grav attack": [
+      {
+        "id": "unit:pallas grav attack:mobile hunter",
+        "name": "Mobile Hunter",
+        "text": "When this unit has shot in your Shooting phase, you can use this ability:\n• It can make a normal move of up to D6\".\n• For the rest of the turn, it is not eligible to declare a charge.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Pallas Grav-attack",
+        "ruleId": "ab_88q55qbc"
+      }
+    ],
+    "prosecutor squad": [
+      {
+        "id": "unit:prosecutor squad:purity of execution",
+        "name": "Purity of Execution",
+        "text": "During your Shooting phase, pick 1 enemy unit that is visible and within 18\" of this unit; it becomes detected:\n• A detected unit has +3\" detection range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Prosecutor Squad",
+        "ruleId": "ab_9ss3ymz7"
+      }
+    ],
+    "sagittarum custodians sodality": [
+      {
+        "id": "unit:sagittarum custodians sodality:disintegration beams once per battle per unit",
+        "name": "Disintegration Beams (Once per battle, per unit)",
+        "text": "In your Shooting phase, you can use this ability to give this unit's ranged attacks [DEVASTATING WOUNDS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sagittarum Custodians Sodality",
+        "ruleId": "ab_gbxg9947",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sagittarum custodians sodality:saturation volleys",
+        "name": "Saturation Volleys",
+        "text": "Once this unit has shot in your Shooting phase, one enemy non-MONSTER/VEHICLE unit those attacks hit can be picked by you; it is suppressed until your next turn begins:\n• A suppressed unit has -1 to hit rolls with its attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sagittarum Custodians Sodality",
+        "ruleId": "ab_tdpjfqtr"
+      }
+    ],
+    "shield captain": [
+      {
+        "id": "unit:shield captain:vengeful surge once per battle per unit",
+        "name": "Vengeful Surge (Once per battle, per unit)",
+        "text": "In your opponent's Shooting phase, once an enemy unit has finished shooting, a surge move of up to D6+2\" is open to this unit if those attacks cost any model in it a wound.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Shield-Captain",
+        "ruleId": "ab_5qqbrgvq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:shield captain:praesidium shield:defence",
+        "name": "Praesidium Shield",
+        "text": "Any attack allocated to this model has -1 D.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Shield-Captain",
+        "battlegear": "Praesidium Shield",
+        "ruleId": "ab_xf3jsqdd"
+      },
+      {
+        "id": "unit:shield captain:praesidium shield:defence:fight",
+        "name": "Praesidium Shield",
+        "text": "Any attack allocated to this model has -1 D.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Shield-Captain",
+        "battlegear": "Praesidium Shield",
+        "ruleId": "ab_xf3jsqdd"
+      }
+    ],
+    "shield captain in allarus terminator armour": [
+      {
+        "id": "unit:shield captain in allarus terminator armour:archeotech teleport shunter once per battle per unit",
+        "name": "Archeotech Teleport-shunter (Once per battle, per unit)",
+        "text": "In your Movement phase, provided this unit is unengaged and has yet to be selected to move this phase, this ability is open to you: put the unit into strategic reserves, and it then has to make an ingress move in the same phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shield-Captain in Allarus Terminator Armour",
+        "ruleId": "ab_yvj3zhs9",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "shield captain on dawneagle jetbike": [
+      {
+        "id": "unit:shield captain on dawneagle jetbike:sweeping advance once per battle per unit",
+        "name": "Sweeping Advance (Once per battle, per unit)",
+        "text": "At the end of the Fight phase, provided this unit was eligible to fight during it:\n• If unengaged, a normal move is open to this unit.\n• Or: if engaged, a fall-back move is open to it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Shield-Captain on Dawneagle Jetbike",
+        "ruleId": "ab_nmty4k7t",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "telemon heavy dreadnought": [
+      {
+        "id": "unit:telemon heavy dreadnought:guardian eternal:defence",
+        "name": "Guardian Eternal",
+        "text": "Ranged attacks targeting this unit have -1 D.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Telemon Heavy Dreadnought",
+        "ruleId": "ab_ym5t2n66"
+      }
+    ],
+    "trajann valoris": [
+      {
+        "id": "unit:trajann valoris:moment shackle once per battle per army",
+        "name": "Moment Shackle (Once per battle, per army)",
+        "text": "At the start of any phase, select one of these if you wish; it applies until that phase ends:\n• This model's Watcher's Axe weapon has +3 A.\n• This model has a 3+ InSv.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Trajann Valoris",
+        "prompt": "choice",
+        "ruleId": "ab_73k6499d",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:trajann valoris:moment shackle once per battle per army:fight",
+        "name": "Moment Shackle (Once per battle, per army)",
+        "text": "At the start of any phase, select one of these if you wish; it applies until that phase ends:\n• This model's Watcher's Axe weapon has +3 A.\n• This model has a 3+ InSv.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Trajann Valoris",
+        "prompt": "choice",
+        "ruleId": "ab_73k6499d",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "valerian": [
+      {
+        "id": "unit:valerian:golden laurels:defence",
+        "name": "Golden Laurels",
+        "text": "Attacks targeting this unit have -1 AP.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Valerian",
+        "ruleId": "ab_vmr3hmt2"
+      },
+      {
+        "id": "unit:valerian:golden laurels:defence:fight",
+        "name": "Golden Laurels",
+        "text": "Attacks targeting this unit have -1 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Valerian",
+        "ruleId": "ab_vmr3hmt2"
+      }
+    ],
+    "venatari with verutum lances": [
+      {
+        "id": "unit:venatari with verutum lances:take wing",
+        "name": "Take Wing",
+        "text": "At the end of your opponent's Fight phase, this unit can be placed in strategic reserves provided it is unengaged.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venatari with Verutum Lances",
+        "ruleId": "ab_xmdc3b62"
+      },
+      {
+        "id": "unit:venatari with verutum lances:neutronium cascade mine once per battle per unit",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Verutum Lances",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with verutum lances:neutronium cascade mine once per battle per unit:movement",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Verutum Lances",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with verutum lances:neutronium cascade mine once per battle per unit:shooting",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Verutum Lances",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with verutum lances:neutronium cascade mine once per battle per unit:charge",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Verutum Lances",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with verutum lances:neutronium cascade mine once per battle per unit:fight",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Verutum Lances",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with verutum lances:swift ruin once per phase per army",
+        "name": "Swift Ruin (Once per phase, per army)",
+        "text": "This unit can be targeted with the Rapid Ingress stratagem however many times that stratagem has already been used this phase. When it is:\n• That use costs -1 CP.\n• That use does not stop the stratagem being used on other units this phase.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venatari with Verutum Lances",
+        "ruleId": "ab_f9g9jk7v"
+      }
+    ],
+    "venerable contemptor dreadnought": [
+      {
+        "id": "unit:venerable contemptor dreadnought:unyielding ancient once per battle per unit:standing",
+        "name": "Unyielding Ancient (Once per battle, per unit)",
+        "text": "When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ brings this model back onto the battlefield, unengaged, as near as it can be to where it was destroyed and with 3 wounds remaining.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venerable Contemptor Dreadnought",
+        "ruleId": "ab_ctbj74nq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venerable contemptor dreadnought:unyielding ancient once per battle per unit:standing:movement",
+        "name": "Unyielding Ancient (Once per battle, per unit)",
+        "text": "When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ brings this model back onto the battlefield, unengaged, as near as it can be to where it was destroyed and with 3 wounds remaining.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venerable Contemptor Dreadnought",
+        "ruleId": "ab_ctbj74nq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venerable contemptor dreadnought:unyielding ancient once per battle per unit:standing:shooting",
+        "name": "Unyielding Ancient (Once per battle, per unit)",
+        "text": "When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ brings this model back onto the battlefield, unengaged, as near as it can be to where it was destroyed and with 3 wounds remaining.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venerable Contemptor Dreadnought",
+        "ruleId": "ab_ctbj74nq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venerable contemptor dreadnought:unyielding ancient once per battle per unit:standing:charge",
+        "name": "Unyielding Ancient (Once per battle, per unit)",
+        "text": "When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ brings this model back onto the battlefield, unengaged, as near as it can be to where it was destroyed and with 3 wounds remaining.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venerable Contemptor Dreadnought",
+        "ruleId": "ab_ctbj74nq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venerable contemptor dreadnought:unyielding ancient once per battle per unit:standing:fight",
+        "name": "Unyielding Ancient (Once per battle, per unit)",
+        "text": "When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ brings this model back onto the battlefield, unengaged, as near as it can be to where it was destroyed and with 3 wounds remaining.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venerable Contemptor Dreadnought",
+        "ruleId": "ab_ctbj74nq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "venerable land raider": [
+      {
+        "id": "unit:venerable land raider:assault ramp:standing",
+        "name": "Assault Ramp",
+        "text": "In your Movement phase, when this unit has finished a normal move, an assault disembark move is open to the units embarked within it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Venerable Land Raider",
+        "ruleId": "ab_xbsnpnx9"
+      }
+    ],
+    "vertus praetors": [
+      {
+        "id": "unit:vertus praetors:quicksilver execution:standing",
+        "name": "Quicksilver Execution",
+        "text": "Melee attacks made by this unit have [SUSTAINED HITS 1] if it made a charge move this turn.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vertus Praetors",
+        "ruleId": "ab_bhycpry9"
+      }
+    ],
+    "vigilator squad": [
+      {
+        "id": "unit:vigilator squad:deft parry:defence",
+        "name": "Deft Parry",
+        "text": "Whenever a melee attack targets this unit, that attack has -1 to its hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Vigilator Squad",
+        "ruleId": "ab_mbd3sjwv"
+      }
+    ],
+    "witchseeker squad": [
+      {
+        "id": "unit:witchseeker squad:sanctified flames",
+        "name": "Sanctified Flames",
+        "text": "Once this unit has shot in your Shooting phase, you can pick one enemy unit those attacks hit to make a battle-shock roll, with -1 to it for a PSYKER unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Witchseeker Squad",
+        "ruleId": "ab_5cz33pdc"
+      }
+    ],
+    "sentinel guard sodality": [
+      {
+        "id": "unit:sentinel guard sodality:stand vigil:standing",
+        "name": "Stand Vigil",
+        "text": "While either of these is true, attacks made by this unit have [LETHAL HITS: non-MONSTER/VEHICLE]:\n• This unit is within range of an objective.\n• Their target is within range of an objective.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sentinel Guard Sodality",
+        "ruleId": "ab_hczt5xzq"
+      },
+      {
+        "id": "unit:sentinel guard sodality:stand vigil:standing:fight",
+        "name": "Stand Vigil",
+        "text": "While either of these is true, attacks made by this unit have [LETHAL HITS: non-MONSTER/VEHICLE]:\n• This unit is within range of an objective.\n• Their target is within range of an objective.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sentinel Guard Sodality",
+        "ruleId": "ab_hczt5xzq"
+      },
+      {
+        "id": "unit:sentinel guard sodality:praesidium shield:defence",
+        "name": "Praesidium Shield",
+        "text": "Any attack aimed at this unit has -1 to wound rolls if its S exceeds this unit's T.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sentinel Guard Sodality",
+        "ruleId": "ab_j9h3bx39"
+      },
+      {
+        "id": "unit:sentinel guard sodality:praesidium shield:defence:fight",
+        "name": "Praesidium Shield",
+        "text": "Any attack aimed at this unit has -1 to wound rolls if its S exceeds this unit's T.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Sentinel Guard Sodality",
+        "ruleId": "ab_j9h3bx39"
+      }
+    ],
+    "aquilon terminators with solarite power talons": [
+      {
+        "id": "unit:aquilon terminators with solarite power talons:reap a terrible tally:standing",
+        "name": "Reap a Terrible Tally",
+        "text": "Against an INFANTRY unit, attacks made by this unit can:\n• Re-roll every hit roll of 1.\n• Re-roll every wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aquilon Terminators with Solarite Power Talons",
+        "ruleId": "ab_j4w9ztrs"
+      },
+      {
+        "id": "unit:aquilon terminators with solarite power talons:reap a terrible tally:standing:fight",
+        "name": "Reap a Terrible Tally",
+        "text": "Against an INFANTRY unit, attacks made by this unit can:\n• Re-roll every hit roll of 1.\n• Re-roll every wound roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aquilon Terminators with Solarite Power Talons",
+        "ruleId": "ab_j4w9ztrs"
+      }
+    ],
+    "venatari with kinetic destroyers": [
+      {
+        "id": "unit:venatari with kinetic destroyers:take wing",
+        "name": "Take Wing",
+        "text": "At the end of your opponent's Fight phase, this unit can be placed in strategic reserves provided it is unengaged.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venatari with Kinetic Destroyers",
+        "ruleId": "ab_xmdc3b62"
+      },
+      {
+        "id": "unit:venatari with kinetic destroyers:neutronium cascade mine once per battle per unit",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Kinetic Destroyers",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with kinetic destroyers:neutronium cascade mine once per battle per unit:movement",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Kinetic Destroyers",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with kinetic destroyers:neutronium cascade mine once per battle per unit:shooting",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Kinetic Destroyers",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with kinetic destroyers:neutronium cascade mine once per battle per unit:charge",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Kinetic Destroyers",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with kinetic destroyers:neutronium cascade mine once per battle per unit:fight",
+        "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+        "text": "As any phase starts, you can roll one D6 for one enemy unit that is within 3\" of this unit. On a 2+:\n• D3 mortal wounds are inflicted on that enemy unit.\n• Or: 2D3 mortal wounds, where that enemy unit is a VEHICLE/MONSTER unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Venatari with Kinetic Destroyers",
+        "ruleId": "ab_2jmgrk7h",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:venatari with kinetic destroyers:strike from the skies",
+        "name": "Strike from the Skies",
+        "text": "This unit can re-roll hit rolls for its ranged attacks in your Shooting phase if its ingress move was made this turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Venatari with Kinetic Destroyers",
+        "ruleId": "ab_z7stmkz9"
+      }
+    ],
+    "caladius annihilator grav tank": [
+      {
+        "id": "unit:caladius annihilator grav tank:advanced firepower",
+        "name": "Advanced Firepower",
+        "text": "Where their target is a MONSTER/VEHICLE unit, ranged attacks made by this unit can:\n• Re-roll 1 hit roll.\n• Re-roll 1 wound roll.\n• Re-roll 1 damage roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Caladius Annihilator Grav-tank",
+        "ruleId": "ab_scz3v6g6"
+      }
+    ],
+    "custodian guard sodality with pyrithite spears": [
+      {
+        "id": "unit:custodian guard sodality with pyrithite spears:no foe shall stand once per battle per unit:standing",
+        "name": "No Foe Shall Stand (Once per battle, per unit)",
+        "text": "Ranged attacks made by this unit have [LETHAL HITS] and [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Custodian Guard Sodality with Pyrithite Spears",
+        "ruleId": "ab_m9m8c26p",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "aquilan talon shield captain": [
+      {
+        "id": "unit:aquilan talon shield captain:fight to the death:standing",
+        "name": "Fight To The Death",
+        "text": "If this model is destroyed in the Fight phase before its unit has been selected to fight that phase, roll one D6. On a 4+, it stays on the battlefield until its unit has fought or the phase ends, whichever happens first, and is then removed.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Aquilan Talon Shield-Captain"
+      },
+      {
+        "id": "unit:aquilan talon shield captain:fight to the death:standing:fight",
+        "name": "Fight To The Death",
+        "text": "If this model is destroyed in the Fight phase before its unit has been selected to fight that phase, roll one D6. On a 4+, it stays on the battlefield until its unit has fought or the phase ends, whichever happens first, and is then removed.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aquilan Talon Shield-Captain"
+      }
+    ],
+    "aquilan wing venatari with kinetic destroyers": [
+      {
+        "id": "unit:aquilan wing venatari with kinetic destroyers:strike from the skies",
+        "name": "Strike from the Skies",
+        "text": "Ranged attacks by this unit can re-roll hit rolls during your Shooting phase, as long as the unit made an ingress move earlier this turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aquilan Wing Venatari with Kinetic Destroyers"
+      }
+    ],
+    "gilded blades allarus custodians": [
+      {
+        "id": "unit:gilded blades allarus custodians:slayers of tyrants:standing",
+        "name": "Slayers of Tyrants",
+        "text": "Against a CHARACTER/MONSTER/VEHICLE unit, this unit can re-roll its wound rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gilded Blades Allarus Custodians"
+      },
+      {
+        "id": "unit:gilded blades allarus custodians:slayers of tyrants:standing:fight",
+        "name": "Slayers of Tyrants",
+        "text": "Against a CHARACTER/MONSTER/VEHICLE unit, this unit can re-roll its wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Gilded Blades Allarus Custodians"
+      }
+    ],
+    "gilded blades custodian guard": [
+      {
+        "id": "unit:gilded blades custodian guard:sentinel storm",
+        "name": "Sentinel Storm",
+        "text": "(Once per battle, per unit) Once this unit has finished shooting in your Shooting phase, this ability lets it shoot a second time.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gilded Blades Custodian Guard"
+      },
+      {
+        "id": "unit:gilded blades custodian guard:stand vigil",
+        "name": "Stand Vigil",
+        "text": "This unit's melee attacks:\n• May re-roll every wound roll of 1.\n• Or: May re-roll any wound roll if their target is in range of an objective.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Gilded Blades Custodian Guard"
+      }
+    ],
+    "tristraen of the gilded blades": [
+      {
+        "id": "unit:tristraen of the gilded blades:rapid strike:standing",
+        "name": "Rapid Strike",
+        "text": "Advance rolls for this unit can be re-rolled.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tristraen of the Gilded Blades"
+      }
+    ]
+  },
+  "enhancements": {
+    "bane of abominations": [
+      {
+        "id": "enhancement:bane of abominations:standing",
+        "name": "Bane of Abominations",
+        "text": "ADEPTUS CUSTODES model only. When this model attacks an enemy CHARACTER/MONSTER/VEHICLE unit, its attacks have +1 to wound rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Bane of Abominations",
+        "ruleId": "en_ykztpkg7"
+      },
+      {
+        "id": "enhancement:bane of abominations:standing:fight",
+        "name": "Bane of Abominations",
+        "text": "ADEPTUS CUSTODES model only. When this model attacks an enemy CHARACTER/MONSTER/VEHICLE unit, its attacks have +1 to wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Bane of Abominations",
+        "ruleId": "en_ykztpkg7"
+      }
+    ],
+    "castellan s mark": [
+      {
+        "id": "enhancement:castellan s mark",
+        "name": "Castellan's Mark",
+        "text": "ADEPTUS CUSTODES model only. Once both armies are deployed, up to three friendly ADEPTUS CUSTODES units can be redeployed. Any of them can go into strategic reserves, however many units are in strategic reserves already.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Castellan's Mark",
+        "ruleId": "en_xw9xvynr"
+      }
+    ],
+    "pareldor s caducatrix": [
+      {
+        "id": "enhancement:pareldor s caducatrix",
+        "name": "Pareldor's Caducatrix",
+        "text": "ADEPTUS CUSTODES model only. (Once per battle, per army) At the start of any phase, D3+3 wounds are healed on this model.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Pareldor's Caducatrix",
+        "ruleId": "en_hmdks9sg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:pareldor s caducatrix:movement",
+        "name": "Pareldor's Caducatrix",
+        "text": "ADEPTUS CUSTODES model only. (Once per battle, per army) At the start of any phase, D3+3 wounds are healed on this model.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Pareldor's Caducatrix",
+        "ruleId": "en_hmdks9sg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:pareldor s caducatrix:shooting",
+        "name": "Pareldor's Caducatrix",
+        "text": "ADEPTUS CUSTODES model only. (Once per battle, per army) At the start of any phase, D3+3 wounds are healed on this model.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Pareldor's Caducatrix",
+        "ruleId": "en_hmdks9sg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:pareldor s caducatrix:charge",
+        "name": "Pareldor's Caducatrix",
+        "text": "ADEPTUS CUSTODES model only. (Once per battle, per army) At the start of any phase, D3+3 wounds are healed on this model.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Pareldor's Caducatrix",
+        "ruleId": "en_hmdks9sg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:pareldor s caducatrix:fight",
+        "name": "Pareldor's Caducatrix",
+        "text": "ADEPTUS CUSTODES model only. (Once per battle, per army) At the start of any phase, D3+3 wounds are healed on this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Pareldor's Caducatrix",
+        "ruleId": "en_hmdks9sg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "not a shell wasted": [
+      {
+        "id": "enhancement:not a shell wasted:standing",
+        "name": "Not a Shell Wasted",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. Ranged attacks made by this unit have +1 A.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Not a Shell Wasted",
+        "ruleId": "en_hhrb2f62"
+      }
+    ],
+    "auric exemplar": [
+      {
+        "id": "enhancement:auric exemplar:standing",
+        "name": "Auric Exemplar",
+        "text": "ADEPTUS CUSTODES model only. Melee attacks made by this model have [CLEAVE 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Auric Exemplar",
+        "ruleId": "en_yp5qyrxd"
+      }
+    ],
+    "flawless bladework": [
+      {
+        "id": "enhancement:flawless bladework:standing",
+        "name": "Flawless Bladework",
+        "text": "ADEPTUS CUSTODES model only. Melee attacks made by this model have [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Flawless Bladework",
+        "ruleId": "en_5p9bcbnw"
+      }
+    ],
+    "auriferous orb": [
+      {
+        "id": "enhancement:auriferous orb",
+        "name": "Auriferous Orb",
+        "text": "ADEPTUS CUSTODES model only. The equipped model gains this weapon:\nAuriferous Orb [ANTI-non-MONSTER/VEHICLE 2+, BLINDING LIGHT, DEVASTATING WOUNDS]: Range 12\" with A 3 and BS 2+, plus S 1, AP 0 and D 1.\n[BLINDING LIGHT]: After this unit has shot in your Shooting phase, choose one enemy unit its Auriferous Orb hit. Until your next turn starts, the attacks of that enemy unit get -1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Auriferous Orb",
+        "ruleId": "en_jf4xky8j"
+      }
+    ],
+    "edge of the blade": [
+      {
+        "id": "enhancement:edge of the blade:standing",
+        "name": "Edge of the Blade",
+        "text": "ADEPTUS CUSTODES model only. In a turn in which this unit made a charge move, attacks made by this model can:\n• Re-roll every hit roll of 1.\n• Re-roll every wound roll of 1.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Edge of the Blade",
+        "ruleId": "en_qkythhmw"
+      }
+    ],
+    "radiant mantle": [
+      {
+        "id": "enhancement:radiant mantle:defence",
+        "name": "Radiant Mantle",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. Any attack made against this unit has -1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Radiant Mantle",
+        "ruleId": "en_hvhfh8tp"
+      },
+      {
+        "id": "enhancement:radiant mantle:defence:fight",
+        "name": "Radiant Mantle",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. Any attack made against this unit has -1 to hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Radiant Mantle",
+        "ruleId": "en_hvhfh8tp"
+      }
+    ],
+    "from the hall of armouries": [
+      {
+        "id": "enhancement:from the hall of armouries:standing",
+        "name": "From the Hall of Armouries",
+        "text": "ADEPTUS CUSTODES model only. Melee attacks made by this model have [DEVASTATING WOUNDS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "From the Hall of Armouries",
+        "ruleId": "en_b2z3rc84"
+      }
+    ],
+    "unstoppable destroyer": [
+      {
+        "id": "enhancement:unstoppable destroyer",
+        "name": "Unstoppable Destroyer",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. Whenever you select this unit to make a pile-in/consolidation move:\n• It can move up to 4\".\n• Any consolidation mode can be selected for that consolidation move, whatever its Before Moving restrictions say.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Unstoppable Destroyer",
+        "ruleId": "en_xsjzwch4"
+      }
+    ],
+    "sally forth": [
+      {
+        "id": "enhancement:sally forth",
+        "name": "Sally Forth",
+        "text": "ADEPTUS CUSTODES SHIELD-CAPTAIN model only. Pick, at the start of your Charge phase, one friendly ADEPTUS CUSTODES INFANTRY unit no more than 6\" from this model: if it made an advance move this turn, it stays eligible to declare a charge all the same.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Sally Forth",
+        "ruleId": "en_7vznv5cx"
+      }
+    ],
+    "auric eagle": [
+      {
+        "id": "upgrade:auric eagle:standing",
+        "name": "Auric Eagle",
+        "text": "ADEPTUS CUSTODES INFANTRY/MOUNTED unit only (excluding TERMINATOR units). Advance rolls and charge rolls made for this unit have +1.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Auric Eagle",
+        "ruleId": "up_ymmyb2p7"
+      },
+      {
+        "id": "upgrade:auric eagle:standing:charge",
+        "name": "Auric Eagle",
+        "text": "ADEPTUS CUSTODES INFANTRY/MOUNTED unit only (excluding TERMINATOR units). Advance rolls and charge rolls made for this unit have +1.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Auric Eagle",
+        "ruleId": "up_ymmyb2p7"
+      }
+    ],
+    "inspirational exemplar": [
+      {
+        "id": "enhancement:inspirational exemplar",
+        "name": "Inspirational Exemplar",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. (Once per battle round, per army) As any phase starts, you can pick one friendly ADEPTUS CUSTODES unit that is battle-shocked and within 9\" of this model; it stops being battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Inspirational Exemplar",
+        "ruleId": "en_x58gj3y4",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "superior creation": [
+      {
+        "id": "enhancement:superior creation:standing",
+        "name": "Superior Creation",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ returns this model to the battlefield, unengaged, as near as it can be to the spot where it fell and with 3 wounds remaining.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Superior Creation",
+        "ruleId": "en_xs6j53pj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:superior creation:standing:movement",
+        "name": "Superior Creation",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ returns this model to the battlefield, unengaged, as near as it can be to the spot where it fell and with 3 wounds remaining.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Superior Creation",
+        "ruleId": "en_xs6j53pj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:superior creation:standing:shooting",
+        "name": "Superior Creation",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ returns this model to the battlefield, unengaged, as near as it can be to the spot where it fell and with 3 wounds remaining.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Superior Creation",
+        "ruleId": "en_xs6j53pj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:superior creation:standing:charge",
+        "name": "Superior Creation",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ returns this model to the battlefield, unengaged, as near as it can be to the spot where it fell and with 3 wounds remaining.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Superior Creation",
+        "ruleId": "en_xs6j53pj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:superior creation:standing:fight",
+        "name": "Superior Creation",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. (Once per battle, per army) When a phase ends in which this model was destroyed, roll one D6:\n• A 2+ returns this model to the battlefield, unengaged, as near as it can be to the spot where it fell and with 3 wounds remaining.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Superior Creation",
+        "ruleId": "en_xs6j53pj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "arae shrike": [
+      {
+        "id": "enhancement:arae shrike",
+        "name": "Arae-Shrike",
+        "text": "ADEPTUS CUSTODES INFANTRY model only. When an enemy unit is selected for an ingress move, it cannot be set up within 12\" of this unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Arae-Shrike",
+        "ruleId": "en_t3rnvwms"
+      }
+    ],
+    "celeritous sentries": [
+      {
+        "id": "upgrade:celeritous sentries",
+        "name": "Celeritous Sentries",
+        "text": "TRUSTED SENTINEL unit only. (Once per phase, per unit) This unit can be targeted with the Heroic Intervention stratagem however many times that stratagem has already been used this phase. When it is:\n• That use costs -1 CP.\n• That use does not stop the stratagem being used on other units this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Celeritous Sentries",
+        "ruleId": "up_kzy2bxg8"
+      }
+    ],
+    "lightning descent": [
+      {
+        "id": "enhancement:lightning descent:standing",
+        "name": "Lightning Descent",
+        "text": "SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR model only. An ingress move is open to this unit during your first Movement phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Lightning Descent",
+        "ruleId": "en_8nnq7c29"
+      }
+    ],
+    "leonine ferocity": [
+      {
+        "id": "enhancement:leonine ferocity:standing",
+        "name": "Leonine Ferocity",
+        "text": "SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR model only. (Once per phase, per army) This unit can be targeted with the Rapid Ingress stratagem however many times that stratagem has already been used this phase. When it is:\n• That use costs -1 CP.\n• That use does not stop the stratagem being used on other units this phase.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Leonine Ferocity",
+        "ruleId": "en_j6ftdmb5"
+      }
+    ],
+    "memento moritoi": [
+      {
+        "id": "upgrade:memento moritoi:standing",
+        "name": "Memento Moritoi",
+        "text": "ADEPTUS CUSTODES DREADNOUGHT model only. One per army. This model has +1 A, S and D on its melee attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Memento Moritoi",
+        "ruleId": "up_dqvrfx48"
+      }
+    ],
+    "combat deployment": [
+      {
+        "id": "upgrade:combat deployment",
+        "name": "Combat Deployment",
+        "text": "GRAV-ASSAULT TRANSPORT model only. Whenever you select a friendly ADEPTUS CUSTODES unit to make a disembark move from this unit, then for the rest of the turn:\n• Charge rolls can be re-rolled for that unit.\n• That unit cannot be targeted by enemy snap shooting attacks.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Combat Deployment",
+        "ruleId": "up_86dkdmsk"
+      }
+    ],
+    "anti gravitic mobility": [
+      {
+        "id": "upgrade:anti gravitic mobility:standing",
+        "name": "Anti-Gravitic Mobility",
+        "text": "GRAV-ASSAULT unit only. This unit stays eligible to shoot after it makes a fall-back move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Anti-Gravitic Mobility",
+        "ruleId": "up_5ftd3mfq"
+      },
+      {
+        "id": "upgrade:anti gravitic mobility:standing:shooting",
+        "name": "Anti-Gravitic Mobility",
+        "text": "GRAV-ASSAULT unit only. This unit stays eligible to shoot after it makes a fall-back move.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Anti-Gravitic Mobility",
+        "ruleId": "up_5ftd3mfq"
+      }
+    ],
+    "oblivion knight": [
+      {
+        "id": "enhancement:oblivion knight:standing",
+        "name": "Oblivion Knight",
+        "text": "ANATHEMA PSYKANA model only. Attacks made by this unit have:\n• +1 to hit rolls.\n• Or: +1 to hit rolls and to wound rolls, where the target of this unit's attacks is a PSYKER/battle-shocked unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Oblivion Knight",
+        "ruleId": "en_sqc62yt4"
+      },
+      {
+        "id": "enhancement:oblivion knight:standing:fight",
+        "name": "Oblivion Knight",
+        "text": "ANATHEMA PSYKANA model only. Attacks made by this unit have:\n• +1 to hit rolls.\n• Or: +1 to hit rolls and to wound rolls, where the target of this unit's attacks is a PSYKER/battle-shocked unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Oblivion Knight",
+        "ruleId": "en_sqc62yt4"
+      }
+    ],
+    "huntress eye": [
+      {
+        "id": "enhancement:huntress eye",
+        "name": "Huntress' Eye",
+        "text": "ANATHEMA PSYKANA model only. In your Movement phase, you can pick one enemy unit that is visible to this unit and within 12\" of it; that unit makes a battle-shock roll with -1 to it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Huntress' Eye",
+        "ruleId": "en_j8j7vfhh"
+      }
+    ],
+    "will of auramite": [
+      {
+        "id": "enhancement:will of auramite:standing",
+        "name": "Will of Auramite",
+        "text": "If this model is destroyed in the Fight phase before its unit has been selected to fight that phase, roll one D6. On a 4+, it stays on the battlefield until its unit has fought or the phase ends, whichever happens first, and is then removed.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Will of Auramite"
+      },
+      {
+        "id": "enhancement:will of auramite:standing:fight",
+        "name": "Will of Auramite",
+        "text": "If this model is destroyed in the Fight phase before its unit has been selected to fight that phase, roll one D6. On a 4+, it stays on the battlefield until its unit has fought or the phase ends, whichever happens first, and is then removed.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Will of Auramite"
+      }
+    ],
+    "shattering charge": [
+      {
+        "id": "enhancement:shattering charge",
+        "name": "Shattering Charge",
+        "text": "After this unit finishes a charge move, pick one enemy unit it is engaged with: that unit takes a battle-shock roll at -1.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Shattering Charge"
+      }
+    ],
+    "comrades in wrath": [
+      {
+        "id": "enhancement:comrades in wrath:standing",
+        "name": "Comrades in Wrath",
+        "text": "Charge rolls for this unit get +1.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Comrades in Wrath"
+      }
+    ]
+  }
+}

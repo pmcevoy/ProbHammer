@@ -1,0 +1,42 @@
+{
+  "Cavalcade of Chaos": [
+    {
+      "label": "Unholy Avalanche",
+      "ruleName": "Unholy Avalanche",
+      "auto": true,
+      "appliesTo": {
+        "keywords": [
+          "Mounted"
+        ]
+      },
+      "waivesFallBack": true,
+      "specs": []
+    }
+  ],
+  "Warptide": [
+    {
+      "label": "Shudderblink",
+      "ruleName": "Shudderblink",
+      "phases": [
+        "shooting"
+      ],
+      "appliesTo": {
+        "keywords": [
+          "Battleline"
+        ]
+      },
+      "specs": [
+        {
+          "side": "attack",
+          "scopeKind": "ranged",
+          "addKeywords": [
+            "Assault"
+          ],
+          "assumes": [
+            "Shudderblink: the unit Advanced this turn (ranged attacks gain [ASSAULT])"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "id": "emperors-children",
   "name": "Emperor’s Children",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.421Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.038Z",
   "armyRules": [
     {
       "name": "Thrill Seekers",
@@ -11,6 +11,10 @@
     {
       "name": "Pact of Excess",
       "description": "When mustering your army, LEGIONS OF EXCESS can't be chosen as your Army Faction unless a rule specifically allows it."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -230,7 +234,7 @@
         {
           "name": "Contemptuous Disregard",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "The Shooting phase of your opponent's turn, or the Fight phase of either player's turn.",
           "effect": "Until the phase ends, attacks targeting your unit subtract 1 from their Wound rolls if their Strength characteristic exceeds your unit's Toughness characteristic.",
           "target": "One Emperor's Children unit from your army.",
@@ -330,7 +334,7 @@
         {
           "name": "Delight in Agony",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an enemy unit picks a friendly EMPEROR'S CHILDREN TERMINATOR unit to attack.",
           "effect": "Attacks targeting your unit suffer -1 to their wound rolls if their Strength exceeds your unit's Toughness.",
           "target": "That EMPEROR'S CHILDREN TERMINATOR unit.",
@@ -339,7 +343,7 @@
         {
           "name": "Psychedelic Soulflame",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or either player's Fight phase, as a friendly EMPEROR'S CHILDREN TERMINATOR unit is chosen to attack.",
           "effect": "Your unit's attacks get +2 Strength.",
           "target": "That EMPEROR'S CHILDREN TERMINATOR unit.",
@@ -388,9 +392,9 @@
         {
           "name": "Possessive Mania",
           "cost": 1,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Your opponent's Shooting phase or either player's Fight phase, as soon as an enemy unit picks as a target a friendly EMPEROR'S CHILDREN BATTLELINE unit that is within range of an objective.",
-          "effect": "Until that enemy unit has attacked, attacks targeting your unit have -1 AP.",
+          "effect": "Until that enemy unit has finished attacking, worsen by 1 the Armour Penetration of attacks against your unit.",
           "target": "That EMPEROR'S CHILDREN BATTLELINE unit.",
           "category": "Frenzied Host"
         },
@@ -725,7 +729,7 @@
         {
           "name": "Sublime Prescience",
           "points": 25,
-          "text": "Once per turn, in your Movement phase, a friendly Transport waiting in Strategic Reserves can arrive as though the battle round were one higher than it is.",
+          "text": "Once per turn, in your Movement phase, a friendly Emperor's Children Transport waiting in Strategic Reserves can arrive as though the battle round were one higher than it is.",
           "restrictedTo": [
             "emperor s children infantry"
           ]
@@ -1392,6 +1396,12 @@
         "optionMigrations": [
           {
             "from": [
+              "Armoured tracks"
+            ],
+            "to": []
+          },
+          {
+            "from": [
               "Combi-bolter#0"
             ],
             "to": [
@@ -1427,7 +1437,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "attachTo": []
@@ -2218,6 +2228,10 @@
         {
           "name": "Deadly Demise D3",
           "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2361,6 +2375,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -2413,7 +2431,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 205
+          "points": 190
         }
       ],
       "attachTo": []
@@ -2576,7 +2594,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 100
+          "points": 90
         }
       ],
       "attachTo": []
@@ -3201,7 +3219,7 @@
         },
         {
           "models": 6,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -3449,6 +3467,10 @@
         {
           "name": "Enthralling Hypnosis (Aura)",
           "description": "Each time an enemy unit within 6\" of this model is picked to Fall Back, it takes a Leadership test first, and on a failure it has to Remain Stationary this phase instead."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -3520,7 +3542,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 340
+          "points": 315
         }
       ],
       "attachTo": []
@@ -3693,7 +3715,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 175
+          "points": 155
         }
       ],
       "attachTo": []
@@ -3989,7 +4011,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 90
         },
         {
           "models": 10,
@@ -4439,6 +4461,10 @@
         {
           "name": "Thrill Seekers",
           "description": "If EMPEROR'S CHILDREN is your Army Faction, this unit may shoot and declare a charge even in a turn in which it Advanced or Fell Back, but it can never target:\n• a unit that was in Engagement Range of it as the turn began;\n• a unit another unit already charged or attacked this phase."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -4886,6 +4912,10 @@
         {
           "name": "Lone Operative",
           "description": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -5385,7 +5415,7 @@
       "pricing": [
         {
           "models": 6,
-          "points": 160
+          "points": 150
         }
       ],
       "attachTo": []

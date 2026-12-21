@@ -1,0 +1,280 @@
+{
+  "11e": {
+    "adepta-sororitas": {
+      "eyes of the oracle": [
+        {
+          "unitId": "",
+          "unit": "Eyes of the Oracle",
+          "ability": "Eyes of the Oracle",
+          "ruleId": "en_7ptky7mt",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "The equipped model's weapons have [PRECISION], and you gain 1CP whenever its unit destroys an enemy Character model.",
+          "windows": [
+            {
+              "phase": "shooting",
+              "turn": "your"
+            },
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ]
+    },
+    "adeptus-mechanicus": {
+      "magos": [
+        {
+          "unitId": "",
+          "unit": "Magos",
+          "ability": "Magos",
+          "ruleId": "en_z4v74w3p",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "At the end of your Command phase, if the equipped model stands within range of your Acquisition objective, you roll a D6 and gain 1CP on a 4+.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "aeldari": {
+      "echoes of ulthanesh": [
+        {
+          "unitId": "",
+          "unit": "Echoes of Ulthanesh",
+          "ability": "Echoes of Ulthanesh",
+          "ruleId": "en_ctpbb3mz",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "In your Command phase, roll a D6 with +1 if the equipped model is not in your deployment zone and another +1 if it is in your opponent's: on a 5+, you gain 1CP.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "chaos-space-marines": {
+      "wyredjinn": [
+        {
+          "unitId": "",
+          "unit": "Wyredjinn",
+          "ability": "Wyredjinn",
+          "ruleId": "en_5vh5rzrn",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "command-phase",
+          "text": "At the start of your Command phase, if the equipped model is on the battlefield, roll a D6, with +1 when an objective marker you control has it within range: on a 4+, you gain 1CP.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "eater of dread": [
+        {
+          "unitId": "",
+          "unit": "Eater of Dread",
+          "ability": "Eater of Dread",
+          "ruleId": "en_smgmt6v2",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "In your Command phase, roll a D6 and add 1 to it per enemy unit that is Battle-shocked: on a 5+, you gain 1CP. It works only while the equipped model is on the battlefield.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "eye of tzeentch": [
+        {
+          "unitId": "",
+          "unit": "Eye of Tzeentch",
+          "ability": "Eye of Tzeentch",
+          "ruleId": "en_z4yrwh5x",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "You gain 1CP each time the equipped model's unit rolls 8+ for a Dark Pact.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "despot s claim": [
+        {
+          "unitId": "",
+          "unit": "Despot's Claim",
+          "ability": "Despot's Claim",
+          "ruleId": "en_9wcnkd64",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "In your Command phase, you gain 1CP on a D6 roll of 5+, with +1 to that roll when the equipped model is wholly within 12\" of your opponent's deployment zone. It works only while the equipped model is on the battlefield.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "soul harvester": [
+        {
+          "unitId": "",
+          "unit": "Soul Harvester",
+          "ability": "Soul Harvester",
+          "ruleId": "en_3scvcrtj",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever an enemy unit within 12\" of the equipped model is destroyed, roll a D6, and you gain 1CP on a 5+. It works only while the equipped model is on the battlefield.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "eye of abaddon": [
+        {
+          "unitId": "",
+          "unit": "Eye of Abaddon",
+          "ability": "Eye of Abaddon",
+          "ruleId": "en_67txjv9x",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Each time an enemy unit is destroyed while it is your focus of hatred, roll a D6: on a 4+, you gain 1CP. It works only while the equipped model is on the battlefield.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "leagues-of-votann": {
+      "tactical alchemy": [
+        {
+          "unitId": "",
+          "unit": "Tactical Alchemy",
+          "ability": "Tactical Alchemy",
+          "ruleId": "en_wwhdfgwn",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "In your Command phase, while the equipped model's unit is in range of an objective marker you control beyond your deployment zone, you may spend 1YP to roll a D6, and you gain 1CP on a 4+.",
+          "windows": [
+            {
+              "phase": "command",
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "necrons": {
+      "autodivinator": [
+        {
+          "unitId": "",
+          "unit": "Autodivinator",
+          "ability": "Autodivinator",
+          "ruleId": "en_jpxzkbcz",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Each time an ability earns your opponent a CP, you gain 1CP as well if a D6 then rolls 2+.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ],
+      "quantum abacus": [
+        {
+          "unitId": "",
+          "unit": "Quantum Abacus",
+          "ability": "Quantum Abacus",
+          "ruleId": "en_9s854369",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a Stratagem targets the equipped model's unit, roll a D6 (+1 if the unit is within range of an objective): on a 4+ you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "tau-empire": {
+      "puretide engram neurochip": [
+        {
+          "unitId": "",
+          "unit": "Puretide Engram Neurochip",
+          "ability": "Puretide Engram Neurochip",
+          "ruleId": "en_vr9shbkc",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever a Stratagem targets the equipped model's unit, a D6 roll of 4+ means you gain 1CP.",
+          "windows": [
+            {
+              "phase": null,
+              "turn": "your"
+            }
+          ]
+        }
+      ]
+    },
+    "world-eaters": {
+      "killing clarity": [
+        {
+          "unitId": "",
+          "unit": "Killing Clarity",
+          "ability": "Killing Clarity",
+          "ruleId": "en_dcsbk4zs",
+          "amount": 1,
+          "kind": "triggered",
+          "timing": "other",
+          "text": "Whenever an enemy unit is destroyed by an attack from the equipped model's unit, you roll a D6 and gain 1CP on a 4+.",
+          "windows": [
+            {
+              "phase": "shooting",
+              "turn": "your"
+            },
+            {
+              "phase": "fight",
+              "turn": "either"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

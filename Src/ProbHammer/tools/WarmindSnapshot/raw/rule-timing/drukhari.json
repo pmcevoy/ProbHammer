@@ -1,0 +1,1442 @@
+{
+  "armyRules": [],
+  "detachments": {
+    "Kabalite Cartel": [
+      {
+        "id": "detachment:murderous agenda",
+        "name": "Murderous Agenda",
+        "text": "At the start of the first battle round, choose one Contract, then one unit in your opponent's army that fits its description: that unit is your Contract unit until the Contract is completed, and meanwhile your Kabal and Blades for Hire units have the Contract's ability. Should the Contract unit have been destroyed by the start of your Command phase, the Contract is complete and you gain 3 Pain tokens.\nTrophy Hunters. Contract: one CHARACTER unit. Ability: against the Contract unit, attacks by KABAL or BLADES FOR HIRE models in this unit have [PRECISION].\nSow Fear and Terror. Contract: one INFANTRY or MOUNTED unit (not a unit made up only of CHARACTER models); it completes at the start of your Command phase once every non-CHARACTER model in it has been destroyed. Ability: against INFANTRY or MOUNTED units, attacks by KABAL or BLADES FOR HIRE models in this unit have [SUSTAINED HITS 1].\nShow of Strength. Contract: one MONSTER or VEHICLE unit. Ability: against MONSTER or VEHICLE units, attacks by KABAL or BLADES FOR HIRE models in this unit have [LETHAL HITS].",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Kabal",
+            "Blades for Hire"
+          ]
+        },
+        "outlives": "scope",
+        "ruleId": "dr_twwk4ncw"
+      }
+    ],
+    "Spectacle of Spite": [
+      {
+        "id": "detachment:combat drugs",
+        "name": "Combat Drugs",
+        "text": "When your Command phase starts, choose which Combat Drug your army has active until your next Command phase starts: pick one from the list (each drug can be chosen this way only once per battle), or roll two D6 to get two at random (a random roll can return a drug used before, and one that is already active adds nothing more). Each affects Wych Cult models from your army.\n1. Adrenalight: their melee weapons get 1 more Attack.\n2. Hypex: their Move rises by 2\".\n3. Serpentin: their melee weapons' Weapon Skill improves by 1.\n4. Painbringer: their Toughness rises by 1.\n5. Grave Lotus: their melee weapons get 1 more Strength.\n6. Splintermind: their Leadership improves by 1, and their ranged weapons' Ballistic Skill improves by 1 as well.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Wych Cult"
+          ]
+        },
+        "ruleId": "dr_s6h7y2mf",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          },
+          "army": "battle"
+        }
+      }
+    ]
+  },
+  "units": {
+    "archon": [
+      {
+        "id": "unit:archon:overlord",
+        "name": "Overlord",
+        "text": "Once per battle, as any phase starts, one Battle-shocked friendly Drukhari unit within 12\" of this model can be picked: it stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Archon",
+        "ruleId": "ab_ph6s7wrj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:archon:hatred eternal pain",
+        "name": "Hatred Eternal (Pain)",
+        "text": "In your Shooting phase or the Fight phase, as this model's unit is picked to shoot or fight, 1 Pain token can be spent to Empower it. While that unit is Empowered, you can re-roll the Hit roll for each attack made by a model in it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Archon",
+        "ruleId": "ab_mpm273gs"
+      },
+      {
+        "id": "unit:archon:hatred eternal pain:fight",
+        "name": "Hatred Eternal (Pain)",
+        "text": "In your Shooting phase or the Fight phase, as this model's unit is picked to shoot or fight, 1 Pain token can be spent to Empower it. While that unit is Empowered, you can re-roll the Hit roll for each attack made by a model in it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Archon",
+        "ruleId": "ab_mpm273gs"
+      },
+      {
+        "id": "unit:archon:soul trap:kill",
+        "name": "Soul Trap",
+        "text": "Add 1 to the Attacks and Strength characteristics of the equipped model's melee weapons. The first time a melee attack made by the equipped model destroys an enemy model, once all of its attacks are resolved, add a further 1 to the Attacks and Strength characteristics of its melee weapons for the rest of the battle.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Archon",
+        "battlegear": "Soul Trap",
+        "ruleId": "ab_cd5sr8mq"
+      },
+      {
+        "id": "unit:archon:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:archon:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:archon:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:archon:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:archon:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Archon",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "beastmaster": [
+      {
+        "id": "unit:beastmaster:beastmaster:standing",
+        "name": "Beastmaster",
+        "text": "While a Beastmaster model is part of this unit, you can re-roll Charge rolls made for it.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Beastmaster",
+        "ruleId": "ab_3mkhxwc2"
+      },
+      {
+        "id": "unit:beastmaster:goaded savagery pain",
+        "name": "Goaded Savagery (Pain)",
+        "text": "When you select this unit to fight in the Fight phase, you can spend 1 Pain token to Empower it. While this unit is Empowered and a Beastmaster model is part of it, you can re-roll the Hit roll and the Wound roll for each melee attack made by a Beast model in it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Beastmaster",
+        "ruleId": "ab_x3y8rjk5"
+      }
+    ],
+    "court of the archon": [
+      {
+        "id": "unit:court of the archon:deadly retinue pain",
+        "name": "Deadly Retinue (Pain)",
+        "text": "At the start of your Shooting phase or the start of the Fight phase, 1 Pain token can be spent to Empower this unit, and while it is Empowered:\n• With at least one Lhamaean model in this unit, melee weapons equipped by models in this unit have the [LETHAL HITS] ability.\n• With at least one Medusae model in this unit, ranged weapons equipped by models in this unit have the [IGNORES COVER] ability.\n• With at least one Sslyth model in this unit, subtract 1 from the Wound roll of each melee attack that targets this unit.\n• With at least one Ur-ghul model in this unit, this unit has the Fights First ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Court of the Archon",
+        "ruleId": "ab_sgfvyn83"
+      },
+      {
+        "id": "unit:court of the archon:deadly retinue pain:fight",
+        "name": "Deadly Retinue (Pain)",
+        "text": "At the start of your Shooting phase or the start of the Fight phase, 1 Pain token can be spent to Empower this unit, and while it is Empowered:\n• With at least one Lhamaean model in this unit, melee weapons equipped by models in this unit have the [LETHAL HITS] ability.\n• With at least one Medusae model in this unit, ranged weapons equipped by models in this unit have the [IGNORES COVER] ability.\n• With at least one Sslyth model in this unit, subtract 1 from the Wound roll of each melee attack that targets this unit.\n• With at least one Ur-ghul model in this unit, this unit has the Fights First ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Court of the Archon",
+        "ruleId": "ab_sgfvyn83"
+      }
+    ],
+    "cronos": [
+      {
+        "id": "unit:cronos:pain parasite pain",
+        "name": "Pain Parasite (Pain)",
+        "text": "In your Shooting phase or the Fight phase, as this unit is picked to shoot or fight, 1 Pain token can be spent to Empower it. While Empowered, whenever this unit has shot or fought and those attacks destroyed one or more enemy models, one of its models regains up to 3 lost wounds (or, if all of its models have their full starting wounds while the unit is below its Starting Strength, 1 model returns to it on 3 wounds).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cronos",
+        "ruleId": "ab_m7z845xz"
+      },
+      {
+        "id": "unit:cronos:pain parasite pain:fight",
+        "name": "Pain Parasite (Pain)",
+        "text": "In your Shooting phase or the Fight phase, as this unit is picked to shoot or fight, 1 Pain token can be spent to Empower it. While Empowered, whenever this unit has shot or fought and those attacks destroyed one or more enemy models, one of its models regains up to 3 lost wounds (or, if all of its models have their full starting wounds while the unit is below its Starting Strength, 1 model returns to it on 3 wounds).",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Cronos",
+        "ruleId": "ab_m7z845xz"
+      }
+    ],
+    "drazhar": [
+      {
+        "id": "unit:drazhar:master of blades pain",
+        "name": "Master of Blades (Pain)",
+        "text": "In the Fight phase, as this model's unit is picked to fight, 1 Pain token can be spent to Empower it. While that unit is Empowered, add 1 to the Wound roll of each melee attack made by a model in it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Drazhar",
+        "ruleId": "ab_qn3shxq8"
+      },
+      {
+        "id": "unit:drazhar:onslaught:standing",
+        "name": "Onslaught",
+        "text": "While this model leads a unit, a model in it can move as far as 6\" instead of 3\" each time it Piles In or Consolidates.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Drazhar",
+        "ruleId": "ab_4vm3tjdb"
+      },
+      {
+        "id": "unit:drazhar:silent executioner:standing",
+        "name": "Silent Executioner",
+        "text": "Whenever this model makes an attack targeting a unit that is below its Starting Strength, the Hit roll can be re-rolled, and against a target that is Below Half-strength, the Wound roll can be re-rolled too.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Drazhar",
+        "ruleId": "ab_3pvx8mzt"
+      }
+    ],
+    "grotesques": [
+      {
+        "id": "unit:grotesques:macro steroids pain",
+        "name": "Macro-steroids (Pain)",
+        "text": "As this unit is chosen to fight in the Fight phase, you may spend 1 Pain token to Empower it. While Empowered, this unit's melee weapons have the [LETHAL HITS] ability and a Strength characteristic of 8.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Grotesques",
+        "ruleId": "ab_8hn2t5pg"
+      },
+      {
+        "id": "unit:grotesques:monstrous charge",
+        "name": "Monstrous Charge",
+        "text": "When this unit finishes a Charge move, pick one enemy unit in its Engagement Range, then roll a D6 for each of this unit's models within Engagement Range of that enemy unit. Every 4+ deals D3 mortal wounds to that enemy unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Grotesques",
+        "ruleId": "ab_hf6qwfp2"
+      }
+    ],
+    "haemonculus": [
+      {
+        "id": "unit:haemonculus:fear incarnate aura:standing",
+        "name": "Fear Incarnate (Aura)",
+        "text": "Enemy units within 6\" of this model worsen their models' Leadership characteristic by 1, and in the Battle-shock step of your opponent's Command phase, each of them that is below its Starting Strength must take a Battle-shock test.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Haemonculus",
+        "ruleId": "ab_py3rn583"
+      },
+      {
+        "id": "unit:haemonculus:pain adept",
+        "name": "Pain Adept",
+        "text": "In your Command phase, so long as one or more of your models with this ability have not left the battlefield, roll one D6: a 4+ gains you 1 Pain token.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Haemonculus",
+        "ruleId": "ab_btg3t22q"
+      },
+      {
+        "id": "unit:haemonculus:fleshcraft pain",
+        "name": "Fleshcraft (Pain)",
+        "text": "In your Command phase, 1 Pain token can be spent to Empower this model's unit, and each time you do, up to D3+1 destroyed Bodyguard models can be returned to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Haemonculus",
+        "ruleId": "ab_gmyw4z2x"
+      }
+    ],
+    "hand of the archon": [
+      {
+        "id": "unit:hand of the archon:assassins poisons pain",
+        "name": "Assassins' Poisons (Pain)",
+        "text": "As this unit is chosen to shoot or fight, in your Shooting phase or the Fight phase, you may spend 1 Pain token to Empower it. While Empowered, this unit's weapons have [Lethal Hits] and [Precision], except for blast pistols, blasters and dark lances.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hand of the Archon",
+        "ruleId": "ab_j52stnnp"
+      },
+      {
+        "id": "unit:hand of the archon:assassins poisons pain:fight",
+        "name": "Assassins' Poisons (Pain)",
+        "text": "As this unit is chosen to shoot or fight, in your Shooting phase or the Fight phase, you may spend 1 Pain token to Empower it. While Empowered, this unit's weapons have [Lethal Hits] and [Precision], except for blast pistols, blasters and dark lances.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hand of the Archon",
+        "ruleId": "ab_j52stnnp"
+      },
+      {
+        "id": "unit:hand of the archon:archon s will",
+        "name": "Archon's Will",
+        "text": "When the first battle round starts, pick one objective marker on the battlefield. From then on, while this unit is within range of that marker and is not Battle-shocked, its models have an Objective Control characteristic of 3 and a 5+ invulnerable save.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Hand of the Archon",
+        "ruleId": "ab_v9ybjzhg"
+      }
+    ],
+    "hellions": [
+      {
+        "id": "unit:hellions:battlefield butchery pain",
+        "name": "Battlefield Butchery (Pain)",
+        "text": "In the Fight phase, when this unit is picked to fight, it can be Empowered by spending 1 Pain token. While Empowered, add 1 to the Attacks and Strength characteristics of its melee weapons.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hellions",
+        "ruleId": "ab_krjpbrbk"
+      },
+      {
+        "id": "unit:hellions:skyboard evasion",
+        "name": "Skyboard Evasion",
+        "text": "When an enemy unit finishes a move within 8\" of this unit during your opponent's Movement phase, this unit may make a Normal move of up to D6\" unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hellions",
+        "ruleId": "ab_25zz82sz"
+      }
+    ],
+    "incubi": [
+      {
+        "id": "unit:incubi:tormentors",
+        "name": "Tormentors",
+        "text": "At the start of the Fight phase, a Battle-shock test is due from every enemy unit within Engagement Range of any unit (one or more) that has this ability. Each time a model in this unit makes a melee attack targeting a Battle-shocked unit, add 1 to the Hit roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Incubi",
+        "ruleId": "ab_96jnbkbm"
+      },
+      {
+        "id": "unit:incubi:decapitating strikes pain",
+        "name": "Decapitating Strikes (Pain)",
+        "text": "In the Fight phase, as this unit is picked to fight, 1 Pain token can be spent to Empower it. While Empowered, each time a model in this unit makes a melee attack targeting an Infantry unit, that attack has the [Devastating Wounds] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Incubi",
+        "ruleId": "ab_g6x7mts8"
+      }
+    ],
+    "kabalite warriors": [
+      {
+        "id": "unit:kabalite warriors:cruel enforcers",
+        "name": "Cruel Enforcers",
+        "text": "At the end of your Command phase, an objective marker you control that this unit is within range of stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Kabalite Warriors",
+        "ruleId": "ab_pmt6bf6t"
+      },
+      {
+        "id": "unit:kabalite warriors:sadistic raiders pain",
+        "name": "Sadistic Raiders (Pain)",
+        "text": "In your Shooting phase or the Fight phase, when this unit is picked to shoot or fight, it can be Empowered by spending 1 Pain token. While Empowered, this unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is within range of an objective marker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kabalite Warriors",
+        "ruleId": "ab_x3w77cnb"
+      },
+      {
+        "id": "unit:kabalite warriors:sadistic raiders pain:fight",
+        "name": "Sadistic Raiders (Pain)",
+        "text": "In your Shooting phase or the Fight phase, when this unit is picked to shoot or fight, it can be Empowered by spending 1 Pain token. While Empowered, this unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Kabalite Warriors",
+        "ruleId": "ab_x3w77cnb"
+      }
+    ],
+    "lady malys": [
+      {
+        "id": "unit:lady malys:archon of the poisoned tongue pain",
+        "name": "Archon of the Poisoned Tongue (Pain)",
+        "text": "In your Shooting phase or the Fight phase, when this model's unit is picked to shoot or fight, it can be Empowered by spending 1 Pain token. If it is, choose one of these for the weapons of that unit's models to have until the phase ends, while that unit is Empowered:\n• [SUSTAINED HITS 1]\n• [LETHAL HITS]",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lady Malys",
+        "ruleId": "ab_8wfjm9qt"
+      },
+      {
+        "id": "unit:lady malys:archon of the poisoned tongue pain:fight",
+        "name": "Archon of the Poisoned Tongue (Pain)",
+        "text": "In your Shooting phase or the Fight phase, when this model's unit is picked to shoot or fight, it can be Empowered by spending 1 Pain token. If it is, choose one of these for the weapons of that unit's models to have until the phase ends, while that unit is Empowered:\n• [SUSTAINED HITS 1]\n• [LETHAL HITS]",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lady Malys",
+        "ruleId": "ab_8wfjm9qt"
+      },
+      {
+        "id": "unit:lady malys:precognisant",
+        "name": "Precognisant",
+        "text": "If this model is in your army, then after both players have deployed their armies, you can redeploy as many as three of your Drukhari units, and you can set them up in Strategic Reserves when you do, whatever the number of units already there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lady Malys",
+        "ruleId": "ab_9xmf74fz"
+      }
+    ],
+    "lelith hesperax": [
+      {
+        "id": "unit:lelith hesperax:brides of death pain",
+        "name": "Brides of Death (Pain)",
+        "text": "In the Fight phase, as this model's unit is picked to fight, 1 Pain token can be spent to Empower it. While that unit is Empowered, each melee attack that a model in it makes has its Strength and Armour Penetration characteristics improved by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lelith Hesperax",
+        "ruleId": "ab_d2dd6ggm"
+      },
+      {
+        "id": "unit:lelith hesperax:thrilling spectacle",
+        "name": "Thrilling Spectacle",
+        "text": "Once per battle, this model can use this ability at the start of the Fight phase. Until the end of that phase, it then has a 3+ invulnerable save, and its melee weapons have an Attacks characteristic of 12.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Lelith Hesperax",
+        "ruleId": "ab_8wnnm8qg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "mandrakes": [
+      {
+        "id": "unit:mandrakes:fade away pain",
+        "name": "Fade Away (Pain)",
+        "text": "At the end of your opponent's Fight phase, if no enemy unit is within Engagement Range of this unit, 1 Pain token can be spent to Empower it; each time you do, this unit leaves the battlefield for Strategic Reserves.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Mandrakes",
+        "ruleId": "ab_sj736ptt"
+      },
+      {
+        "id": "unit:mandrakes:shade weavers",
+        "name": "Shade Weavers",
+        "text": "Ranged attacks can target this unit only from an attacking model within 18\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mandrakes",
+        "ruleId": "ab_bmnj7499"
+      },
+      {
+        "id": "unit:mandrakes:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Mandrakes",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "raider": [
+      {
+        "id": "unit:raider:aethersails:standing",
+        "name": "Aethersails",
+        "text": "This model can re-roll its Advance and Charge rolls while one or more Drukhari units are embarked within it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Raider",
+        "ruleId": "ab_mkdcbbrg"
+      },
+      {
+        "id": "unit:raider:aethersails:standing:charge",
+        "name": "Aethersails",
+        "text": "This model can re-roll its Advance and Charge rolls while one or more Drukhari units are embarked within it.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Raider",
+        "ruleId": "ab_mkdcbbrg"
+      },
+      {
+        "id": "unit:raider:splinter racks pain",
+        "name": "Splinter Racks (Pain)",
+        "text": "In your Shooting phase, as this model is picked to shoot, 1 Pain token can be spent to Empower it. While Empowered, if this model has one or more units embarked within it, it can re-roll the Hit roll for each attack it makes with a ranged weapon that has an Anti ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Raider",
+        "ruleId": "ab_dyw5spkz"
+      },
+      {
+        "id": "unit:raider:vanguard of the dark city",
+        "name": "Vanguard of the Dark City",
+        "text": "As your Command phase starts, this model takes one ability from the section above, Vanguard of the Dark City, and keeps it until your next Command phase starts.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Raider",
+        "ruleId": "ab_kzzqhkds"
+      },
+      {
+        "id": "unit:raider:masters of the shadowed sky",
+        "name": "Masters of the Shadowed Sky",
+        "text": "When your Command phase ends with this model within range of an objective marker you control and at least one Kabalite Warriors unit embarked within it, that marker stays yours until a phase ends with your opponent's Level of Control over it higher than yours.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Raider",
+        "ruleId": "ab_sv4n87y9"
+      },
+      {
+        "id": "unit:raider:speed of the kill",
+        "name": "Speed of the Kill",
+        "text": "Whenever a Wyches unit disembarks from this model (excluding Emergency Disembarkations), its models are set up wholly within 6\" of this model.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Raider",
+        "ruleId": "ab_86qysk27"
+      }
+    ],
+    "ravager": [
+      {
+        "id": "unit:ravager:eradicate the foe:standing",
+        "name": "Eradicate the Foe",
+        "text": "This model can re-roll the Hit roll for attacks against an enemy unit that is still at its Starting Strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ravager",
+        "ruleId": "ab_pwdtm4v8"
+      },
+      {
+        "id": "unit:ravager:eradicate the foe:standing:fight",
+        "name": "Eradicate the Foe",
+        "text": "This model can re-roll the Hit roll for attacks against an enemy unit that is still at its Starting Strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ravager",
+        "ruleId": "ab_pwdtm4v8"
+      },
+      {
+        "id": "unit:ravager:agonising suppression pain",
+        "name": "Agonising Suppression (Pain)",
+        "text": "In your Shooting phase, as this model is picked to shoot, 1 Pain token can be spent to Empower it. While Empowered, once this model has shot, pick one enemy unit that one or more of those attacks hit: it is suppressed until the start of your next turn. A suppressed unit subtracts 1 from the Hit roll of each attack its models make.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ravager",
+        "ruleId": "ab_fp53dx9p"
+      }
+    ],
+    "raven strike fighter": [
+      {
+        "id": "unit:raven strike fighter:ground attack craft:standing",
+        "name": "Ground-attack Craft",
+        "text": "Ranged attacks made by this unit's models against an enemy unit that cannot Fly get +1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Raven Strike Fighter",
+        "ruleId": "ab_w5jf2z92"
+      },
+      {
+        "id": "unit:raven strike fighter:shredding fire pain",
+        "name": "Shredding Fire (Pain)",
+        "text": "In your Shooting phase, as this unit is picked to shoot, 1 Pain token can be spent to Empower it. While Empowered, its ranged weapons have their Armour Penetration characteristic increased by 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Raven Strike Fighter",
+        "ruleId": "ab_gq9qpzzt"
+      },
+      {
+        "id": "unit:raven strike fighter:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Raven Strike Fighter",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "razorwing jetfighter": [
+      {
+        "id": "unit:razorwing jetfighter:ground attack craft:standing",
+        "name": "Ground-attack Craft",
+        "text": "Ranged attacks made by this unit's models against an enemy unit that cannot Fly get +1 to the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Razorwing Jetfighter",
+        "ruleId": "ab_w5jf2z92"
+      },
+      {
+        "id": "unit:razorwing jetfighter:nowhere to run pain",
+        "name": "Nowhere to Run (Pain)",
+        "text": "In your Shooting phase, as this unit is picked to shoot, 1 Pain token can be spent to Empower it. While Empowered, once this unit has shot, pick one enemy unit (excluding Monsters and Vehicles) that one or more of those attacks hit: it is pinned until the start of your next turn, and while a unit is pinned, subtract 2 from its Move characteristic, with Charge rolls made for it also 2 lower.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Razorwing Jetfighter",
+        "ruleId": "ab_mf3qmpfn"
+      },
+      {
+        "id": "unit:razorwing jetfighter:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Razorwing Jetfighter",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "reaper": [
+      {
+        "id": "unit:reaper:eradicate the foe:standing",
+        "name": "Eradicate the Foe",
+        "text": "Against an enemy unit at its Starting Strength, this model's attacks can re-roll every Hit roll of 1. An enemy unit whose Starting Strength is 1 counts only while it has all of its starting wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Reaper",
+        "ruleId": "ab_cq7swhy7"
+      },
+      {
+        "id": "unit:reaper:eradicate the foe:standing:fight",
+        "name": "Eradicate the Foe",
+        "text": "Against an enemy unit at its Starting Strength, this model's attacks can re-roll every Hit roll of 1. An enemy unit whose Starting Strength is 1 counts only while it has all of its starting wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Reaper",
+        "ruleId": "ab_cq7swhy7"
+      },
+      {
+        "id": "unit:reaper:electromagnetic cascade pain",
+        "name": "Electromagnetic Cascade (Pain)",
+        "text": "In your Shooting phase, when this model is picked to shoot, it can be Empowered by spending 1 Pain token. While Empowered:\n• Whenever this model makes a ranged attack targeting a Vehicle unit, that attack has [SUSTAINED HITS 2].\n• Whenever this model makes a ranged attack targeting a non-Vehicle unit, that attack has [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Reaper",
+        "ruleId": "ab_vcpchkvw"
+      }
+    ],
+    "reavers": [
+      {
+        "id": "unit:reavers:eviscerating fly by",
+        "name": "Eviscerating Fly-by",
+        "text": "Whenever this unit finishes a Normal or Advance move, you can pick one enemy unit (excluding Monster and Vehicle units) it moved over on the way and roll one D6 per model in this unit: every 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Reavers",
+        "ruleId": "ab_xshg3j3h"
+      },
+      {
+        "id": "unit:reavers:matchless swiftness pain",
+        "name": "Matchless Swiftness (Pain)",
+        "text": "In your Movement phase, as this unit is picked to Advance, 1 Pain token can be spent to Empower it. While Empowered, each time this unit Advances, no Advance roll is made; instead, add 8\" to the Move characteristic of models in it until the end of the phase.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Reavers",
+        "ruleId": "ab_5hwckg83"
+      },
+      {
+        "id": "unit:reavers:grav talon:standing",
+        "name": "Grav-talon",
+        "text": "The equipped model's melee weapons have the [LETHAL HITS] ability, and their Armour Penetration characteristic is -2.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Reavers",
+        "battlegear": "Grav-talon",
+        "ruleId": "ab_gddx7zbh"
+      }
+    ],
+    "scourges with heavy weapons": [
+      {
+        "id": "unit:scourges with heavy weapons:airborne evasion",
+        "name": "Airborne Evasion",
+        "text": "In your Shooting phase, once this unit has shot, and provided no enemy unit is within its Engagement Range, it may make a Normal move of up to 6\"; if it does, it cannot declare a charge until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scourges with Heavy Weapons",
+        "ruleId": "ab_g3v4wx53"
+      },
+      {
+        "id": "unit:scourges with heavy weapons:winged strike pain",
+        "name": "Winged Strike (Pain)",
+        "text": "In your Shooting phase, as this unit is picked to shoot, 1 Pain token can be spent to Empower it. While Empowered, you can re-roll the Hit roll for each ranged attack made by a model in it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scourges with Heavy Weapons",
+        "ruleId": "ab_krjs8djf"
+      }
+    ],
+    "scourges with shardcarbines": [
+      {
+        "id": "unit:scourges with shardcarbines:murderous crossfire",
+        "name": "Murderous Crossfire",
+        "text": "Once this unit has finished shooting, choose an enemy unit that took at least one hit from those attacks. Until the phase ends, whenever a friendly Drukhari unit makes a ranged attack targeting that enemy unit, the attack's Armour Penetration characteristic is improved by 1. No enemy unit can be chosen for this ability more than once per turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scourges with Shardcarbines",
+        "ruleId": "ab_8d43f4vd"
+      },
+      {
+        "id": "unit:scourges with shardcarbines:swooping descent pain",
+        "name": "Swooping Descent (Pain)",
+        "text": "In your Movement phase, 1 Pain token can be spent to Empower this unit. While Empowered, a model in this unit arriving by Deep Strike may be set up anywhere that is more than 6\" horizontally from every enemy unit, and should the unit then be within 8\" of one or more enemy units, it cannot declare a charge for the rest of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scourges with Shardcarbines",
+        "ruleId": "ab_x3mbvqmy"
+      }
+    ],
+    "succubus": [
+      {
+        "id": "unit:succubus:lithe agility pain",
+        "name": "Lithe Agility (Pain)",
+        "text": "In your Movement phase as this model's unit is picked to Advance, or in your Charge phase just before its Charge roll, 1 Pain token can be spent to Empower that unit. While it is Empowered, you can re-roll Advance rolls and Charge rolls made for it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Succubus",
+        "ruleId": "ab_5hrbzc2w"
+      },
+      {
+        "id": "unit:succubus:lithe agility pain:charge",
+        "name": "Lithe Agility (Pain)",
+        "text": "In your Movement phase as this model's unit is picked to Advance, or in your Charge phase just before its Charge roll, 1 Pain token can be spent to Empower that unit. While it is Empowered, you can re-roll Advance rolls and Charge rolls made for it.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Succubus",
+        "ruleId": "ab_5hrbzc2w"
+      },
+      {
+        "id": "unit:succubus:storm of blades:standing",
+        "name": "Storm of Blades",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [SUSTAINED HITS 1] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Succubus",
+        "ruleId": "ab_9qxkz7jb"
+      },
+      {
+        "id": "unit:succubus:bloody spectacle",
+        "name": "Bloody Spectacle",
+        "text": "Each time this model makes a melee attack targeting a Character unit, you can re-roll the Hit roll and the Wound roll. Whenever a Character model is destroyed by this model's unit, you gain 1CP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Succubus",
+        "ruleId": "ab_76tgnxbj"
+      }
+    ],
+    "talos": [
+      {
+        "id": "unit:talos:torture device:kill",
+        "name": "Torture Device",
+        "text": "Whenever an enemy unit is destroyed by this unit, 1 additional Pain token comes to you.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Talos",
+        "ruleId": "ab_6hgcbfbf"
+      },
+      {
+        "id": "unit:talos:torture device:kill:fight",
+        "name": "Torture Device",
+        "text": "Whenever an enemy unit is destroyed by this unit, 1 additional Pain token comes to you.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Talos",
+        "ruleId": "ab_6hgcbfbf"
+      },
+      {
+        "id": "unit:talos:mindless killing machines pain",
+        "name": "Mindless Killing Machines (Pain)",
+        "text": "At the start of the Fight phase, 1 Pain token can be spent to Empower this unit. While Empowered, whenever a melee attack destroys a model in this unit that is yet to fight this phase, roll one D6: a 2+ keeps it in play long enough to fight once the attacking unit is done attacking, after which it is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Talos",
+        "ruleId": "ab_bwzvnx5v"
+      }
+    ],
+    "tantalus": [
+      {
+        "id": "unit:tantalus:scything charge",
+        "name": "Scything Charge",
+        "text": "Each time this model ends a Charge move, pick one enemy unit within Engagement Range of it and roll one D6. A 2-3 deals it D3 mortal wounds, a 4-5 deals it 3 mortal wounds and a 6 deals it D3+3 mortal wounds.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tantalus",
+        "ruleId": "ab_9jmpwbwp"
+      },
+      {
+        "id": "unit:tantalus:engine of destruction pain",
+        "name": "Engine of Destruction (Pain)",
+        "text": "In your Shooting phase, as this model is picked to shoot, 1 Pain token can be spent to Empower it. While Empowered, this model's pulse disintegrators have the [RAPID FIRE 8] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tantalus",
+        "ruleId": "ab_557rn8mj"
+      }
+    ],
+    "urien rakarth": [
+      {
+        "id": "unit:urien rakarth:horrific regeneration:standing",
+        "name": "Horrific Regeneration",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Urien Rakarth",
+        "ruleId": "ab_wwbrkpcz"
+      },
+      {
+        "id": "unit:urien rakarth:horrific regeneration:standing:fight",
+        "name": "Horrific Regeneration",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Urien Rakarth",
+        "ruleId": "ab_wwbrkpcz"
+      },
+      {
+        "id": "unit:urien rakarth:sculptor of torments pain",
+        "name": "Sculptor of Torments (Pain)",
+        "text": "In the Fight phase, as this model's unit is picked to fight, 1 Pain token can be spent to Empower it. While that unit is Empowered, add 1 to the Wound roll of each melee attack made by a model in it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Urien Rakarth",
+        "ruleId": "ab_mx3wm6p2"
+      }
+    ],
+    "venom": [
+      {
+        "id": "unit:venom:aerialists",
+        "name": "Aerialists",
+        "text": "At the end of the Fight phase, if this Transport has nothing embarked within it, pick one friendly Drukhari Infantry unit that cannot Fly, has no more than 6 models and is wholly within 6\" of it: unless one or more enemy units are within its Engagement Range, that unit may embark within this Transport, even in a turn when it left this Transport.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Venom",
+        "ruleId": "ab_74pgrngs"
+      },
+      {
+        "id": "unit:venom:rapid deployment pain",
+        "name": "Rapid Deployment (Pain)",
+        "text": "As this model is chosen to Advance in your Movement phase, you may spend 1 Pain token to Empower it. Empowered, it lets units disembark even though it Advanced; a unit that disembarks this way cannot declare a charge that turn and is treated as having made a Normal move in that phase, but is otherwise free to act for the rest of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Venom",
+        "ruleId": "ab_99sz6sx8"
+      },
+      {
+        "id": "unit:venom:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Venom",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "voidraven bomber": [
+      {
+        "id": "unit:voidraven bomber:void mine",
+        "name": "Void Mine",
+        "text": "When your opponent's Fight phase ends, pick one enemy model this unit can see within 24\" (excluding Lone Operative units) and roll one D6 for every enemy unit within D6\" of it; each 4+ inflicts D6 mortal wounds on that enemy unit.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Voidraven Bomber",
+        "ruleId": "ab_p69qkj3s"
+      },
+      {
+        "id": "unit:voidraven bomber:nowhere to hide pain",
+        "name": "Nowhere to Hide (Pain)",
+        "text": "In your Shooting phase, when this unit is picked to shoot, it can be Empowered by spending 1 Pain token. If it is, after it has shot, choose one enemy unit it hit at least once with those attacks: that enemy unit cannot have the Benefit of Cover until the phase ends.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Voidraven Bomber",
+        "ruleId": "ab_fwbpwnvh"
+      },
+      {
+        "id": "unit:voidraven bomber:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Voidraven Bomber",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "wracks": [
+      {
+        "id": "unit:wracks:torturer s craft",
+        "name": "Torturer’s Craft",
+        "text": "In your Shooting phase and the Fight phase, after this unit shoots or fights, pick one enemy unit (excluding Vehicles) that at least one of those attacks hit: a Battle-shock test is then due from that unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Wracks",
+        "ruleId": "ab_3t8szq6j"
+      },
+      {
+        "id": "unit:wracks:torturer s craft:fight",
+        "name": "Torturer’s Craft",
+        "text": "In your Shooting phase and the Fight phase, after this unit shoots or fights, pick one enemy unit (excluding Vehicles) that at least one of those attacks hit: a Battle-shock test is then due from that unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Wracks",
+        "ruleId": "ab_3t8szq6j"
+      },
+      {
+        "id": "unit:wracks:experimental enhancements pain",
+        "name": "Experimental Enhancements (Pain)",
+        "text": "In the Fight phase, when this unit is picked to fight, it can be Empowered by spending 1 Pain token. Each time it is, select one of these for this unit until the end of the phase:\n• Melee weapons equipped by this unit's non-Character models have an Attacks characteristic of 3.\n• Melee weapons equipped by this unit's non-Character models have an Attacks characteristic of 4 and the [Hazardous] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Wracks",
+        "ruleId": "ab_b6tvj9zv"
+      }
+    ],
+    "wyches": [
+      {
+        "id": "unit:wyches:no escape",
+        "name": "No Escape",
+        "text": "Whenever an enemy unit that is not a Monster or Vehicle Falls Back while within Engagement Range of one or more of your units with this ability, every model in it must take a Desperate Escape test, with 1 subtracted from each test if that enemy unit is Battle-shocked.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Wyches",
+        "ruleId": "ab_pzkryvg9"
+      },
+      {
+        "id": "unit:wyches:acrobatic gladiators pain",
+        "name": "Acrobatic Gladiators (Pain)",
+        "text": "When your Charge phase starts, this unit can be Empowered for 1 Pain token. While Empowered, it can declare a charge even if it Advanced or Fell Back this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Wyches",
+        "ruleId": "ab_ztkyshcp"
+      }
+    ],
+    "coven of agonies cronos": [
+      {
+        "id": "unit:coven of agonies cronos:empowered engines pain",
+        "name": "Empowered Engines (Pain)",
+        "text": "As this unit is chosen to make a normal, advance or fall-back move, spending 1 Pain token can Empower it, giving it +2\" M.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Coven of Agonies Cronos"
+      }
+    ],
+    "coven of agonies talos": [
+      {
+        "id": "unit:coven of agonies talos:mindless killing machines pain",
+        "name": "Mindless Killing Machines (Pain)",
+        "text": "As the Fight phase begins, 1 Pain token can be spent to Empower this unit. If any of its models is destroyed this phase before the unit has been picked to fight, roll one D6: on a 2+, the model is not removed yet, and it leaves the battlefield once its unit has fought, or as the phase ends if that is sooner.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Coven of Agonies Talos"
+      },
+      {
+        "id": "unit:coven of agonies talos:torture device:kill",
+        "name": "Torture Device",
+        "text": "Every enemy unit destroyed by this unit earns you 1 Pain token.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Coven of Agonies Talos"
+      },
+      {
+        "id": "unit:coven of agonies talos:torture device:kill:fight",
+        "name": "Torture Device",
+        "text": "Every enemy unit destroyed by this unit earns you 1 Pain token.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Coven of Agonies Talos"
+      }
+    ],
+    "coven of agonies wracks": [
+      {
+        "id": "unit:coven of agonies wracks:torturer s craft",
+        "name": "Torturer's Craft",
+        "text": "After this unit attacks, whether in your Shooting phase or in the Fight phase, you can pick one enemy unit those attacks hit, other than a VEHICLE unit: it takes a battle-shock roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Coven of Agonies Wracks"
+      },
+      {
+        "id": "unit:coven of agonies wracks:torturer s craft:fight",
+        "name": "Torturer's Craft",
+        "text": "After this unit attacks, whether in your Shooting phase or in the Fight phase, you can pick one enemy unit those attacks hit, other than a VEHICLE unit: it takes a battle-shock roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Coven of Agonies Wracks"
+      },
+      {
+        "id": "unit:coven of agonies wracks:experimental enhancements pain",
+        "name": "Experimental Enhancements (Pain)",
+        "text": "As this unit is picked to fight in the Fight phase, 1 Pain token can be spent to Empower it, which gives:\n• Melee attacks made by its models (not CHARACTER models) 3 A.\n• Or: Melee attacks made by its models (not CHARACTER models) 4 A and [HAZARDOUS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Coven of Agonies Wracks"
+      }
+    ],
+    "xatrophos nuul": [
+      {
+        "id": "unit:xatrophos nuul:pain adept",
+        "name": "Pain Adept",
+        "text": "With this model on the battlefield, roll one D6 in each of your Command phases:\n• A 4+ gains you 1 Pain token.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Xatrophos Nuul"
+      },
+      {
+        "id": "unit:xatrophos nuul:fear incarnate aura",
+        "name": "Fear Incarnate (Aura)",
+        "text": "Each enemy unit within 6\" of this model:\n• Has -1 Ld.\n• Takes a battle-shock roll during your opponent's Command phase, at its Battle-shock step, if it is below starting strength.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Xatrophos Nuul"
+      },
+      {
+        "id": "unit:xatrophos nuul:vile weaponry pain",
+        "name": "Vile Weaponry (Pain)",
+        "text": "As this unit is picked to fight in the Fight phase, 1 Pain token can be spent to Empower it, and this model's attacks then have 3 D.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Xatrophos Nuul"
+      }
+    ]
+  },
+  "enhancements": {
+    "master repugnomancer": [
+      {
+        "id": "enhancement:master repugnomancer",
+        "name": "Master Repugnomancer",
+        "text": "The range of the equipped model's Fear Incarnate ability goes up by 3\". Whenever any friendly Drukhari unit within 9\" of it is destroyed or fails a Battle-shock test, roll a D6: on a 4+, 1 Pain token is yours.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Master Repugnomancer",
+        "ruleId": "en_t4kbgyy2"
+      }
+    ],
+    "contempt for rivals": [
+      {
+        "id": "enhancement:contempt for rivals:standing",
+        "name": "Contempt for Rivals",
+        "text": "This unit's attacks gain [PRECISION].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Contempt for Rivals",
+        "ruleId": "en_dc4xjbdt"
+      },
+      {
+        "id": "enhancement:contempt for rivals:standing:fight",
+        "name": "Contempt for Rivals",
+        "text": "This unit's attacks gain [PRECISION].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Contempt for Rivals",
+        "ruleId": "en_dc4xjbdt"
+      }
+    ],
+    "leechbite plate": [
+      {
+        "id": "enhancement:leechbite plate",
+        "name": "Leechbite Plate",
+        "text": "The equipped model has a 3+ Save. At the start of either player's Command phase, 1 Pain token can be spent to heal every wound the equipped model has lost.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Leechbite Plate",
+        "ruleId": "en_qjy5q2v7"
+      }
+    ],
+    "webway awl": [
+      {
+        "id": "enhancement:webway awl",
+        "name": "Webway Awl",
+        "text": "Models in the equipped model's unit have Deep Strike, and the Rapid Ingress Stratagem can target that unit for 0CP.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Webway Awl",
+        "ruleId": "en_f85kgzwk"
+      }
+    ],
+    "crucible of malediction": [
+      {
+        "id": "enhancement:crucible of malediction",
+        "name": "Crucible of Malediction",
+        "text": "Once per battle, in your Shooting phase, every enemy unit within 12\" of the equipped model can be made to take a Battle-shock test, at -1 if you spend 1 Pain token to do so, and any Psyker unit failing it suffers 3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Crucible of Malediction",
+        "ruleId": "en_pyfyhqx9",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "eye of spite": [
+      {
+        "id": "enhancement:eye of spite:standing",
+        "name": "Eye of Spite",
+        "text": "The equipped model's melee weapons improve their Attacks and Armour Penetration by 1, and whenever its unit fights, you may spend 1 Pain token to make that +2 for the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Eye of Spite",
+        "ruleId": "en_r54xrfnq"
+      }
+    ],
+    "labyrinthine cunning": [
+      {
+        "id": "enhancement:labyrinthine cunning",
+        "name": "Labyrinthine Cunning",
+        "text": "Ranged attacks by the equipped model's unit have [ASSAULT].\n• Advancing or falling back does not stop the equipped model's unit from being eligible to shoot, to declare a charge or to start an action afterwards.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Labyrinthine Cunning",
+        "ruleId": "en_pc8fw59w"
+      }
+    ],
+    "conductor of torment": [
+      {
+        "id": "enhancement:conductor of torment",
+        "name": "Conductor of Torment",
+        "text": "In your Command phase, you may do one of the following:\n• If your Drukhari units are losing the wager, gain 1 Pain token: they're now winning it.\n• If your Drukhari units are winning the wager, discard 1 Pain token: your Harlequins units are now winning it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Conductor of Torment",
+        "ruleId": "en_3r7bkd5n"
+      }
+    ],
+    "webway walker": [
+      {
+        "id": "enhancement:webway walker:standing",
+        "name": "Webway Walker",
+        "text": "Models in the equipped model's unit have Deep Strike. If that unit is losing the wager as it arrives by Deep Strike, it may re-roll its Charge rolls until the end of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Webway Walker",
+        "ruleId": "en_n6c57xf9"
+      }
+    ],
+    "nightmare shroud": [
+      {
+        "id": "enhancement:nightmare shroud:standing",
+        "name": "Nightmare Shroud",
+        "text": "When the equipped model's unit disembarks from a Transport, enemy units can't target it with the Fire Overwatch Stratagem until the end of the turn.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Nightmare Shroud",
+        "ruleId": "en_2r954kfm"
+      },
+      {
+        "id": "enhancement:nightmare shroud:standing:charge",
+        "name": "Nightmare Shroud",
+        "text": "When the equipped model's unit disembarks from a Transport, enemy units can't target it with the Fire Overwatch Stratagem until the end of the turn.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Nightmare Shroud",
+        "ruleId": "en_2r954kfm"
+      }
+    ],
+    "phantasmal smoke": [
+      {
+        "id": "enhancement:phantasmal smoke:standing",
+        "name": "Phantasmal Smoke",
+        "text": "While the equipped model's unit is wholly within 6\" of a friendly Drukhari Transport, its models have Stealth and the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Phantasmal Smoke",
+        "ruleId": "en_qpb7b7dp"
+      }
+    ],
+    "sadistic fulcrum": [
+      {
+        "id": "enhancement:sadistic fulcrum",
+        "name": "Sadistic Fulcrum",
+        "text": "Whenever the equipped model's unit is Empowered in the Shooting phase by spending 1 Pain token, choose a friendly Transport with the Drukhari keyword within 6\" of it: its attacks can re-roll their Hit rolls until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Sadistic Fulcrum",
+        "ruleId": "en_x2nwfkcc"
+      }
+    ],
+    "spiteful raider": [
+      {
+        "id": "enhancement:spiteful raider",
+        "name": "Spiteful Raider",
+        "text": "You gain 1 extra Pain token whenever the equipped model's unit, fighting in the Fight phase, destroys an enemy unit that stood within range of an objective marker at the moment your unit was picked to fight.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Spiteful Raider",
+        "ruleId": "en_2fbctsbg"
+      }
+    ],
+    "chronoshard": [
+      {
+        "id": "enhancement:chronoshard",
+        "name": "Chronoshard",
+        "text": "Once per battle, at the start of the Fight phase, models in the equipped model's unit have Fights First until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Chronoshard",
+        "ruleId": "en_t2xvwmfm",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "morghenna s curse": [
+      {
+        "id": "enhancement:morghenna s curse:standing",
+        "name": "Morghenna's Curse",
+        "text": "The equipped model's melee weapons improve their Armour Penetration and Damage by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Morghenna's Curse",
+        "ruleId": "en_34km6mrm"
+      }
+    ],
+    "periapt of torments": [
+      {
+        "id": "enhancement:periapt of torments:standing",
+        "name": "Periapt of Torments",
+        "text": "The Fire Overwatch Stratagem can never be used by your opponent against the equipped model's unit.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Periapt of Torments",
+        "ruleId": "en_bxbym3r6"
+      },
+      {
+        "id": "enhancement:periapt of torments:standing:charge",
+        "name": "Periapt of Torments",
+        "text": "The Fire Overwatch Stratagem can never be used by your opponent against the equipped model's unit.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Periapt of Torments",
+        "ruleId": "en_bxbym3r6"
+      }
+    ],
+    "pharmacophex": [
+      {
+        "id": "enhancement:pharmacophex:standing",
+        "name": "Pharmacophex",
+        "text": "At the start of your Command phase, once your Combat Drugs are chosen, roll a D6 on the Combat Drugs list: until your next Command phase, the equipped model's unit has that drug as well, unless it already has it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Pharmacophex",
+        "ruleId": "en_svkbckn2"
+      }
+    ],
+    "gnarlskin experimentor": [
+      {
+        "id": "enhancement:gnarlskin experimentor:standing",
+        "name": "Gnarlskin Experimentor",
+        "text": "Attacks targeting this unit suffer -1 to their Wound rolls if their Strength exceeds this unit's Toughness.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Gnarlskin Experimentor",
+        "ruleId": "en_66v2swx5"
+      },
+      {
+        "id": "enhancement:gnarlskin experimentor:standing:fight",
+        "name": "Gnarlskin Experimentor",
+        "text": "Attacks targeting this unit suffer -1 to their Wound rolls if their Strength exceeds this unit's Toughness.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Gnarlskin Experimentor",
+        "ruleId": "en_66v2swx5"
+      }
+    ],
+    "toxin laced blades": [
+      {
+        "id": "enhancement:toxin laced blades:standing",
+        "name": "Toxin-laced Blades",
+        "text": "Melee attacks by this unit gain +1 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Toxin-laced Blades"
+      }
+    ]
+  }
+}

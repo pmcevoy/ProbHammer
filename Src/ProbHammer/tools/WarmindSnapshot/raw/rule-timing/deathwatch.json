@@ -1,0 +1,3627 @@
+{
+  "armyRules": [
+    {
+      "id": "army:combat doctrines",
+      "name": "Combat Doctrines",
+      "text": "Select one combat doctrine below at the start of your Command phase. The doctrine you pick stays active until your next Command phase begins, for every friendly ADEPTUS ASTARTES unit carrying this ability.\n\nASSAULT DOCTRINE\nThis unit stays eligible to declare a charge in a turn in which it made an advance move.\n\nDEVASTATOR DOCTRINE\nThis unit’s ranged attacks have [ASSAULT].\n\nTACTICAL DOCTRINE\nThis unit stays eligible to shoot and eligible to declare a charge in a turn in which it made a fall-back move.\n\nExcept where a rule says otherwise, each combat doctrine can be selected once per battle, and a unit can have only one combat doctrine active at a time: a rule that makes a doctrine active for a unit ends whichever doctrine that unit had before.",
+      "phase": "command",
+      "turn": "your",
+      "source": "army",
+      "timing": "start",
+      "ruleId": "ar_sxrbmcx2",
+      "useLimits": {
+        "unit": {
+          "kind": "battle",
+          "perArmy": false
+        },
+        "army": "battle"
+      }
+    }
+  ],
+  "detachments": {
+    "Black Spear Task Force": [
+      {
+        "id": "detachment:mission tactics",
+        "name": "Mission Tactics",
+        "text": "Friendly KILL TEAM units with this ability gain these abilities:\n\nFuror Tactics: While this unit has the devastator doctrine active, its attacks have [SUSTAINED HITS 1].\n\nMalleus Tactics: While this unit has the tactical doctrine active, its attacks have [LETHAL HITS].\n\nPurgatus Tactics: If the assault doctrine is active for this unit, attacks this unit makes that target an enemy unit within 9\" of it have [PRECISION].\n\nRestrictions:\n• ADEPTUS ASTARTES DEATHWATCH units can be included in your army; ADEPTUS ASTARTES units from any other Chapter cannot.\n• No AGENTS OF THE IMPERIUM DEATHWATCH unit can be included, except Kill Team Cassius (its rules are in Legends: Agents of the Imperium).",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "units": [
+            "Corvus Blackstar",
+            "Deathwatch Terminator Squad",
+            "Deathwatch Veterans",
+            "Decimus Kill Team",
+            "Fortis Kill Team",
+            "Indomitor Kill Team",
+            "Spectrus Kill Team",
+            "Talonstrike Kill Team",
+            "Watch Captain Artemis",
+            "Watch Master"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_kvtdm6j3"
+      }
+    ],
+    "Phobos Shadow Force": [
+      {
+        "id": "detachment:shadow masters",
+        "name": "Shadow Masters",
+        "text": "After a friendly PHOBOS or SCOUT SQUAD unit has shot, choose either:\n• Those shots are ignored when checking whether it is hidden.\n• Or: it can move up to D6\" as a normal move, but it cannot then declare a charge this turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Phobos"
+          ],
+          "units": [
+            "Scout Squad"
+          ]
+        },
+        "ruleId": "dr_75mcmp6r"
+      },
+      {
+        "id": "detachment:shadow masters:charge",
+        "name": "Shadow Masters",
+        "text": "After a friendly PHOBOS or SCOUT SQUAD unit has shot, choose either:\n• Those shots are ignored when checking whether it is hidden.\n• Or: it can move up to D6\" as a normal move, but it cannot then declare a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Phobos"
+          ],
+          "units": [
+            "Scout Squad"
+          ]
+        },
+        "ruleId": "dr_75mcmp6r"
+      }
+    ],
+    "Phobos Shock Force": [
+      {
+        "id": "detachment:vanguard ambushers",
+        "name": "Vanguard Ambushers",
+        "text": "A friendly PHOBOS unit that is hidden at the end of your Movement phase may re-roll wound rolls of 1 with its attacks for the rest of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "end",
+        "appliesTo": {
+          "keywords": [
+            "Phobos"
+          ]
+        },
+        "ruleId": "dr_ysbg3hbk"
+      }
+    ],
+    "Gauntlet Task Force": [
+      {
+        "id": "detachment:combined deployment",
+        "name": "Combined Deployment",
+        "text": "When a friendly ADEPTUS ASTARTES TRANSPORT unit shoots in your Shooting phase, one enemy unit its attacks hit can be marked assailed for the rest of the turn:\n• Attacks made against an assailed unit by an ADEPTUS ASTARTES unit that disembarked this turn have [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "ruleId": "dr_23tgkpp8"
+      }
+    ],
+    "Ironstorm Spearhead": [
+      {
+        "id": "detachment:ironstorm auto targeters",
+        "name": "Ironstorm Auto-targeters",
+        "text": "Ranged attacks by friendly ADEPTUS ASTARTES VEHICLE units, excluding WALKER units, may:\n• Re-roll one hit roll.\n• Re-roll one wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Vehicle"
+          ],
+          "excludeKeywords": [
+            "Walker"
+          ]
+        },
+        "ruleId": "dr_4ychkv7j"
+      }
+    ]
+  },
+  "units": {
+    "aggressor squad": [
+      {
+        "id": "unit:aggressor squad:close quarters firestorm:standing",
+        "name": "Close-quarters Firestorm",
+        "text": "Attacks made by this unit have +1 S where their target is an enemy unit within 9\" of it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Aggressor Squad",
+        "ruleId": "ab_h43dbr6x"
+      },
+      {
+        "id": "unit:aggressor squad:close quarters firestorm:standing:fight",
+        "name": "Close-quarters Firestorm",
+        "text": "Attacks made by this unit have +1 S where their target is an enemy unit within 9\" of it.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aggressor Squad",
+        "ruleId": "ab_h43dbr6x"
+      }
+    ],
+    "ancient": [
+      {
+        "id": "unit:ancient:raise the banner:standing",
+        "name": "Raise the Banner",
+        "text": "At the end of your Movement phase, an objective this unit controls becomes secured.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Ancient",
+        "ruleId": "ab_g327sz4k"
+      }
+    ],
+    "ancient in terminator armour": [
+      {
+        "id": "unit:ancient in terminator armour:raise the banner:standing",
+        "name": "Raise the Banner",
+        "text": "At the end of your Movement phase, an objective this unit controls becomes secured.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Ancient in Terminator Armour",
+        "ruleId": "ab_g327sz4k"
+      },
+      {
+        "id": "unit:ancient in terminator armour:never shall the standard fall:defence",
+        "name": "Never Shall the Standard Fall",
+        "text": "Attacks whose S is greater than this unit's T get -1 to wound rolls against it while it is within range of an objective.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Ancient in Terminator Armour",
+        "ruleId": "ab_5c6qtn6x"
+      },
+      {
+        "id": "unit:ancient in terminator armour:never shall the standard fall:defence:fight",
+        "name": "Never Shall the Standard Fall",
+        "text": "Attacks whose S is greater than this unit's T get -1 to wound rolls against it while it is within range of an objective.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ancient in Terminator Armour",
+        "ruleId": "ab_5c6qtn6x"
+      }
+    ],
+    "apothecary": [
+      {
+        "id": "unit:apothecary:narthecium",
+        "name": "Narthecium",
+        "text": "This unit heals D3+1 wounds during your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Apothecary",
+        "ruleId": "ab_x92zht54"
+      }
+    ],
+    "apothecary biologis": [
+      {
+        "id": "unit:apothecary biologis:vivispectral analysis targeting:standing",
+        "name": "Vivispectral Analysis Targeting",
+        "text": "The attacks of this unit have [LETHAL HITS: non-VEHICLE].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Apothecary Biologis",
+        "ruleId": "ab_kh5xrjf3"
+      },
+      {
+        "id": "unit:apothecary biologis:vivispectral analysis targeting:standing:fight",
+        "name": "Vivispectral Analysis Targeting",
+        "text": "The attacks of this unit have [LETHAL HITS: non-VEHICLE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Apothecary Biologis",
+        "ruleId": "ab_kh5xrjf3"
+      }
+    ],
+    "apothecary on bike": [
+      {
+        "id": "unit:apothecary on bike:narthecium",
+        "name": "Narthecium",
+        "text": "During your Command phase, 1 destroyed model (not a Character model) may return to the unit this model leads.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Apothecary on Bike",
+        "ruleId": "ab_vddh8rr8"
+      }
+    ],
+    "assault intercessor squad": [
+      {
+        "id": "unit:assault intercessor squad:targeted intercession:standing",
+        "name": "Targeted Intercession",
+        "text": "If this unit made a charge move this turn, its melee attacks get +1 S and AP.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Assault Intercessor Squad",
+        "ruleId": "ab_2ydn9p76"
+      }
+    ],
+    "assault intercessors with jump packs": [
+      {
+        "id": "unit:assault intercessors with jump packs:hammer of wrath",
+        "name": "Hammer of Wrath",
+        "text": "When this unit ends a charge move, pick one enemy unit engaged with it, if you wish, and roll one D6 for every model in this unit that is engaged with that enemy unit:\n• A 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Assault Intercessors with Jump Packs",
+        "ruleId": "ab_gqr3j632"
+      }
+    ],
+    "astartes servitors": [
+      {
+        "id": "unit:astartes servitors:mindlock:standing",
+        "name": "Mindlock",
+        "text": "While a Techmarine model is leading this unit, the ranged and melee weapons of this unit's Astartes Servitor models have their Ballistic Skill and Weapon Skill characteristics improved by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Astartes Servitors",
+        "ruleId": "ab_3w67cshg"
+      }
+    ],
+    "astraeus": [
+      {
+        "id": "unit:astraeus:suppression fire",
+        "name": "Suppression Fire",
+        "text": "After this model shoots in your Shooting phase, pick one enemy unit that one or more of its twin macro-accelerator cannon attacks hit this phase: it is suppressed until your next turn starts, for as long as this model is on the battlefield. Attacks by models in a suppressed unit subtract 1 from the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Astraeus",
+        "ruleId": "ab_kcj57pfp"
+      }
+    ],
+    "ballistus dreadnought": [
+      {
+        "id": "unit:ballistus dreadnought:ballistus strike:standing",
+        "name": "Ballistus Strike",
+        "text": "Ranged attacks made by this unit have [SUSTAINED HITS 1] against an enemy unit within 24\" of it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ballistus Dreadnought",
+        "ruleId": "ab_yrnw33fn"
+      }
+    ],
+    "bike squad": [
+      {
+        "id": "unit:bike squad:turbo boost:standing",
+        "name": "Turbo-boost",
+        "text": "Whenever this unit Advances, no Advance roll is made for it; instead, until the end of the phase, the Move characteristic of models in this unit is raised by 6\".",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Bike Squad",
+        "ruleId": "ab_h6fwzjxf"
+      }
+    ],
+    "bladeguard ancient": [
+      {
+        "id": "unit:bladeguard ancient:raise the banner:standing",
+        "name": "Raise the Banner",
+        "text": "At the end of your Movement phase, an objective this unit controls becomes secured.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Bladeguard Ancient",
+        "ruleId": "ab_g327sz4k"
+      },
+      {
+        "id": "unit:bladeguard ancient:deeds of legend:standing",
+        "name": "Deeds of Legend",
+        "text": "The melee attacks of this unit have +1 A while it is within range of an objective.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Bladeguard Ancient",
+        "ruleId": "ab_dpk9qxs7"
+      }
+    ],
+    "bladeguard veteran squad": [
+      {
+        "id": "unit:bladeguard veteran squad:bladeguard once per turn per unit",
+        "name": "Bladeguard (Once per turn, per unit)",
+        "text": "As this unit is selected to fight in the Fight phase, or as an enemy unit targets it, choose 1 of these:\n• Melee attacks made by this unit have +1 to hit rolls.\n• Or: Attacks made against this unit have -1 to hit rolls.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Bladeguard Veteran Squad",
+        "ruleId": "ab_z4h3gw3p",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "brutalis dreadnought": [
+      {
+        "id": "unit:brutalis dreadnought:brutalis charge once per phase per unit:standing",
+        "name": "Brutalis Charge (Once per phase, per unit)",
+        "text": "This unit can be targeted with the Crushing Impact stratagem however many times that stratagem has already been used this phase. Where it is:\n• That use has a -1 CP cost.\n• Other units remain free to be targeted with that stratagem this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Brutalis Dreadnought",
+        "ruleId": "ab_rn3tk62q"
+      }
+    ],
+    "caestus assault ram": [
+      {
+        "id": "unit:caestus assault ram:into the foe:standing",
+        "name": "Into the Foe",
+        "text": "A unit that leaves this Transport before it has moved is eligible to charge in a turn in which it Advanced, until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Caestus Assault Ram",
+        "ruleId": "ab_v7qw5hcg"
+      }
+    ],
+    "captain": [
+      {
+        "id": "unit:captain:strategic acumen",
+        "name": "Strategic Acumen",
+        "text": "You can use this ability in your Command phase: pick one combat doctrine, and this unit has it active until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain",
+        "ruleId": "ab_hgm28btq"
+      },
+      {
+        "id": "unit:captain:finest hour once per battle per unit",
+        "name": "Finest Hour (Once per battle, per unit)",
+        "text": "You can use this ability when this unit is selected to fight, in the Fight phase. Where you do, the melee attacks of this model have:\n• +3 A.\n• [DEVASTATING WOUNDS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Captain",
+        "ruleId": "ab_bqdm7qdj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "captain in gravis armour": [
+      {
+        "id": "unit:captain in gravis armour:strategic acumen",
+        "name": "Strategic Acumen",
+        "text": "You can use this ability in your Command phase: pick one combat doctrine, and this unit has it active until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain in Gravis Armour",
+        "ruleId": "ab_hgm28btq"
+      },
+      {
+        "id": "unit:captain in gravis armour:refuse to yield:defence",
+        "name": "Refuse to Yield",
+        "text": "Any attack allocated to this model has -1 D.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Captain in Gravis Armour",
+        "ruleId": "ab_q8k7992m"
+      },
+      {
+        "id": "unit:captain in gravis armour:refuse to yield:defence:fight",
+        "name": "Refuse to Yield",
+        "text": "Any attack allocated to this model has -1 D.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Captain in Gravis Armour",
+        "ruleId": "ab_q8k7992m"
+      }
+    ],
+    "captain in phobos armour": [
+      {
+        "id": "unit:captain in phobos armour:strategic acumen",
+        "name": "Strategic Acumen",
+        "text": "You can use this ability in your Command phase: pick one combat doctrine, and this unit has it active until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain in Phobos Armour",
+        "ruleId": "ab_hgm28btq"
+      },
+      {
+        "id": "unit:captain in phobos armour:tactical fluidity once per battle round per unit",
+        "name": "Tactical Fluidity (Once per battle round, per unit)",
+        "text": "• Once this unit has shot in your Shooting phase, it may make a normal move of up to D6\" while unengaged.\n• Or: at the end of your opponent's Fight phase, while engaged, it may make a fall-back move, up to 6\" long.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain in Phobos Armour",
+        "lines": [
+          0
+        ],
+        "ruleId": "ab_43xpn4kn",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:captain in phobos armour:tactical fluidity once per battle round per unit:fight",
+        "name": "Tactical Fluidity (Once per battle round, per unit)",
+        "text": "• Once this unit has shot in your Shooting phase, it may make a normal move of up to D6\" while unengaged.\n• Or: at the end of your opponent's Fight phase, while engaged, it may make a fall-back move, up to 6\" long.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Captain in Phobos Armour",
+        "lines": [
+          1
+        ],
+        "ruleId": "ab_43xpn4kn",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:captain in phobos armour:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Captain in Phobos Armour",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "captain in terminator armour": [
+      {
+        "id": "unit:captain in terminator armour:strategic acumen",
+        "name": "Strategic Acumen",
+        "text": "You can use this ability in your Command phase: pick one combat doctrine, and this unit has it active until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain in Terminator Armour",
+        "ruleId": "ab_hgm28btq"
+      },
+      {
+        "id": "unit:captain in terminator armour:unstoppable valour:standing",
+        "name": "Unstoppable Valour",
+        "text": "Charge rolls for this unit can be re-rolled.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain in Terminator Armour",
+        "ruleId": "ab_7n552hsq"
+      }
+    ],
+    "captain on bike": [
+      {
+        "id": "unit:captain on bike:strategic acumen",
+        "name": "Strategic Acumen",
+        "text": "You can use this ability in your Command phase: pick one combat doctrine, and this unit has it active until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain on Bike",
+        "ruleId": "ab_hgm28btq"
+      },
+      {
+        "id": "unit:captain on bike:into the fray:standing",
+        "name": "Into the Fray",
+        "text": "Where this unit made a charge move this turn, its melee attacks have [CLEAVE 1].",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain on Bike",
+        "ruleId": "ab_f3gn4rwf"
+      }
+    ],
+    "captain with jump pack": [
+      {
+        "id": "unit:captain with jump pack:strategic acumen",
+        "name": "Strategic Acumen",
+        "text": "You can use this ability in your Command phase: pick one combat doctrine, and this unit has it active until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain with Jump Pack",
+        "ruleId": "ab_hgm28btq"
+      },
+      {
+        "id": "unit:captain with jump pack:angel s wrath:standing",
+        "name": "Angel's Wrath",
+        "text": "Advance rolls and charge rolls for this unit have +1.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain with Jump Pack",
+        "ruleId": "ab_jn2tmkw9"
+      },
+      {
+        "id": "unit:captain with jump pack:angel s wrath:standing:charge",
+        "name": "Angel's Wrath",
+        "text": "Advance rolls and charge rolls for this unit have +1.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Captain with Jump Pack",
+        "ruleId": "ab_jn2tmkw9"
+      }
+    ],
+    "carab culln the risen": [
+      {
+        "id": "unit:carab culln the risen:death hold:standing",
+        "name": "Death-hold",
+        "text": "Being within Engagement Range of one or more enemy units costs this model no Hit roll penalty on its ranged attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Carab Culln the Risen",
+        "ruleId": "ab_ynrzjb8p"
+      },
+      {
+        "id": "unit:carab culln the risen:rites of battle",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Carab Culln the Risen",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:carab culln the risen:rites of battle:movement",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Carab Culln the Risen",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:carab culln the risen:rites of battle:shooting",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Carab Culln the Risen",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:carab culln the risen:rites of battle:charge",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Carab Culln the Risen",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:carab culln the risen:rites of battle:fight",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Carab Culln the Risen",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "centurion assault squad": [
+      {
+        "id": "unit:centurion assault squad:annihilator protocols:standing",
+        "name": "Annihilator Protocols",
+        "text": "Melee attacks this unit makes against a MONSTER/VEHICLE/FORTIFICATION unit have [SUSTAINED HITS 2].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Centurion Assault Squad",
+        "ruleId": "ab_q6h8gkpf"
+      }
+    ],
+    "centurion devastator squad": [
+      {
+        "id": "unit:centurion devastator squad:decimator protocols",
+        "name": "Decimator Protocols",
+        "text": "• When this unit shoots, it can re-roll every hit roll of 1.\n• Against an enemy unit within range of an objective, this unit's ranged attacks can re-roll any hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Centurion Devastator Squad",
+        "ruleId": "ab_b3mxn7sm"
+      }
+    ],
+    "cerberus": [
+      {
+        "id": "unit:cerberus:atomantic arc reactor:standing",
+        "name": "Atomantic Arc-reactor",
+        "text": "In a turn in which this unit remained stationary, ranged attacks made with its Cerberus Neutron Pulse Array have [LETHAL HITS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Cerberus",
+        "ruleId": "ab_jy7r6qwz"
+      }
+    ],
+    "chaplain": [
+      {
+        "id": "unit:chaplain:litany of hate:standing",
+        "name": "Litany of Hate",
+        "text": "The melee attacks of this unit have [LANCE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaplain",
+        "ruleId": "ab_wf2w6s6d"
+      },
+      {
+        "id": "unit:chaplain:spiritual leader once per battle round per unit",
+        "name": "Spiritual Leader (Once per battle round, per unit)",
+        "text": "At the start of any phase, one friendly battle-shocked ADEPTUS ASTARTES unit no more than 6\" from this model can be picked; it is no longer battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaplain",
+        "ruleId": "ab_2d7ctrbm",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "chaplain in terminator armour": [
+      {
+        "id": "unit:chaplain in terminator armour:litany of hate:standing",
+        "name": "Litany of Hate",
+        "text": "The melee attacks of this unit have [LANCE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaplain in Terminator Armour",
+        "ruleId": "ab_wf2w6s6d"
+      }
+    ],
+    "chaplain on bike": [
+      {
+        "id": "unit:chaplain on bike:litany of hate:standing",
+        "name": "Litany of Hate",
+        "text": "The melee attacks of this unit have [LANCE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaplain on Bike",
+        "ruleId": "ab_wf2w6s6d"
+      },
+      {
+        "id": "unit:chaplain on bike:catechism of fire",
+        "name": "Catechism of Fire",
+        "text": "When this unit is selected to shoot in your Shooting phase, pick one visible enemy unit. The ranged attacks of this unit have [DEVASTATING WOUNDS] against the unit you picked.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaplain on Bike",
+        "ruleId": "ab_sjvpkzd8"
+      }
+    ],
+    "chaplain venerable dreadnought": [
+      {
+        "id": "unit:chaplain venerable dreadnought:spiritual leader",
+        "name": "Spiritual Leader",
+        "text": "Once per battle, at the start of any phase, one Battle-shocked friendly Adeptus Astartes unit within 12\" of this model can be picked: it stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chaplain Venerable Dreadnought",
+        "ruleId": "ab_96wdfv33",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "chaplain with jump pack": [
+      {
+        "id": "unit:chaplain with jump pack:litany of hate:standing",
+        "name": "Litany of Hate",
+        "text": "The melee attacks of this unit have [LANCE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaplain with Jump Pack",
+        "ruleId": "ab_wf2w6s6d"
+      },
+      {
+        "id": "unit:chaplain with jump pack:exhortation of rage",
+        "name": "Exhortation of Rage",
+        "text": "The melee attacks of this unit can re-roll wound rolls while it is at or below half-strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chaplain with Jump Pack",
+        "ruleId": "ab_wr8mtvsm"
+      }
+    ],
+    "command squad": [
+      {
+        "id": "unit:command squad:narthecium:standing",
+        "name": "Narthecium",
+        "text": "While an Apothecary is in this unit, 1 destroyed model (other than a Character model) can be returned to this unit in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Command Squad",
+        "ruleId": "ab_k4spdxc9"
+      },
+      {
+        "id": "unit:command squad:honour or death:standing",
+        "name": "Honour or Death",
+        "text": "While a Company Champion is in this unit, this unit adds 1 to its Advance rolls and Charge rolls, and the Heroic Intervention Stratagem costs 1CP less when it targets this unit.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Command Squad",
+        "ruleId": "ab_9fwqgx89"
+      }
+    ],
+    "company champion on bike": [
+      {
+        "id": "unit:company champion on bike:martial superiority",
+        "name": "Martial Superiority",
+        "text": "Each time this model makes a melee attack targeting a Character unit, you can re-roll its Hit roll and its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Company Champion on Bike",
+        "ruleId": "ab_xbvpnstz"
+      },
+      {
+        "id": "unit:company champion on bike:honour or death:standing",
+        "name": "Honour or Death",
+        "text": "While this model leads a unit, that unit adds 1 to its Advance rolls and Charge rolls, and the Heroic Intervention Stratagem costs 1CP less when it targets this unit.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Company Champion on Bike",
+        "ruleId": "ab_wrfzhz83"
+      }
+    ],
+    "company heroes": [
+      {
+        "id": "unit:company heroes:raise the banner:standing",
+        "name": "Raise the Banner",
+        "text": "At the end of your Movement phase, an objective this unit controls becomes secured.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Company Heroes",
+        "ruleId": "ab_g327sz4k"
+      },
+      {
+        "id": "unit:company heroes:command squad:defence",
+        "name": "Command Squad",
+        "text": "Any attack that targets this unit has -1 to wound rolls.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Company Heroes",
+        "ruleId": "ab_5fjjh72h"
+      },
+      {
+        "id": "unit:company heroes:command squad:defence:fight",
+        "name": "Command Squad",
+        "text": "Any attack that targets this unit has -1 to wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Company Heroes",
+        "ruleId": "ab_5fjjh72h"
+      }
+    ],
+    "company veterans on bikes": [
+      {
+        "id": "unit:company veterans on bikes:vanguard assault:standing",
+        "name": "Vanguard Assault",
+        "text": "Once this unit has ended a Charge move, this unit's melee weapons have [LETHAL HITS] until the turn ends.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Company Veterans on Bikes",
+        "ruleId": "ab_zsw8thhn"
+      }
+    ],
+    "corvus blackstar": [
+      {
+        "id": "unit:corvus blackstar:blackstar cluster launcher",
+        "name": "Blackstar Cluster Launcher",
+        "text": "When this model has ended a Normal move in your Movement phase, you can pick up to one enemy unit it passed over on the way and roll six D6; that unit suffers 1 mortal wound for each 4+.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corvus Blackstar",
+        "ruleId": "ab_hw94f6bc"
+      },
+      {
+        "id": "unit:corvus blackstar:auspex array:standing",
+        "name": "Auspex Array",
+        "text": "The [IGNORES COVER] ability is on every ranged weapon equipped by models in this unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Corvus Blackstar",
+        "ruleId": "ab_f984v4c6"
+      },
+      {
+        "id": "unit:corvus blackstar:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Corvus Blackstar",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "deathstorm drop pod": [
+      {
+        "id": "unit:deathstorm drop pod:deathstorm assault",
+        "name": "Deathstorm Assault",
+        "text": "This model begins the battle in Reserves without counting against any limit on how many Reserves units an army may start the battle with, and whatever the mission rules say, in the Reinforcements step of your first Movement phase, your second or your third it may be set up.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deathstorm Drop Pod",
+        "ruleId": "ab_fjwcmmtc"
+      }
+    ],
+    "deathwatch terminator squad": [
+      {
+        "id": "unit:deathwatch terminator squad:terminatus assault",
+        "name": "Terminatus Assault",
+        "text": "You can re-roll Charge rolls made for this unit. Whenever this unit finishes a Charge move, every enemy unit within Engagement Range of it takes a Battle-shock test, with 1 subtracted from the result if that enemy unit has neither the IMPERIUM nor the CHAOS keyword.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deathwatch Terminator Squad",
+        "ruleId": "ab_xpwppbh3"
+      },
+      {
+        "id": "unit:deathwatch terminator squad:teleport homer",
+        "name": "Teleport Homer",
+        "text": "Before the battle begins, you can put one Teleport Homer token for this unit anywhere on the battlefield. While it is there:\n• When this unit is the target of the Rapid Ingress stratagem, you can spend the token: that use costs -1 CP, and the unit has to arrive within 3\" of the token and not within 8\" of any enemy unit. The token then leaves the battlefield.\n• If an enemy unit finishes a move within 1\" of the token, the token leaves the battlefield.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Deathwatch Terminator Squad",
+        "ruleId": "ab_8f58cngj"
+      }
+    ],
+    "deathwatch veterans": [
+      {
+        "id": "unit:deathwatch veterans:death to the alien:standing",
+        "name": "Death to the Alien",
+        "text": "This unit's models re-roll a Hit roll of 1 on each attack they make, and whenever they target a unit with neither the IMPERIUM nor the CHAOS keyword, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deathwatch Veterans",
+        "ruleId": "ab_zxjykzsk"
+      },
+      {
+        "id": "unit:deathwatch veterans:death to the alien:standing:fight",
+        "name": "Death to the Alien",
+        "text": "This unit's models re-roll a Hit roll of 1 on each attack they make, and whenever they target a unit with neither the IMPERIUM nor the CHAOS keyword, they can re-roll the Hit roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Deathwatch Veterans",
+        "ruleId": "ab_zxjykzsk"
+      }
+    ],
+    "decimus kill team": [
+      {
+        "id": "unit:decimus kill team:death to the alien:standing",
+        "name": "Death to the Alien",
+        "text": "This unit's models re-roll a Hit roll of 1 on each attack they make, and whenever they target a unit with neither the Imperium nor the Chaos keyword, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Decimus Kill Team",
+        "ruleId": "ab_z4vcxwfr"
+      },
+      {
+        "id": "unit:decimus kill team:death to the alien:standing:fight",
+        "name": "Death to the Alien",
+        "text": "This unit's models re-roll a Hit roll of 1 on each attack they make, and whenever they target a unit with neither the Imperium nor the Chaos keyword, they can re-roll the Hit roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Decimus Kill Team",
+        "ruleId": "ab_z4vcxwfr"
+      }
+    ],
+    "deimos predator": [
+      {
+        "id": "unit:deimos predator:armoured spearhead:standing",
+        "name": "Armoured Spearhead",
+        "text": "This model's attacks can re-roll every Hit roll of 1; if the enemy unit they target is within range of an objective marker that is not under your control, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deimos Predator",
+        "ruleId": "ab_4thwsj53"
+      },
+      {
+        "id": "unit:deimos predator:armoured spearhead:standing:fight",
+        "name": "Armoured Spearhead",
+        "text": "This model's attacks can re-roll every Hit roll of 1; if the enemy unit they target is within range of an objective marker that is not under your control, they can re-roll the Hit roll instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Deimos Predator",
+        "ruleId": "ab_4thwsj53"
+      },
+      {
+        "id": "unit:deimos predator:conversion:standing",
+        "name": "Conversion",
+        "text": "Unmodified successful Hit rolls of 4+ score a Critical Hit whenever an attack made with this weapon targets a unit that is more than 12\" from the equipped model.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deimos Predator",
+        "ruleId": "ab_x98z6m7k"
+      },
+      {
+        "id": "unit:deimos predator:conversion:standing:fight",
+        "name": "Conversion",
+        "text": "Unmodified successful Hit rolls of 4+ score a Critical Hit whenever an attack made with this weapon targets a unit that is more than 12\" from the equipped model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Deimos Predator",
+        "ruleId": "ab_x98z6m7k"
+      }
+    ],
+    "deredeo dreadnought": [
+      {
+        "id": "unit:deredeo dreadnought:deredeo strike",
+        "name": "Deredeo Strike",
+        "text": "Against a unit that is not Below Half-strength, Hit rolls for this model's ranged attacks can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Deredeo Dreadnought",
+        "ruleId": "ab_sgzj6hxs"
+      }
+    ],
+    "desolation squad": [
+      {
+        "id": "unit:desolation squad:targeter optics:standing",
+        "name": "Targeter Optics",
+        "text": "Where the ranged attacks of this unit target a visible enemy unit, they have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Desolation Squad",
+        "ruleId": "ab_q86j35x2"
+      }
+    ],
+    "dreadnought": [
+      {
+        "id": "unit:dreadnought:wisdom of the ancients:standing",
+        "name": "Wisdom of the Ancients",
+        "text": "Attacks made by a friendly ADEPTUS ASTARTES INFANTRY unit within 6\" of this model can re-roll every hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dreadnought",
+        "ruleId": "ab_jcjmswzm"
+      },
+      {
+        "id": "unit:dreadnought:wisdom of the ancients:standing:fight",
+        "name": "Wisdom of the Ancients",
+        "text": "Attacks made by a friendly ADEPTUS ASTARTES INFANTRY unit within 6\" of this model can re-roll every hit roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Dreadnought",
+        "ruleId": "ab_jcjmswzm"
+      }
+    ],
+    "dreadnought drop pod": [
+      {
+        "id": "unit:dreadnought drop pod:drop pod assault",
+        "name": "Drop Pod Assault",
+        "text": "This model has to begin the battle in Reserves, and neither it nor the units embarked within it count against any cap on the Reserves units an army may begin with. Whatever the mission rules say, it may arrive in the Reinforcements step of your first Movement phase, your second or your third. As soon as it is on the battlefield, every unit embarked within it disembarks, more than 9\" from all enemy models, and from then on nothing can embark within it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Dreadnought Drop Pod",
+        "ruleId": "ab_ph6hzjqd"
+      }
+    ],
+    "drop pod": [
+      {
+        "id": "unit:drop pod:drop pod assault",
+        "name": "Drop Pod Assault",
+        "text": "• This unit has to start the battle in strategic reserves.\n• An ingress move is open to it in your first Movement phase.\n• When it is set up, every unit embarked within it has a disembark/assault disembark move (pg 157) to make, each set up more than 8\" from every enemy unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Drop Pod",
+        "ruleId": "ab_6x3rxfq9"
+      },
+      {
+        "id": "unit:drop pod:deployment complete",
+        "name": "Deployment Complete",
+        "text": "Once this unit has been set up and every unit embarked within it has disembarked, nothing can embark within it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Drop Pod",
+        "ruleId": "ab_s5xhzyzx"
+      }
+    ],
+    "eliminator squad": [
+      {
+        "id": "unit:eliminator squad:special issue optics and ammunition",
+        "name": "Special-issue Optics and Ammunition",
+        "text": "In your Shooting phase, as this unit is selected to shoot, choose 1 of these:\n• Ranged attacks made by this unit have [IGNORES COVER].\n• Or: Until this unit has finished shooting, 1 enemy unit within 24\" of it has +6\" detection range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Eliminator Squad",
+        "ruleId": "ab_4vh43gwb"
+      },
+      {
+        "id": "unit:eliminator squad:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Eliminator Squad",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "eradicator squad with melta rifles": [
+      {
+        "id": "unit:eradicator squad with melta rifles:total obliteration",
+        "name": "Total Obliteration",
+        "text": "Damage rolls for this unit's ranged attacks can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Eradicator Squad with Melta Rifles",
+        "ruleId": "ab_wjpfssbs"
+      }
+    ],
+    "eradicator squad with heavy bolters": [
+      {
+        "id": "unit:eradicator squad with heavy bolters:overlapping destruction",
+        "name": "Overlapping Destruction",
+        "text": "During your Shooting phase, pick 1 enemy unit: this unit's Heavy Bolter weapons have [BLAST 1] against it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Eradicator Squad with Heavy Bolters",
+        "ruleId": "ab_x6fdqn5p"
+      }
+    ],
+    "falchion": [
+      {
+        "id": "unit:falchion:titan killer:standing",
+        "name": "Titan-killer",
+        "text": "Ranged attacks made with this unit's Twin Falchion Volcano Cannon against a MONSTER/VEHICLE unit have [DEVASTATING WOUNDS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Falchion",
+        "ruleId": "ab_wyjsc4ks"
+      }
+    ],
+    "fellblade": [
+      {
+        "id": "unit:fellblade:rolling fortress:standing",
+        "name": "Rolling Fortress",
+        "text": "Whenever a ranged attack is allocated to a model from your army, that model has the Benefit of Cover against that attack if this Fellblade model stops it from being fully visible to each model of the attacking unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Fellblade",
+        "ruleId": "ab_vtyrc2ds"
+      }
+    ],
+    "ferren areios": [
+      {
+        "id": "unit:ferren areios:master of rites",
+        "name": "Master of Rites",
+        "text": "In your Command phase, choose one of these for this model's unit, in effect until the end of the turn:\n• Having Advanced this turn does not stop the unit from being eligible to shoot.\n• Having Advanced this turn does not stop the unit from being eligible to declare a charge.\n• Having Fell Back this turn does not stop the unit from being eligible to shoot and declare a charge.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ferren Areios",
+        "ruleId": "ab_47tt5th6"
+      },
+      {
+        "id": "unit:ferren areios:unrelenting and uncompromising:standing",
+        "name": "Unrelenting and Uncompromising",
+        "text": "While this model leads a unit, attacks made by models in that unit can ignore any or all modifiers to their Ballistic Skill, Weapon Skill and/or Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ferren Areios",
+        "ruleId": "ab_h6qw798q"
+      },
+      {
+        "id": "unit:ferren areios:unrelenting and uncompromising:standing:fight",
+        "name": "Unrelenting and Uncompromising",
+        "text": "While this model leads a unit, attacks made by models in that unit can ignore any or all modifiers to their Ballistic Skill, Weapon Skill and/or Hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ferren Areios",
+        "ruleId": "ab_h6qw798q"
+      }
+    ],
+    "fire raptor gunship": [
+      {
+        "id": "unit:fire raptor gunship:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that cannot Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fire Raptor Gunship",
+        "ruleId": "ab_58tpq4xz"
+      }
+    ],
+    "firestrike servo turrets": [
+      {
+        "id": "unit:firestrike servo turrets:sentinel protocols once per phase per unit",
+        "name": "Sentinel Protocols (Once per phase, per unit)",
+        "text": "This unit can be targeted with the Fire Overwatch stratagem however many times that stratagem has already been used this phase. Where it is:\n• Until that stratagem resolves, snap shooting attacks made by this unit hit on unmodified hit rolls of 4+.\n• Other units remain free to be targeted with that stratagem this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Firestrike Servo-turrets",
+        "ruleId": "ab_gcxdnk8h"
+      }
+    ],
+    "fortis kill team": [
+      {
+        "id": "unit:fortis kill team:fortis doctrines:standing",
+        "name": "Fortis Doctrines",
+        "text": "This unit's attacks get, against a unit that is:\n• Below its starting strength: +1 to hit rolls.\n• At or below half-strength: +1 to both hit and wound rolls instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Fortis Kill Team",
+        "ruleId": "ab_fn927wxx"
+      },
+      {
+        "id": "unit:fortis kill team:fortis doctrines:standing:fight",
+        "name": "Fortis Doctrines",
+        "text": "This unit's attacks get, against a unit that is:\n• Below its starting strength: +1 to hit rolls.\n• At or below half-strength: +1 to both hit and wound rolls instead.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Fortis Kill Team",
+        "ruleId": "ab_fn927wxx"
+      }
+    ],
+    "gladiator lancer": [
+      {
+        "id": "unit:gladiator lancer:aquilon optics",
+        "name": "Aquilon Optics",
+        "text": "Where their target is a MONSTER/VEHICLE unit, ranged attacks made by this unit can:\n• Re-roll 1 hit roll.\n• Re-roll 1 wound roll.\n• Re-roll 1 damage roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gladiator Lancer",
+        "ruleId": "ab_6p583tvm"
+      }
+    ],
+    "gladiator reaper": [
+      {
+        "id": "unit:gladiator reaper:reaping tally:standing",
+        "name": "Reaping Tally",
+        "text": "Ranged attacks made by this unit have +1 AP (excluding attacks targeting MONSTER and VEHICLE units).",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gladiator Reaper",
+        "ruleId": "ab_4cr57hrh"
+      }
+    ],
+    "gladiator valiant": [
+      {
+        "id": "unit:gladiator valiant:priority target acquisition:standing",
+        "name": "Priority Target Acquisition",
+        "text": "Ranged attacks made by this unit have +1 S against a unit within 12\" of it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Gladiator Valiant",
+        "ruleId": "ab_myrdztr3"
+      }
+    ],
+    "hammerfall bunker": [
+      {
+        "id": "unit:hammerfall bunker:defensive array once per phase per unit",
+        "name": "Defensive Array (Once per phase, per unit)",
+        "text": "This unit can be targeted with the Fire Overwatch stratagem even when that stratagem has already been used this phase; when it is, that use has a -1 CP cost.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hammerfall Bunker",
+        "ruleId": "ab_mf5x2gg9"
+      }
+    ],
+    "hellblaster squad": [
+      {
+        "id": "unit:hellblaster squad:rites of thermal appeasement:standing",
+        "name": "Rites of Thermal Appeasement",
+        "text": "Hazard rolls made for the Plasma Incinerator and Plasma Pistol weapons of this unit have +1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hellblaster Squad",
+        "ruleId": "ab_czn6r237"
+      },
+      {
+        "id": "unit:hellblaster squad:rites of thermal appeasement:standing:fight",
+        "name": "Rites of Thermal Appeasement",
+        "text": "Hazard rolls made for the Plasma Incinerator and Plasma Pistol weapons of this unit have +1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Hellblaster Squad",
+        "ruleId": "ab_czn6r237"
+      }
+    ],
+    "hunter": [
+      {
+        "id": "unit:hunter:hunter missile targeting:standing",
+        "name": "Hunter Missile Targeting",
+        "text": "Each time this model makes an attack with its skyspear missile launcher targeting a Monster or Vehicle unit, a hit is scored for that attack on an unmodified Hit roll of 2+.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hunter",
+        "ruleId": "ab_sxp5gv4v"
+      }
+    ],
+    "imperial space marine": [
+      {
+        "id": "unit:imperial space marine:swift assault:standing",
+        "name": "Swift Assault",
+        "text": "While this model leads a unit, ranged weapons equipped by models in that unit gain the [ASSAULT] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Imperial Space Marine",
+        "ruleId": "ab_7pq3jzpk"
+      }
+    ],
+    "impulsor": [
+      {
+        "id": "unit:impulsor:rapid disembarkation",
+        "name": "Rapid Disembarkation",
+        "text": "In your Movement phase, once this unit has finished an advance move, the shock disembark move (pg 157) is open to the units embarked within it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Impulsor",
+        "ruleId": "ab_cdnc9gyf"
+      }
+    ],
+    "inceptor squad": [
+      {
+        "id": "unit:inceptor squad:meteoric descent:standing",
+        "name": "Meteoric Descent",
+        "text": "Ranged attacks made by this unit have +1 to hit rolls in any turn it made an ingress move.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Inceptor Squad",
+        "ruleId": "ab_xwcg7t3j"
+      },
+      {
+        "id": "unit:inceptor squad:parabolic jetleap",
+        "name": "Parabolic Jetleap",
+        "text": "At the end of your opponent's Fight phase, this unit can be placed in strategic reserves provided it is unengaged.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Inceptor Squad",
+        "ruleId": "ab_3px7qndv"
+      }
+    ],
+    "incursor squad": [
+      {
+        "id": "unit:incursor squad:divinator class auspexes once per phase per unit",
+        "name": "Divinator-class Auspexes (Once per phase, per unit)",
+        "text": "Use this ability in your Shooting phase as a friendly ADEPTUS ASTARTES unit is selected to shoot. Pick 1 enemy unit that is visible and within 18\" of this unit; it becomes scanned:\n• Ranged attacks against a scanned unit can re-roll hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Incursor Squad",
+        "ruleId": "ab_sm7rmv7g"
+      },
+      {
+        "id": "unit:incursor squad:haywire mine once per battle per unit",
+        "name": "Haywire Mine (Once per battle, per unit)",
+        "text": "In your Shooting phase, one visible enemy unit within 6\" of this unit can be picked, and one D6 rolled for it. On a 2+:\n• D3 mortal wounds for that enemy unit.\n• Or: 2D3 mortal wounds for a VEHICLE enemy unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Incursor Squad",
+        "ruleId": "ab_yppkqbqk",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "indomitor kill team": [
+      {
+        "id": "unit:indomitor kill team:indomitor doctrines:standing",
+        "name": "Indomitor Doctrines",
+        "text": "Ranged attacks made by this unit's models against the closest eligible enemy unit get +1 Strength. Melee attacks made by this unit's models get +1 Strength too if this unit made a Charge move this turn.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Indomitor Kill Team",
+        "ruleId": "ab_rcdjwvdp"
+      }
+    ],
+    "infernus squad": [
+      {
+        "id": "unit:infernus squad:driven from cover",
+        "name": "Driven from Cover",
+        "text": "When this unit has shot in your Shooting phase, pick one enemy unit those attacks hit. Ranged attacks made by friendly ADEPTUS ASTARTES units have [IGNORES COVER] against the unit you picked.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Infernus Squad",
+        "ruleId": "ab_q4fd3v55"
+      }
+    ],
+    "infiltrator squad": [
+      {
+        "id": "unit:infiltrator squad:omni scramblers",
+        "name": "Omni-scramblers",
+        "text": "During your Shooting phase, pick 1 enemy unit that is visible and within 18\" of this unit; it becomes detected:\n• A detected unit has +3\" detection range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Infiltrator Squad",
+        "ruleId": "ab_pwh24vq2"
+      },
+      {
+        "id": "unit:infiltrator squad:helix gauntlet",
+        "name": "Helix Gauntlet",
+        "text": "This unit regains D3 lost wounds in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Infiltrator Squad",
+        "battlegear": "Helix Gauntlet",
+        "ruleId": "ab_gf98m5y3"
+      }
+    ],
+    "intercessor squad": [
+      {
+        "id": "unit:intercessor squad:bolter discipline:standing",
+        "name": "Bolter Discipline",
+        "text": "During your Shooting phase, the ranged attacks of this unit have +1 to hit rolls where either of the following holds:\n• An objective is within range of this unit.\n• An objective is within range of the target of that attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Intercessor Squad",
+        "ruleId": "ab_cjfgqhcd"
+      },
+      {
+        "id": "unit:intercessor squad:tactical mainstay:standing",
+        "name": "Tactical Mainstay",
+        "text": "• This unit stays eligible to start an action while engaged/battle-shocked.\n• An action this unit has started does not stop it being eligible to shoot.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Intercessor Squad",
+        "ruleId": "ab_r8stsd86"
+      }
+    ],
+    "invader atvs": [
+      {
+        "id": "unit:invader atvs:aggressive reconnaissance:standing",
+        "name": "Aggressive Reconnaissance",
+        "text": "During your Shooting phase, ranged attacks made by this unit have +1 to wound rolls against an enemy unit that has no other enemy unit within 6\".",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Invader ATVs",
+        "ruleId": "ab_p6383n7s"
+      }
+    ],
+    "invictor tactical warsuit": [
+      {
+        "id": "unit:invictor tactical warsuit:forward assault warsuit",
+        "name": "Forward Assault Warsuit",
+        "text": "When the first battle round begins, pick 1 enemy unit as this unit's mark:\n• Attacks made by this unit against its mark can re-roll wound rolls of 1.\n• Each time its mark is destroyed, pick 1 enemy unit as the new mark.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Invictor Tactical Warsuit",
+        "ruleId": "ab_y66mypy3"
+      }
+    ],
+    "ironclad dreadnought": [
+      {
+        "id": "unit:ironclad dreadnought:siege breaker protocols:standing",
+        "name": "Siege-breaker Protocols",
+        "text": "This model's melee attacks get +1 to the Hit roll and +1 to the Wound roll against a Vehicle or Fortification unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ironclad Dreadnought",
+        "ruleId": "ab_bwf8rcmt"
+      }
+    ],
+    "javelin attack speeder": [
+      {
+        "id": "unit:javelin attack speeder:fire and redeploy",
+        "name": "Fire and Redeploy",
+        "text": "Once this model has shot in your Shooting phase, it can make a Normal move of up to D6\" so long as no enemy unit is within its Engagement Range. Doing so leaves it not eligible to declare a charge until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Javelin Attack Speeder",
+        "ruleId": "ab_fqk5hd7t"
+      }
+    ],
+    "judiciar": [
+      {
+        "id": "unit:judiciar:tempormortis",
+        "name": "Tempormortis",
+        "text": "This unit has Fights First.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Judiciar",
+        "ruleId": "ab_vsyhpcdq"
+      }
+    ],
+    "kratos": [
+      {
+        "id": "unit:kratos:line breaker",
+        "name": "Line-breaker",
+        "text": "In your Shooting phase, when this unit is picked to shoot using close-quarters shooting:\n• Against a unit engaged with it, its attacks may ignore modifiers to:\n  ◦ BS.\n  ◦ Hit rolls.\n• Any of its [BLAST] weapons can give up [BLAST]:\n  ◦ Such a weapon can only shoot at an enemy unit that no other friendly unit is engaged with.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kratos",
+        "ruleId": "ab_nkxg9tfx"
+      }
+    ],
+    "land raider": [
+      {
+        "id": "unit:land raider:assault ramp:standing",
+        "name": "Assault Ramp",
+        "text": "In your Movement phase, once this unit finishes a normal move, the units embarked within it can make an assault disembark move (core rules, page 157).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider",
+        "ruleId": "ab_9j6zx9xd"
+      },
+      {
+        "id": "unit:land raider:power of the machine spirit",
+        "name": "Power of the Machine Spirit",
+        "text": "Among this unit's ranged attacks, one hit roll and one wound roll can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider",
+        "ruleId": "ab_fxwdzv6v"
+      }
+    ],
+    "land raider achilles": [
+      {
+        "id": "unit:land raider achilles:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Achilles",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "land raider crusader": [
+      {
+        "id": "unit:land raider crusader:assault ramp:standing",
+        "name": "Assault Ramp",
+        "text": "In your Movement phase, once this unit finishes a normal move, the units embarked within it can make an assault disembark move (core rules, page 157).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Crusader",
+        "ruleId": "ab_9j6zx9xd"
+      },
+      {
+        "id": "unit:land raider crusader:fury of the machine spirit:standing",
+        "name": "Fury of the Machine Spirit",
+        "text": "When this unit makes a ranged attack against a unit within 12\" of it, that attack has [LETHAL HITS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Crusader",
+        "ruleId": "ab_ttv2v8ch"
+      }
+    ],
+    "land raider excelsior": [
+      {
+        "id": "unit:land raider excelsior:rites of battle",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Land Raider Excelsior",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:land raider excelsior:rites of battle:movement",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Land Raider Excelsior",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:land raider excelsior:rites of battle:shooting",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Land Raider Excelsior",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:land raider excelsior:rites of battle:charge",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Land Raider Excelsior",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:land raider excelsior:rites of battle:fight",
+        "name": "Rites of Battle",
+        "text": "Once per battle round, a unit from your army with this ability that is the target of a Stratagem may use this ability to make that use cost 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Land Raider Excelsior",
+        "ruleId": "ab_wdvhccxq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "land raider helios": [
+      {
+        "id": "unit:land raider helios:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Helios",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "land raider prometheus": [
+      {
+        "id": "unit:land raider prometheus:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Prometheus",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "land raider proteus": [
+      {
+        "id": "unit:land raider proteus:explorator augury web",
+        "name": "Explorator Augury Web",
+        "text": "Enemy units arriving on the battlefield as Reinforcements must be set up more than 12\" away from the equipped model, whose Transport Capacity is halved.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Proteus",
+        "battlegear": "Explorator Augury Web",
+        "ruleId": "ab_ft45pf5m"
+      },
+      {
+        "id": "unit:land raider proteus:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Proteus",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "land raider redeemer": [
+      {
+        "id": "unit:land raider redeemer:assault ramp:standing",
+        "name": "Assault Ramp",
+        "text": "In your Movement phase, once this unit finishes a normal move, the units embarked within it can make an assault disembark move (core rules, page 157).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Redeemer",
+        "ruleId": "ab_9j6zx9xd"
+      },
+      {
+        "id": "unit:land raider redeemer:wrath of the machine spirit:standing",
+        "name": "Wrath of the Machine Spirit",
+        "text": "When this unit makes a ranged attack against a unit within 12\" of it, that attack has [DEVASTATING WOUNDS: non-MONSTER/VEHICLE].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Raider Redeemer",
+        "ruleId": "ab_r9hkmjgx"
+      }
+    ],
+    "land speeder": [
+      {
+        "id": "unit:land speeder:purgation run",
+        "name": "Purgation Run",
+        "text": "When this unit has shot in your Shooting phase, you can use this ability:\n• It can make a normal move of up to D6\".\n• For the rest of the turn, it is not eligible to declare a charge.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Speeder",
+        "ruleId": "ab_hy8xdh6f"
+      }
+    ],
+    "land speeder tempest": [
+      {
+        "id": "unit:land speeder tempest:isolate and destroy:standing",
+        "name": "Isolate and Destroy",
+        "text": "Add 1 to the Wound roll each time this model makes an attack targeting an enemy unit, if no other unit from your opponent's army is within 6\" of that target.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Speeder Tempest",
+        "ruleId": "ab_jp5n3k8g"
+      },
+      {
+        "id": "unit:land speeder tempest:isolate and destroy:standing:fight",
+        "name": "Isolate and Destroy",
+        "text": "Add 1 to the Wound roll each time this model makes an attack targeting an enemy unit, if no other unit from your opponent's army is within 6\" of that target.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Land Speeder Tempest",
+        "ruleId": "ab_jp5n3k8g"
+      }
+    ],
+    "land speeder tornado": [
+      {
+        "id": "unit:land speeder tornado:strafing enfilade",
+        "name": "Strafing Enfilade",
+        "text": "Whenever this model ends a Normal move, one enemy unit (excluding Monster and Vehicle units) it passed over during that move can be picked; if so, roll six D6, and every 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Speeder Tornado",
+        "ruleId": "ab_q6f764ss"
+      }
+    ],
+    "land speeder typhoon": [
+      {
+        "id": "unit:land speeder typhoon:fire and redeploy",
+        "name": "Fire and Redeploy",
+        "text": "Once this model has shot in your Shooting phase, it can make a Normal move of up to D6\" so long as no enemy unit is within its Engagement Range. Doing so leaves it not eligible to declare a charge until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Speeder Typhoon",
+        "ruleId": "ab_fqk5hd7t"
+      }
+    ],
+    "leviathan dreadnought": [
+      {
+        "id": "unit:leviathan dreadnought:duty eternal:defence",
+        "name": "Duty Eternal",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Leviathan Dreadnought",
+        "ruleId": "ab_zjffc8kg"
+      },
+      {
+        "id": "unit:leviathan dreadnought:duty eternal:defence:fight",
+        "name": "Duty Eternal",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Leviathan Dreadnought",
+        "ruleId": "ab_zjffc8kg"
+      }
+    ],
+    "librarian": [
+      {
+        "id": "unit:librarian:psychic hood psychic:standing",
+        "name": "Psychic Hood (Psychic)",
+        "text": "Against psychic attacks, this unit has Feel No Pain 4+.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Librarian",
+        "ruleId": "ab_mx7mgpt5"
+      },
+      {
+        "id": "unit:librarian:veil of time psychic level 1",
+        "name": "Veil of Time (psychic level 1)",
+        "text": "As this unit is selected to make an advance move, while it is not battle-shocked, one D6 can be rolled as a psychic roll for it:\n• A 1 leaves this unit battle-shocked.\n• Either way, that advance roll can be changed to a 6.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Librarian",
+        "ruleId": "ab_z5pz9w9x"
+      },
+      {
+        "id": "unit:librarian:force dome psychic level 1",
+        "name": "Force Dome (psychic level 1)",
+        "text": "Provided this unit is not battle-shocked, it may make a psychic roll with one D6 in your Movement phase:\n• On a 1, it becomes battle-shocked.\n• Whatever the result, it has a 4+ InSv until the start of your next turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Librarian",
+        "ruleId": "ab_gxs3m6gm"
+      }
+    ],
+    "librarian in phobos armour": [
+      {
+        "id": "unit:librarian in phobos armour:psychic hood psychic:standing",
+        "name": "Psychic Hood (Psychic)",
+        "text": "Against psychic attacks, this unit has Feel No Pain 4+.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Librarian in Phobos Armour",
+        "ruleId": "ab_mx7mgpt5"
+      },
+      {
+        "id": "unit:librarian in phobos armour:shrouding psychic level 1",
+        "name": "Shrouding (psychic level 1)",
+        "text": "Provided this unit is not battle-shocked, roll one D6 as a psychic roll for it when an enemy unit targets it. Having done so:\n• A 1 leaves this unit battle-shocked.\n• Until the phase ends, attacks targeting this unit have -1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Librarian in Phobos Armour",
+        "prompt": "choice",
+        "ruleId": "ab_n3zbqyw5"
+      },
+      {
+        "id": "unit:librarian in phobos armour:shrouding psychic level 1:fight",
+        "name": "Shrouding (psychic level 1)",
+        "text": "Provided this unit is not battle-shocked, roll one D6 as a psychic roll for it when an enemy unit targets it. Having done so:\n• A 1 leaves this unit battle-shocked.\n• Until the phase ends, attacks targeting this unit have -1 to hit rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Librarian in Phobos Armour",
+        "prompt": "choice",
+        "ruleId": "ab_n3zbqyw5"
+      },
+      {
+        "id": "unit:librarian in phobos armour:soul sight psychic level 1",
+        "name": "Soul Sight (psychic level 1)",
+        "text": "During your Shooting phase, provided this unit is not battle-shocked, roll one D6 as a psychic roll for it. Having done so:\n• A 1 leaves this unit battle-shocked.\n• Pick one visible enemy unit; ranged attacks aimed at it have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Librarian in Phobos Armour",
+        "ruleId": "ab_wnq4v2gg"
+      },
+      {
+        "id": "unit:librarian in phobos armour:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Librarian in Phobos Armour",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "librarian in terminator armour": [
+      {
+        "id": "unit:librarian in terminator armour:psychic hood psychic:standing",
+        "name": "Psychic Hood (Psychic)",
+        "text": "Against psychic attacks, this unit has Feel No Pain 4+.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Librarian in Terminator Armour",
+        "ruleId": "ab_mx7mgpt5"
+      },
+      {
+        "id": "unit:librarian in terminator armour:might of heroes psychic level 1",
+        "name": "Might of Heroes (psychic level 1)",
+        "text": "During the Fight phase, provided this unit is not battle-shocked, roll one D6 as a psychic roll for it. Having done so:\n• A 1 leaves this unit battle-shocked.\n• The melee attacks of this unit have +2 S.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Librarian in Terminator Armour",
+        "ruleId": "ab_g7ggc5ns"
+      },
+      {
+        "id": "unit:librarian in terminator armour:thunderous force psychic level 1",
+        "name": "Thunderous Force (psychic level 1)",
+        "text": "During your Shooting phase, provided this unit is not battle-shocked, roll one D6 as a psychic roll for it. Having done so:\n• A 1 leaves this unit battle-shocked.\n• The ranged attacks of this unit have +6\" R.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Librarian in Terminator Armour",
+        "ruleId": "ab_rfq9vjjd"
+      }
+    ],
+    "librarian on bike": [
+      {
+        "id": "unit:librarian on bike:psychic hood:standing",
+        "name": "Psychic Hood",
+        "text": "While this model leads a unit, models in that unit gain the Feel No Pain 4+ ability against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Librarian on Bike",
+        "ruleId": "ab_9wfkzddq"
+      }
+    ],
+    "librarian with jump pack": [
+      {
+        "id": "unit:librarian with jump pack:might of heroes psychic:standing",
+        "name": "Might of Heroes (Psychic)",
+        "text": "While this model leads a unit, improve by 1 the Strength and Armour Penetration characteristics of melee weapons equipped by models in that unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Librarian with Jump Pack",
+        "ruleId": "ab_gyyt7t4t"
+      },
+      {
+        "id": "unit:librarian with jump pack:psychic hood:standing",
+        "name": "Psychic Hood",
+        "text": "While this model leads a unit, models in that unit gain the Feel No Pain 4+ ability against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Librarian with Jump Pack",
+        "ruleId": "ab_9wfkzddq"
+      }
+    ],
+    "lieutenant": [
+      {
+        "id": "unit:lieutenant:demi company commander once per turn per unit",
+        "name": "Demi-company Commander (Once per turn, per unit)",
+        "text": "You can use this ability whenever a friendly CAPTAIN unit's Strategic Acumen ability is used: the combat doctrine selected for it is active for this unit as well, until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lieutenant",
+        "ruleId": "ab_vxjyrgrc",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:lieutenant:tactical precision:standing",
+        "name": "Tactical Precision",
+        "text": "The attacks of this unit have [LETHAL HITS: non-MONSTER/VEHICLE].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lieutenant",
+        "ruleId": "ab_d69vyqdc"
+      },
+      {
+        "id": "unit:lieutenant:tactical precision:standing:fight",
+        "name": "Tactical Precision",
+        "text": "The attacks of this unit have [LETHAL HITS: non-MONSTER/VEHICLE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lieutenant",
+        "ruleId": "ab_d69vyqdc"
+      }
+    ],
+    "lieutenant in phobos armour": [
+      {
+        "id": "unit:lieutenant in phobos armour:demi company commander once per turn per unit",
+        "name": "Demi-company Commander (Once per turn, per unit)",
+        "text": "You can use this ability whenever a friendly CAPTAIN unit's Strategic Acumen ability is used: the combat doctrine selected for it is active for this unit as well, until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lieutenant in Phobos Armour",
+        "ruleId": "ab_vxjyrgrc",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:lieutenant in phobos armour:tactical precision:standing",
+        "name": "Tactical Precision",
+        "text": "The attacks of this unit have [LETHAL HITS: non-MONSTER/VEHICLE].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lieutenant in Phobos Armour",
+        "ruleId": "ab_d69vyqdc"
+      },
+      {
+        "id": "unit:lieutenant in phobos armour:tactical precision:standing:fight",
+        "name": "Tactical Precision",
+        "text": "The attacks of this unit have [LETHAL HITS: non-MONSTER/VEHICLE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lieutenant in Phobos Armour",
+        "ruleId": "ab_d69vyqdc"
+      }
+    ],
+    "lieutenant in reiver armour": [
+      {
+        "id": "unit:lieutenant in reiver armour:tactical precision:standing",
+        "name": "Tactical Precision",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lieutenant in Reiver Armour",
+        "ruleId": "ab_h3v98k73"
+      },
+      {
+        "id": "unit:lieutenant in reiver armour:tactical precision:standing:fight",
+        "name": "Tactical Precision",
+        "text": "While this model leads a unit, that unit's weapons have the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lieutenant in Reiver Armour",
+        "ruleId": "ab_h3v98k73"
+      }
+    ],
+    "lieutenant with combi weapon": [
+      {
+        "id": "unit:lieutenant with combi weapon:priority target identified once per battle per unit",
+        "name": "Priority Target Identified (Once per battle, per unit)",
+        "text": "You can use this ability during your Command phase. Where you do, pick one visible terrain feature; it stays identified until the turn ends.\n• An enemy unit within an identified terrain feature has +3\" detection range while it is there.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lieutenant with Combi-Weapon",
+        "ruleId": "ab_2nwvmk98",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:lieutenant with combi weapon:evade and survive once per phase per unit",
+        "name": "Evade and Survive (Once per phase, per unit)",
+        "text": "In your opponent's Movement phase, when an enemy unit's move ends within 8\" of this unit, a normal move of up to D3+3\" is open to this unit while it is unengaged.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Lieutenant with Combi-Weapon",
+        "ruleId": "ab_3fgmbmdk"
+      },
+      {
+        "id": "unit:lieutenant with combi weapon:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Lieutenant with Combi-Weapon",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:lieutenant with combi weapon:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Lieutenant with Combi-Weapon",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "mastodon": [
+      {
+        "id": "unit:mastodon:inviolable transport:defence",
+        "name": "Inviolable Transport",
+        "text": "Any attack allocated to this unit has -1 D.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Mastodon",
+        "ruleId": "ab_kzgdmfzr"
+      },
+      {
+        "id": "unit:mastodon:inviolable transport:defence:fight",
+        "name": "Inviolable Transport",
+        "text": "Any attack allocated to this unit has -1 D.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Mastodon",
+        "ruleId": "ab_kzgdmfzr"
+      }
+    ],
+    "mortis dreadnought": [
+      {
+        "id": "unit:mortis dreadnought:mortis strike",
+        "name": "Mortis Strike",
+        "text": "Against a unit that is not Below Half-strength, Hit rolls for this model's ranged attacks can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Mortis Dreadnought",
+        "ruleId": "ab_hxxd2929"
+      }
+    ],
+    "outrider squad": [
+      {
+        "id": "unit:outrider squad:full throttle assault:standing",
+        "name": "Full-throttle Assault",
+        "text": "In any turn this unit made a charge move, its:\n• Thunder Hammer weapons have [SUSTAINED HITS 1] and +1 to hit rolls.\n• Other melee weapons have [SUSTAINED HITS 1] and +1 D.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Outrider Squad",
+        "ruleId": "ab_fyrj832v"
+      }
+    ],
+    "predator annihilator": [
+      {
+        "id": "unit:predator annihilator:annihilator",
+        "name": "Annihilator",
+        "text": "Damage rolls can be re-rolled for this unit's ranged attacks against a MONSTER/VEHICLE unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Predator Annihilator",
+        "ruleId": "ab_dx59zn6h"
+      }
+    ],
+    "predator destructor": [
+      {
+        "id": "unit:predator destructor:destructor:standing",
+        "name": "Destructor",
+        "text": "Ranged attacks this unit makes against an INFANTRY unit have +1 AP.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Predator Destructor",
+        "ruleId": "ab_hxk53v6y"
+      }
+    ],
+    "primaris company champion": [
+      {
+        "id": "unit:primaris company champion:honour or death:standing",
+        "name": "Honour or Death",
+        "text": "While this model leads a unit, that unit adds 1 to its Advance rolls and Charge rolls, and the Heroic Intervention Stratagem costs 1CP less when it targets this unit.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Primaris Company Champion",
+        "ruleId": "ab_wrfzhz83"
+      },
+      {
+        "id": "unit:primaris company champion:martial superiority",
+        "name": "Martial Superiority",
+        "text": "Each time this model makes a melee attack targeting a Character unit, you can re-roll its Hit roll and its Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Primaris Company Champion",
+        "ruleId": "ab_xbvpnstz"
+      }
+    ],
+    "rapier carrier": [
+      {
+        "id": "unit:rapier carrier:powerful volley:standing",
+        "name": "Powerful Volley",
+        "text": "In a turn in which this unit remained stationary, its ranged attacks with [HEAVY] gain [LETHAL HITS] as well.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rapier Carrier",
+        "ruleId": "ab_xdx55jtk"
+      }
+    ],
+    "razorback": [
+      {
+        "id": "unit:razorback:fire support",
+        "name": "Fire Support",
+        "text": "In your Shooting phase, once this unit has shot, choose one enemy unit those attacks hit. The Wound rolls of attacks against that unit made by friendly ADEPTUS ASTARTES units that got out of this TRANSPORT during this turn can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Razorback",
+        "ruleId": "ab_jxyxdhdr"
+      }
+    ],
+    "redemptor dreadnought": [
+      {
+        "id": "unit:redemptor dreadnought:duty eternal:defence",
+        "name": "Duty Eternal",
+        "text": "If an attack's S is greater than this unit's T, that attack gets -1 to wound rolls against this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Redemptor Dreadnought",
+        "ruleId": "ab_vy56gftp"
+      },
+      {
+        "id": "unit:redemptor dreadnought:duty eternal:defence:fight",
+        "name": "Duty Eternal",
+        "text": "If an attack's S is greater than this unit's T, that attack gets -1 to wound rolls against this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Redemptor Dreadnought",
+        "ruleId": "ab_vy56gftp"
+      }
+    ],
+    "reiver squad": [
+      {
+        "id": "unit:reiver squad:fearsome assault",
+        "name": "Fearsome Assault",
+        "text": "When the Fight phase begins, every enemy unit engaged with a unit that has this ability must take a battle-shock roll at -1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Reiver Squad",
+        "ruleId": "ab_p89y6tvn"
+      },
+      {
+        "id": "unit:reiver squad:grapnel launchers:standing",
+        "name": "Grapnel Launchers",
+        "text": "As this unit makes a move, it can:\n• Pass through models of every type.\n• Treat all vertical distance as nothing when measuring how far it has moved.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Reiver Squad",
+        "battlegear": "Grapnel Launchers",
+        "ruleId": "ab_9f7y3t29"
+      }
+    ],
+    "relic contemptor dreadnought": [
+      {
+        "id": "unit:relic contemptor dreadnought:even in death i serve:standing",
+        "name": "Even In Death I Serve",
+        "text": "When this model is destroyed for the first time, its Deadly Demise ability is not resolved; instead it is removed from play, and one D6 is rolled at the end of that phase: on a 2+, it returns to the battlefield with D6 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_gbq8q9vg"
+      },
+      {
+        "id": "unit:relic contemptor dreadnought:even in death i serve:standing:fight",
+        "name": "Even In Death I Serve",
+        "text": "When this model is destroyed for the first time, its Deadly Demise ability is not resolved; instead it is removed from play, and one D6 is rolled at the end of that phase: on a 2+, it returns to the battlefield with D6 wounds remaining, set back up as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_gbq8q9vg"
+      },
+      {
+        "id": "unit:relic contemptor dreadnought:conversion:standing",
+        "name": "Conversion",
+        "text": "Unmodified successful Hit rolls of 4+ score a Critical Hit whenever an attack made with this weapon targets a unit that is more than 12\" from the equipped model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Relic Contemptor Dreadnought",
+        "ruleId": "ab_x98z6m7k"
+      }
+    ],
+    "relic razorback": [
+      {
+        "id": "unit:relic razorback:fire support",
+        "name": "Fire Support",
+        "text": "In your Shooting phase, once this unit has shot, choose one enemy unit those attacks hit. The Wound rolls of attacks against that unit made by friendly ADEPTUS ASTARTES units that got out of this TRANSPORT during this turn can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Relic Razorback",
+        "ruleId": "ab_jxyxdhdr"
+      }
+    ],
+    "repulsor": [
+      {
+        "id": "unit:repulsor:combat embarkation",
+        "name": "Combat Embarkation",
+        "text": "In your opponent's Charge phase, once an enemy unit has picked its charge targets, you can pick 1 friendly unengaged ADEPTUS ASTARTES unit, 1 of those targets, that could embark within this TRANSPORT; provided every model in it is within 3\" of this TRANSPORT, it embarks within this TRANSPORT, and that enemy unit may then choose different charge targets for the charge.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Repulsor",
+        "ruleId": "ab_s32vbc9w"
+      }
+    ],
+    "repulsor executioner": [
+      {
+        "id": "unit:repulsor executioner:executioner:standing",
+        "name": "Executioner",
+        "text": "Ranged attacks made by this unit have +1 to hit rolls where their target is not below half-strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Repulsor Executioner",
+        "ruleId": "ab_vxgpg78y"
+      }
+    ],
+    "rhino": [
+      {
+        "id": "unit:rhino:veiling smoke once per phase per unit:standing",
+        "name": "Veiling Smoke (Once per phase, per unit)",
+        "text": "This unit can be targeted with the Smokescreen stratagem however many times that stratagem has already been used this phase. Where it is:\n• That use has a -1 CP cost.\n• Other units remain free to be targeted with that stratagem this phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Rhino",
+        "ruleId": "ab_ws87k7nk"
+      }
+    ],
+    "rhino primaris": [
+      {
+        "id": "unit:rhino primaris:self repair",
+        "name": "Self-repair",
+        "text": "This unit heals 1 wound during your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Rhino Primaris",
+        "ruleId": "ab_gytknbw9"
+      }
+    ],
+    "sicaran": [
+      {
+        "id": "unit:sicaran:armoured spearhead",
+        "name": "Armoured Spearhead",
+        "text": "For this unit's ranged attacks, you can re-roll one of each of the following:\n• A hit roll.\n• A wound roll.\n• A damage roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sicaran",
+        "ruleId": "ab_pwb76rgx"
+      }
+    ],
+    "sokar pattern stormbird": [
+      {
+        "id": "unit:sokar pattern stormbird:aerial assault",
+        "name": "Aerial Assault",
+        "text": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sokar-Pattern Stormbird",
+        "ruleId": "ab_6fvxzz5t"
+      }
+    ],
+    "spartan": [
+      {
+        "id": "unit:spartan:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spartan",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "spectrus kill team": [
+      {
+        "id": "unit:spectrus kill team:spectrus doctrines",
+        "name": "Spectrus Doctrines",
+        "text": "At the end of your opponent's Fight phase, this unit can be placed in strategic reserves, so long as it is unengaged.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Spectrus Kill Team",
+        "ruleId": "ab_8wrpqshh"
+      },
+      {
+        "id": "unit:spectrus kill team:helix gauntlet",
+        "name": "Helix Gauntlet",
+        "text": "This unit heals D3 wounds in your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Spectrus Kill Team",
+        "battlegear": "Helix Gauntlet",
+        "ruleId": "ab_ynbtxrcj"
+      }
+    ],
+    "stalker": [
+      {
+        "id": "unit:stalker:skyfire protocols",
+        "name": "Skyfire Protocols",
+        "text": "Each time the Overwatch Stratagem targets this model right after a Normal, Advance or Fall Back move is started or ended by an enemy unit that can Fly, resolving that Stratagem has this model shooting not only that enemy unit but also up to three other enemy units that can Fly within 24\" of it, each with its Icarus stormcannons (as long as each is an eligible target). Those extra shots score a hit only on an unmodified Hit roll of 6.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stalker",
+        "ruleId": "ab_mcjgtxgk"
+      }
+    ],
+    "sternguard veteran squad": [
+      {
+        "id": "unit:sternguard veteran squad:veteran marksmen",
+        "name": "Veteran Marksmen",
+        "text": "When this unit shoots, it can re-roll every hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Sternguard Veteran Squad",
+        "ruleId": "ab_rcprtgv3"
+      }
+    ],
+    "storm eagle gunship": [
+      {
+        "id": "unit:storm eagle gunship:armoured resilience:defence",
+        "name": "Armoured Resilience",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Storm Eagle Gunship",
+        "ruleId": "ab_9pf49ddf"
+      },
+      {
+        "id": "unit:storm eagle gunship:armoured resilience:defence:fight",
+        "name": "Armoured Resilience",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Storm Eagle Gunship",
+        "ruleId": "ab_9pf49ddf"
+      }
+    ],
+    "storm speeder hailstrike": [
+      {
+        "id": "unit:storm speeder hailstrike:hailstrike",
+        "name": "Hailstrike",
+        "text": "When this unit has shot in your Shooting phase, pick one enemy unit those attacks hit. Ranged attacks made by friendly ADEPTUS ASTARTES units have [IGNORES COVER] against the unit you picked.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Storm Speeder Hailstrike",
+        "ruleId": "ab_w7sjxp9z"
+      }
+    ],
+    "storm speeder hammerstrike": [
+      {
+        "id": "unit:storm speeder hammerstrike:hammerstrike:standing",
+        "name": "Hammerstrike",
+        "text": "This unit's ranged attacks get [SUSTAINED HITS 1] when the enemy unit they target stands in a terrain area.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Storm Speeder Hammerstrike",
+        "ruleId": "ab_pkysp48f"
+      }
+    ],
+    "storm speeder thunderstrike": [
+      {
+        "id": "unit:storm speeder thunderstrike:thunderstrike:standing",
+        "name": "Thunderstrike",
+        "text": "Ranged attacks made by this unit have +1 to wound rolls against a MONSTER/VEHICLE unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Storm Speeder Thunderstrike",
+        "ruleId": "ab_qh7g4hs9"
+      },
+      {
+        "id": "unit:storm speeder thunderstrike:shattered defences",
+        "name": "Shattered Defences",
+        "text": "Once this unit has shot in your Shooting phase, pick 1 enemy MONSTER/VEHICLE unit that those attacks hit. Ranged attacks made by friendly ADEPTUS ASTARTES units have +1 AP against that enemy unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Storm Speeder Thunderstrike",
+        "ruleId": "ab_949ptsnb"
+      }
+    ],
+    "stormhawk interceptor": [
+      {
+        "id": "unit:stormhawk interceptor:interceptor:standing",
+        "name": "Interceptor",
+        "text": "Ranged attacks this unit makes against a FLY unit have +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormhawk Interceptor",
+        "ruleId": "ab_df5rjb5x"
+      }
+    ],
+    "stormraven gunship": [
+      {
+        "id": "unit:stormraven gunship:armoured resilience:defence",
+        "name": "Armoured Resilience",
+        "text": "Any attack targeting this unit has -1 D.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Stormraven Gunship",
+        "ruleId": "ab_2z83m9fb"
+      },
+      {
+        "id": "unit:stormraven gunship:armoured resilience:defence:fight",
+        "name": "Armoured Resilience",
+        "text": "Any attack targeting this unit has -1 D.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Stormraven Gunship",
+        "ruleId": "ab_2z83m9fb"
+      }
+    ],
+    "stormtalon gunship": [
+      {
+        "id": "unit:stormtalon gunship:strafing run:standing",
+        "name": "Strafing Run",
+        "text": "Ranged attacks this unit makes against a non-FLY unit have +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Stormtalon Gunship",
+        "ruleId": "ab_xkpw4dk6"
+      }
+    ],
+    "suppressor squad": [
+      {
+        "id": "unit:suppressor squad:suppression fire",
+        "name": "Suppression Fire",
+        "text": "After this unit shoots in your Shooting phase, pick one enemy unit that one or more of its accelerator autocannon attacks hit: it is suppressed until your next turn starts, for as long as this unit is on the battlefield. Attacks by models in a suppressed unit subtract 1 from the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Suppressor Squad",
+        "ruleId": "ab_9yvh5pr4"
+      }
+    ],
+    "talonstrike kill team": [
+      {
+        "id": "unit:talonstrike kill team:talonstrike doctrines",
+        "name": "Talonstrike Doctrines",
+        "text": "Whenever this unit has been set up on the battlefield, until the end of the turn:\n• Weapons its models carry improve their Armour Penetration characteristic by 1.\n• Melee weapons its models carry gain the [LANCE] ability.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Talonstrike Kill Team",
+        "ruleId": "ab_y9cx9zbc"
+      }
+    ],
+    "tarantula air defence battery": [
+      {
+        "id": "unit:tarantula air defence battery:sentry programming once per phase per unit",
+        "name": "Sentry Programming (Once per phase, per unit)",
+        "text": "This unit can be targeted with the Fire Overwatch stratagem however many times that stratagem has already been used this phase. Where it is:\n• That use has a -1 CP cost.\n• Other units remain free to be targeted with that stratagem this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tarantula Air Defence Battery",
+        "ruleId": "ab_rjpgmxg7"
+      }
+    ],
+    "tarantula sentry battery": [
+      {
+        "id": "unit:tarantula sentry battery:sentinel protocols once per phase per unit:standing",
+        "name": "Sentinel Protocols (Once per phase, per unit)",
+        "text": "When the Fire Overwatch stratagem targets this unit, its snap shooting attacks hit on an unmodified hit roll of 4+ until the resolving of that stratagem is done.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tarantula Sentry Battery",
+        "ruleId": "ab_j64763mf"
+      },
+      {
+        "id": "unit:tarantula sentry battery:sentinel protocols once per phase per unit:standing:charge",
+        "name": "Sentinel Protocols (Once per phase, per unit)",
+        "text": "When the Fire Overwatch stratagem targets this unit, its snap shooting attacks hit on an unmodified hit roll of 4+ until the resolving of that stratagem is done.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tarantula Sentry Battery",
+        "ruleId": "ab_j64763mf"
+      }
+    ],
+    "techmarine": [
+      {
+        "id": "unit:techmarine:blessings of the omnissiah",
+        "name": "Blessings of the Omnissiah",
+        "text": "At the start or the end of this unit's move in your Movement phase, pick one friendly ADEPTUS ASTARTES VEHICLE model that is within 3\" of this model:\n• The VEHICLE model heals D3 wounds.\n• Until your next Movement phase begins, attacks by the VEHICLE model can ignore modifiers to their hit rolls and wound rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Techmarine",
+        "ruleId": "ab_9yr2r7mw"
+      }
+    ],
+    "techmarine on bike": [
+      {
+        "id": "unit:techmarine on bike:blessing of the omnissiah",
+        "name": "Blessing of the Omnissiah",
+        "text": "In your Command phase, you may pick one friendly Adeptus Astartes Vehicle model within 3\" of this model to repair: it regains up to D3 lost wounds, and until your next Command phase starts, whenever it makes an attack, add 1 to the Hit roll. A model can be repaired this way no more than once per turn.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Techmarine on Bike",
+        "ruleId": "ab_ywrvth57"
+      },
+      {
+        "id": "unit:techmarine on bike:conversion:standing",
+        "name": "Conversion",
+        "text": "Unmodified successful Hit rolls of 4+ score a Critical Hit whenever an attack made with this weapon targets a unit that is more than 12\" from the equipped model.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Techmarine on Bike",
+        "ruleId": "ab_x98z6m7k"
+      }
+    ],
+    "terminus ultra": [
+      {
+        "id": "unit:terminus ultra:assault ramp",
+        "name": "Assault Ramp",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Terminus Ultra",
+        "ruleId": "ab_pk5pr62q"
+      }
+    ],
+    "terrax pattern termite": [
+      {
+        "id": "unit:terrax pattern termite:termite assault",
+        "name": "Termite Assault",
+        "text": "• This unit has to start the battle in strategic reserves.\n• An ingress move is open to it in your first Movement phase.\n• When it is set up, every unit embarked within it has a disembark/assault disembark move (pg 157) to make, each set up more than 8\" from every enemy unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Terrax-Pattern Termite",
+        "ruleId": "ab_mdzk8d65"
+      }
+    ],
+    "thunderfire cannon": [
+      {
+        "id": "unit:thunderfire cannon:tremor shells:standing",
+        "name": "Tremor Shells",
+        "text": "In your Shooting phase, once this unit's shooting is done, if this unit's thunderfire cannon hit an enemy Infantry unit with one or more attacks this phase, that enemy unit is shaken until the end of your opponent's next turn. A shaken unit has 2 subtracted from its Move characteristic and 2 subtracted from Advance and Charge rolls made for it.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Thunderfire Cannon",
+        "ruleId": "ab_4mys32xc"
+      },
+      {
+        "id": "unit:thunderfire cannon:crewed artillery:standing",
+        "name": "Crewed Artillery",
+        "text": "Each model in this unit shares the other's fate: when it is destroyed, the other is destroyed as well.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Thunderfire Cannon",
+        "ruleId": "ab_cmbqr53k"
+      },
+      {
+        "id": "unit:thunderfire cannon:crewed artillery:standing:fight",
+        "name": "Crewed Artillery",
+        "text": "Each model in this unit shares the other's fate: when it is destroyed, the other is destroyed as well.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Thunderfire Cannon",
+        "ruleId": "ab_cmbqr53k"
+      }
+    ],
+    "thunderhawk gunship": [
+      {
+        "id": "unit:thunderhawk gunship:aerial assault:standing",
+        "name": "Aerial Assault",
+        "text": "Once this model completes a Normal move in your Movement phase, any unit aboard whose models all have Deep Strike can leave it by an assault disembark move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Thunderhawk Gunship",
+        "ruleId": "ab_fr8wy3qd"
+      },
+      {
+        "id": "unit:thunderhawk gunship:thunderhawk cluster bombs",
+        "name": "Thunderhawk Cluster Bombs",
+        "text": "At the end of each Normal move the equipped model makes, you may pick one enemy unit it passed over and roll six D6; every 3+ inflicts 1 mortal wound on that unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Thunderhawk Gunship",
+        "battlegear": "Thunderhawk Cluster Bombs",
+        "ruleId": "ab_svd22ygb"
+      }
+    ],
+    "thunderhawk transporter": [
+      {
+        "id": "unit:thunderhawk transporter:aerial deployment",
+        "name": "Aerial Deployment",
+        "text": "Whatever the mission rules say, this model can arrive in the Reinforcements step of your first Movement phase, your second or your third if it starts the game in Strategic Reserves and in Hover mode.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Thunderhawk Transporter",
+        "ruleId": "ab_9grdg2mc"
+      }
+    ],
+    "typhon": [
+      {
+        "id": "unit:typhon:sunderer of fortresses:standing",
+        "name": "Sunderer of Fortresses",
+        "text": "Ranged attacks this unit makes have:\n• +1 S and D against a VEHICLE unit.\n• +2 S and D against a FORTIFICATION unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Typhon",
+        "ruleId": "ab_8479dz4g"
+      }
+    ],
+    "vanguard veteran squad": [
+      {
+        "id": "unit:vanguard veteran squad:vanguard assault:standing",
+        "name": "Vanguard Assault",
+        "text": "Melee attacks made by this unit have [LETHAL HITS] if it made a charge move this turn.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vanguard Veteran Squad",
+        "ruleId": "ab_85phnzm6"
+      }
+    ],
+    "vanguard veteran squad with jump packs": [
+      {
+        "id": "unit:vanguard veteran squad with jump packs:vanguard assault:standing",
+        "name": "Vanguard Assault",
+        "text": "Melee attacks made by this unit have +1 A in any turn this unit made a charge move.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vanguard Veteran Squad with Jump Packs",
+        "ruleId": "ab_gsnbcyyj"
+      }
+    ],
+    "venerable dreadnought": [
+      {
+        "id": "unit:venerable dreadnought:wisdom of the ancients:standing",
+        "name": "Wisdom of the Ancients",
+        "text": "While it has friendly ADEPTUS ASTARTES INFANTRY within 6\", this unit's attacks can re-roll every hit roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Venerable Dreadnought",
+        "ruleId": "ab_6wz5kjq5"
+      },
+      {
+        "id": "unit:venerable dreadnought:wisdom of the ancients:standing:fight",
+        "name": "Wisdom of the Ancients",
+        "text": "While it has friendly ADEPTUS ASTARTES INFANTRY within 6\", this unit's attacks can re-roll every hit roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Venerable Dreadnought",
+        "ruleId": "ab_6wz5kjq5"
+      }
+    ],
+    "vindicator": [
+      {
+        "id": "unit:vindicator:siege shield",
+        "name": "Siege Shield",
+        "text": "In your Shooting phase, when this unit is picked to shoot using close-quarters shooting:\n• Against a unit engaged with it, its attacks may ignore modifiers to:\n  ◦ BS.\n  ◦ Hit rolls.\n• Any of its [BLAST] weapons can give up [BLAST]:\n  ◦ Such a weapon can only shoot at an enemy unit that no other friendly unit is engaged with.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vindicator",
+        "ruleId": "ab_ygbzqvt5"
+      }
+    ],
+    "vindicator laser destroyer": [
+      {
+        "id": "unit:vindicator laser destroyer:annihilator",
+        "name": "Annihilator",
+        "text": "Re-roll a Damage roll of 1 each time this model makes a ranged attack targeting a MONSTER or VEHICLE unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Vindicator Laser Destroyer",
+        "ruleId": "ab_qjgh4yy8"
+      }
+    ],
+    "watch captain artemis": [
+      {
+        "id": "unit:watch captain artemis:tactical instinct:standing",
+        "name": "Tactical Instinct",
+        "text": "The attacks of this unit have [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Watch Captain Artemis",
+        "ruleId": "ab_xz87xst9"
+      },
+      {
+        "id": "unit:watch captain artemis:tactical instinct:standing:fight",
+        "name": "Tactical Instinct",
+        "text": "The attacks of this unit have [SUSTAINED HITS 1].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Watch Captain Artemis",
+        "ruleId": "ab_xz87xst9"
+      },
+      {
+        "id": "unit:watch captain artemis:unstoppable champion:standing",
+        "name": "Unstoppable Champion",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield with 3 wounds remaining, placed as near as it can be to where it fell and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Watch Captain Artemis",
+        "ruleId": "ab_mnpmjhyp"
+      },
+      {
+        "id": "unit:watch captain artemis:unstoppable champion:standing:fight",
+        "name": "Unstoppable Champion",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield with 3 wounds remaining, placed as near as it can be to where it fell and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Watch Captain Artemis",
+        "ruleId": "ab_mnpmjhyp"
+      }
+    ],
+    "watch master": [
+      {
+        "id": "unit:watch master:strategic knowledge",
+        "name": "Strategic Knowledge",
+        "text": "• This unit's ranged attacks have [ASSAULT].\n• This unit stays eligible to declare a charge in a turn in which it made an advance move.\n• This unit stays eligible to shoot and eligible to declare a charge in a turn in which it made a fall-back move.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Watch Master",
+        "ruleId": "ab_tvss539r"
+      },
+      {
+        "id": "unit:watch master:purgatus quarry",
+        "name": "Purgatus Quarry",
+        "text": "When the first battle round starts, pick one enemy unit as this unit's hunted quarry; whenever it is destroyed, pick one new enemy unit to replace it. Whenever a model in this unit attacks its hunted quarry, you can re-roll every Wound roll of 1.",
+        "phase": "round-start",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Watch Master",
+        "ruleId": "ab_8bsywv9c"
+      },
+      {
+        "id": "unit:watch master:watch master:standing",
+        "name": "Watch Master",
+        "text": "Each time this model makes an attack targeting a CHARACTER unit, you can re-roll a Hit roll of 1 and a Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Watch Master",
+        "ruleId": "ab_jbtxxkgx"
+      },
+      {
+        "id": "unit:watch master:watch master:standing:fight",
+        "name": "Watch Master",
+        "text": "Each time this model makes an attack targeting a CHARACTER unit, you can re-roll a Hit roll of 1 and a Wound roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Watch Master",
+        "ruleId": "ab_jbtxxkgx"
+      }
+    ],
+    "whirlwind": [
+      {
+        "id": "unit:whirlwind:punishing bombardment",
+        "name": "Punishing Bombardment",
+        "text": "In your Shooting phase, once this unit has shot, one enemy INFANTRY unit that Whirlwind Vengeance Launcher attacks hit is picked to make a battle-shock roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Whirlwind",
+        "ruleId": "ab_mtvfkg98"
+      }
+    ],
+    "whirlwind scorpius": [
+      {
+        "id": "unit:whirlwind scorpius:pinning bombardment",
+        "name": "Pinning Bombardment",
+        "text": "Once this model's shooting in your Shooting phase is done, if its Scorpius multi-launcher hit an enemy INFANTRY unit with one or more of those shots, that unit takes a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Whirlwind Scorpius",
+        "ruleId": "ab_7v3qth8p"
+      }
+    ],
+    "xiphon interceptor": [
+      {
+        "id": "unit:xiphon interceptor:interceptor:standing",
+        "name": "Interceptor",
+        "text": "This model's ranged attacks add 1 to the Hit roll against a unit that can Fly.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Xiphon Interceptor",
+        "ruleId": "ab_zvgz77jd"
+      }
+    ],
+    "terminator squad": [
+      {
+        "id": "unit:terminator squad:teleport homer once per battle per unit",
+        "name": "Teleport Homer (Once per battle, per unit)",
+        "text": "Before the battle begins, you may put one Teleport Homer token on the battlefield for this unit. Once it is placed:\n• When the Rapid Ingress stratagem is used on this unit, you may remove that token to make the stratagem -1 CP; the unit must then arrive within 3\" of the token and more than 8\" away from every enemy unit.\n• The token is also removed if an enemy unit finishes a move within 1\" of it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Terminator Squad",
+        "ruleId": "ab_b7hnbpsn",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:terminator squad:fury of the first:standing",
+        "name": "Fury of the First",
+        "text": "Attacks this unit makes against a target within 9\" of it have +1 AP.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Terminator Squad",
+        "ruleId": "ab_nvkv5w7g"
+      },
+      {
+        "id": "unit:terminator squad:fury of the first:standing:fight",
+        "name": "Fury of the First",
+        "text": "Attacks this unit makes against a target within 9\" of it have +1 AP.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Terminator Squad",
+        "ruleId": "ab_nvkv5w7g"
+      }
+    ],
+    "scout squad": [
+      {
+        "id": "unit:scout squad:flexible asset",
+        "name": "Flexible Asset",
+        "text": "An advance/fall-back move for which this unit is selected does not take away its eligibility to start an action.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scout Squad",
+        "ruleId": "ab_pcykwph5"
+      },
+      {
+        "id": "unit:scout squad:flexible asset:shooting",
+        "name": "Flexible Asset",
+        "text": "An advance/fall-back move for which this unit is selected does not take away its eligibility to start an action.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scout Squad",
+        "ruleId": "ab_pcykwph5"
+      }
+    ],
+    "terminator assault squad": [
+      {
+        "id": "unit:terminator assault squad:teleport homer once per battle per unit",
+        "name": "Teleport Homer (Once per battle, per unit)",
+        "text": "Before the battle begins, you may put one Teleport Homer token on the battlefield for this unit. Once it is placed:\n• When the Rapid Ingress stratagem is used on this unit, you may remove that token to make the stratagem -1 CP; the unit must then arrive within 3\" of the token and more than 8\" away from every enemy unit.\n• The token is also removed if an enemy unit finishes a move within 1\" of it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Terminator Assault Squad",
+        "ruleId": "ab_b7hnbpsn",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:terminator assault squad:terminatus assault:standing",
+        "name": "Terminatus Assault",
+        "text": "During a turn in which this unit made a charge move:\n• Its Lightning Claws weapons gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n• Its Thunder Hammer weapons gain [SUSTAINED HITS 1: MONSTER/VEHICLE].",
+        "phase": "fight",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Terminator Assault Squad",
+        "ruleId": "ab_q4wcjzjf"
+      }
+    ],
+    "scout bike squad": [
+      {
+        "id": "unit:scout bike squad:outflank",
+        "name": "Outflank",
+        "text": "Your opponent's deployment zone is a place this unit can be set up in when it makes an ingress move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Scout Bike Squad",
+        "ruleId": "ab_jtk7v9qs"
+      }
+    ],
+    "damned legionnaires": [
+      {
+        "id": "unit:damned legionnaires:vengeful spectres",
+        "name": "Vengeful Spectres",
+        "text": "In your Shooting phase or either player's Fight phase, once this unit has finished its attacks, pick one enemy unit those attacks hit, other than a MONSTER or VEHICLE unit: it makes a battle-shock roll at -1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Damned Legionnaires",
+        "ruleId": "ab_zhpkkykg"
+      },
+      {
+        "id": "unit:damned legionnaires:vengeful spectres:fight",
+        "name": "Vengeful Spectres",
+        "text": "In your Shooting phase or either player's Fight phase, once this unit has finished its attacks, pick one enemy unit those attacks hit, other than a MONSTER or VEHICLE unit: it makes a battle-shock roll at -1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Damned Legionnaires",
+        "ruleId": "ab_zhpkkykg"
+      },
+      {
+        "id": "unit:damned legionnaires:legionnaire banner:standing",
+        "name": "Legionnaire Banner",
+        "text": "At the end of your Movement phase, an objective this unit controls becomes secured.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Damned Legionnaires",
+        "battlegear": "Legionnaire Banner",
+        "ruleId": "ab_jy4vp7zw"
+      }
+    ],
+    "assault squad": [
+      {
+        "id": "unit:assault squad:chainsword doctrines",
+        "name": "Chainsword Doctrines",
+        "text": "Each time this unit is selected to fight, choose one of these for all Astartes chainswords equipped by models in this unit to have until the end of the phase:\n• [SUSTAINED HITS 1]\n• [LETHAL HITS]\n• [LANCE]",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Assault Squad",
+        "ruleId": "ab_c5ryky9n"
+      }
+    ],
+    "assault squad with jump packs": [
+      {
+        "id": "unit:assault squad with jump packs:hammer of wrath",
+        "name": "Hammer of Wrath",
+        "text": "Each time this unit ends a Charge move, one enemy unit within Engagement Range of it is picked and one D6 rolled per model in this unit: every 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Assault Squad with Jump Packs",
+        "ruleId": "ab_jh98wm53"
+      }
+    ],
+    "attack bike squad": [
+      {
+        "id": "unit:attack bike squad:outrider escort",
+        "name": "Outrider Escort",
+        "text": "Once per turn, when a friendly Adeptus Astartes Mounted unit within 6\" of this model is picked as an attack's target during your opponent's Shooting phase, this ability can be used. Should it be, once the attacking enemy unit has finished its attacks, this model may shoot as though your Shooting phase were under way, at that enemy unit alone (so long as that unit is an eligible target).",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Attack Bike Squad",
+        "ruleId": "ab_p7rhmvb7",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "land speeder storm": [
+      {
+        "id": "unit:land speeder storm:storm assault",
+        "name": "Storm Assault",
+        "text": "Disembarking from this model after it makes a Normal move does not stop a unit declaring a charge this turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Land Speeder Storm",
+        "ruleId": "ab_y65gk98p"
+      }
+    ],
+    "relic terminator squad": [
+      {
+        "id": "unit:relic terminator squad:fury of the first:standing",
+        "name": "Fury of the First",
+        "text": "Whenever a model in this unit makes an attack, it can ignore any or all modifiers to its Hit roll and to the Weapon Skill or Ballistic Skill characteristic of that attack. You also add 1 to the Hit roll whenever a model in this unit makes an attack targeting the enemy unit you picked for the Oath of Moment ability this turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Relic Terminator Squad",
+        "ruleId": "ab_7dn3msfb"
+      },
+      {
+        "id": "unit:relic terminator squad:fury of the first:standing:fight",
+        "name": "Fury of the First",
+        "text": "Whenever a model in this unit makes an attack, it can ignore any or all modifiers to its Hit roll and to the Weapon Skill or Ballistic Skill characteristic of that attack. You also add 1 to the Hit roll whenever a model in this unit makes an attack targeting the enemy unit you picked for the Oath of Moment ability this turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Relic Terminator Squad",
+        "ruleId": "ab_7dn3msfb"
+      }
+    ],
+    "scout sniper squad": [
+      {
+        "id": "unit:scout sniper squad:concealed positions:standing",
+        "name": "Concealed Positions",
+        "text": "A ranged attack can target this unit only from an attacking model within 12\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Scout Sniper Squad",
+        "ruleId": "ab_xc3tmk5t"
+      },
+      {
+        "id": "unit:scout sniper squad:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Scout Sniper Squad",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ]
+  },
+  "enhancements": {
+    "beacon angelis": [
+      {
+        "id": "enhancement:beacon angelis:standing",
+        "name": "Beacon Angelis",
+        "text": "ADEPTUS ASTARTES model only. Provided this unit is a KILL TEAM unit, it has Deep Strike. Whenever you use the Rapid Ingress stratagem to target this unit, that use is -1 CP.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Beacon Angelis",
+        "ruleId": "en_xnz6bhbs"
+      }
+    ],
+    "the tome of ectoclades": [
+      {
+        "id": "enhancement:the tome of ectoclades",
+        "name": "The Tome of Ectoclades",
+        "text": "WATCH MASTER/CAPTAIN model only. (Once per battle, per army) In your Command phase, this ability can make the tactical, assault and devastator doctrines all active for this unit until your next Command phase begins.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "The Tome of Ectoclades",
+        "ruleId": "en_b46qn5gt",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "indefatigable fortitude": [
+      {
+        "id": "enhancement:indefatigable fortitude:defence",
+        "name": "Indefatigable Fortitude",
+        "text": "GRAVIS model only. Where an attack’s S exceeds this unit’s T, that attack takes -1 to wound rolls.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Indefatigable Fortitude",
+        "ruleId": "en_n6yhj8st"
+      },
+      {
+        "id": "enhancement:indefatigable fortitude:defence:fight",
+        "name": "Indefatigable Fortitude",
+        "text": "GRAVIS model only. Where an attack’s S exceeds this unit’s T, that attack takes -1 to wound rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Indefatigable Fortitude",
+        "ruleId": "en_n6yhj8st"
+      }
+    ],
+    "narthecis gauntlet": [
+      {
+        "id": "enhancement:narthecis gauntlet",
+        "name": "Narthecis Gauntlet",
+        "text": "APOTHECARY BIOLOGIS model only. During your Command phase, the bearer’s unit heals D3+1 wounds.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Narthecis Gauntlet",
+        "ruleId": "en_w5cvmvyw"
+      }
+    ],
+    "laurels of triumph": [
+      {
+        "id": "enhancement:laurels of triumph:standing",
+        "name": "Laurels of Triumph",
+        "text": "ADEPTUS ASTARTES model only. This model's melee attacks get +1 S and AP, rising to +2 S and AP while this unit has the assault doctrine active.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Laurels of Triumph",
+        "ruleId": "en_gpv9k3yk"
+      }
+    ],
+    "standard of the emperor ascendant": [
+      {
+        "id": "enhancement:standard of the emperor ascendant",
+        "name": "Standard of the Emperor Ascendant",
+        "text": "ANCIENT model only. The bearer gains:\n• +1 OC and Ld.\n• Feel No Pain 5+.\n• Ancient Exhortation (Once per battle, per army): on selecting this unit to fight you may use this ability, giving its melee attacks +1 A for the rest of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Standard of the Emperor Ascendant",
+        "ruleId": "en_xwpctmmd",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "furious assault": [
+      {
+        "id": "upgrade:furious assault:standing",
+        "name": "Furious Assault",
+        "text": "ADEPTUS ASTARTES INFANTRY unit only. Melee attacks by the bearer’s unit gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Furious Assault",
+        "ruleId": "up_d7s83jds"
+      }
+    ],
+    "laurels of vigilance": [
+      {
+        "id": "enhancement:laurels of vigilance:standing",
+        "name": "Laurels of Vigilance",
+        "text": "ADEPTUS ASTARTES model only.\n(Once per battle round, per army) Using the Fire Overwatch/Heroic Intervention stratagem on a friendly ADEPTUS ASTARTES BATTLELINE unit within 12\" of the bearer costs -1 CP.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Laurels of Vigilance",
+        "ruleId": "en_gkpb8jj3",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:laurels of vigilance:standing:charge",
+        "name": "Laurels of Vigilance",
+        "text": "ADEPTUS ASTARTES model only.\n(Once per battle round, per army) Using the Fire Overwatch/Heroic Intervention stratagem on a friendly ADEPTUS ASTARTES BATTLELINE unit within 12\" of the bearer costs -1 CP.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Laurels of Vigilance",
+        "ruleId": "en_gkpb8jj3",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "master forged firearms": [
+      {
+        "id": "enhancement:master forged firearms:standing",
+        "name": "Master-forged Firearms",
+        "text": "ADEPTUS ASTARTES INFANTRY/MOUNTED model only. Every ranged attack this model makes gets +1 A, S, AP and D, as long as it is not a [PSYCHIC] attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Master-forged Firearms",
+        "ruleId": "en_mp3phyqn"
+      }
+    ],
+    "honour of vigilance": [
+      {
+        "id": "enhancement:honour of vigilance",
+        "name": "Honour of Vigilance",
+        "text": "ADEPTUS ASTARTES model only.\n• Ranged attacks by the bearer’s unit gain [LETHAL HITS].\n• While the devastator doctrine is active for it, that unit may re-roll advance rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Honour of Vigilance",
+        "ruleId": "en_cvgq8cfw"
+      }
+    ],
+    "champion of the first company": [
+      {
+        "id": "enhancement:champion of the first company:standing",
+        "name": "Champion of the First Company",
+        "text": "ADEPTUS ASTARTES TERMINATOR model only. Melee attacks by the bearer’s unit gain [LETHAL HITS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Champion of the First Company",
+        "ruleId": "en_4nhjys8s"
+      }
+    ],
+    "corporeum reliquary": [
+      {
+        "id": "enhancement:corporeum reliquary:standing",
+        "name": "Corporeum Reliquary",
+        "text": "ADEPTUS ASTARTES TERMINATOR model only. During your first Movement phase, an ingress move is open to this unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Corporeum Reliquary",
+        "ruleId": "en_326p3wv7"
+      }
+    ],
+    "martial paragon": [
+      {
+        "id": "enhancement:martial paragon:standing",
+        "name": "Martial Paragon",
+        "text": "TACTICUS model only. Attacks by the bearer’s unit may:\n• Re-roll one hit roll.\n• Re-roll one wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Martial Paragon",
+        "ruleId": "en_n74dccb7"
+      },
+      {
+        "id": "enhancement:martial paragon:standing:fight",
+        "name": "Martial Paragon",
+        "text": "TACTICUS model only. Attacks by the bearer’s unit may:\n• Re-roll one hit roll.\n• Re-roll one wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Martial Paragon",
+        "ruleId": "en_n74dccb7"
+      }
+    ],
+    "cyber familiar": [
+      {
+        "id": "enhancement:cyber familiar",
+        "name": "Cyber-familiar",
+        "text": "TACTICUS model only. Once both players have finished deploying, you may redeploy as many as three friendly ADEPTUS ASTARTES INFANTRY units, and may place them into strategic reserves as you do, no matter how many units strategic reserves already holds.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Cyber-familiar",
+        "ruleId": "en_8hxqx552"
+      }
+    ],
+    "tempered in battle aura": [
+      {
+        "id": "enhancement:tempered in battle aura:standing",
+        "name": "Tempered in Battle (Aura)",
+        "text": "TACTICUS model only. Friendly ADEPTUS ASTARTES units standing within 6\" of the bearer may re-roll leadership rolls.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Tempered in Battle (Aura)",
+        "ruleId": "en_v86njmcw"
+      }
+    ],
+    "execute and redeploy": [
+      {
+        "id": "enhancement:execute and redeploy",
+        "name": "Execute and Redeploy",
+        "text": "PHOBOS model only. Once the bearer’s unit has shot in your Shooting phase, if it is unengaged it may make a normal move of up to 6\"; having done so it cannot declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Execute and Redeploy",
+        "ruleId": "en_ckv7vkfr"
+      }
+    ],
+    "venator omni auspex": [
+      {
+        "id": "enhancement:venator omni auspex:standing",
+        "name": "Venator Omni-auspex",
+        "text": "PHOBOS model only. Against a hidden target, the bearer’s unit may:\n• Re-roll wound rolls of 1.\n• Or, with the assault doctrine active for it, re-roll wound rolls of 1-2.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Venator Omni-auspex",
+        "ruleId": "en_c7kjb4rh"
+      },
+      {
+        "id": "enhancement:venator omni auspex:standing:fight",
+        "name": "Venator Omni-auspex",
+        "text": "PHOBOS model only. Against a hidden target, the bearer’s unit may:\n• Re-roll wound rolls of 1.\n• Or, with the assault doctrine active for it, re-roll wound rolls of 1-2.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Venator Omni-auspex",
+        "ruleId": "en_c7kjb4rh"
+      }
+    ],
+    "supercharged engines": [
+      {
+        "id": "upgrade:supercharged engines:standing",
+        "name": "Supercharged Engines",
+        "text": "ADEPTUS ASTARTES MOUNTED unit only. The bearer’s unit may re-roll advance rolls.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Supercharged Engines",
+        "ruleId": "up_mqffch3f"
+      }
+    ],
+    "auspex triangulation shrines": [
+      {
+        "id": "upgrade:auspex triangulation shrines",
+        "name": "Auspex Triangulation Shrines",
+        "text": "ADEPTUS ASTARTES SPEEDER unit only. At the start of your Shooting phase, pick one visible enemy unit within 12\" of this unit; it is spotted:\n• A spotted unit has +3\" detection range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "upgrade": "Auspex Triangulation Shrines",
+        "ruleId": "up_33kxks6k"
+      }
+    ],
+    "artificer sarcophagus": [
+      {
+        "id": "upgrade:artificer sarcophagus:defence",
+        "name": "Artificer Sarcophagus",
+        "text": "DREADNOUGHT unit only. Any attack aimed at the bearer’s unit has -1 D.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "upgrade": "Artificer Sarcophagus",
+        "ruleId": "up_5pf6wwr6"
+      },
+      {
+        "id": "upgrade:artificer sarcophagus:defence:fight",
+        "name": "Artificer Sarcophagus",
+        "text": "DREADNOUGHT unit only. Any attack aimed at the bearer’s unit has -1 D.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Artificer Sarcophagus",
+        "ruleId": "up_5pf6wwr6"
+      }
+    ],
+    "venerable champion aura": [
+      {
+        "id": "upgrade:venerable champion aura:standing",
+        "name": "Venerable Champion (Aura)",
+        "text": "DREADNOUGHT unit only. A friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit standing within 6\" of the bearer’s unit may re-roll hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Venerable Champion (Aura)",
+        "ruleId": "up_4c6n6xq3"
+      },
+      {
+        "id": "upgrade:venerable champion aura:standing:fight",
+        "name": "Venerable Champion (Aura)",
+        "text": "DREADNOUGHT unit only. A friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit standing within 6\" of the bearer’s unit may re-roll hit rolls of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Venerable Champion (Aura)",
+        "ruleId": "up_4c6n6xq3"
+      }
+    ],
+    "linebreaker onslaught": [
+      {
+        "id": "enhancement:linebreaker onslaught",
+        "name": "Linebreaker Onslaught",
+        "text": "ADEPTUS ASTARTES INFANTRY model only. Having disembarked this turn, the bearer’s unit:\n• May re-roll charge rolls.\n• Cannot be targeted by enemy units with snap shooting attacks.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Linebreaker Onslaught",
+        "ruleId": "en_mpmcn6cq"
+      }
+    ],
+    "damocles class uplink": [
+      {
+        "id": "enhancement:damocles class uplink",
+        "name": "Damocles-class Uplink",
+        "text": "CAPTAIN model only. During your Movement phase, while the bearer sits inside a TRANSPORT unit, choose one friendly ADEPTUS ASTARTES INFANTRY unit no more than 6\" from that TRANSPORT unit, plus one combat doctrine; that doctrine turns active for the chosen INFANTRY unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Damocles-class Uplink",
+        "ruleId": "en_5zhmpwm3"
+      }
+    ],
+    "redoubtable machine spirit": [
+      {
+        "id": "upgrade:redoubtable machine spirit",
+        "name": "Redoubtable Machine Spirit",
+        "text": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). The bearer’s unit:\n• Has 5+ InSv.\n• Heals 1 wound at the end of your Command phase.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "upgrade": "Redoubtable Machine Spirit",
+        "ruleId": "up_w3d4jd2c"
+      }
+    ],
+    "gunnery honours": [
+      {
+        "id": "upgrade:gunnery honours:standing",
+        "name": "Gunnery Honours",
+        "text": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). Ranged attacks by the bearer’s unit gain [HEAVY].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Gunnery Honours",
+        "ruleId": "up_d5bhkbkq"
+      }
+    ]
+  }
+}

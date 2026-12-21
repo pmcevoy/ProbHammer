@@ -1,8 +1,8 @@
 {
   "id": "death-guard",
   "name": "Death Guard",
-  "version": "1.6",
-  "generatedAt": "2026-11-19T01:54:11.275Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:37.899Z",
   "armyRules": [
     {
       "name": "Nurgle's Gift (Aura)",
@@ -19,6 +19,10 @@
     {
       "name": "Pact of Decay",
       "description": "When mustering your army, PLAGUE LEGIONS can't be chosen as your Army Faction unless a rule specifically allows it."
+    },
+    {
+      "name": "Strategic Commander",
+      "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
     }
   ],
   "detachments": [
@@ -89,7 +93,7 @@
       "enhancements": [
         {
           "name": "Cornucophagus",
-          "points": 35,
+          "points": 20,
           "text": "When you declare battle formations, pick a Plague. For the rest of the battle, an enemy unit within the equipped model's Contagion Range suffers that Plague's effect on top of any others.",
           "restrictedTo": [
             "lord of poxes"
@@ -134,7 +138,7 @@
         {
           "name": "Fresh Vectors",
           "cost": 1,
-          "turn": "your",
+          "turn": "either",
           "when": "Your Shooting phase or either player's Fight phase, as a friendly CONTAGION ENGINE unit is chosen to attack.",
           "effect": "Wound rolls of 1 for your unit's attacks can be re-rolled.",
           "target": "That CONTAGION ENGINE unit.",
@@ -476,7 +480,7 @@
       "enhancements": [
         {
           "name": "Host of the Hybridised Pox",
-          "points": 40,
+          "points": 25,
           "text": "(Once per battle, per army) In your Command phase, you may use this ability: pick one Plague listed in Nurgle's Gift; for the rest of the battle, enemy units within Contagion Range of this unit suffer that Plague's effect on top of your army's chosen Plague.",
           "restrictedTo": [
             "death guard infantry"
@@ -484,7 +488,7 @@
         },
         {
           "name": "Rejuvenating Swarm",
-          "points": 20,
+          "points": 30,
           "text": "Attacks targeting this unit suffer -1 to their Wound rolls if their Strength exceeds this unit's Toughness.",
           "restrictedTo": [
             "death guard infantry -terminator"
@@ -552,7 +556,7 @@
           "cost": 1,
           "turn": "opponent",
           "when": "Your opponent's Shooting phase, as soon as an enemy unit has chosen what it will target.",
-          "effect": "Until the phase ends, whenever an attack would be allocated to a model in your DEATH GUARD unit while your POXWALKERS unit is visible to the attacking model and an eligible target, skip the saving throw: instead, as many POXWALKERS from that unit as the attack's Damage characteristic are destroyed.",
+          "effect": "Whenever an enemy unit makes attacks against your DEATH GUARD unit while the attacking unit can see your POXWALKERS unit, your opponent goes through the successful wounds one at a time once the Wound Rolls step ends: they pick a wound, that attack's sequence stops there, and as many models in your POXWALKERS unit as the attack's D are destroyed. They carry on until no wounds are left or your POXWALKERS unit is destroyed, whichever comes first; after it is destroyed, any remaining attacks carry on with their sequence as normal.",
           "target": "One DEATH GUARD unit from your army that the attacking unit has targeted with at least one attack, plus one friendly POXWALKERS unit within 3\" of your unit, provided it is visible to the attacking unit and to your unit.",
           "category": "Strategic Ploy"
         }
@@ -1523,7 +1527,7 @@
         },
         {
           "models": 10,
-          "points": 370
+          "points": 390
         }
       ],
       "attachTo": []
@@ -3551,6 +3555,12 @@
         "optionMigrations": [
           {
             "from": [
+              "Armoured tracks"
+            ],
+            "to": []
+          },
+          {
+            "from": [
               "Combi-bolter#0"
             ],
             "to": [
@@ -3586,7 +3596,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": []
@@ -4034,10 +4044,6 @@
           "description": "This model has a 4+ invulnerable save."
         },
         {
-          "name": "Fevered Strategist",
-          "description": "Once per battle round, when a friendly Death Guard unit within 12\" of one of your models with this ability is targeted with a Stratagem, that model can use this ability to reduce the CP cost of that Stratagem by 1CP."
-        },
-        {
           "name": "Miasma of Pestilence (Aura)",
           "description": "While a friendly Death Guard unit is within 6\" of this model, models in that unit have the Benefit of Cover against any ranged attack that targets it."
         },
@@ -4048,6 +4054,14 @@
         {
           "name": "Deadly Demise D3",
           "description": "Roll one D6 if this model is destroyed, before it leaves play: a 6 deals D3 mortal wounds to every unit within 6\"."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
+        },
+        {
+          "name": "Tactical Leader",
+          "description": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less."
         }
       ],
       "composition": {
@@ -4106,7 +4120,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 185
+          "points": 170
         }
       ],
       "attachTo": []
@@ -4203,6 +4217,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -9155,7 +9173,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 265
+          "points": 255
         }
       ],
       "attachTo": []
@@ -12332,7 +12350,7 @@
         },
         {
           "name": "Unholy Resilience",
-          "description": "Destroyed for the first time in a battle round, a model with this ability gets one D6 rolled for it at the end of the phase: on a 2+, that model returns to the battlefield with 3 wounds remaining, set up as near as it can be to the spot where it was destroyed, outside Engagement Range of every enemy unit. No model can come back this way more than once per battle."
+          "description": "Each unit can do this once per battle. When a phase ends in which one of your models with this ability was destroyed, roll one D6: on a 2+, that model comes back with 3 wounds left, unengaged, as close as it can be placed to the spot where it fell."
         },
         {
           "name": "Leader",
@@ -12345,6 +12363,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -12487,6 +12509,10 @@
         {
           "name": "Nurgle's Gift (Aura)",
           "description": "With DEATH GUARD as your Army Faction, an enemy unit is Afflicted while it is within Contagion Range of any Death Guard unit from your army (one or more of them).\nCONTAGION RANGE\nContagion Range is 3\" in the 1st battle round, 6\" in the 2nd, and 9\" from the 3rd battle round onwards; modifiers cannot take it above 12\".\nAFFLICTED\nIn the Declare Battle Formations step, pick one of the Plagues below for the whole battle. Models in an Afflicted enemy unit have 1 less Toughness, and the unit is subject to the Plague you picked.\nSkullsquirm Blight\nEnemy units have the Benefit of Cover against the ranged attacks of models in this unit, and the melee attacks of models in this unit subtract 1 from their Hit rolls.\nRattlejoint Ague\nThe Save characteristic of models in this unit is worsened by 1.\nScabrous Soulrot\nModels in this unit have their Move, Leadership and Objective Control characteristics worsened by 1 (this cannot take a model's Objective Control characteristic below 1)."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -12635,6 +12661,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -12868,7 +12898,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 60
+          "points": 75
         }
       ],
       "attachTo": [
@@ -13586,6 +13616,10 @@
         {
           "name": "Inflamed Reprisal",
           "description": "In your opponent's Shooting phase, this model can use this ability as soon as a friendly Death Guard unit 6\" or less from it is chosen as the target of an attack. After the attacking unit has made all its attacks, the targeted Death Guard unit may shoot back as if it were your Shooting phase; it can target only the attacking unit, which must be an eligible target, and its Ballistic Skill is 1 worse for those attacks."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -13663,7 +13697,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 375
+          "points": 390
         }
       ],
       "attachTo": []
@@ -13949,7 +13983,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 95
+          "points": 105
         },
         {
           "models": 2,
@@ -14204,7 +14238,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 45
+          "points": 40
         },
         {
           "models": 6,
@@ -14437,11 +14471,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 110
+          "points": 100
         },
         {
           "models": 6,
-          "points": 220
+          "points": 200
         }
       ],
       "attachTo": []
@@ -15148,7 +15182,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 90
+          "points": 100
         },
         {
           "models": 7,
@@ -15156,7 +15190,7 @@
         },
         {
           "models": 10,
-          "points": 175
+          "points": 190
         }
       ],
       "attachTo": []
@@ -15424,7 +15458,7 @@
       "pricing": [
         {
           "models": 10,
-          "points": 115
+          "points": 105
         }
       ],
       "attachTo": []
@@ -15787,7 +15821,7 @@
         },
         {
           "models": 20,
-          "points": 130
+          "points": 140
         }
       ],
       "attachTo": []
@@ -16870,6 +16904,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -17050,7 +17090,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 280
+          "points": 270
         }
       ],
       "attachTo": []
@@ -20033,6 +20073,10 @@
         {
           "name": "Deep Strike",
           "description": "You may hold this unit in Reserves rather than deploying it on the battlefield; when it arrives, it is set up wherever you like, provided every enemy model is more than 8\" away horizontally."
+        },
+        {
+          "name": "Strategic Commander",
+          "description": "At the start of the battle round, you gain 1CP if your WARLORD has this ability."
         }
       ],
       "composition": {
@@ -20078,7 +20122,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 90
+          "points": 105
         }
       ],
       "attachTo": [

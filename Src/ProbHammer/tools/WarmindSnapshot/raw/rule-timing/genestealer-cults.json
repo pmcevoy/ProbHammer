@@ -1,0 +1,1308 @@
+{
+  "armyRules": [
+    {
+      "id": "army:cult ambush",
+      "name": "Cult Ambush",
+      "text": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.",
+      "phase": "shooting",
+      "turn": "either",
+      "source": "army",
+      "prompt": "choice",
+      "ruleId": "ar_4s2jjkjc"
+    },
+    {
+      "id": "army:cult ambush:fight",
+      "name": "Cult Ambush",
+      "text": "If GENESTEALER CULTS is your Army Faction, your army starts the battle with Resurgence points set by the battle size:\n• Incursion: 6 Resurgence points\n• Strike Force: 10 Resurgence points\n• Onslaught: 14 Resurgence points\nEach time one of your units is destroyed and all of its models (excluding CHARACTER models) have this ability, you can spend Resurgence points on it, as many as its Starting Strength calls for (attached CHARACTER models do not count). If you do:\n• Your army gains a fresh copy of the destroyed unit, leaving out its CHARACTER models: it waits in Cult Ambush at its Starting Strength, has lost no wounds, and none of its models' [ONE SHOT] weapons have been fired.\n• You also place one Cult Ambush marker wherever you like on the battlefield, keeping it over 8\" (measured horizontally) from every enemy unit. With no such spot, no marker is placed.",
+      "phase": "fight",
+      "turn": "either",
+      "source": "army",
+      "prompt": "choice",
+      "ruleId": "ar_4s2jjkjc"
+    }
+  ],
+  "detachments": {
+    "Brood Brothers Auxilia": [
+      {
+        "id": "detachment:integrated tactics",
+        "name": "Integrated Tactics",
+        "text": "When an Astra Militarum unit of yours (see Brood Brothers, below) is chosen to shoot, you may pick one enemy unit that it can see within 18\". If you do, for the rest of the phase the models in that Astra Militarum unit may target only that enemy unit (provided it remains an eligible target). That enemy unit is now caught in overlapping fire, and every ranged attack a Genestealer Cults model from your army makes against it adds 1 to the Hit roll.\n\nBROOD BROTHERS\nAstra Militarum units may be included in your army despite lacking the Genestealer Cults Faction keyword. The battle size caps their combined points cost:\n• Incursion: 500 pts at most\n• Strike Force: 1000 pts at most\n• Onslaught: 1500 pts at most\nYour Warlord must be a Genestealer Cults model, and any Astra Militarum model from your army with the Voice of Command ability loses it. This rule cannot bring in units with any of these keywords: Ministorum Priest; Tech-Priest Enginseer; Ratling; Ogryn; Militarum Tempestus; Epic Hero; Commissar; Aircraft.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "armies": [
+            "Astra Militarum",
+            "Genestealer Cults"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_sc9jkbrg"
+      }
+    ],
+    "Final Day": [
+      {
+        "id": "detachment:psionic parasitism",
+        "name": "Psionic Parasitism",
+        "text": "At the end of your Movement phase, for each of your Tyranids Synapse units, you may pick one friendly Genestealer Cults unit (Purestrain Genestealers and Patriarchs excluded) and one friendly Tyranids unit, each visible to and within 9\" of that Synapse unit. The Genestealer Cults unit suffers D3+1 mortal wounds; one model in the chosen Tyranids unit regains up to that many lost wounds, and that Tyranids unit's attacks add 1 to their Hit rolls until the start of your next Movement phase. Your Tyranids units also have the following ability: Catalyst (Aura): attacks by friendly Genestealer Cults units against enemy units within 6\" of this unit add 1 to their Hit rolls.\n\nTHE STAR CHILDREN'S BLESSINGS\nYour army can include Tyranids Vanguard Invader units (Aircraft, Broodlords and Genestealers excluded). The battle size caps their combined points cost:\n• Incursion: 500 pts at most\n• Strike Force: 1000 pts at most\n• Onslaught: 1500 pts at most\nA Tyranids model from your army cannot be your Warlord.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "end",
+        "appliesTo": {
+          "armies": [
+            "Genestealer Cults",
+            "Tyranids"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_46q9kg52"
+      }
+    ],
+    "Outlander Claw": [
+      {
+        "id": "detachment:rapid takeover",
+        "name": "Rapid Takeover",
+        "text": "A friendly Genestealer Cults Mounted or Genestealer Cults Vehicle model that is not Battle-shocked adds 1 to its Objective Control characteristic. Also, at the end of your Command phase, an objective marker you control that one or more Atalan Jackals units from your army are within range of stays yours until a phase ends with your opponent holding a higher Level of Control over it than you do.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "end",
+        "appliesTo": {
+          "keywords": [
+            "Mounted",
+            "Vehicle"
+          ]
+        },
+        "prompt": "reminder",
+        "ruleId": "dr_qcb46hjm"
+      }
+    ],
+    "Purestrain Broodswarm": [
+      {
+        "id": "detachment:enemy within",
+        "name": "Enemy Within",
+        "text": "At the end of your opponent's Fight phase, friendly units with the PURESTRAIN GENESTEALER keyword that are unengaged may be placed into strategic reserves.",
+        "phase": "fight",
+        "turn": "opponent",
+        "source": "detachment",
+        "timing": "end",
+        "prompt": "choice",
+        "ruleId": "dr_77bsxdwj"
+      }
+    ],
+    "Xenocult Masses": [
+      {
+        "id": "detachment:hordes of the faithful",
+        "name": "Hordes Of The Faithful",
+        "text": "In your Command phase, 3 wounds are healed on a friendly NEOPHYTE HYBRIDS unit that is within a terrain area. The HOSTS tag is on this detachment, which therefore cannot be paired with another HOSTS detachment.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "units": [
+            "Neophyte Hybrids"
+          ]
+        },
+        "ruleId": "dr_x7pyknff"
+      }
+    ]
+  },
+  "units": {
+    "aberrants": [
+      {
+        "id": "unit:aberrants:hulking bodyguards:defence",
+        "name": "Hulking Bodyguards",
+        "text": "While a CHARACTER leads this unit, each time it is targeted by an attack with a Strength greater than this unit's Toughness, subtract 1 from that attack's Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Aberrants",
+        "ruleId": "ab_8fgwknwv"
+      },
+      {
+        "id": "unit:aberrants:hulking bodyguards:defence:fight",
+        "name": "Hulking Bodyguards",
+        "text": "While a CHARACTER leads this unit, each time it is targeted by an attack with a Strength greater than this unit's Toughness, subtract 1 from that attack's Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Aberrants",
+        "ruleId": "ab_8fgwknwv"
+      }
+    ],
+    "abominant": [
+      {
+        "id": "unit:abominant:the chosen one:standing",
+        "name": "The Chosen One",
+        "text": "While this model leads a unit, whenever a melee attack destroys a model in that unit that is yet to fight this phase, roll one D6: a 4+ keeps it in play long enough to fight once the attacking model's unit is done attacking, after which it is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Abominant",
+        "ruleId": "ab_yqp69hz3"
+      },
+      {
+        "id": "unit:abominant:regenerating gene mass:standing",
+        "name": "Regenerating Gene-mass",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Abominant",
+        "ruleId": "ab_q7bjz89j"
+      },
+      {
+        "id": "unit:abominant:regenerating gene mass:standing:fight",
+        "name": "Regenerating Gene-mass",
+        "text": "When this model is destroyed for the first time, roll one D6 at the end of the phase: on a 2+, it returns to the battlefield, set back up with its full wounds as near as it can be to the spot where it was destroyed and outside Engagement Range of every enemy unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Abominant",
+        "ruleId": "ab_q7bjz89j"
+      }
+    ],
+    "achilles ridgerunners": [
+      {
+        "id": "unit:achilles ridgerunners:crossfire",
+        "name": "Crossfire",
+        "text": "Once this unit has shot in your Shooting phase, pick one enemy unit that any of this model's ranged weapons targeted. Until the turn ends, attacks made by friendly GENESTEALER CULTS units against the picked unit improve their Armour Penetration by 1. Each enemy unit can be picked for this ability only once per turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Achilles Ridgerunners",
+        "ruleId": "ab_7tvwpqr3"
+      },
+      {
+        "id": "unit:achilles ridgerunners:flare launcher:standing",
+        "name": "Flare Launcher",
+        "text": "The equipped model's unit has the SMOKE keyword, and the Smokescreen Stratagem costs 0CP when you use it on that unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Achilles Ridgerunners",
+        "battlegear": "Flare Launcher",
+        "ruleId": "ab_g539j49x"
+      },
+      {
+        "id": "unit:achilles ridgerunners:spotter",
+        "name": "Spotter",
+        "text": "The equipped model's ranged weapons have Ballistic Skill 3+. Each time this unit is picked to shoot in your Shooting phase, it can light up one enemy unit up to 24\" away, whose detection range grows by 6\" until this unit has finished shooting.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Achilles Ridgerunners",
+        "battlegear": "Spotter",
+        "ruleId": "ab_bpthygph"
+      },
+      {
+        "id": "unit:achilles ridgerunners:survey augur",
+        "name": "Survey Augur",
+        "text": "Once this unit has shot in your Shooting phase, pick one enemy unit that any of the equipped model's ranged weapons targeted: until the end of the phase, attacks made by friendly GENESTEALER CULTS models against that unit have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Achilles Ridgerunners",
+        "battlegear": "Survey Augur",
+        "ruleId": "ab_j3rxs7c6"
+      }
+    ],
+    "acolyte hybrids with hand flamers": [
+      {
+        "id": "unit:acolyte hybrids with hand flamers:industrialised destruction:standing",
+        "name": "Industrialised Destruction",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Acolyte Hybrids with Hand Flamers",
+        "ruleId": "ab_ks57ktfc"
+      },
+      {
+        "id": "unit:acolyte hybrids with hand flamers:industrialised destruction:standing:fight",
+        "name": "Industrialised Destruction",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Acolyte Hybrids with Hand Flamers",
+        "ruleId": "ab_ks57ktfc"
+      },
+      {
+        "id": "unit:acolyte hybrids with hand flamers:cult icon",
+        "name": "Cult Icon",
+        "text": "In your Command phase, up to D3 destroyed models can be returned to the equipped model's unit, or up to 3 instead while that unit is within range of an objective marker you control. Destroyed Character models in Attached units cannot come back this way, and a returned model's [ONE SHOT] weapons that were shot before it was destroyed still count as having been shot.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Acolyte Hybrids with Hand Flamers",
+        "battlegear": "cult icon",
+        "ruleId": "ab_vj4pwf57"
+      }
+    ],
+    "atalan jackals": [
+      {
+        "id": "unit:atalan jackals:outrider gangs",
+        "name": "Outrider Gangs",
+        "text": "Whenever this unit returns to the battlefield through the Cult Ambush ability, the normal rules apply and, on top of them, every model must be set up wholly within 9\" of a battlefield edge, with at least one of them touching one of your markers for Cult Ambush, which then comes off the battlefield; if there is no way to do this, the unit cannot come back.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Atalan Jackals",
+        "ruleId": "ab_ydrzcjwz"
+      },
+      {
+        "id": "unit:atalan jackals:demolition run",
+        "name": "Demolition Run",
+        "text": "Once per battle round, in your Movement phase, when this unit finishes a Normal, Advance or Fall Back move, you can pick one enemy unit that is visible to this unit and within 6\" of it, then roll one D6 per ATALAN JACKALS model in this unit: every 4+ costs that enemy unit 1 mortal wound (6 at most).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Atalan Jackals",
+        "ruleId": "ab_6gsshfhq",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:atalan jackals:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Atalan Jackals",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "benefictus": [
+      {
+        "id": "unit:benefictus:bio horror disruption psychic:standing",
+        "name": "Bio-horror Disruption (Psychic)",
+        "text": "While this model leads a unit, that unit's ranged weapons gain the [LETHAL HITS] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Benefictus",
+        "ruleId": "ab_jn7dww8f"
+      },
+      {
+        "id": "unit:benefictus:psionic shield psychic",
+        "name": "Psionic Shield (Psychic)",
+        "text": "Once per battle, as any phase starts, this model can call on this ability. If it does, this model has a 4+ invulnerable save until the end of the phase.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Benefictus",
+        "ruleId": "ab_wnm8drpq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:benefictus:psionic shield psychic:movement",
+        "name": "Psionic Shield (Psychic)",
+        "text": "Once per battle, as any phase starts, this model can call on this ability. If it does, this model has a 4+ invulnerable save until the end of the phase.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Benefictus",
+        "ruleId": "ab_wnm8drpq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:benefictus:psionic shield psychic:shooting",
+        "name": "Psionic Shield (Psychic)",
+        "text": "Once per battle, as any phase starts, this model can call on this ability. If it does, this model has a 4+ invulnerable save until the end of the phase.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Benefictus",
+        "ruleId": "ab_wnm8drpq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:benefictus:psionic shield psychic:charge",
+        "name": "Psionic Shield (Psychic)",
+        "text": "Once per battle, as any phase starts, this model can call on this ability. If it does, this model has a 4+ invulnerable save until the end of the phase.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Benefictus",
+        "ruleId": "ab_wnm8drpq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:benefictus:psionic shield psychic:fight",
+        "name": "Psionic Shield (Psychic)",
+        "text": "Once per battle, as any phase starts, this model can call on this ability. If it does, this model has a 4+ invulnerable save until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Benefictus",
+        "ruleId": "ab_wnm8drpq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "biophagus": [
+      {
+        "id": "unit:biophagus:twisted science:standing",
+        "name": "Twisted Science",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Biophagus",
+        "ruleId": "ab_3v35kgds"
+      },
+      {
+        "id": "unit:biophagus:biological warfare",
+        "name": "Biological Warfare",
+        "text": "Once per battle, this model can use this ability when its unit is picked to fight; until the end of the phase, improve by 3 the Attacks and Damage characteristics of its injector goad.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Biophagus",
+        "ruleId": "ab_c9n4cgqq",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:biophagus:alchemicus familiar:standing",
+        "name": "Alchemicus Familiar",
+        "text": "Once per battle, as the equipped model's unit is selected to fight, the equipped model can set its alchemicus familiar loose: until the end of the phase, you add 1 to the Wound roll whenever a model in the equipped model's unit makes an attack targeting an INFANTRY unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Biophagus",
+        "ruleId": "ab_ddg6jtfw",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:biophagus:alchemicus familiar:standing:fight",
+        "name": "Alchemicus Familiar",
+        "text": "Once per battle, as the equipped model's unit is selected to fight, the equipped model can set its alchemicus familiar loose: until the end of the phase, you add 1 to the Wound roll whenever a model in the equipped model's unit makes an attack targeting an INFANTRY unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Biophagus",
+        "ruleId": "ab_ddg6jtfw",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "clamavus": [
+      {
+        "id": "unit:clamavus:voice of new truths",
+        "name": "Voice of New Truths",
+        "text": "In your Command phase, this ability can be used by one model from your army that has it; if it does, pick one enemy unit within 18\" of that model: it must take a Battle-shock test.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Clamavus",
+        "ruleId": "ab_xxsydsx6"
+      },
+      {
+        "id": "unit:clamavus:scrambler array",
+        "name": "Scrambler Array",
+        "text": "Enemy Reinforcements arriving on the battlefield must be set up more than 12\" away from this model.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Clamavus",
+        "ruleId": "ab_jdkbssvg"
+      }
+    ],
+    "goliath rockgrinder": [
+      {
+        "id": "unit:goliath rockgrinder:grinding line breaker:standing",
+        "name": "Grinding Line-breaker",
+        "text": "(Once per phase, per unit) The Crushing Impact Stratagem can be used on this unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Goliath Rockgrinder",
+        "ruleId": "ab_9cdrx9v9"
+      }
+    ],
+    "goliath truck": [
+      {
+        "id": "unit:goliath truck:fire support",
+        "name": "Fire Support",
+        "text": "Once this model has shot in your Shooting phase, choose one enemy unit it hit at least once that phase. For the rest of the phase, whenever a friendly unit that disembarked from this TRANSPORT during this turn makes an attack targeting that unit, it can re-roll the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Goliath Truck",
+        "ruleId": "ab_vvmdsxc9"
+      }
+    ],
+    "hybrid metamorphs": [
+      {
+        "id": "unit:hybrid metamorphs:brood surge",
+        "name": "Brood Surge",
+        "text": "In your opponent's Shooting phase, when an enemy unit's attacks have destroyed a model in this unit, it may make a D6\" Surge move.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hybrid Metamorphs",
+        "ruleId": "ab_vd8vbsc8"
+      },
+      {
+        "id": "unit:hybrid metamorphs:cult icon",
+        "name": "Cult Icon",
+        "text": "In your Command phase, up to D3 destroyed models can be returned to the equipped model's unit, or up to 3 instead while that unit is within range of an objective marker you control. Destroyed Character models in Attached units cannot come back this way, and a returned model's [ONE SHOT] weapons that were shot before it was destroyed still count as having been shot.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hybrid Metamorphs",
+        "battlegear": "cult icon",
+        "ruleId": "ab_vj4pwf57"
+      }
+    ],
+    "jackal alphus": [
+      {
+        "id": "unit:jackal alphus:priority target",
+        "name": "Priority Target",
+        "text": "Once this model's unit has shot in your Shooting phase, choose one enemy unit that its cult sniper rifle attacks hit at least once. Until that phase ends, attacks made by friendly Genestealer Cults units can re-roll every Hit roll of 1 against that unit.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Jackal Alphus",
+        "ruleId": "ab_gnh3kdyv"
+      },
+      {
+        "id": "unit:jackal alphus:master outrider",
+        "name": "Master Outrider",
+        "text": "In your Shooting phase, once this model's unit has shot, if no enemy unit is within its Engagement Range, that unit can make a Normal move of up to 6\" as though it were your Movement phase, and doing so leaves it not eligible to declare a charge for the rest of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Jackal Alphus",
+        "ruleId": "ab_xjw4ny22"
+      },
+      {
+        "id": "unit:jackal alphus:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Jackal Alphus",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "kelermorph": [
+      {
+        "id": "unit:kelermorph:hypersensory abilities",
+        "name": "Hypersensory Abilities",
+        "text": "Once per turn, during your opponent's Movement phase, this model's unit can react to an enemy unit that finishes a Normal, Advance or Fall Back move 8\" or less from this model: if no enemy unit is within its Engagement Range, it fires at that unit as if it were your Shooting phase, after which it moves up to D6\" as a Normal move, which cannot end with it embarking within a TRANSPORT.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kelermorph",
+        "ruleId": "ab_wgmjrb22",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:kelermorph:heroic fusillade",
+        "name": "Heroic Fusillade",
+        "text": "Once per turn, once one of your models with this ability has shot, you can pick one INFANTRY unit hit by at least one of those attacks: it must take a Battle-shock test.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Kelermorph",
+        "ruleId": "ab_6rkdvv7x",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:kelermorph:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Kelermorph",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "magus": [
+      {
+        "id": "unit:magus:mind control psychic",
+        "name": "Mind Control (Psychic)",
+        "text": "At the start of your opponent's Shooting phase, one PSYKER model of yours that has this ability can use it to pick one enemy unit that is within 18\" of that PSYKER model and visible to it. Roll one D6: a 1 means that PSYKER model suffers D3 mortal wounds; a 2-5 means that, until the end of the phase, every attack by that enemy unit's models has 1 subtracted from its Hit roll; a 6 means 1 is subtracted from both the Hit roll and the Wound roll of each such attack instead.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Magus",
+        "ruleId": "ab_88vdgzb5"
+      },
+      {
+        "id": "unit:magus:spiritual leader",
+        "name": "Spiritual Leader",
+        "text": "Once per battle, as any phase starts, you can pick one Battle-shocked friendly GENESTEALER CULTS unit within 12\" of this model: that unit stops being Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Magus",
+        "ruleId": "ab_sstj8snp",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "neophyte hybrids": [
+      {
+        "id": "unit:neophyte hybrids:a plan generations in the making",
+        "name": "A Plan Generations in the Making",
+        "text": "If this unit is in range of an objective marker that you control as your Command phase ends, you keep that marker even with none of your models in range of it, and it stays yours until your opponent takes it over when a turn starts or ends.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Neophyte Hybrids",
+        "ruleId": "ab_cdb7np7y"
+      },
+      {
+        "id": "unit:neophyte hybrids:cult icon",
+        "name": "Cult Icon",
+        "text": "In your Command phase, up to 3 destroyed models can be returned to the equipped model's unit, or up to D3+3 destroyed models instead if that unit is within range of an objective marker you control. Destroyed CHARACTER models in Attached units cannot be returned this way, and the [ONE SHOT] weapons of returned models that were shot before those models were destroyed still count as having been shot.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Neophyte Hybrids",
+        "battlegear": "Cult Icon",
+        "ruleId": "ab_khx4z9j5"
+      }
+    ],
+    "nexos": [
+      {
+        "id": "unit:nexos:cult infiltration",
+        "name": "Cult Infiltration",
+        "text": "At the start of each player's Command phase, while this model has not left the battlefield, you can move one Cult Ambush marker of yours up to 6\", provided that marker is still in play and has yet to move this turn.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Nexos",
+        "ruleId": "ab_svpyqmzb"
+      },
+      {
+        "id": "unit:nexos:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nexos",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:nexos:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nexos",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:nexos:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nexos",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:nexos:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nexos",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:nexos:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nexos",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "patriarch": [
+      {
+        "id": "unit:patriarch:might from beyond:standing",
+        "name": "Might From Beyond",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [DEVASTATING WOUNDS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Patriarch",
+        "ruleId": "ab_h58yy7gp"
+      },
+      {
+        "id": "unit:patriarch:cosmic horror psychic",
+        "name": "Cosmic Horror (Psychic)",
+        "text": "At the start of the Fight phase, a Battle-shock test is due from every enemy unit within 6\" of this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Patriarch",
+        "ruleId": "ab_f66xy259"
+      },
+      {
+        "id": "unit:patriarch:psychic familiar:standing",
+        "name": "Psychic Familiar",
+        "text": "Once per battle, at the start of the Fight phase, this model can bring its psychic familiar into play, and if it does, the range of its Cosmic Horror ability grows by 6\" until the end of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Patriarch",
+        "ruleId": "ab_dp96ccwn",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "primus": [
+      {
+        "id": "unit:primus:cult demagogue:standing",
+        "name": "Cult Demagogue",
+        "text": "While this model leads a unit, you can re-roll the Hit roll each time a model in that unit makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Primus",
+        "ruleId": "ab_68277qyz"
+      },
+      {
+        "id": "unit:primus:cult demagogue:standing:fight",
+        "name": "Cult Demagogue",
+        "text": "While this model leads a unit, you can re-roll the Hit roll each time a model in that unit makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Primus",
+        "ruleId": "ab_68277qyz"
+      },
+      {
+        "id": "unit:primus:decoys and misdirection",
+        "name": "Decoys and Misdirection",
+        "text": "If one or more models with this ability are in your army, then after both players have deployed their armies, you can redeploy as many as three of your GENESTEALER CULTS units, and you can set them up in Strategic Reserves when you do, whatever the number of units already there.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Primus",
+        "ruleId": "ab_zpbhbrdg"
+      }
+    ],
+    "purestrain genestealers": [
+      {
+        "id": "unit:purestrain genestealers:swift and deadly",
+        "name": "Swift and Deadly",
+        "text": "Even in a turn in which it Advanced, this unit is eligible to declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Purestrain Genestealers",
+        "ruleId": "ab_4q3nnyp9"
+      }
+    ],
+    "reductus saboteur": [
+      {
+        "id": "unit:reductus saboteur:primed and ready",
+        "name": "Primed and Ready",
+        "text": "In your Shooting phase, you can use the Grenade Stratagem for 0CP on one model of yours with this ability, as long as that Stratagem has not targeted that model yet this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Reductus Saboteur",
+        "ruleId": "ab_f8xjzjzy"
+      },
+      {
+        "id": "unit:reductus saboteur:planted explosives:standing",
+        "name": "Planted Explosives",
+        "text": "Once per battle, as soon as an enemy unit within 8\" of this model finishes a Normal, Advance or Fall Back move, this model may set off its Reductus mine: roll one D6, and a 2+ costs that enemy unit D3+3 mortal wounds. In any single battle round, only one model of yours with this ability may use it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Reductus Saboteur",
+        "ruleId": "ab_q85f2pb7",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:reductus saboteur:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Reductus Saboteur",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:reductus saboteur:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Reductus Saboteur",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "sanctus": [
+      {
+        "id": "unit:sanctus:creeping shadow",
+        "name": "Creeping Shadow",
+        "text": "With a cult sniper rifle among this model's equipment, should an enemy unit end a move within 8\" of this unit in your opponent's Movement phase, this unit may make a Normal move of up to 6\" unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sanctus",
+        "ruleId": "ab_snxnw8pp"
+      },
+      {
+        "id": "unit:sanctus:psychic spoor",
+        "name": "Psychic Spoor",
+        "text": "At the start of the first battle round, pick one enemy unit as this model's prey. Each time this model makes an attack targeting its prey, you can re-roll the Hit roll and the Wound roll.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Sanctus",
+        "ruleId": "ab_bbn2vkcr"
+      },
+      {
+        "id": "unit:sanctus:cloaked assassin:standing",
+        "name": "Cloaked Assassin",
+        "text": "While a Sanctus Bio-dagger is among this model's equipment, the Fire Overwatch Stratagem cannot be used to shoot at it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sanctus",
+        "ruleId": "ab_mqh3ftjn"
+      },
+      {
+        "id": "unit:sanctus:cloaked assassin:standing:charge",
+        "name": "Cloaked Assassin",
+        "text": "While a Sanctus Bio-dagger is among this model's equipment, the Fire Overwatch Stratagem cannot be used to shoot at it.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sanctus",
+        "ruleId": "ab_mqh3ftjn"
+      },
+      {
+        "id": "unit:sanctus:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sanctus",
+        "ruleId": "ab_k2dykkdd"
+      },
+      {
+        "id": "unit:sanctus:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sanctus",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "tectonic fragdrill": [
+      {
+        "id": "unit:tectonic fragdrill:tectonic fragdrill:standing",
+        "name": "Tectonic Fragdrill",
+        "text": "Friendly GENESTEALER CULT INFANTRY models may be set up on the floor sections of this FORTIFICATION, and may finish any kind of move on them.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tectonic Fragdrill",
+        "ruleId": "ab_t792qbsn"
+      },
+      {
+        "id": "unit:tectonic fragdrill:manufactorum cover:standing",
+        "name": "Manufactorum Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tectonic Fragdrill",
+        "ruleId": "ab_vpp44mcj"
+      }
+    ],
+    "claw of ascension achilles ridgerunner": [
+      {
+        "id": "unit:claw of ascension achilles ridgerunner:survey augur",
+        "name": "Survey Augur",
+        "text": "After this unit shoots in your Shooting phase, you can pick one enemy unit those attacks hit: attacks that friendly GENESTEALER CULTS units make against it have [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Claw of Ascension Achilles Ridgerunner"
+      },
+      {
+        "id": "unit:claw of ascension achilles ridgerunner:crossfire",
+        "name": "Crossfire",
+        "text": "After this unit shoots in your Shooting phase, you can pick one enemy unit those attacks hit that no use of this ability has picked this turn. Until the turn ends, attacks that friendly GENESTEALER CULTS units make against it have +1 AP.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Claw of Ascension Achilles Ridgerunner"
+      }
+    ],
+    "claw of ascension hybrid metamorphs": [
+      {
+        "id": "unit:claw of ascension hybrid metamorphs:brood claim:standing",
+        "name": "Brood Claim",
+        "text": "An objective this unit controls when your Movement phase ends becomes secured.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Claw of Ascension Hybrid Metamorphs"
+      }
+    ],
+    "shanus daskovian": [
+      {
+        "id": "unit:shanus daskovian:priority target",
+        "name": "Priority Target",
+        "text": "After this unit shoots in your Shooting phase, you can pick one enemy unit its cult sniper rifle hit: attacks that friendly GENESTEALER CULTS units make against it can re-roll hit rolls of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shanus Daskovian"
+      },
+      {
+        "id": "unit:shanus daskovian:master outrider",
+        "name": "Master Outrider",
+        "text": "Once this unit has shot in your Shooting phase, it can use this ability to move up to 6\" as a normal move; for the remainder of the turn, it may not declare a charge.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Shanus Daskovian"
+      }
+    ]
+  },
+  "enhancements": {
+    "biomorph adaptation": [
+      {
+        "id": "enhancement:biomorph adaptation:standing",
+        "name": "Biomorph Adaptation",
+        "text": "The equipped model's melee weapons improve their Armour Penetration and Damage by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Biomorph Adaptation",
+        "ruleId": "en_rpqdpfm3"
+      }
+    ],
+    "mutagenic regeneration": [
+      {
+        "id": "enhancement:mutagenic regeneration",
+        "name": "Mutagenic Regeneration",
+        "text": "Abominant, Biophagus or Patriarch only. In each Command phase, one model in the equipped model's unit regains 1 lost wound.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Mutagenic Regeneration",
+        "ruleId": "en_ymp78tx6"
+      }
+    ],
+    "predatory instincts": [
+      {
+        "id": "enhancement:predatory instincts",
+        "name": "Predatory Instincts",
+        "text": "The equipped model's unit has Infiltrators on all its models. The Heroic Intervention Stratagem can also be used on that unit however often it has already been used this phase, and when it is:\n• It costs 1CP less.\n• Other units may still be targeted by it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Predatory Instincts",
+        "ruleId": "en_ztvb4yc8"
+      }
+    ],
+    "adaptive reprisal": [
+      {
+        "id": "enhancement:adaptive reprisal:standing",
+        "name": "Adaptive Reprisal",
+        "text": "The Heroic Intervention Stratagem costs 1CP less when it is used on the unit the equipped model is in.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Adaptive Reprisal",
+        "ruleId": "en_b6rspqpp"
+      }
+    ],
+    "martial espionage": [
+      {
+        "id": "enhancement:martial espionage:standing",
+        "name": "Martial Espionage",
+        "text": "Once per turn, as you pick a friendly Astra Militarum unit that is Infantry or Mounted and within 9\" of the equipped model to shoot, you can give its ranged weapons +1 Armour Penetration until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Martial Espionage",
+        "ruleId": "en_85rwx65w",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "enraptured damnation": [
+      {
+        "id": "enhancement:enraptured damnation:standing",
+        "name": "Enraptured Damnation",
+        "text": "Enemy units can't target the equipped model's unit with the Fire Overwatch Stratagem.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Enraptured Damnation",
+        "ruleId": "en_tb2nf94q"
+      },
+      {
+        "id": "enhancement:enraptured damnation:standing:charge",
+        "name": "Enraptured Damnation",
+        "text": "Enemy units can't target the equipped model's unit with the Fire Overwatch Stratagem.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Enraptured Damnation",
+        "ruleId": "en_tb2nf94q"
+      }
+    ],
+    "vanguard tyrant": [
+      {
+        "id": "enhancement:vanguard tyrant:standing",
+        "name": "Vanguard Tyrant",
+        "text": "The equipped model's melee weapons improve their Strength and Armour Penetration by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Vanguard Tyrant",
+        "ruleId": "en_9378q239"
+      }
+    ],
+    "contraband munitions": [
+      {
+        "id": "enhancement:contraband munitions:standing",
+        "name": "Contraband Munitions",
+        "text": "This unit's ranged attacks get +2 Strength.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Contraband Munitions",
+        "ruleId": "en_6nhxm5hn"
+      }
+    ],
+    "gene tailored toxins": [
+      {
+        "id": "enhancement:gene tailored toxins:standing",
+        "name": "Gene-tailored Toxins",
+        "text": "This model's attacks get +1 Damage.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Gene-tailored Toxins",
+        "ruleId": "en_gznch5jv"
+      },
+      {
+        "id": "enhancement:gene tailored toxins:standing:fight",
+        "name": "Gene-tailored Toxins",
+        "text": "This model's attacks get +1 Damage.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Gene-tailored Toxins",
+        "ruleId": "en_gznch5jv"
+      }
+    ],
+    "a chink in their armour": [
+      {
+        "id": "enhancement:a chink in their armour:standing",
+        "name": "A Chink in Their Armour",
+        "text": "From the time the equipped model's unit is set up as Reinforcements until the end of your next Fight phase, ranged weapons carried by that unit's models have [LETHAL HITS].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "A Chink in Their Armour",
+        "ruleId": "en_jby2nj5r"
+      }
+    ],
+    "our time is nigh": [
+      {
+        "id": "enhancement:our time is nigh:standing",
+        "name": "Our Time Is Nigh",
+        "text": "Once per battle, add 2 to a Charge roll for the equipped model's unit.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Our Time is Nigh",
+        "ruleId": "en_kydp58qg",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "prowling agitant": [
+      {
+        "id": "enhancement:prowling agitant",
+        "name": "Prowling Agitant",
+        "text": "In your opponent's Movement phase, the equipped model's unit can move up to D6\" in a Normal move after any enemy unit finishes a move within 8\" of it, unless one or more enemy units are within its Engagement Range.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Prowling Agitant",
+        "ruleId": "en_t888s3fp"
+      }
+    ],
+    "assault commando": [
+      {
+        "id": "enhancement:assault commando",
+        "name": "Assault Commando",
+        "text": "In any turn in which the equipped model's unit disembarked from a Transport, Hit rolls for its models' ranged attacks can be re-rolled.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Assault Commando",
+        "ruleId": "en_983vfzhk"
+      }
+    ],
+    "serpentine tactics": [
+      {
+        "id": "enhancement:serpentine tactics:standing",
+        "name": "Serpentine Tactics",
+        "text": "The equipped model's unit may shoot in a turn in which it Fell Back.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Serpentine Tactics",
+        "ruleId": "en_6wk55xry"
+      }
+    ],
+    "starfall shells": [
+      {
+        "id": "enhancement:starfall shells",
+        "name": "Starfall Shells",
+        "text": "In your Shooting phase, after the equipped model has shot, pick one enemy unit its cult sniper rifle hit: until your next Shooting phase begins, attacks by that unit's models subtract 1 from their Hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Starfall Shells",
+        "ruleId": "en_w4w2ynjg"
+      }
+    ],
+    "talons of the sire": [
+      {
+        "id": "enhancement:talons of the sire:standing",
+        "name": "Talons of the Sire",
+        "text": "Hit rolls of 1 and Wound rolls of 1 made for this unit's attacks can be re-rolled.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Talons of the Sire",
+        "ruleId": "en_tzjj8q3v"
+      },
+      {
+        "id": "enhancement:talons of the sire:standing:fight",
+        "name": "Talons of the Sire",
+        "text": "Hit rolls of 1 and Wound rolls of 1 made for this unit's attacks can be re-rolled.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Talons of the Sire",
+        "ruleId": "en_tzjj8q3v"
+      }
+    ],
+    "mark of the star children": [
+      {
+        "id": "upgrade:mark of the star children:standing",
+        "name": "Mark of the Star Children",
+        "text": "Grants the unit:\n• +1 Toughness.\n• A 4+ Save.\n• +1 Strength on its melee attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "upgrade": "Mark of the Star Children",
+        "ruleId": "up_fwkwxrjf"
+      }
+    ],
+    "gene sire s reliquant": [
+      {
+        "id": "enhancement:gene sire s reliquant",
+        "name": "Gene-sire's Reliquant",
+        "text": "Magus, Primus or Acolyte Iconward only. You can re-roll Battle-shock tests taken for the equipped model's unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Gene-sire's Reliquant",
+        "ruleId": "en_hqvknbpq"
+      }
+    ],
+    "incendiary inspiration": [
+      {
+        "id": "enhancement:incendiary inspiration",
+        "name": "Incendiary Inspiration",
+        "text": "Magus, Primus or Acolyte Iconward only. The equipped model's unit may declare a charge in a turn in which it Advanced.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Incendiary Inspiration",
+        "ruleId": "en_652bzq6h"
+      }
+    ],
+    "inspired to greatness": [
+      {
+        "id": "enhancement:inspired to greatness:standing",
+        "name": "Inspired to Greatness",
+        "text": "This unit's attacks can re-roll their Damage rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Inspired to Greatness",
+        "ruleId": "en_2t44zrmf"
+      },
+      {
+        "id": "enhancement:inspired to greatness:standing:fight",
+        "name": "Inspired to Greatness",
+        "text": "This unit's attacks can re-roll their Damage rolls.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Inspired to Greatness",
+        "ruleId": "en_2t44zrmf"
+      }
+    ],
+    "practiced eye": [
+      {
+        "id": "enhancement:practiced eye",
+        "name": "Practiced Eye",
+        "text": "As your Shooting phase begins, you can pick one enemy unit: attacks that friendly CLAW OF ASCENSION units make against it get +1 to hit rolls.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Practiced Eye"
+      }
+    ]
+  }
+}

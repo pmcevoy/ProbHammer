@@ -1,0 +1,2646 @@
+{
+  "armyRules": [
+    {
+      "id": "army:reanimation protocols",
+      "name": "Reanimation Protocols",
+      "text": "With NECRONS as your Army Faction, every friendly unit on the battlefield that has this ability activates its Reanimation Protocols during your Command phase.\n• A unit whose Reanimation Protocols activate heals D3 wounds.",
+      "phase": "command",
+      "turn": "your",
+      "source": "army",
+      "prompt": "reminder",
+      "ruleId": "ar_trf4pxyh"
+    }
+  ],
+  "detachments": {
+    "Annihilation Legion": [
+      {
+        "id": "detachment:annihilation protocol",
+        "name": "Annihilation Protocol",
+        "text": "When one of your DESTROYER CULT or FLAYED ONES units declares a charge, its Charge roll can be re-rolled, and adds 1 as well if any target of the charge is Below Half-strength.\nStrategic Commander is also given to each NEKROSOR AMMENTAR model of yours.\nRanged attacks by your DESTROYER CULT units against the closest eligible target get +1 Armour Penetration.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Destroyer Cult"
+          ],
+          "units": [
+            "Flayed Ones"
+          ]
+        },
+        "ruleId": "dr_8w4966gx"
+      }
+    ],
+    "Cryptek Conclave": [
+      {
+        "id": "detachment:technosorcerous augmentations",
+        "name": "Technosorcerous Augmentations",
+        "text": "- Ranged weapons carried by your Cryptek models have [ASSAULT].\n- In your Shooting phase, when one of your Cryptek units is picked to shoot, choose one of: [ANTI-INFANTRY 3+], [ANTI-MOUNTED 4+], [ASSAULT], [HEAVY], [IGNORES COVER]; the unit's ranged weapons have it until the end of the phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Cryptek"
+          ]
+        },
+        "prompt": "choice",
+        "lines": [
+          1
+        ],
+        "ruleId": "dr_9946b7fb"
+      }
+    ],
+    "Hand of the Dynasty": [
+      {
+        "id": "detachment:hypermotility protocols",
+        "name": "Hypermotility Protocols",
+        "text": "• Ranged attacks by friendly IMMORTALS/NECRON WARRIORS units have [ASSAULT].\n• Advancing doesn't stop a friendly IMMORTALS/NECRON WARRIORS unit from starting an action.\nYour army can include only one DYNASTY detachment, and this is one.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "units": [
+            "Immortals",
+            "Necron Warriors"
+          ]
+        },
+        "lines": [
+          1
+        ],
+        "ruleId": "dr_dm7nbxkq"
+      },
+      {
+        "id": "detachment:hypermotility protocols:shooting",
+        "name": "Hypermotility Protocols",
+        "text": "• Ranged attacks by friendly IMMORTALS/NECRON WARRIORS units have [ASSAULT].\n• Advancing doesn't stop a friendly IMMORTALS/NECRON WARRIORS unit from starting an action.\nYour army can include only one DYNASTY detachment, and this is one.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "units": [
+            "Immortals",
+            "Necron Warriors"
+          ]
+        },
+        "lines": [
+          1
+        ],
+        "ruleId": "dr_dm7nbxkq"
+      }
+    ],
+    "Hypercrypt Legion": [
+      {
+        "id": "detachment:hyperphasing",
+        "name": "Hyperphasing",
+        "text": "At the end of your opponent's turn, you may pick some of your NECRONS units (none within Engagement Range of enemy units); how many depends on the battle size:\nIncursion: 1 unit at most\nStrike Force: 2 units at most\nOnslaught: 3 units at most\nThe chosen units are removed from the battlefield and placed into Strategic Reserves.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "detachment",
+        "timing": "end",
+        "prompt": "choice",
+        "ruleId": "dr_99btsv6q"
+      }
+    ],
+    "Obeisance Phalanx": [
+      {
+        "id": "detachment:worthy foes",
+        "name": "Worthy Foes",
+        "text": "In your Command phase, pick one enemy unit. Until the start of your next Command phase, your NOBLE, LYCHGUARD and TRIARCH units add 1 to their Wound rolls for attacks against it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "appliesTo": {
+          "keywords": [
+            "Noble",
+            "Triarch"
+          ],
+          "units": [
+            "Lychguard"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_vx2s5spy"
+      }
+    ],
+    "Pantheon of Woe": [
+      {
+        "id": "detachment:cosmic distortion",
+        "name": "Cosmic Distortion",
+        "text": "Your Necrons Monster units have the following ability:\n\nDistortion Fields (Aura): enemy units within 6\" of this unit are unravelling. Attacks targeting an unravelling unit improve their Armour Penetration by 1.\nAt the start of each phase, any of your Necrons Monster units may take 3 mortal wounds on purpose; if it does, its Distortion Fields Aura reaches 9\" until the end of the phase.\n\nRestrictions\n\nWhen mustering your army, each of your Necrons Monster units has its Necrodermal Binding ability, which makes its points cost higher by the amount the Munitorum Field Manual shows; a unit that would push your army past the battle's points limit can't be included.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Monster"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_kt83ytvm"
+      },
+      {
+        "id": "detachment:cosmic distortion:fight",
+        "name": "Cosmic Distortion",
+        "text": "Your Necrons Monster units have the following ability:\n\nDistortion Fields (Aura): enemy units within 6\" of this unit are unravelling. Attacks targeting an unravelling unit improve their Armour Penetration by 1.\nAt the start of each phase, any of your Necrons Monster units may take 3 mortal wounds on purpose; if it does, its Distortion Fields Aura reaches 9\" until the end of the phase.\n\nRestrictions\n\nWhen mustering your army, each of your Necrons Monster units has its Necrodermal Binding ability, which makes its points cost higher by the amount the Munitorum Field Manual shows; a unit that would push your army past the battle's points limit can't be included.",
+        "phase": "fight",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "start",
+        "appliesTo": {
+          "keywords": [
+            "Monster"
+          ]
+        },
+        "prompt": "choice",
+        "ruleId": "dr_kt83ytvm"
+      }
+    ],
+    "Amonhotekh's Guard": [
+      {
+        "id": "detachment:territorial imperatives",
+        "name": "Territorial Imperatives",
+        "text": "• When your Command phase ends, you can give one friendly unit with the AMONHOTEKH'S GUARD keyword +1 OC until your next Command phase starts.\n• Combat Patrol battles only: the friendly units listed here begin in strategic reserves, arrive no earlier than the battle round given, and are then set up entirely inside your deployment zone.\n  ◦ CANOPTEK DOOMSTALKER: Battle round 3.",
+        "phase": "command",
+        "turn": "your",
+        "source": "detachment",
+        "timing": "end",
+        "lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "units": {
+    "annihilation barge": [
+      {
+        "id": "unit:annihilation barge:malevolent arcing",
+        "name": "Malevolent Arcing",
+        "text": "After this model shoots in your Shooting phase, pick one enemy unit that its twin tesla destructor hit this phase, then roll one D6 for it and one more for each other enemy unit 3\" or less from it. Arcing energies strike every unit that rolled a 5+: once all of this model's shooting at the picked unit is resolved, each of them suffers D3 mortal wounds.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Annihilation Barge",
+        "ruleId": "ab_4t7psck5"
+      }
+    ],
+    "anrakyr the traveller": [
+      {
+        "id": "unit:anrakyr the traveller:lord of the pyrrhian eternals:standing",
+        "name": "Lord of the Pyrrhian Eternals",
+        "text": "While this model leads a unit, that unit's attacks get +1 to the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Anrakyr the Traveller",
+        "ruleId": "ab_chr7hhmv"
+      },
+      {
+        "id": "unit:anrakyr the traveller:lord of the pyrrhian eternals:standing:fight",
+        "name": "Lord of the Pyrrhian Eternals",
+        "text": "While this model leads a unit, that unit's attacks get +1 to the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Anrakyr the Traveller",
+        "ruleId": "ab_chr7hhmv"
+      },
+      {
+        "id": "unit:anrakyr the traveller:mind in the machine",
+        "name": "Mind in the Machine",
+        "text": "At the start of your opponent's Shooting phase, pick one enemy VEHICLE unit visible to this model and within 12\" of it, then have it take a Leadership test. Passing means that, until the end of the phase, whenever a model in that unit attacks, 1 is subtracted from the Hit roll. Failing means that unit is not eligible to shoot this phase.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Anrakyr the Traveller",
+        "ruleId": "ab_29dvmg42"
+      }
+    ],
+    "c tan shard of the deceiver": [
+      {
+        "id": "unit:c tan shard of the deceiver:necrodermis:defence",
+        "name": "Necrodermis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "C'tan Shard of the Deceiver",
+        "ruleId": "ab_9k6gjysy"
+      },
+      {
+        "id": "unit:c tan shard of the deceiver:necrodermis:defence:fight",
+        "name": "Necrodermis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "C'tan Shard of the Deceiver",
+        "ruleId": "ab_9k6gjysy"
+      },
+      {
+        "id": "unit:c tan shard of the deceiver:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "C'tan Shard of the Deceiver",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "c tan shard of the nightbringer": [
+      {
+        "id": "unit:c tan shard of the nightbringer:drain life",
+        "name": "Drain Life",
+        "text": "When the Fight phase ends, every enemy unit within 6\" of this model is rolled for on one D6, and a 4+ means it suffers D3 mortal wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "C'tan Shard of the Nightbringer",
+        "ruleId": "ab_kws7fm7c"
+      },
+      {
+        "id": "unit:c tan shard of the nightbringer:necrodermis:defence",
+        "name": "Necrodermis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "C'tan Shard of the Nightbringer",
+        "ruleId": "ab_9k6gjysy"
+      },
+      {
+        "id": "unit:c tan shard of the nightbringer:necrodermis:defence:fight",
+        "name": "Necrodermis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "C'tan Shard of the Nightbringer",
+        "ruleId": "ab_9k6gjysy"
+      }
+    ],
+    "c tan shard of the void dragon": [
+      {
+        "id": "unit:c tan shard of the void dragon:matter absorption",
+        "name": "Matter Absorption",
+        "text": "As your Shooting phase starts, choose one enemy VEHICLE unit within 12\" of this model and roll one D6: a 2+ means D3 mortal wounds for that enemy unit, and this model gets back as many lost wounds as it inflicted, at most.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "C'tan Shard of the Void Dragon",
+        "ruleId": "ab_wdyvqgr7"
+      },
+      {
+        "id": "unit:c tan shard of the void dragon:necrodermis:defence",
+        "name": "Necrodermis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "C'tan Shard of the Void Dragon",
+        "ruleId": "ab_9k6gjysy"
+      },
+      {
+        "id": "unit:c tan shard of the void dragon:necrodermis:defence:fight",
+        "name": "Necrodermis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "C'tan Shard of the Void Dragon",
+        "ruleId": "ab_9k6gjysy"
+      }
+    ],
+    "canoptek acanthrites": [
+      {
+        "id": "unit:canoptek acanthrites:damaged armour",
+        "name": "Damaged Armour",
+        "text": "In your Shooting phase, once this unit has shot, pick one enemy unit that one or more of those attacks hit. Until the end of the phase, whenever a friendly NECRONS model makes an attack that targets that unit, that attack's Armour Penetration characteristic improves by 1 if it scores a Critical Wound.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canoptek Acanthrites",
+        "ruleId": "ab_396dyvgw"
+      }
+    ],
+    "canoptek doomstalker": [
+      {
+        "id": "unit:canoptek doomstalker:sentinel construct:standing",
+        "name": "Sentinel Construct",
+        "text": "When this unit is the target of the Fire Overwatch Stratagem, unmodified Hit rolls of 5+ score hits while resolving it.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Canoptek Doomstalker",
+        "ruleId": "ab_yx2wrq5f"
+      },
+      {
+        "id": "unit:canoptek doomstalker:sentinel construct:standing:charge",
+        "name": "Sentinel Construct",
+        "text": "When this unit is the target of the Fire Overwatch Stratagem, unmodified Hit rolls of 5+ score hits while resolving it.",
+        "phase": "charge",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Canoptek Doomstalker",
+        "ruleId": "ab_yx2wrq5f"
+      }
+    ],
+    "canoptek macrocytes": [
+      {
+        "id": "unit:canoptek macrocytes:harassment swarm aura:standing",
+        "name": "Harassment Swarm (Aura)",
+        "text": "Enemy units 3\" or less from this unit, other than Monsters and Vehicles, get -1 to the Hit roll on all their attacks.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canoptek Macrocytes",
+        "ruleId": "ab_q6hpz6p7"
+      },
+      {
+        "id": "unit:canoptek macrocytes:harassment swarm aura:standing:fight",
+        "name": "Harassment Swarm (Aura)",
+        "text": "Enemy units 3\" or less from this unit, other than Monsters and Vehicles, get -1 to the Hit roll on all their attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoptek Macrocytes",
+        "ruleId": "ab_q6hpz6p7"
+      },
+      {
+        "id": "unit:canoptek macrocytes:accelerator mandible",
+        "name": "Accelerator Mandible",
+        "text": "When the Fight phase starts, pick one friendly CANOPTEK unit within 3\" of the equipped model's unit. Until that phase ends, improve the Weapon Skill characteristic of every weapon of that unit's models by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Canoptek Macrocytes",
+        "ruleId": "ab_x4jbbq9w"
+      }
+    ],
+    "canoptek scarab swarms": [
+      {
+        "id": "unit:canoptek scarab swarms:self destruction",
+        "name": "Self-destruction",
+        "text": "As the Fight phase starts, while one or more enemy units are within Engagement Range of this unit, you may destroy one of its models. Then choose one enemy unit within Engagement Range of the destroyed model and roll one D6, adding 1 if that unit is a VEHICLE: a 2-5 means it suffers D3 mortal wounds, a 6+ means 3 mortal wounds.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Canoptek Scarab Swarms",
+        "ruleId": "ab_5r76p26y"
+      }
+    ],
+    "canoptek spyders": [
+      {
+        "id": "unit:canoptek spyders:canoptek swarm",
+        "name": "Canoptek Swarm",
+        "text": "Each Command phase of yours, every SPYDER model in this unit brings back one destroyed model to a single friendly CANOPTEK SCARAB SWARM unit within 6\" of this unit.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canoptek Spyders",
+        "ruleId": "ab_nnmgzbs9"
+      }
+    ],
+    "canoptek tomb crawlers": [
+      {
+        "id": "unit:canoptek tomb crawlers:weapon sentinels",
+        "name": "Weapon Sentinels",
+        "text": "Each time this unit's models shoot at a unit within 12\", their attacks can ignore every modifier to their Ballistic Skill characteristic, their Hit roll and their Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canoptek Tomb Crawlers",
+        "ruleId": "ab_y7g9qqq6"
+      }
+    ],
+    "canoptek tomb sentinel": [
+      {
+        "id": "unit:canoptek tomb sentinel:aggressor guardian:defence",
+        "name": "Aggressor Guardian",
+        "text": "While this model is within range of an objective marker, each attack that targets this model has its Armour Penetration worsened by 1. This model's attacks against a unit within range of an objective marker improve their Armour Penetration by 1.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Canoptek Tomb Sentinel",
+        "ruleId": "ab_4yhjkrzt"
+      },
+      {
+        "id": "unit:canoptek tomb sentinel:aggressor guardian:defence:fight",
+        "name": "Aggressor Guardian",
+        "text": "While this model is within range of an objective marker, each attack that targets this model has its Armour Penetration worsened by 1. This model's attacks against a unit within range of an objective marker improve their Armour Penetration by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Canoptek Tomb Sentinel",
+        "ruleId": "ab_4yhjkrzt"
+      },
+      {
+        "id": "unit:canoptek tomb sentinel:gloom prism aura:standing",
+        "name": "Gloom Prism (Aura)",
+        "text": "Each friendly NECRONS unit within 6\" of the equipped model has Feel No Pain 4+ against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Canoptek Tomb Sentinel",
+        "ruleId": "ab_29zj446d"
+      }
+    ],
+    "canoptek tomb stalker": [
+      {
+        "id": "unit:canoptek tomb stalker:snaking ambush",
+        "name": "Snaking Ambush",
+        "text": "The Heroic Intervention Stratagem can target this unit regardless of any other uses of it this phase. When it does:\n• That use costs 1CP less.\n• That use doesn't stop other units being targeted with it this phase.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canoptek Tomb Stalker",
+        "ruleId": "ab_473vqb7m"
+      },
+      {
+        "id": "unit:canoptek tomb stalker:gloom prism aura:standing",
+        "name": "Gloom Prism (Aura)",
+        "text": "Each friendly NECRONS unit within 6\" of the equipped model has Feel No Pain 4+ against Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Canoptek Tomb Stalker",
+        "ruleId": "ab_29zj446d"
+      }
+    ],
+    "canoptek wraiths": [
+      {
+        "id": "unit:canoptek wraiths:wraith form",
+        "name": "Wraith Form",
+        "text": "Whenever this unit finishes a Normal move, pick one enemy unit it crossed during that move, if you wish, and roll one D6 per model in this unit; every 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Canoptek Wraiths",
+        "ruleId": "ab_8tr49qzm"
+      }
+    ],
+    "catacomb command barge": [
+      {
+        "id": "unit:catacomb command barge:advanced quantum shielding:defence",
+        "name": "Advanced Quantum Shielding",
+        "text": "Each time this model is targeted by an attack with a Strength greater than this model's Toughness, subtract 1 from the Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Catacomb Command Barge",
+        "ruleId": "ab_p2s6wz2w"
+      },
+      {
+        "id": "unit:catacomb command barge:advanced quantum shielding:defence:fight",
+        "name": "Advanced Quantum Shielding",
+        "text": "Each time this model is targeted by an attack with a Strength greater than this model's Toughness, subtract 1 from the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Catacomb Command Barge",
+        "ruleId": "ab_p2s6wz2w"
+      },
+      {
+        "id": "unit:catacomb command barge:resurrection orb",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) When any phase ends, a friendly NECRONS INFANTRY or NECRONS MOUNTED unit, up to one of them, within 6\" of this unit may be picked to resurrect.\n• A resurrecting unit's Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Catacomb Command Barge",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_4gkrg8jr",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:catacomb command barge:resurrection orb:movement",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) When any phase ends, a friendly NECRONS INFANTRY or NECRONS MOUNTED unit, up to one of them, within 6\" of this unit may be picked to resurrect.\n• A resurrecting unit's Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Catacomb Command Barge",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_4gkrg8jr",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:catacomb command barge:resurrection orb:shooting",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) When any phase ends, a friendly NECRONS INFANTRY or NECRONS MOUNTED unit, up to one of them, within 6\" of this unit may be picked to resurrect.\n• A resurrecting unit's Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Catacomb Command Barge",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_4gkrg8jr",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:catacomb command barge:resurrection orb:charge",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) When any phase ends, a friendly NECRONS INFANTRY or NECRONS MOUNTED unit, up to one of them, within 6\" of this unit may be picked to resurrect.\n• A resurrecting unit's Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Catacomb Command Barge",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_4gkrg8jr",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:catacomb command barge:resurrection orb:fight",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) When any phase ends, a friendly NECRONS INFANTRY or NECRONS MOUNTED unit, up to one of them, within 6\" of this unit may be picked to resurrect.\n• A resurrecting unit's Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Catacomb Command Barge",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_4gkrg8jr",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      }
+    ],
+    "chronomancer": [
+      {
+        "id": "unit:chronomancer:timesplinter mantle:defence",
+        "name": "Timesplinter Mantle",
+        "text": "• This unit has Stealth.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Chronomancer",
+        "ruleId": "ab_ry2gktyz"
+      },
+      {
+        "id": "unit:chronomancer:timesplinter mantle:defence:fight",
+        "name": "Timesplinter Mantle",
+        "text": "• This unit has Stealth.\n• Subtract 1 from the Hit roll of each melee attack that targets this unit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Chronomancer",
+        "ruleId": "ab_ry2gktyz"
+      },
+      {
+        "id": "unit:chronomancer:chronometron",
+        "name": "Chronometron",
+        "text": "In your Shooting phase, once this model's unit has finished shooting and no enemy unit is within its Engagement Range, it can make a Normal move of up to 5\"; a unit that does so is not eligible to declare a charge until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Chronomancer",
+        "ruleId": "ab_zq9234bn"
+      }
+    ],
+    "convergence of dominion": [
+      {
+        "id": "unit:convergence of dominion:ancient cover:standing",
+        "name": "Ancient Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Convergence of Dominion",
+        "ruleId": "ab_yb6j2gjs"
+      },
+      {
+        "id": "unit:convergence of dominion:deployment",
+        "name": "Deployment",
+        "text": "When first set up, this unit's models need not be in Unit Coherency; instead each model is set up so that it is wholly within 12\" of one other model of the unit, and from then on every model in it is treated as a separate unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Convergence of Dominion",
+        "ruleId": "ab_45rpng6z"
+      }
+    ],
+    "cryptothralls": [
+      {
+        "id": "unit:cryptothralls:systematic vigour:standing",
+        "name": "Systematic Vigour",
+        "text": "Roll one D6 whenever a melee attack destroys a CRYPTOTHRALL model of this unit that has not yet fought this phase: a 2+ means the model is not removed yet; it can fight once the unit that attacked it has made all of its attacks, and is removed from play after that.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Cryptothralls",
+        "ruleId": "ab_wfdjhgcg"
+      }
+    ],
+    "deathmarks": [
+      {
+        "id": "unit:deathmarks:hyperspace hunters",
+        "name": "Hyperspace Hunters",
+        "text": "Once per turn, in your opponent's Movement phase, during its Reinforcements step, when an enemy unit from Reserves is set up visible to this unit and within 18\" of it, this unit may shoot as if it were your Shooting phase, with that enemy unit as its sole target and only while it is an eligible target.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Deathmarks",
+        "ruleId": "ab_hg9bxttv",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "doom scythe": [
+      {
+        "id": "unit:doom scythe:atavistic instigation:standing",
+        "name": "Atavistic Instigation",
+        "text": "Whenever this model's heavy death ray targets an enemy unit, your opponent chooses whether that unit stands firm or ducks for cover:\n• Standing firm: this phase, an unmodified Hit roll of 5+ scores a Critical Hit for attacks against it.\n• Ducking for cover: until the start of your next Shooting phase, its models' attacks subtract 1 from the Hit roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Doom Scythe",
+        "ruleId": "ab_wx74y4pv"
+      }
+    ],
+    "doomsday ark": [
+      {
+        "id": "unit:doomsday ark:overwhelming obliteration:standing",
+        "name": "Overwhelming Obliteration",
+        "text": "In your Movement phase, if this model Remains Stationary, its doomsday cannon has the [DEVASTATING WOUNDS] ability until the end of the turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Doomsday Ark",
+        "ruleId": "ab_k5n6j955"
+      }
+    ],
+    "flayed ones": [
+      {
+        "id": "unit:flayed ones:flesh hunger:standing",
+        "name": "Flesh Hunger",
+        "text": "Each time this unit's models attack a Below Half-strength target in melee, every successful Hit roll is a Critical Hit.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Flayed Ones",
+        "ruleId": "ab_42597yhv"
+      },
+      {
+        "id": "unit:flayed ones:stealth:defence",
+        "name": "Stealth",
+        "text": "If all of its models have Stealth, this unit counts as having the Benefit of Cover against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Flayed Ones",
+        "ruleId": "ab_3yy5wcn7"
+      }
+    ],
+    "gauss pylon": [
+      {
+        "id": "unit:gauss pylon:phase shift generator aura:standing",
+        "name": "Phase Shift Generator (Aura)",
+        "text": "While a friendly NECRONS unit is within 3\" of this Fortification, every model in that unit has a 5+ invulnerable save against ranged attacks.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Gauss Pylon",
+        "ruleId": "ab_4kgwngkp"
+      },
+      {
+        "id": "unit:gauss pylon:phase shifted cover:standing",
+        "name": "Phase-shifted Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Gauss Pylon",
+        "ruleId": "ab_vwjpswfk"
+      }
+    ],
+    "geomancer": [
+      {
+        "id": "unit:geomancer:tectonic reverberations",
+        "name": "Tectonic Reverberations",
+        "text": "In your Movement phase, you may pick one enemy unit visible to this model and within 18\" of it; that enemy unit is pinned until the start of your next Movement phase. A pinned unit has 2 subtracted from its Move characteristic and 2 subtracted from Charge rolls made for it.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Geomancer",
+        "ruleId": "ab_fd3hcfgd"
+      }
+    ],
+    "hexmark destroyer": [
+      {
+        "id": "unit:hexmark destroyer:inescapable death",
+        "name": "Inescapable Death",
+        "text": "Once per turn, one of your units with this ability can be the target of the Fire Overwatch Stratagem for 0CP, even if that Stratagem has already been used on another unit this phase. Also, whenever this unit is the target of the Fire Overwatch Stratagem, every unmodified Hit roll of 2+ scores a hit while that Stratagem is resolved.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Hexmark Destroyer",
+        "ruleId": "ab_xt3d7qz2",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:hexmark destroyer:multi threat eliminator",
+        "name": "Multi-threat Eliminator",
+        "text": "Once per turn, in your opponent's Shooting phase, when a ranged attack from an enemy unit targets a friendly NECRONS unit that is within 3\" of any model with this ability, one such model within 3\" of that target may, once that enemy has shot, shoot as if it were your Shooting phase, at that enemy unit alone and only if it is an eligible target.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hexmark Destroyer",
+        "ruleId": "ab_gw4j3zw2",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:hexmark destroyer:lone operative:defence",
+        "name": "Lone Operative",
+        "text": "Enemy models more than 12\" away cannot see this unit (it is not visible to them), and an [INDIRECT FIRE] weapon can target it only from within 12\". Neither applies while it is part of an Attached unit.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Hexmark Destroyer",
+        "ruleId": "ab_k2dykkdd"
+      }
+    ],
+    "illuminor szeras": [
+      {
+        "id": "unit:illuminor szeras:mechanical augmentation aura:defence",
+        "name": "Mechanical Augmentation (Aura)",
+        "text": "While a friendly NECRONS BATTLELINE unit is within 3\" of this model, its attacks have their Armour Penetration improved by 1, and attacks that target it have their Armour Penetration worsened by 1.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Illuminor Szeras",
+        "ruleId": "ab_r8kpf4zr"
+      },
+      {
+        "id": "unit:illuminor szeras:mechanical augmentation aura:defence:fight",
+        "name": "Mechanical Augmentation (Aura)",
+        "text": "While a friendly NECRONS BATTLELINE unit is within 3\" of this model, its attacks have their Armour Penetration improved by 1, and attacks that target it have their Armour Penetration worsened by 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Illuminor Szeras",
+        "ruleId": "ab_r8kpf4zr"
+      },
+      {
+        "id": "unit:illuminor szeras:atomic energy manipulator:standing",
+        "name": "Atomic Energy Manipulator",
+        "text": "When the Fight phase ends, if one or more models were destroyed by this model this phase, the range of its Mechanical Augmentation ability grows by 3\" until the end of the battle (12\" at most).",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Illuminor Szeras",
+        "ruleId": "ab_3smrfjss"
+      }
+    ],
+    "immortals": [
+      {
+        "id": "unit:immortals:implacable eradication:standing",
+        "name": "Implacable Eradication",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Immortals",
+        "ruleId": "ab_6bcnz3s9"
+      },
+      {
+        "id": "unit:immortals:implacable eradication:standing:fight",
+        "name": "Implacable Eradication",
+        "text": "This unit's attacks:\n• Can re-roll every Wound roll of 1.\n• Or: can re-roll the whole Wound roll if their target is an enemy unit within range of an objective marker.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Immortals",
+        "ruleId": "ab_6bcnz3s9"
+      }
+    ],
+    "imotekh the stormlord": [
+      {
+        "id": "unit:imotekh the stormlord:lord of the storm",
+        "name": "Lord of the Storm",
+        "text": "Once per battle, as your Command phase ends, this model may use this ability: every enemy unit within 12\" of it is rolled for on one D6, suffering D3 mortal wounds on a 2-5 or D3+3 mortal wounds on a 6.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Imotekh the Stormlord",
+        "ruleId": "ab_6vbc76qj",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:imotekh the stormlord:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Imotekh the Stormlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:imotekh the stormlord:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Imotekh the Stormlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:imotekh the stormlord:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Imotekh the Stormlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:imotekh the stormlord:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Imotekh the Stormlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:imotekh the stormlord:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Imotekh the Stormlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "lokhust destroyers": [
+      {
+        "id": "unit:lokhust destroyers:hard wired for destruction",
+        "name": "Hard-wired for Destruction",
+        "text": "Ranged attacks made by this unit's models against the closest eligible enemy unit can re-roll every Hit roll of 1, or if the target stands within range of an objective marker your opponent controls, they can re-roll the Hit roll instead.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lokhust Destroyers",
+        "ruleId": "ab_bqq9cgs6"
+      }
+    ],
+    "lokhust heavy destroyers": [
+      {
+        "id": "unit:lokhust heavy destroyers:optimised for slaughter:standing",
+        "name": "Optimised for Slaughter",
+        "text": "This unit's models re-roll every Wound roll of 1 each time they attack with an enmitic exterminator against any unit (excluding MONSTERS and VEHICLES), and also re-roll every Wound roll of 1 each time they attack a MONSTER or VEHICLE unit with a gauss destructor.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lokhust Heavy Destroyers",
+        "ruleId": "ab_pp3xbfmz"
+      }
+    ],
+    "lokhust lord": [
+      {
+        "id": "unit:lokhust lord:destroyer cult:standing",
+        "name": "Destroyer Cult",
+        "text": "While this model leads a unit, whenever a model in that unit makes a ranged attack, it scores a Critical Hit on an unmodified Hit roll of 5+.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lokhust Lord",
+        "ruleId": "ab_rhxvkkbd"
+      },
+      {
+        "id": "unit:lokhust lord:driven by hatred:standing",
+        "name": "Driven by Hatred",
+        "text": "Against an enemy unit that is Below Half-strength, this model's attacks can re-roll the Hit roll and the Wound roll.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Lokhust Lord",
+        "ruleId": "ab_d2c9kzff"
+      },
+      {
+        "id": "unit:lokhust lord:driven by hatred:standing:fight",
+        "name": "Driven by Hatred",
+        "text": "Against an enemy unit that is Below Half-strength, this model's attacks can re-roll the Hit roll and the Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lokhust Lord",
+        "ruleId": "ab_d2c9kzff"
+      },
+      {
+        "id": "unit:lokhust lord:resurrection orb",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lokhust Lord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:lokhust lord:resurrection orb:movement",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lokhust Lord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:lokhust lord:resurrection orb:shooting",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lokhust Lord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:lokhust lord:resurrection orb:charge",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lokhust Lord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:lokhust lord:resurrection orb:fight",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lokhust Lord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      }
+    ],
+    "lord": [
+      {
+        "id": "unit:lord:resurrection orb",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, if the equipped model is leading a unit that is on the battlefield, that unit can resurrect: its Reanimation Protocols activate and reanimate D6 wounds instead of D3. No more than one unit can resurrect per turn.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lord",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_mq3gtrzs",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:lord:resurrection orb:movement",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, if the equipped model is leading a unit that is on the battlefield, that unit can resurrect: its Reanimation Protocols activate and reanimate D6 wounds instead of D3. No more than one unit can resurrect per turn.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lord",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_mq3gtrzs",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:lord:resurrection orb:shooting",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, if the equipped model is leading a unit that is on the battlefield, that unit can resurrect: its Reanimation Protocols activate and reanimate D6 wounds instead of D3. No more than one unit can resurrect per turn.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lord",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_mq3gtrzs",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:lord:resurrection orb:charge",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, if the equipped model is leading a unit that is on the battlefield, that unit can resurrect: its Reanimation Protocols activate and reanimate D6 wounds instead of D3. No more than one unit can resurrect per turn.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lord",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_mq3gtrzs",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:lord:resurrection orb:fight",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, if the equipped model is leading a unit that is on the battlefield, that unit can resurrect: its Reanimation Protocols activate and reanimate D6 wounds instead of D3. No more than one unit can resurrect per turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Lord",
+        "battlegear": "Resurrection orb",
+        "ruleId": "ab_mq3gtrzs",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      }
+    ],
+    "lychguard": [
+      {
+        "id": "unit:lychguard:guardian protocols:defence",
+        "name": "Guardian Protocols",
+        "text": "While a NOBLE model leads this unit, each time it is targeted by an attack with a Strength greater than this unit's Toughness, subtract 1 from that attack's Wound roll.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Lychguard",
+        "ruleId": "ab_vm9cy5tq"
+      },
+      {
+        "id": "unit:lychguard:guardian protocols:defence:fight",
+        "name": "Guardian Protocols",
+        "text": "While a NOBLE model leads this unit, each time it is targeted by an attack with a Strength greater than this unit's Toughness, subtract 1 from that attack's Wound roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Lychguard",
+        "ruleId": "ab_vm9cy5tq"
+      }
+    ],
+    "monolith": [
+      {
+        "id": "unit:monolith:eternity gate",
+        "name": "Eternity Gate",
+        "text": "In your Movement phase (never in the first battle round), choose one friendly NECRONS INFANTRY unit, either in Strategic Reserves or on the battlefield (a unit on the battlefield is removed and placed into Strategic Reserves before it does). It then makes an ingress move: set it up wholly within 6\" of this model and unengaged, rather than more than 8\" horizontally from all enemy units, your opponent's deployment zone included. It cannot declare a charge this turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Monolith",
+        "ruleId": "ab_gwnzwz3s"
+      }
+    ],
+    "nekrosor ammentar": [
+      {
+        "id": "unit:nekrosor ammentar:infectious murder madness aura:standing",
+        "name": "Infectious Murder‑madness (Aura)",
+        "text": "While a friendly Necrons unit (other than Monster and Titanic units) is within 6\" of this model, whenever a model of that unit attacks, the attack has [SUSTAINED HITS 1] when its target is the closest eligible target or the attacking model is a Destroyer Cult model.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "ruleId": "ab_skrdvztx"
+      },
+      {
+        "id": "unit:nekrosor ammentar:infectious murder madness aura:standing:fight",
+        "name": "Infectious Murder‑madness (Aura)",
+        "text": "While a friendly Necrons unit (other than Monster and Titanic units) is within 6\" of this model, whenever a model of that unit attacks, the attack has [SUSTAINED HITS 1] when its target is the closest eligible target or the attacking model is a Destroyer Cult model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "ruleId": "ab_skrdvztx"
+      },
+      {
+        "id": "unit:nekrosor ammentar:prophet of destruction:kill",
+        "name": "Prophet of Destruction",
+        "text": "Whenever this model destroys an enemy unit, pick one other friendly Destroyer Cult unit within 9\" of it: that unit, until the end of the phase, can re-roll a Wound roll of 1 whenever a model in it makes an attack.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "ruleId": "ab_tkxrv9y6"
+      },
+      {
+        "id": "unit:nekrosor ammentar:prophet of destruction:kill:fight",
+        "name": "Prophet of Destruction",
+        "text": "Whenever this model destroys an enemy unit, pick one other friendly Destroyer Cult unit within 9\" of it: that unit, until the end of the phase, can re-roll a Wound roll of 1 whenever a model in it makes an attack.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "ruleId": "ab_tkxrv9y6"
+      },
+      {
+        "id": "unit:nekrosor ammentar:nullstone field generator aura",
+        "name": "Nullstone Field Generator (Aura)",
+        "text": "Each friendly NECRONS unit within 6\" of the equipped model has Feel No Pain 5+ against mortal wounds and Psychic Attacks.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "prompt": "reminder",
+        "ruleId": "ab_pyv6nvgd"
+      },
+      {
+        "id": "unit:nekrosor ammentar:nullstone field generator aura:movement",
+        "name": "Nullstone Field Generator (Aura)",
+        "text": "Each friendly NECRONS unit within 6\" of the equipped model has Feel No Pain 5+ against mortal wounds and Psychic Attacks.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "prompt": "reminder",
+        "ruleId": "ab_pyv6nvgd"
+      },
+      {
+        "id": "unit:nekrosor ammentar:nullstone field generator aura:shooting",
+        "name": "Nullstone Field Generator (Aura)",
+        "text": "Each friendly NECRONS unit within 6\" of the equipped model has Feel No Pain 5+ against mortal wounds and Psychic Attacks.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "prompt": "reminder",
+        "ruleId": "ab_pyv6nvgd"
+      },
+      {
+        "id": "unit:nekrosor ammentar:nullstone field generator aura:charge",
+        "name": "Nullstone Field Generator (Aura)",
+        "text": "Each friendly NECRONS unit within 6\" of the equipped model has Feel No Pain 5+ against mortal wounds and Psychic Attacks.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "prompt": "reminder",
+        "ruleId": "ab_pyv6nvgd"
+      },
+      {
+        "id": "unit:nekrosor ammentar:nullstone field generator aura:fight",
+        "name": "Nullstone Field Generator (Aura)",
+        "text": "Each friendly NECRONS unit within 6\" of the equipped model has Feel No Pain 5+ against mortal wounds and Psychic Attacks.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Nekrosor Ammentar",
+        "prompt": "reminder",
+        "ruleId": "ab_pyv6nvgd"
+      }
+    ],
+    "nemesor zahndrekh": [
+      {
+        "id": "unit:nemesor zahndrekh:transient madness:standing",
+        "name": "Transient Madness",
+        "text": "While this model leads a unit, roll one D6 at the start of your Command phase: the result decides which ability below the weapons equipped by models in that unit have until the start of your next Command phase:\n• On a 1-2: [SUSTAINED HITS 1]\n• On a 3-4: [LETHAL HITS]\n• On a 5-6: [DEVASTATING WOUNDS]",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Nemesor Zahndrekh",
+        "ruleId": "ab_2z44dz7y"
+      }
+    ],
+    "night scythe": [
+      {
+        "id": "unit:night scythe:invasion beams",
+        "name": "Invasion Beams",
+        "text": "When the Fight phase ends with nothing embarked within this TRANSPORT, you may pick one friendly NECRONS INFANTRY unit wholly within 6\" of it; unless one or more enemy units are within Engagement Range of that unit, it may then embark within this TRANSPORT.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Night Scythe",
+        "ruleId": "ab_d5fp6mpw"
+      },
+      {
+        "id": "unit:night scythe:quantum invader",
+        "name": "Quantum Invader",
+        "text": "Whatever the mission rules say, you can set this model up in your first, second or third Movement phase, during the Reinforcements step, as you choose.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Night Scythe",
+        "ruleId": "ab_gdphpsg8"
+      }
+    ],
+    "night shroud": [
+      {
+        "id": "unit:night shroud:death sphere bombardment",
+        "name": "Death Sphere Bombardment",
+        "text": "Whenever this model ends a Normal move, one enemy unit it passed over during that move can be picked; if so, roll six D6, and every 3+ costs that unit 1 mortal wound.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Night Shroud",
+        "ruleId": "ab_w7th6mn5"
+      }
+    ],
+    "obelisk": [
+      {
+        "id": "unit:obelisk:gravitic pulse",
+        "name": "Gravitic Pulse",
+        "text": "At the start of your opponent's Movement phase, you may pick one enemy unit visible to this model and within 18\" of it. Until the end of the turn, halve the Move characteristic of each model in that unit, and halve the Advance and Charge rolls made for it. If that unit can FLY, then until the start of your next Movement phase, roll one D6 whenever it ends a move of any kind; a 4+ means it suffers D3 mortal wounds.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Obelisk",
+        "ruleId": "ab_jnv9b8gb"
+      }
+    ],
+    "ophydian destroyers": [
+      {
+        "id": "unit:ophydian destroyers:tunnelling horrors",
+        "name": "Tunnelling Horrors",
+        "text": "Should this unit be unengaged when your opponent's turn ends, you may use this ability:\n• This unit is placed into Strategic Reserves.\n• In your next Movement phase (even in your first turn), it must make an ingress move.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Ophydian Destroyers",
+        "ruleId": "ab_hyrrjc73"
+      },
+      {
+        "id": "unit:ophydian destroyers:tunnelling horrors:movement",
+        "name": "Tunnelling Horrors",
+        "text": "Should this unit be unengaged when your opponent's turn ends, you may use this ability:\n• This unit is placed into Strategic Reserves.\n• In your next Movement phase (even in your first turn), it must make an ingress move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Ophydian Destroyers",
+        "ruleId": "ab_hyrrjc73"
+      },
+      {
+        "id": "unit:ophydian destroyers:plasmacyte",
+        "name": "Plasmacyte",
+        "text": "For each Plasmacyte taken, once per battle as this unit is selected to fight, the melee weapons of its models have [DEVASTATING WOUNDS] for the rest of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Ophydian Destroyers",
+        "battlegear": "Plasmacyte",
+        "ruleId": "ab_9sn9663z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "orikan the diviner": [
+      {
+        "id": "unit:orikan the diviner:the stars are right",
+        "name": "The Stars Are Right",
+        "text": "At the start of the Fight phase, once per battle, this model can use this ability: until the end of that phase, its Staff of Tomorrow has its Attacks and Strength characteristics tripled, and every successful Wound roll for its attacks is a Critical Wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Orikan the Diviner",
+        "ruleId": "ab_q486z3h6",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "overlord": [
+      {
+        "id": "unit:overlord:implacable resilience:defence",
+        "name": "Implacable Resilience",
+        "text": "Subtract 1 from the Damage characteristic of any attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Overlord",
+        "ruleId": "ab_4qw44zq6"
+      },
+      {
+        "id": "unit:overlord:implacable resilience:defence:fight",
+        "name": "Implacable Resilience",
+        "text": "Subtract 1 from the Damage characteristic of any attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord",
+        "ruleId": "ab_4qw44zq6"
+      },
+      {
+        "id": "unit:overlord:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:resurrection orb",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:resurrection orb:movement",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:resurrection orb:shooting",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:resurrection orb:charge",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord:resurrection orb:fight",
+        "name": "Resurrection Orb",
+        "text": "(Once per battle, per unit) At the end of any phase, this ability may be used to resurrect this unit: its Reanimation Protocols activate, healing D6 wounds rather than D3. No more than one unit may resurrect per turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord",
+        "battlegear": "resurrection orb",
+        "ruleId": "ab_sdh45zsy",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      }
+    ],
+    "overlord with translocation shroud": [
+      {
+        "id": "unit:overlord with translocation shroud:translocation shroud:standing",
+        "name": "Translocation Shroud",
+        "text": "Whenever this model's unit Advances, no Advance roll is made for it; instead, models in that unit have 6\" added to their Move characteristic until the end of the phase. Also, whenever a model in that unit makes a Normal, Advance or Fall Back move, it can pass horizontally through terrain features and models for as long as that move lasts (it may not end the move standing on another model or on that model's base).",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_5jw7wqtq"
+      },
+      {
+        "id": "unit:overlord with translocation shroud:resurrection orb",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, the equipped model may resurrect the unit it leads if that unit is on the battlefield: its Reanimation Protocols activate, reanimating D6 wounds in place of D3. No more than one unit may resurrect per turn.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_h4rtc34z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:resurrection orb:movement",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, the equipped model may resurrect the unit it leads if that unit is on the battlefield: its Reanimation Protocols activate, reanimating D6 wounds in place of D3. No more than one unit may resurrect per turn.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_h4rtc34z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:resurrection orb:shooting",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, the equipped model may resurrect the unit it leads if that unit is on the battlefield: its Reanimation Protocols activate, reanimating D6 wounds in place of D3. No more than one unit may resurrect per turn.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_h4rtc34z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:resurrection orb:charge",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, the equipped model may resurrect the unit it leads if that unit is on the battlefield: its Reanimation Protocols activate, reanimating D6 wounds in place of D3. No more than one unit may resurrect per turn.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_h4rtc34z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:resurrection orb:fight",
+        "name": "Resurrection Orb",
+        "text": "Once per battle, at the end of any phase, the equipped model may resurrect the unit it leads if that unit is on the battlefield: its Reanimation Protocols activate, reanimating D6 wounds in place of D3. No more than one unit may resurrect per turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_h4rtc34z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false,
+            "oneATurn": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:tactical leader",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "command",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:tactical leader:movement",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "movement",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:tactical leader:shooting",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "shooting",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:tactical leader:charge",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "unit:overlord with translocation shroud:tactical leader:fight",
+        "name": "Tactical Leader",
+        "text": "Once per battle round, and only once across your whole army: a Core Stratagem you use on this unit costs 1CP less.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord with Translocation Shroud",
+        "ruleId": "ab_fzv4kc7m",
+        "useLimits": {
+          "unit": {
+            "kind": "round",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "plasmancer": [
+      {
+        "id": "unit:plasmancer:harbinger of destruction:standing",
+        "name": "Harbinger of Destruction",
+        "text": "While this model leads a unit, whenever a model in that unit makes a ranged attack, it scores a Critical Hit on an unmodified Hit roll of 5+.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Plasmancer",
+        "ruleId": "ab_g3698sy6"
+      },
+      {
+        "id": "unit:plasmancer:living lightning",
+        "name": "Living Lightning",
+        "text": "In your Shooting phase, choose one enemy unit visible to this model and within 18\" of it (excluding a unit with the Lone Operative ability unless it is part of an Attached unit or within 12\" of this model), then roll four D6: every 4+ costs that enemy unit 1 mortal wound.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Plasmancer",
+        "ruleId": "ab_wh75vxqh"
+      }
+    ],
+    "psychomancer": [
+      {
+        "id": "unit:psychomancer:nightmare shroud aura",
+        "name": "Nightmare Shroud (Aura)",
+        "text": "In the Battle-shock step of your opponent's Command phase, an enemy unit within 6\" of this model that is below its Starting Strength has to take a Battle-shock test, with 1 subtracted from the roll.",
+        "phase": "command",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Psychomancer",
+        "ruleId": "ab_m339xjd3"
+      },
+      {
+        "id": "unit:psychomancer:harbinger of despair",
+        "name": "Harbinger of Despair",
+        "text": "Once per turn, as your Command, Movement, Shooting, Charge or Fight phase begins, pick one enemy unit within 18\" of this model if you wish: it takes a Battle-shock test with 1 subtracted from the roll.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Psychomancer",
+        "ruleId": "ab_3xmqbbw4",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "royal warden": [
+      {
+        "id": "unit:royal warden:adaptive strategy",
+        "name": "Adaptive Strategy",
+        "text": "In a turn in which it Fell Back, this model's unit remains eligible to shoot and declare a charge.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Royal Warden",
+        "ruleId": "ab_t9w2h3dt"
+      },
+      {
+        "id": "unit:royal warden:engrammatic logic",
+        "name": "Engrammatic Logic",
+        "text": "Once per battle, at the start of any phase, pick one friendly NECRONS unit within 12\" of this model that is Battle-shocked, if you wish: it is no longer Battle-shocked.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Royal Warden",
+        "ruleId": "ab_tkr92my6",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "sentry pylons": [
+      {
+        "id": "unit:sentry pylons:teleportation matrix",
+        "name": "Teleportation Matrix",
+        "text": "Once per battle, at the end of your opponent's turn, this FORTIFICATION can be removed from the battlefield so long as it is not within Engagement Range of one or more enemy units. In your next Movement phase, during the Reinforcements step, set it up again anywhere on the battlefield more than 8\" horizontally from every enemy model. A FORTIFICATION still off the battlefield when the battle ends counts as destroyed.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Sentry Pylons",
+        "ruleId": "ab_4ff93947",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      },
+      {
+        "id": "unit:sentry pylons:phase shifted cover:standing",
+        "name": "Phase-shifted Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Sentry Pylons",
+        "ruleId": "ab_vwjpswfk"
+      }
+    ],
+    "seraptek heavy construct": [
+      {
+        "id": "unit:seraptek heavy construct:terrifying monstrosity",
+        "name": "Terrifying Monstrosity",
+        "text": "At the start of the Fight phase, a Battle-shock test is taken by every enemy unit that is within Engagement Range of one or more units that have this ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Seraptek Heavy Construct",
+        "ruleId": "ab_ftn5gkjp"
+      }
+    ],
+    "skorpekh destroyers": [
+      {
+        "id": "unit:skorpekh destroyers:whirling onslaught",
+        "name": "Whirling Onslaught",
+        "text": "Melee attacks made by this unit's models can re-roll every Hit roll of 1, or the Hit roll whatever it shows if this unit made a Charge move this turn.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skorpekh Destroyers",
+        "ruleId": "ab_tb8ft53y"
+      },
+      {
+        "id": "unit:skorpekh destroyers:plasmacyte",
+        "name": "Plasmacyte",
+        "text": "For each Plasmacyte taken, once per battle as this unit is selected to fight, the melee weapons of its models have [DEVASTATING WOUNDS] for the rest of the phase.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skorpekh Destroyers",
+        "battlegear": "Plasmacyte",
+        "ruleId": "ab_9sn9663z",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "skorpekh lord": [
+      {
+        "id": "unit:skorpekh lord:united in destruction:standing",
+        "name": "United In Destruction",
+        "text": "While this model leads a unit, melee weapons equipped by models in that unit gain the [LETHAL HITS] ability.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skorpekh Lord",
+        "ruleId": "ab_r4k26y7b"
+      },
+      {
+        "id": "unit:skorpekh lord:crimson harvest",
+        "name": "Crimson Harvest",
+        "text": "Each time this model finishes a Charge move, pick one enemy unit within Engagement Range of it and roll one D6: a 2-5 means that unit suffers D3 mortal wounds, a 6 means it suffers D3+3 mortal wounds.",
+        "phase": "charge",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Skorpekh Lord",
+        "ruleId": "ab_55sj72bz"
+      }
+    ],
+    "technomancer": [
+      {
+        "id": "unit:technomancer:technomancer",
+        "name": "Technomancer",
+        "text": "When your Movement phase ends, choose a friendly NECRONS model within 6\" of the equipped model to regain up to D3 lost wounds; no model can be chosen for this more than once per turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Technomancer",
+        "ruleId": "ab_74kx9t5m"
+      }
+    ],
+    "tesseract ark": [
+      {
+        "id": "unit:tesseract ark:gravitational field:standing",
+        "name": "Gravitational Field",
+        "text": "Each time an enemy unit declares a charge that targets this model, subtract 2 from the Charge roll; this does not stack with any other reduction to that Charge roll.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tesseract Ark",
+        "ruleId": "ab_wbpn57nq"
+      }
+    ],
+    "tesseract vault": [
+      {
+        "id": "unit:tesseract vault:powers of the c tan",
+        "name": "Powers of the C’tan",
+        "text": "In your Shooting phase, when this model is selected to shoot, start by picking up to 2 different C'tan Powers weapons: it is equipped with those weapons until the end of the phase, alongside its other weapons, and no C'tan Powers weapon left unpicked can make attacks this phase.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tesseract Vault",
+        "ruleId": "ab_vtzcy7xf"
+      }
+    ],
+    "the silent king": [
+      {
+        "id": "unit:the silent king:triarch abilities",
+        "name": "Triarch Abilities",
+        "text": "As each battle round starts, pick one Triarch ability (see left); this unit has it until the next battle round starts.",
+        "phase": "round-start",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "The Silent King",
+        "ruleId": "ab_62mz5vwx"
+      },
+      {
+        "id": "unit:the silent king:triarchal menhirs:standing",
+        "name": "Triarchal Menhirs",
+        "text": "Once this unit's Szarekh model is destroyed, its remaining Triarchal Menhir models are destroyed too.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "The Silent King",
+        "ruleId": "ab_gzkpd8hj"
+      },
+      {
+        "id": "unit:the silent king:triarchal menhirs:standing:fight",
+        "name": "Triarchal Menhirs",
+        "text": "Once this unit's Szarekh model is destroyed, its remaining Triarchal Menhir models are destroyed too.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Silent King",
+        "ruleId": "ab_gzkpd8hj"
+      },
+      {
+        "id": "unit:the silent king:phaeron of the stars aura:standing",
+        "name": "Phaeron of the Stars (Aura)",
+        "text": "While one or more friendly NECRONS units (excluding Monster units) are within 6\" of this unit's Szarekh model, whenever a model in one of those units makes an attack, re-roll any Hit roll of 1 and any Wound roll of 1.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "The Silent King",
+        "ruleId": "ab_555wdh4m"
+      },
+      {
+        "id": "unit:the silent king:phaeron of the stars aura:standing:fight",
+        "name": "Phaeron of the Stars (Aura)",
+        "text": "While one or more friendly NECRONS units (excluding Monster units) are within 6\" of this unit's Szarekh model, whenever a model in one of those units makes an attack, re-roll any Hit roll of 1 and any Wound roll of 1.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Silent King",
+        "ruleId": "ab_555wdh4m"
+      },
+      {
+        "id": "unit:the silent king:phaeron of the blades aura",
+        "name": "Phaeron of the Blades (Aura)",
+        "text": "A friendly NECRONS unit (excluding Monster units) within 6\" of this unit's Szarekh model may re-roll its Charge rolls, and melee attacks by its models have 1 more Strength.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "The Silent King",
+        "ruleId": "ab_xbq7hfx7"
+      }
+    ],
+    "tomb blades": [
+      {
+        "id": "unit:tomb blades:evasion engrams",
+        "name": "Evasion Engrams",
+        "text": "In your Shooting phase, this unit may make a Normal move of up to 6\" once it has shot; doing so leaves it not eligible to declare a charge until the end of the turn.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tomb Blades",
+        "ruleId": "ab_qn95hvkt"
+      },
+      {
+        "id": "unit:tomb blades:nebuloscope:standing",
+        "name": "Nebuloscope",
+        "text": "Ranged weapons equipped by the equipped model have the [IGNORES COVER] ability.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tomb Blades",
+        "battlegear": "Nebuloscope",
+        "ruleId": "ab_28z894nm"
+      }
+    ],
+    "tomb citadel walls": [
+      {
+        "id": "unit:tomb citadel walls:ziggurat dock:standing",
+        "name": "Ziggurat Dock",
+        "text": "One friendly MONOLITH, OBELISK, TESSERACT VAULT or SENTRY PYLON model may be placed on this FORTIFICATION's ziggurat platform at the start of the battle; while it remains there, its ranged weapons have the [HEAVY] ability. Any friendly model can be set up on, or end a move of any type on, this FORTIFICATION's ramps and platform sections.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Tomb Citadel Walls",
+        "ruleId": "ab_yx5wd56t"
+      },
+      {
+        "id": "unit:tomb citadel walls:phased cover:standing",
+        "name": "Phased Cover",
+        "text": "A model has the Benefit of Cover against a ranged attack allocated to it whenever this FORTIFICATION keeps it from being fully visible to all the attacking unit's models.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Tomb Citadel Walls",
+        "ruleId": "ab_skrjqgt3"
+      }
+    ],
+    "transcendent c tan": [
+      {
+        "id": "unit:transcendent c tan:transdimensional displacement",
+        "name": "Transdimensional Displacement",
+        "text": "When this unit is picked to make an Advance move in your Movement phase, you may use this ability:\n• There is no maximum distance to that Advance move.\n• This unit can move through models of any type, enemy models and MONSTER and VEHICLE models among them.\n• Once it has moved, it has to be more than 8\" horizontally away from every enemy unit.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Transcendent C'tan",
+        "ruleId": "ab_wpxdg435"
+      },
+      {
+        "id": "unit:transcendent c tan:necrodermis:defence",
+        "name": "Necrodermis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Transcendent C'tan",
+        "ruleId": "ab_9k6gjysy"
+      },
+      {
+        "id": "unit:transcendent c tan:necrodermis:defence:fight",
+        "name": "Necrodermis",
+        "text": "Subtract 1 from the Damage characteristic of each attack allocated to this model.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Transcendent C'tan",
+        "ruleId": "ab_9k6gjysy"
+      }
+    ],
+    "trazyn the infinite": [
+      {
+        "id": "unit:trazyn the infinite:ancient collector:standing",
+        "name": "Ancient Collector",
+        "text": "At the end of your Command phase, while this model is leading a unit, an objective marker that you control with that unit in range of it stays yours, even with none of your models in range, until a turn starts or ends with your opponent controlling it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "end",
+        "unit": "Trazyn the Infinite",
+        "ruleId": "ab_b8c6qvf8"
+      },
+      {
+        "id": "unit:trazyn the infinite:surrogate hosts",
+        "name": "Surrogate Hosts",
+        "text": "At the start of your Command phase, with this model on the battlefield, you may pick one other friendly NECRONS INFANTRY CHARACTER model on the battlefield (excluding SKORPEKH LORD and EPIC HERO models). That model is destroyed, with no rule that fires on a destroyed model firing, and this model takes its place, keeping all of its wounds; if the destroyed model was leading a unit, this model becomes that unit's Leader by attaching to it.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "timing": "start",
+        "unit": "Trazyn the Infinite",
+        "ruleId": "ab_fvrdwcpd"
+      }
+    ],
+    "triarch praetorians": [
+      {
+        "id": "unit:triarch praetorians:relentless combatants",
+        "name": "Relentless Combatants",
+        "text": "You can re-roll any Charge roll made for this unit, and it stays eligible to declare a charge even in a turn when it Fell Back.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Triarch Praetorians",
+        "ruleId": "ab_63jyywzj"
+      }
+    ],
+    "triarch stalker": [
+      {
+        "id": "unit:triarch stalker:targeting relay",
+        "name": "Targeting Relay",
+        "text": "Once this model's shooting in your Shooting phase is done, pick one enemy unit that one or more of its shots hit: until the end of the phase, it cannot have the Benefit of Cover.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "unit": "Triarch Stalker",
+        "ruleId": "ab_m2db9g97"
+      }
+    ],
+    "amonhotekh s guard skorpekh destroyers": [
+      {
+        "id": "unit:amonhotekh s guard skorpekh destroyers:plasmacyte once per battle per unit",
+        "name": "Plasmacyte (Once per battle per unit)",
+        "text": "Use this ability as this unit is picked to fight to give its attacks [DEVASTATING WOUNDS].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Amonhotekh's Guard Skorpekh Destroyers"
+      },
+      {
+        "id": "unit:amonhotekh s guard skorpekh destroyers:whirling onslaught",
+        "name": "Whirling Onslaught",
+        "text": "This unit's melee attacks may re-roll every hit roll of 1, or any hit roll in a turn in which the unit made a charge move.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Amonhotekh's Guard Skorpekh Destroyers"
+      }
+    ],
+    "overlord amonhotekh": [
+      {
+        "id": "unit:overlord amonhotekh:iron will:standing",
+        "name": "Iron Will",
+        "text": "If this model is destroyed in the Fight phase before its unit has been picked to fight that phase, roll one D6. On a 2+, leave the model on the battlefield; it is removed once its unit has fought or as the phase ends, whichever happens first.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "unit": "Overlord Amonhotekh"
+      },
+      {
+        "id": "unit:overlord amonhotekh:iron will:standing:fight",
+        "name": "Iron Will",
+        "text": "If this model is destroyed in the Fight phase before its unit has been picked to fight that phase, roll one D6. On a 2+, leave the model on the battlefield; it is removed once its unit has fought or as the phase ends, whichever happens first.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "unit": "Overlord Amonhotekh"
+      }
+    ]
+  },
+  "enhancements": {
+    "eldritch nightmare": [
+      {
+        "id": "enhancement:eldritch nightmare",
+        "name": "Eldritch Nightmare",
+        "text": "At the start of the Fight phase, every enemy unit within Engagement Range of the equipped model must take a Battle-shock test.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Eldritch Nightmare",
+        "ruleId": "en_n7gcbtzr"
+      }
+    ],
+    "eternal madness": [
+      {
+        "id": "enhancement:eternal madness:standing",
+        "name": "Eternal Madness",
+        "text": "In the Fight phase, should a model in the equipped model's unit be destroyed before it has fought, roll a D6: on a 4+, it stays in play and fights once the attacking unit's attacks are done, and only then is removed from play.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Eternal Madness",
+        "ruleId": "en_4q674rjm"
+      }
+    ],
+    "ingrained superiority": [
+      {
+        "id": "enhancement:ingrained superiority:standing",
+        "name": "Ingrained Superiority",
+        "text": "Attacks by models in the equipped model's unit improve their Armour Penetration by 1 on a Critical Wound.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Ingrained Superiority",
+        "ruleId": "en_b89y5dn6"
+      },
+      {
+        "id": "enhancement:ingrained superiority:standing:fight",
+        "name": "Ingrained Superiority",
+        "text": "Attacks by models in the equipped model's unit improve their Armour Penetration by 1 on a Critical Wound.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Ingrained Superiority",
+        "ruleId": "en_b89y5dn6"
+      }
+    ],
+    "soulless reaper": [
+      {
+        "id": "enhancement:soulless reaper:standing",
+        "name": "Soulless Reaper",
+        "text": "When an enemy unit that is within Engagement Range of the equipped model's unit is picked to Fall Back, roll a D6, and on a 3+ that unit Remains Stationary rather than Falling Back.",
+        "phase": "movement",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Soulless Reaper",
+        "ruleId": "en_d559fdvt"
+      }
+    ],
+    "veil of darkness": [
+      {
+        "id": "enhancement:veil of darkness",
+        "name": "Veil of Darkness",
+        "text": "(Once per battle, per army) When your opponent's turn ends with this unit unengaged, this ability may be used:\n• The unit goes into Strategic Reserves.\n• Until your next Shooting phase starts, it has Deep Strike.\n• In your next Movement phase, even in your first turn, it must make an ingress move.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Veil of Darkness",
+        "ruleId": "en_2g25pxtz",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      },
+      {
+        "id": "enhancement:veil of darkness:end",
+        "name": "Veil of Darkness",
+        "text": "(Once per battle, per army) When your opponent's turn ends with this unit unengaged, this ability may be used:\n• The unit goes into Strategic Reserves.\n• Until your next Shooting phase starts, it has Deep Strike.\n• In your next Movement phase, even in your first turn, it must make an ingress move.",
+        "phase": "end",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "end",
+        "enhancement": "Veil of Darkness",
+        "ruleId": "en_2g25pxtz",
+        "useLimits": {
+          "unit": {
+            "kind": "battle",
+            "perArmy": true
+          }
+        }
+      }
+    ],
+    "atomic disintegrators": [
+      {
+        "id": "enhancement:atomic disintegrators:standing",
+        "name": "Atomic Disintegrators",
+        "text": "When picking an ability for the Technosorcerous Augmentations rule as the equipped model's unit shoots, [ANTI-MONSTER 5+] and [ANTI-VEHICLE 5+] are also available.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Atomic Disintegrators",
+        "ruleId": "en_2qdrzfyx"
+      }
+    ],
+    "gauntlet of compression": [
+      {
+        "id": "enhancement:gauntlet of compression:standing",
+        "name": "Gauntlet of Compression",
+        "text": "Ranged weapons carried by models in the equipped model's unit get +6\" Range.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Gauntlet of Compression",
+        "ruleId": "en_jryxrzcy"
+      }
+    ],
+    "gravitic bolas": [
+      {
+        "id": "enhancement:gravitic bolas",
+        "name": "Gravitic Bolas",
+        "text": "In your Shooting phase, after the equipped model shoots, pick one enemy unit it hit (Titanic units excluded): it's pinned until the start of your next turn. A pinned unit's Move is reduced by 2 and its Charge rolls suffer -2.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Gravitic Bolas",
+        "ruleId": "en_5fsv6s93"
+      }
+    ],
+    "cursed circlet": [
+      {
+        "id": "enhancement:cursed circlet",
+        "name": "Cursed Circlet",
+        "text": "In your opponent's Shooting phase, if the attacks of an enemy unit that has just shot destroyed any model in this unit, this unit can then make a Surge move, as far as D6\".",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "enhancement": "Cursed Circlet",
+        "ruleId": "en_wwz5qfbm"
+      }
+    ],
+    "destroyer ankh": [
+      {
+        "id": "enhancement:destroyer ankh:standing",
+        "name": "Destroyer Ankh",
+        "text": "The equipped model has the Destroyer Cult keyword and melee weapons with +2 Attacks, and the models in its unit have +2\" Move.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Destroyer Ankh",
+        "ruleId": "en_92mtc9yf"
+      }
+    ],
+    "tools of dominion": [
+      {
+        "id": "upgrade:tools of dominion:standing",
+        "name": "Tools of Dominion",
+        "text": "This unit's ranged attacks gain [RAPID FIRE 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Tools of Dominion",
+        "ruleId": "up_j7t4zmnt"
+      }
+    ],
+    "arisen tyrant": [
+      {
+        "id": "enhancement:arisen tyrant",
+        "name": "Arisen Tyrant",
+        "text": "Models in the equipped model's unit re-roll Hit rolls of 1 for their attacks, or can re-roll the whole Hit roll if their unit was set up this turn.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Arisen Tyrant",
+        "ruleId": "en_ct5zj73z"
+      }
+    ],
+    "hyperspatial transfer node": [
+      {
+        "id": "enhancement:hyperspatial transfer node:standing",
+        "name": "Hyperspatial Transfer Node",
+        "text": "When the equipped model's unit Advances, skip the Advance roll: it gets +6\" Move this phase instead.",
+        "phase": "movement",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Hyperspatial Transfer Node",
+        "ruleId": "en_k3hwdh22"
+      }
+    ],
+    "honourable combatant": [
+      {
+        "id": "enhancement:honourable combatant:kill",
+        "name": "Honourable Combatant",
+        "text": "Whenever an enemy Character unit is destroyed by the equipped model's unit, your opponent loses 1CP, provided they have any CP left.",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Honourable Combatant",
+        "ruleId": "en_4th5pg2p"
+      },
+      {
+        "id": "enhancement:honourable combatant:kill:fight",
+        "name": "Honourable Combatant",
+        "text": "Whenever an enemy Character unit is destroyed by the equipped model's unit, your opponent loses 1CP, provided they have any CP left.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Honourable Combatant",
+        "ruleId": "en_4th5pg2p"
+      }
+    ],
+    "unflinching will": [
+      {
+        "id": "enhancement:unflinching will:standing",
+        "name": "Unflinching Will",
+        "text": "The equipped model's melee weapons have [PRECISION] and [ANTI-INFANTRY 5+].",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Unflinching Will",
+        "ruleId": "en_khw5d87v"
+      }
+    ],
+    "animus damper": [
+      {
+        "id": "enhancement:animus damper",
+        "name": "Animus Damper",
+        "text": "Once per turn, at the start of your opponent's Shooting phase, choose one enemy Vehicle that is visible to the equipped model: it must take a Leadership test; then, until the end of the phase, its attacks get -1 to Hit, and -1 to Wound as well if it failed that test.",
+        "phase": "shooting",
+        "turn": "opponent",
+        "source": "unit",
+        "timing": "start",
+        "enhancement": "Animus Damper",
+        "ruleId": "en_hc7b537m",
+        "useLimits": {
+          "unit": {
+            "kind": "turn",
+            "perArmy": false
+          }
+        }
+      }
+    ],
+    "quantum goad": [
+      {
+        "id": "enhancement:quantum goad",
+        "name": "Quantum Goad",
+        "text": "This model may declare a charge in a turn in which it Advanced.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Quantum Goad",
+        "ruleId": "en_5y23jxyy"
+      }
+    ],
+    "reletavistic tether": [
+      {
+        "id": "enhancement:reletavistic tether",
+        "name": "Reletavistic Tether",
+        "text": "An ingress or advance move the equipped model's unit makes with its Transdimensional Displacement ability in your turn may finish more than 6\" horizontally from all enemy units rather than more than 8\". Finishing within 8\" of an enemy unit leaves it unable to declare a charge for the rest of the turn.",
+        "phase": "charge",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Reletavistic Tether",
+        "ruleId": "en_cjcdvf5z"
+      }
+    ],
+    "deepening madness": [
+      {
+        "id": "upgrade:deepening madness:standing",
+        "name": "Deepening Madness",
+        "text": "This unit's ranged attacks gain [ASSAULT].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Deepening Madness",
+        "ruleId": "up_xjvxzr4d"
+      }
+    ],
+    "chrono impedance fields": [
+      {
+        "id": "enhancement:chrono impedance fields",
+        "name": "Chrono-impedance Fields",
+        "text": "In your Command phase, pick one friendly Necrons Vehicle or Mounted unit (Titanic excluded) within 6\" of the equipped model, until the start of your next Command phase, attacks allocated to its models have their Damage reduced by 1.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Chrono-impedance Fields",
+        "ruleId": "en_5sckngp5"
+      }
+    ],
+    "demanding leader": [
+      {
+        "id": "enhancement:demanding leader",
+        "name": "Demanding Leader",
+        "text": "In your Command phase, pick one friendly Necrons Vehicle or Mounted unit (Titanic excluded) within 6\" of the equipped model, until the start of your next Command phase, it may shoot in a turn in which it Fell Back.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Demanding Leader",
+        "ruleId": "en_qprgsftn"
+      }
+    ],
+    "miniaturised nebuloscope": [
+      {
+        "id": "enhancement:miniaturised nebuloscope:standing",
+        "name": "Miniaturised Nebuloscope",
+        "text": "Ranged weapons carried by models in the equipped model's unit gain [IGNORES COVER].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Miniaturised Nebuloscope",
+        "ruleId": "en_n92hdvk4"
+      }
+    ],
+    "prelocational optimiser": [
+      {
+        "id": "enhancement:prelocational optimiser:standing",
+        "name": "Prelocational Optimiser",
+        "text": "When this unit is picked to shoot, if it came through a Monolith's Eternity Gate this turn, give its ranged attacks:\n• [LETHAL HITS].\n• Or [SUSTAINED HITS 1].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Prelocational Optimiser",
+        "ruleId": "en_tdwjqkct"
+      }
+    ],
+    "mortality shroud aura": [
+      {
+        "id": "upgrade:mortality shroud aura",
+        "name": "Mortality Shroud (Aura)",
+        "text": "During your opponent's Battle-shock step, enemy units below starting strength within 8\" of this unit make a battle-shock roll.",
+        "phase": "command",
+        "turn": "your",
+        "source": "unit",
+        "upgrade": "Mortality Shroud (Aura)",
+        "ruleId": "up_8kvtynmn"
+      }
+    ],
+    "metalline might": [
+      {
+        "id": "enhancement:metalline might:standing",
+        "name": "Metalline Might",
+        "text": "The bearer's melee attacks gain +2 S.",
+        "phase": "fight",
+        "turn": "either",
+        "source": "unit",
+        "enhancement": "Metalline Might"
+      }
+    ],
+    "unblemished legions": [
+      {
+        "id": "enhancement:unblemished legions:standing",
+        "name": "Unblemished Legions",
+        "text": "This unit gets +1 M, and its ranged attacks gain [ASSAULT].",
+        "phase": "shooting",
+        "turn": "your",
+        "source": "unit",
+        "enhancement": "Unblemished Legions"
+      }
+    ]
+  }
+}

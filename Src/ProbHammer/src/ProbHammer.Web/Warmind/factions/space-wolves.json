@@ -1,8 +1,8 @@
 {
   "id": "space-wolves",
   "name": "Space Wolves",
-  "version": "1.6",
-  "generatedAt": "2026-12-07T01:54:26.677Z",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:40:38.370Z",
   "armyRules": [
     {
       "name": "Space Marine Chapters",
@@ -27,7 +27,7 @@
       "rules": [
         {
           "name": "The Great Wolf Watches",
-          "description": "Countercharge is an ability of every friendly ADEPTUS ASTARTES CHARACTER unit.\n\nCountercharge (Once per battle round, per unit): The Heroic Intervention Stratagem costs 1CP fewer each time you use it to target this unit."
+          "description": "Countercharge is an ability of every friendly ADEPTUS ASTARTES CHARACTER unit.\n\nCountercharge (Once per battle round, per unit): The Heroic Intervention Stratagem costs 1CP fewer each time you use it to target this unit.\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the SPACE WOLVES can be part of your army."
         }
       ],
       "stratagems": [
@@ -52,7 +52,7 @@
         {
           "name": "Heroic Resolve",
           "cost": 2,
-          "turn": "opponent",
+          "turn": "either",
           "when": "Fight phase or your opponent's Shooting phase, when a friendly ADEPTUS ASTARTES CHARACTER unit is targeted by an enemy unit.",
           "effect": "Until that enemy unit has made all its attacks, attacks targeting your unit get -1 D.",
           "target": "That ADEPTUS ASTARTES CHARACTER unit.",
@@ -84,7 +84,7 @@
       "rules": [
         {
           "name": "Legendary Slayers",
-          "description": "Against CHARACTER, MONSTER and VEHICLE units, the attacks of friendly BLOOD CLAWS, THUNDERWOLF CAVALRY or WULFEN units have [LETHAL HITS]."
+          "description": "Whenever a friendly BLOOD CLAWS, THUNDERWOLF CAVALRY or WULFEN unit attacks a CHARACTER, MONSTER or VEHICLE unit, those attacks have [LETHAL HITS].\n\nRestrictions: no ADEPTUS ASTARTES unit from a Chapter other than the SPACE WOLVES can be part of your army."
         }
       ],
       "stratagems": [
@@ -127,10 +127,10 @@
         },
         {
           "name": "Wolf-touched",
-          "points": 15,
-          "text": "ADEPTUS ASTARTES model only. This unit has the WULFEN keyword, so the equipped model can be attached to a Wulfen or Wulfen with Storm Shields unit. Models in this unit have +2\" M.",
+          "points": 25,
+          "text": "ADEPTUS ASTARTES INFANTRY model only. This model gains the WULFEN keyword, so it can be attached to a Wulfen or Wulfen with Storm Shields unit, and it has +2\" M.",
           "restrictedTo": [
-            "adeptus astartes"
+            "adeptus astartes infantry"
           ]
         }
       ],
@@ -185,18 +185,18 @@
           "name": "Fangs of the Pack",
           "cost": 1,
           "turn": "either",
-          "when": "Fight phase, after you select a friendly MOUNTED or INFANTRY unit to fight.",
+          "when": "Fight phase, after you select a friendly ADEPTUS ASTARTES MOUNTED or INFANTRY unit to fight.",
           "effect": "Melee attacks made by your unit have [PRECISION] until this phase ends.",
-          "target": "That unit with the MOUNTED or INFANTRY keyword.",
+          "target": "That same ADEPTUS ASTARTES INFANTRY or MOUNTED unit.",
           "category": "Saga of the Great Wolf"
         },
         {
           "name": "Wolf Totems",
           "cost": 1,
           "turn": "either",
-          "when": "Any phase, as soon as a friendly MOUNTED or INFANTRY unit would take at least one mortal wound.",
+          "when": "Any phase, as soon as a friendly ADEPTUS ASTARTES MOUNTED or INFANTRY unit would take a mortal wound.",
           "effect": "Your unit has Feel No Pain 5+ against mortal wounds until this phase ends.",
-          "target": "That unit with the MOUNTED or INFANTRY keyword.",
+          "target": "That same ADEPTUS ASTARTES INFANTRY or MOUNTED unit.",
           "category": "Saga of the Great Wolf"
         }
       ],
@@ -280,6 +280,12 @@
           "text": "GRAVIS model only. The bearer’s unit gains Scouts 5\".",
           "restrictedTo": [
             "gravis"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 5\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 5\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         },
         {
@@ -491,7 +497,7 @@
       "enhancements": [
         {
           "name": "Imperium's Sword",
-          "points": 20,
+          "points": 30,
           "text": "ADEPTUS ASTARTES model only. The equipped model carries this weapon:\nImperium’s Sword: A 6 and WS 2+ in melee, with S 7, AP -3 and D 3.",
           "restrictedTo": [
             "adeptus astartes"
@@ -514,7 +520,7 @@
       "upgrades": [
         {
           "name": "Furious Assault",
-          "points": 10,
+          "points": 15,
           "text": "ADEPTUS ASTARTES INFANTRY unit only. Melee attacks by the bearer’s unit gain [SUSTAINED HITS 1: non-MONSTER/VEHICLE].",
           "restrictedTo": [
             "adeptus astartes infantry"
@@ -745,6 +751,12 @@
           "text": "TACTICUS model only. The bearer’s unit gains Scouts 6\".",
           "restrictedTo": [
             "tacticus"
+          ],
+          "grants": [
+            {
+              "name": "Scouts 6\"",
+              "description": "When pre-battle abilities are resolved, if all of this unit's models have this ability, choose one: a unit you hold in strategic reserves is set up anywhere wholly within your deployment zone instead; a unit already wholly within that zone makes a scout move of up to 6\", moved as in the Movement phase and finishing more than 8\" horizontally from every enemy unit; or a Dedicated Transport wholly within that zone makes that same scout move, as long as every model embarked within it has this ability."
+            }
           ]
         }
       ],
@@ -1137,6 +1149,12 @@
           "text": "ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). The bearer’s unit:\n• Has 5+ InSv.\n• Heals 1 wound at the end of your Command phase.",
           "restrictedTo": [
             "adeptus astartes vehicle -dedicated_transport -fly -walker"
+          ],
+          "grants": [
+            {
+              "name": "Invulnerable Save 5+",
+              "description": "This model has a 5+ invulnerable save."
+            }
           ]
         },
         {
@@ -1158,7 +1176,7 @@
         },
         {
           "name": "Deathwatch Allies",
-          "description": "Although DEATHWATCH units are drawn from another Chapter to the rest of your army, your army can include them, to a total of 500 points.\n• Your WARLORD cannot be a DEATHWATCH model.\n• A friendly KILL TEAM unit can be given no Enhancement other than those this Detachment offers.\n• A CHARACTER unit that joins a DEATHWATCH unit counts towards that 500 points, since you attach it while you muster your army. A DEDICATED TRANSPORT does not count towards it, unless it is a Corvus Blackstar."
+          "description": "Your army may hold one DEATHWATCH KILL TEAM unit and one DEATHWATCH CHARACTER unit at most, though their Chapter faction keyword differs from the rest of your army's.\n• Unless a rule says otherwise, no DEATHWATCH model can be picked as your WARLORD as you muster your army.\n• The only Enhancements a DEATHWATCH unit can hold are this Detachment's.\nThe Space Marine Chapters army rule, and the Chapter restrictions a detachment prints, both give way to this rule."
         }
       ],
       "stratagems": [
@@ -1248,7 +1266,6 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
-            "Close-quarters",
             "Twin-linked"
           ]
         },
@@ -1395,7 +1412,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1493,7 +1509,6 @@
                         "ap": "-1",
                         "d": "1",
                         "keywords": [
-                          "Close-quarters",
                           "Twin-linked"
                         ]
                       },
@@ -1542,11 +1557,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -1924,7 +1939,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 95
         }
       ],
       "attachTo": [
@@ -3002,11 +3017,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 160
         }
       ],
       "attachTo": []
@@ -3379,11 +3394,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 95
+          "points": 90
         },
         {
           "models": 10,
-          "points": 190
+          "points": 180
         }
       ],
       "attachTo": []
@@ -5286,7 +5301,7 @@
           "skill": "3+",
           "s": "12",
           "ap": "-3",
-          "d": "D6+1",
+          "d": "D3+3",
           "keywords": []
         },
         {
@@ -5452,7 +5467,7 @@
                         "skill": "3+",
                         "s": "12",
                         "ap": "-3",
-                        "d": "D6+1",
+                        "d": "D3+3",
                         "keywords": []
                       }
                     ]
@@ -6930,7 +6945,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "6",
-          "skill": "3+",
+          "skill": "2+",
           "s": "6",
           "ap": "-2",
           "d": "1",
@@ -7067,7 +7082,7 @@
                         "kind": "ranged",
                         "range": "24\"",
                         "a": "6",
-                        "skill": "3+",
+                        "skill": "2+",
                         "s": "6",
                         "ap": "-2",
                         "d": "1",
@@ -7508,11 +7523,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 90
+          "points": 95
         },
         {
           "models": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "attachTo": []
@@ -9911,6 +9926,16 @@
               "master-crafted power weapon"
             ],
             "model": "Captain on Bike"
+          },
+          {
+            "from": [
+              "bolt pistol and Astartes chainsword"
+            ],
+            "to": [
+              "heavy bolt pistol",
+              "master-crafted power weapon"
+            ],
+            "model": "Captain on Bike"
           }
         ]
       },
@@ -11885,6 +11910,7 @@
           "ap": "-1",
           "d": "1",
           "keywords": [
+            "Assault",
             "Rapid Fire 2",
             "Twin-linked"
           ]
@@ -11956,6 +11982,7 @@
                 "ap": "-1",
                 "d": "1",
                 "keywords": [
+                  "Assault",
                   "Rapid Fire 2",
                   "Twin-linked"
                 ]
@@ -11982,7 +12009,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -14448,7 +14475,7 @@
       "pricing": [
         {
           "models": 4,
-          "points": 125
+          "points": 135
         }
       ],
       "attachTo": []
@@ -17923,7 +17950,7 @@
       "pricing": [
         {
           "models": 3,
-          "points": 100
+          "points": 110
         },
         {
           "models": 6,
@@ -19117,7 +19144,7 @@
         },
         {
           "name": "Hunting Hounds",
-          "description": "Models in this unit have an Objective Control characteristic of 1 while the unit is not Battle-shocked and one or more SPACE WOLVES CHARACTER models (excluding WULFEN models) are within 6\" of it."
+          "description": "Unless this unit is Battle-shocked, each model in it gets +1 OC while the unit is within 6\" of any friendly ADEPTUS ASTARTES CHARACTER model (WULFEN models do not count)."
         },
         {
           "name": "Combat Doctrines",
@@ -22320,7 +22347,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 90
         }
       ],
       "attachTo": []
@@ -22818,7 +22845,7 @@
       "pricing": [
         {
           "models": 5,
-          "points": 90
+          "points": 95
         },
         {
           "models": 10,
@@ -23884,11 +23911,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 85
+          "points": 80
         },
         {
           "models": 10,
-          "points": 170
+          "points": 150
         }
       ],
       "attachTo": []
@@ -23963,7 +23990,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -24032,7 +24059,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -24346,7 +24373,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "attachTo": []
@@ -24420,15 +24447,15 @@
       "abilities": [
         {
           "name": "Iron Priest",
-          "description": "This model has Lone Operative for as long as a friendly SPACE WOLVES VEHICLE unit is within 3\" of it."
+          "description": "Lone Operative applies to this model for as long as any friendly ADEPTUS ASTARTES VEHICLE unit stands within 3\" of it."
         },
         {
           "name": "Gift of the Iron Wolf",
-          "description": "At the start or the end of this unit's move in your Movement phase, you may pick one friendly SPACE WOLVES VEHICLE model that is within 3\" of this model: the VEHICLE model heals D3 wounds, and until your next Movement phase starts, attacks by that VEHICLE model can ignore modifiers to their hit rolls and wound rolls. No VEHICLE model can be picked for this ability more than once per phase."
+          "description": "Just before or just after this unit moves in your Movement phase, this model can tend one friendly ADEPTUS ASTARTES VEHICLE model that is within 3\" of it. The tended VEHICLE heals D3 wounds, and until your next Movement phase begins, attacks made by the tended VEHICLE can ignore modifiers to their Hit rolls and Wound rolls. A VEHICLE model can be tended only once per phase."
         },
         {
           "name": "Judgement of the Omnissiah",
-          "description": "Each time this model makes an attack that targets an enemy unit engaged with a friendly SPACE WOLVES VEHICLE, you can re-roll the Wound roll."
+          "description": "This model can re-roll the Wound roll for its attacks against any enemy unit that a friendly ADEPTUS ASTARTES VEHICLE is engaged with."
         },
         {
           "name": "Leader",
@@ -26836,7 +26863,7 @@
           "skill": "3+",
           "s": "10",
           "ap": "-3",
-          "d": "D3+3",
+          "d": "D3+2",
           "keywords": [
             "Melta 3"
           ]
@@ -26996,7 +27023,7 @@
                         "skill": "3+",
                         "s": "10",
                         "ap": "-3",
-                        "d": "D3+3",
+                        "d": "D3+2",
                         "keywords": [
                           "Melta 3"
                         ]
@@ -27038,7 +27065,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 230
+          "points": 220
         }
       ],
       "attachTo": []
@@ -28484,7 +28511,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "attachTo": []
@@ -28695,13 +28722,20 @@
               "pyrecannon"
             ],
             "model": "Land Speeder"
+          },
+          {
+            "from": [
+              "multi-melta"
+            ],
+            "to": [],
+            "model": "Land Speeder"
           }
         ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "attachTo": []
@@ -30275,7 +30309,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "attachTo": [
@@ -31013,7 +31047,7 @@
           "skill": "3+",
           "s": "8",
           "ap": "-4",
-          "d": "D3",
+          "d": "D6",
           "keywords": [
             "Melta 2",
             "Pistol"
@@ -31104,7 +31138,7 @@
       "abilities": [
         {
           "name": "Might of Heroes (Psychic)",
-          "description": "While this model leads a unit, improve by 1 the Armour Penetration characteristic of melee weapons equipped by models in that unit."
+          "description": "While this model leads a unit, improve by 1 the Strength and Armour Penetration characteristics of melee weapons equipped by models in that unit."
         },
         {
           "name": "Leader",
@@ -31284,7 +31318,7 @@
                         "skill": "3+",
                         "s": "8",
                         "ap": "-4",
-                        "d": "D3",
+                        "d": "D6",
                         "keywords": [
                           "Melta 2",
                           "Pistol"
@@ -32385,7 +32419,7 @@
       "abilities": [
         {
           "name": "High King of Fenris",
-          "description": "Once per battle round, in your Movement phase, you can choose one friendly Space Wolves unit waiting in Strategic Reserves, and for the remainder of the phase, count the battle round as one higher than it is when that unit is set up."
+          "description": "In your Movement phase, once per battle round, you can hurry one friendly ADEPTUS ASTARTES unit waiting in Strategic Reserves: until that phase ends, it arrives as if the battle round were one higher than it is."
         },
         {
           "name": "Guile of the Wolf",
@@ -32479,7 +32513,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 150
+          "points": 170
         }
       ],
       "attachTo": [
@@ -34585,7 +34619,7 @@
         },
         {
           "name": "Curse of the Wulfen",
-          "description": "The Objective Control characteristic of this unit's INFANTRY models goes up by 1, and that of its VEHICLE models by 3, as long as the unit is not Battle-shocked and has at least one friendly SPACE WOLVES CHARACTER model (but not a WULFEN model) within 6\" of it or at least one friendly WOLF PRIEST model within 12\" of it."
+          "description": "As long as this unit is not Battle-shocked and has a friendly ADEPTUS ASTARTES CHARACTER model (but not a WULFEN model) within 6\" of it, or a friendly WOLF PRIEST model within 12\" of it, it gets +1 OC if it has the INFANTRY keyword, or +3 OC if it has the VEHICLE keyword.\n\nBestial Forms: each WULFEN model counts as 2 models against a transport's capacity."
         },
         {
           "name": "Bestial Fury",
@@ -34943,7 +34977,7 @@
           "kind": "ranged",
           "range": "24\"",
           "a": "2",
-          "skill": "2+",
+          "skill": "3+",
           "s": "5",
           "ap": "-1",
           "d": "1",
@@ -35012,7 +35046,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -35162,7 +35196,7 @@
                 "kind": "ranged",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",
@@ -35239,11 +35273,11 @@
       "pricing": [
         {
           "models": 3,
-          "points": 80
+          "points": 90
         },
         {
           "models": 6,
-          "points": 160
+          "points": 180
         }
       ],
       "attachTo": []
@@ -36943,7 +36977,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 170
+          "points": 180
         }
       ],
       "attachTo": []
@@ -38061,6 +38095,12 @@
               "heavy plasma cannon",
               "heavy plasma cannon"
             ]
+          },
+          {
+            "from": [
+              "combi-bolters"
+            ],
+            "to": []
           }
         ]
       },
@@ -39197,7 +39237,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 190
+          "points": 200
         }
       ],
       "attachTo": []
@@ -39472,7 +39512,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 260
+          "points": 270
         }
       ],
       "attachTo": []
@@ -39633,7 +39673,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "attachTo": []
@@ -43721,6 +43761,13 @@
             ],
             "to": [],
             "model": "Sternguard Veteran"
+          },
+          {
+            "from": [
+              "artificer firearm"
+            ],
+            "to": [],
+            "model": "Sternguard Veteran"
           }
         ]
       },
@@ -44563,7 +44610,7 @@
       "pricing": [
         {
           "models": 1,
-          "points": 140
+          "points": 155
         }
       ],
       "attachTo": []
@@ -47626,7 +47673,7 @@
         },
         {
           "models": 10,
-          "points": 340
+          "points": 360
         }
       ],
       "attachTo": []
@@ -48123,7 +48170,7 @@
         },
         {
           "models": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "attachTo": []
@@ -48974,7 +49021,7 @@
       "statlines": [
         {
           "label": "Thunderhawk Gunship",
-          "M": "20\"",
+          "M": "14\"",
           "T": "12",
           "Sv": "2+",
           "W": "30",
@@ -49063,7 +49110,7 @@
       "abilities": [
         {
           "name": "Aerial Assault",
-          "description": "Disembarking from this model after it has made a Normal move does not stop a unit with Deep Strike from declaring a charge this turn."
+          "description": "Once this model completes a Normal move in your Movement phase, any unit aboard whose models all have Deep Strike can leave it by an assault disembark move."
         },
         {
           "name": "Damaged: 1-10 wounds remaining",
@@ -49808,7 +49855,7 @@
         },
         {
           "models": 6,
-          "points": 230
+          "points": 240
         }
       ],
       "attachTo": []
@@ -51181,17 +51228,53 @@
               "heavy bolt pistol"
             ],
             "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "bolt pistol"
+            ],
+            "to": [
+              "heavy bolt pistol"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran Sergeant with Jump Pack"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "combat shield"
+            ],
+            "model": "Vanguard Veteran with Jump Pack"
           }
         ]
       },
       "pricing": [
         {
           "models": 5,
-          "points": 110
+          "points": 100
         },
         {
           "models": 10,
-          "points": 220
+          "points": 210
         }
       ],
       "attachTo": []
@@ -51252,7 +51335,7 @@
           ]
         },
         {
-          "name": "➤ Fenrisian greataxe - strike",
+          "name": "➤ Fenrisian great axe - strike",
           "kind": "melee",
           "range": "Melee",
           "a": "6",
@@ -51263,7 +51346,7 @@
           "keywords": []
         },
         {
-          "name": "➤ Fenrisian greataxe - sweep",
+          "name": "➤ Fenrisian great axe - sweep",
           "kind": "melee",
           "range": "Melee",
           "a": "12",
@@ -51338,7 +51421,7 @@
       "abilities": [
         {
           "name": "Fervour of the Ancients (Aura)",
-          "description": "Friendly SPACE WOLVES units within 6\" of this model add 1 to their Advance rolls and their Charge rolls."
+          "description": "Friendly ADEPTUS ASTARTES units within 6\" of this model add 1 to their Advance rolls and their Charge rolls."
         },
         {
           "name": "Blizzard Shield",
@@ -51497,10 +51580,10 @@
                     ]
                   },
                   {
-                    "name": "Fenrisian greataxe and blizzard shield",
+                    "name": "Fenrisian great axe and blizzard shield",
                     "weapons": [
                       {
-                        "name": "➤ Fenrisian greataxe - strike",
+                        "name": "➤ Fenrisian great axe - strike",
                         "kind": "melee",
                         "range": "Melee",
                         "a": "6",
@@ -51511,7 +51594,7 @@
                         "keywords": []
                       },
                       {
-                        "name": "➤ Fenrisian greataxe - sweep",
+                        "name": "➤ Fenrisian great axe - sweep",
                         "kind": "melee",
                         "range": "Melee",
                         "a": "12",
@@ -51531,12 +51614,22 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "Fenrisian greataxe and blizzard shield"
+            ],
+            "to": [
+              "Fenrisian great axe and blizzard shield"
+            ],
+            "model": "Venerable Dreadnought"
+          }
+        ]
       },
       "pricing": [
         {
           "models": 1,
-          "points": 130
+          "points": 140
         }
       ],
       "attachTo": []
@@ -52774,8 +52867,6 @@
         "Character",
         "Imperium",
         "Tacticus",
-        "Wolf Guard",
-        "Battle Leader",
         "Wolf Guard Battle Leader"
       ],
       "factionKeywords": [
@@ -52927,14 +53018,6 @@
                 "kind": "one",
                 "options": [
                   {
-                    "name": "storm shield",
-                    "weapons": [],
-                    "text": "The equipped model has a Wounds characteristic of 6.",
-                    "grantsAbility": [
-                      "Storm Shield"
-                    ]
-                  },
-                  {
                     "name": "plasma pistol",
                     "weapons": [
                       {
@@ -52964,6 +53047,14 @@
                           "Close-quarters"
                         ]
                       }
+                    ]
+                  },
+                  {
+                    "name": "storm shield",
+                    "weapons": [],
+                    "text": "The equipped model has a Wounds characteristic of 6.",
+                    "grantsAbility": [
+                      "Storm Shield"
                     ]
                   }
                 ]
@@ -54033,7 +54124,14 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "Crushing teeth and claws"
+            ],
+            "to": []
+          }
+        ]
       },
       "pricing": [
         {
@@ -54139,7 +54237,7 @@
         },
         {
           "name": "Hunting Hounds",
-          "description": "Unless this unit is Battle-shocked, each Hunting Wolves model in it has an Objective Control characteristic of 1 while the unit is within 6\" of at least one friendly SPACE WOLVES CHARACTER model (excluding WULFEN models)."
+          "description": "Unless this unit is Battle-shocked, each Hunting Wolves model in it gets +1 OC while the unit is within 6\" of any friendly ADEPTUS ASTARTES CHARACTER model (WULFEN models do not count)."
         },
         {
           "name": "Storm Shield",
@@ -55995,7 +56093,6 @@
         "Infantry",
         "Imperium",
         "Terminator",
-        "Wolf Guard",
         "Wolf Guard Terminators"
       ],
       "factionKeywords": [
@@ -56318,7 +56415,98 @@
             ]
           }
         ],
-        "optionMigrations": []
+        "optionMigrations": [
+          {
+            "from": [
+              "storm bolter",
+              "master-crafted power weapon"
+            ],
+            "to": [
+              "storm bolter and master-crafted power weapon"
+            ],
+            "model": "Wolf Guard Terminator Pack Leader"
+          },
+          {
+            "from": [
+              "storm shield",
+              "master-crafted power weapon"
+            ],
+            "to": [
+              "storm shield and master-crafted power weapon"
+            ],
+            "model": "Wolf Guard Terminator Pack Leader"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "storm shield and master-crafted power weapon"
+            ],
+            "model": "Wolf Guard Terminator Pack Leader"
+          },
+          {
+            "from": [
+              "master-crafted power weapon"
+            ],
+            "to": [
+              "storm bolter and master-crafted power weapon"
+            ],
+            "model": "Wolf Guard Terminator Pack Leader"
+          },
+          {
+            "from": [
+              "storm bolter"
+            ],
+            "to": [],
+            "model": "Wolf Guard Terminator Pack Leader"
+          },
+          {
+            "from": [
+              "storm bolter",
+              "master-crafted power weapon"
+            ],
+            "to": [
+              "storm bolter and master-crafted power weapon"
+            ],
+            "model": "Wolf Guard Terminators"
+          },
+          {
+            "from": [
+              "storm shield",
+              "master-crafted power weapon"
+            ],
+            "to": [
+              "storm shield and master-crafted power weapon"
+            ],
+            "model": "Wolf Guard Terminators"
+          },
+          {
+            "from": [
+              "storm shield"
+            ],
+            "to": [
+              "storm shield and master-crafted power weapon"
+            ],
+            "model": "Wolf Guard Terminators"
+          },
+          {
+            "from": [
+              "master-crafted power weapon"
+            ],
+            "to": [
+              "storm bolter and master-crafted power weapon"
+            ],
+            "model": "Wolf Guard Terminators"
+          },
+          {
+            "from": [
+              "storm bolter"
+            ],
+            "to": [],
+            "model": "Wolf Guard Terminators"
+          }
+        ]
       },
       "pricing": [
         {
@@ -56327,7 +56515,7 @@
         },
         {
           "models": 10,
-          "points": 365
+          "points": 385
         }
       ],
       "attachTo": []
@@ -57283,7 +57471,7 @@
           "range": "Melee",
           "a": "4",
           "skill": "3+",
-          "s": "4",
+          "s": "5",
           "ap": "-1",
           "d": "1",
           "keywords": []
@@ -57307,7 +57495,7 @@
         },
         {
           "name": "Hunting Hounds",
-          "description": "This unit's Hunting Wolves models have an Objective Control characteristic of 1 while the unit isn't Battle-shocked and has at least one friendly Space Wolves Character model (excluding Wulfen models) within 6\" of it."
+          "description": "Unless this unit is Battle-shocked, each Hunting Wolves model in it gets +1 OC while the unit is within 6\" of any friendly ADEPTUS ASTARTES CHARACTER model (WULFEN models do not count)."
         },
         {
           "name": "Infiltrators",
@@ -57538,7 +57726,7 @@
                         "range": "Melee",
                         "a": "4",
                         "skill": "3+",
-                        "s": "4",
+                        "s": "5",
                         "ap": "-1",
                         "d": "1",
                         "keywords": []
@@ -57670,11 +57858,7 @@
         },
         {
           "name": "Curse of the Wulfen",
-          "description": "The Objective Control characteristic of this unit's INFANTRY models goes up by 1, and that of its VEHICLE models by 3, as long as the unit is not Battle-shocked and has at least one friendly SPACE WOLVES CHARACTER model (but not a WULFEN model) within 6\" of it or at least one friendly WOLF PRIEST model within 12\" of it."
-        },
-        {
-          "name": "Embarking within Transports",
-          "description": "Where a model in this unit embarks within a Transport model, the space it takes up is that of 2 Infantry models."
+          "description": "As long as this unit is not Battle-shocked and has a friendly ADEPTUS ASTARTES CHARACTER model (but not a WULFEN model) within 6\" of it, or a friendly WOLF PRIEST model within 12\" of it, it gets +1 OC if it has the INFANTRY keyword, or +3 OC if it has the VEHICLE keyword.\n\nBestial Forms: each WULFEN model counts as 2 models against a transport's capacity."
         },
         {
           "name": "Combat Doctrines",
@@ -57807,7 +57991,7 @@
           ]
         },
         {
-          "name": "➤ Fenrisian greataxe - strike",
+          "name": "➤ Fenrisian great axe - strike",
           "kind": "melee",
           "range": "Melee",
           "a": "6",
@@ -57818,7 +58002,7 @@
           "keywords": []
         },
         {
-          "name": "➤ Fenrisian greataxe - sweep",
+          "name": "➤ Fenrisian great axe - sweep",
           "kind": "melee",
           "range": "Melee",
           "a": "12",
@@ -57854,7 +58038,7 @@
         },
         {
           "name": "Curse of the Wulfen",
-          "description": "The Objective Control characteristic of this unit's INFANTRY models goes up by 1, and that of its VEHICLE models by 3, as long as the unit is not Battle-shocked and has at least one friendly SPACE WOLVES CHARACTER model (but not a WULFEN model) within 6\" of it or at least one friendly WOLF PRIEST model within 12\" of it."
+          "description": "As long as this unit is not Battle-shocked and has a friendly ADEPTUS ASTARTES CHARACTER model (but not a WULFEN model) within 6\" of it, or a friendly WOLF PRIEST model within 12\" of it, it gets +1 OC if it has the INFANTRY keyword, or +3 OC if it has the VEHICLE keyword.\n\nBestial Forms: each WULFEN model counts as 2 models against a transport's capacity."
         },
         {
           "name": "Blizzard Shield",
@@ -57887,10 +58071,10 @@
                 "kind": "one",
                 "options": [
                   {
-                    "name": "Fenrisian greataxe",
+                    "name": "Fenrisian great axe",
                     "weapons": [
                       {
-                        "name": "➤ Fenrisian greataxe - strike",
+                        "name": "➤ Fenrisian great axe - strike",
                         "kind": "melee",
                         "range": "Melee",
                         "a": "6",
@@ -57901,7 +58085,7 @@
                         "keywords": []
                       },
                       {
-                        "name": "➤ Fenrisian greataxe - sweep",
+                        "name": "➤ Fenrisian great axe - sweep",
                         "kind": "melee",
                         "range": "Melee",
                         "a": "12",
@@ -58031,6 +58215,15 @@
               "Storm bolter"
             ],
             "model": "Wulfen Dreadnought"
+          },
+          {
+            "from": [
+              "Fenrisian greataxe"
+            ],
+            "to": [
+              "Fenrisian great axe"
+            ],
+            "model": "Wulfen Dreadnought"
           }
         ]
       },
@@ -58122,7 +58315,7 @@
         },
         {
           "name": "Curse of the Wulfen",
-          "description": "The Objective Control characteristic of this unit's INFANTRY models goes up by 1, and that of its VEHICLE models by 3, as long as the unit is not Battle-shocked and has at least one friendly SPACE WOLVES CHARACTER model (but not a WULFEN model) within 6\" of it or at least one friendly WOLF PRIEST model within 12\" of it."
+          "description": "As long as this unit is not Battle-shocked and has a friendly ADEPTUS ASTARTES CHARACTER model (but not a WULFEN model) within 6\" of it, or a friendly WOLF PRIEST model within 12\" of it, it gets +1 OC if it has the INFANTRY keyword, or +3 OC if it has the VEHICLE keyword.\n\nBestial Forms: each WULFEN model counts as 2 models against a transport's capacity."
         },
         {
           "name": "Combat Doctrines",
@@ -58175,14 +58368,6 @@
                 "kind": "one",
                 "options": [
                   {
-                    "name": "death totem",
-                    "weapons": [],
-                    "text": "A Hit roll of 1 can be re-rolled for melee attacks made by this unit.",
-                    "grantsAbility": [
-                      "Death Totem"
-                    ]
-                  },
-                  {
                     "name": "stormfrag auto-launcher",
                     "weapons": [
                       {
@@ -58200,6 +58385,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "name": "death totem",
+                    "weapons": [],
+                    "text": "A Hit roll of 1 can be re-rolled for melee attacks made by this unit.",
+                    "grantsAbility": [
+                      "Death Totem"
+                    ]
                   }
                 ]
               }
@@ -58211,11 +58404,11 @@
       "pricing": [
         {
           "models": 5,
-          "points": 125
+          "points": 130
         },
         {
           "models": 10,
-          "points": 250
+          "points": 275
         }
       ],
       "attachTo": []
