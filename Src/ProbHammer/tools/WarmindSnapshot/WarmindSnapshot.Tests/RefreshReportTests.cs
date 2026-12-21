@@ -10,14 +10,16 @@ public class RefreshReportTests
     public void AChangedFaction_IsReportedWithItsAddedAndRemovedEntries()
     {
         var directory = BundleFixture.TempDirectory();
-        SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides, Now);
+        SnapshotRefresh.Run(BundleFixture.Chunk("index-a.js", BundleFixture.Source), directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now);
         var updated = BundleFixture.Source
             .Replace("generatedAt:\"2026-12-07\"", "generatedAt:\"2026-12-20\"")
             .Replace("id:\"scout-squad\"", "id:\"scout-squad-2\"")
             .Replace("name:\"Assault Brethren\"", "name:\"Assault Brotherhood\"")
             .Replace("name:\"Furious Assault\"", "name:\"Furious Charge\"");
 
-        var report = SnapshotRefresh.Run("index-b.js", updated, directory, StatlineResolver.NoOverrides, Now);
+        var report = SnapshotRefresh.Run(BundleFixture.Chunk("index-b.js", updated), directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now);
 
         report.Should().Contain("black-templars: catalogue date 2026-12-07 -> 2026-12-20")
             .And.Contain("added datasheets: scout-squad-2")
@@ -32,17 +34,12 @@ public class RefreshReportTests
     public void AnUnchangedCatalogueDate_IsNotReported()
     {
         var directory = BundleFixture.TempDirectory();
-        SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides, Now);
+        SnapshotRefresh.Run(BundleFixture.Chunk("index-a.js", BundleFixture.Source), directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now);
 
-        var report = SnapshotRefresh.Run("index-b.js", BundleFixture.Source.Replace("A surge move.", "A surge."),
-            directory, StatlineResolver.NoOverrides, Now);
+        var report = SnapshotRefresh.Run(BundleFixture.Chunk("index-b.js", BundleFixture.Source.Replace("A surge move.", "A surge.")), directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now);
 
         report.Should().Be("No changes.");
     }
-
-    [Theory]
-    [InlineData("<script type=\"module\" crossorigin src=\"/builder/assets/index-DjmEfMxh.js\"></script>", "index-DjmEfMxh.js")]
-    [InlineData("<html></html>", null)]
-    public void BundleName_IsReadFromTheBuilderPage(string page, string? expected) =>
-        BundleDownloader.BundleName(page).Should().Be(expected);
 }

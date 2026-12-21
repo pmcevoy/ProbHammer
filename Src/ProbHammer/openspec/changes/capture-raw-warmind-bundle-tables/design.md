@@ -59,7 +59,8 @@ for chunk names.
 ```
 tools/WarmindSnapshot/raw/
   catalogue/<faction>.json               11e entries of the data-11e table, verbatim
-  rule-timing/<faction>.json             phase/turn per ability, keyed faction -> unit
+  rule-timing/<faction>.json             phase/turn per rule: faction -> armyRules, detachments,
+                                         units, enhancements
   army-rule-effects.json                 structured army-rule effects
   detachment-rule-effects/<faction>.json structured Detachment-rule effects
   cp-gains/units.json                    under "11e"; entries with a unitId
@@ -67,6 +68,31 @@ tools/WarmindSnapshot/raw/
   points-changes.json                    was/now points, new and gone units and Detachments
   config/<name>.json                     the small faction-keyed maps
 ```
+
+The two CP-gain tables are separate tables in the bundle, so each has its own predicate; nothing
+splits one table.
+
+Final config names (apply, 2026-12-21, against `index-CXqzowQm.js`), each from what the bundle
+does with the table:
+
+| File | Content |
+|---|---|
+| `faction-keywords` | every faction's faction keywords ("Adeptus Astartes", "Black Templars") |
+| `parent-faction-keywords` | the parent keyword some factions' units also carry (Adeptus Astartes, Heretic Astartes, Legiones Daemonica) |
+| `faction-aliases` | lower-case alternative names ("sisters of battle") |
+| `faction-codes` | short codes ("BT") |
+| `parent-faction` | a chapter's parent faction id (black-templars -> space-marines) |
+| `grand-alliance` | imperium / chaos / aeldari |
+| `detachment-army-keywords` | a Detachment that recruits by keyword and requires named units (Ynnari) |
+| `detachment-allies` | a Detachment that unlocks a daemon legion, with points caps |
+| `allied-units` | named allied units with points caps (Cult of the Dark Gods) |
+| `allied-factions` | an allied faction with caps and rules (Corsairs and Travelling Players; the duplicate copy collapses) |
+| `detachment-unit-copy-limits` | per-Detachment raised copy limits (Harlequin characters) |
+| `unit-name-groups` | a word in restriction text expanded to unit names ("raiders") |
+
+`faction-keywords` and `parent-faction-keywords` share a shape (faction -> keyword list) and
+differ only in coverage: the first keys every catalogue faction, the second some. The 10e Crucible
+table is matched by its per-faction `archetypes` list.
 
 A table is split per faction when it is keyed by faction and large; small tables stay one file.
 Each file is the table's (or faction slice's) JSON as found, indented, LF endings, a trailing

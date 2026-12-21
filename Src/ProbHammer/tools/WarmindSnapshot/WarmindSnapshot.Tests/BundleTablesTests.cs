@@ -10,7 +10,7 @@ public class BundleTablesTests
     {
         var tables = BundleTables.Locate(BundleFixture.Source);
 
-        tables.Factions.Select(f => f["id"]!.GetValue<string>()).Should().Equal("black-templars");
+        tables.Factions.Select(f => f["id"]!.GetValue<string>()).Should().Equal("black-templars", "space-marines");
         tables.WeaponKeywords.Select(kv => kv.Key).Should().Equal("anti", "sustained hits", "fly");
     }
 
@@ -43,9 +43,34 @@ public class BundleTablesTests
     [Fact]
     public void Locate_FailsWhenTwoTablesMatchTheCatalogueShape()
     {
-        var source = BundleFixture.Source.Replace("const Wq=", "const Wq2=[{id:\"x\",edition:\"11e\",units:[],armyRules:[],detachments:[]}],Wq=");
+        var source = BundleFixture.Source.Replace("const Wq=",
+            "const Wq2=[{id:\"x\",edition:\"11e\",units:[],armyRules:[],detachments:[]}],Wq=");
 
         var act = () => BundleTables.Locate(source);
+
+        act.Should().Throw<SnapshotRefreshException>().WithMessage("*2 tables*catalogue*");
+    }
+
+    [Fact]
+    public void Locate_FindsTheCatalogueAndGlossaryInSeparateChunks()
+    {
+        var catalogueChunk = BundleFixture.Source.Replace("kind:\"keyword\"", "kind:\"other\"");
+        const string glossaryChunk =
+            "const g={fly:{title:\"Fly\",kind:\"keyword\",text:\"This unit can fly.\"}};export{g};";
+
+        var tables = BundleTables.Locate(catalogueChunk, glossaryChunk);
+
+        tables.Factions.Select(f => f["id"]!.GetValue<string>()).Should().Equal("black-templars", "space-marines");
+        tables.WeaponKeywords.Select(kv => kv.Key).Should().Equal("fly");
+    }
+
+    [Fact]
+    public void Locate_FailsWhenTwoChunksEachHoldACatalogue()
+    {
+        const string otherChunk =
+            "const c=[{id:\"x\",edition:\"11e\",units:[],armyRules:[],detachments:[]}];export{c};";
+
+        var act = () => BundleTables.Locate(BundleFixture.Source, otherChunk);
 
         act.Should().Throw<SnapshotRefreshException>().WithMessage("*2 tables*catalogue*");
     }

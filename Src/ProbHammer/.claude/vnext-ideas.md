@@ -145,12 +145,6 @@ design, not as a gap to eventually close.
 
 ## Domain / data pipeline
 
-- **Warmind refresh tool needs the new `/app` bundle.** Since 2026-12-09 `warmind.online/builder/` is a
-  redirect page to an Expo app at `/app/`, so `tools/WarmindSnapshot`'s download (`/builder/index.html`
-  → `assets/index-*.js`) finds nothing. The catalogue now ships in
-  `/app/_expo/static/js/web/data-11e-<hash>.js` (named in `/app/`'s `<script>` tags). Repoint the
-  download and check the catalogue and weapon-keyword tables still match the shape predicates.
-  `list_link`, the anon key, `/l/<CODE>` links and `WMR1` codes are unchanged.
 - **Ability classification schema and prompt gaps:**
   - **Per-effect timing** - `phases`/`turnOwnership`/`usageLimit` are record-level, so "has Deep
     Strike; once per battle, redeploy" gates the permanent grant too.

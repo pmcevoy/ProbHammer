@@ -4,8 +4,12 @@ namespace ProbHammer.Tools.WarmindSnapshot;
 
 public sealed record BundleTables(IReadOnlyList<JsonObject> Factions, JsonObject WeaponKeywords)
 {
-    public static BundleTables Locate(string bundleSource) =>
-        Locate(StaticLiteralWalker.StaticInitializers(bundleSource));
+    /// <summary>Parses each chunk on its own and searches the static tables of all of them.</summary>
+    public static BundleTables Locate(params IReadOnlyList<string> chunkSources) =>
+        Locate(StaticTables(chunkSources));
+
+    public static IReadOnlyList<JsonNode> StaticTables(IEnumerable<string> chunkSources) =>
+        chunkSources.SelectMany(StaticLiteralWalker.StaticInitializers).ToList();
 
     public static BundleTables Locate(IReadOnlyList<JsonNode> staticTables)
     {

@@ -63,11 +63,13 @@ public class StatlineResolverTests
     {
         var directory = BundleFixture.TempDirectory();
         var now = new DateTimeOffset(2026, 12, 8, 0, 0, 0, TimeSpan.Zero);
-        SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides, now);
+        SnapshotRefresh.Run(BundleFixture.Chunk("index-a.js", BundleFixture.Source), directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, now);
         var before = BundleFixture.ReadAllFiles(directory);
         var source = BundleFixture.Source.Replace("{name:\"Neophytes\",min:4", "{name:\"Novices\",min:4");
 
-        var act = () => SnapshotRefresh.Run("index-b.js", source, directory, StatlineResolver.NoOverrides, now);
+        var act = () => SnapshotRefresh.Run(BundleFixture.Chunk("index-b.js", source), directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, now);
 
         act.Should().Throw<SnapshotRefreshException>().WithMessage("*black-templars / crusader-squad / Novices*");
         var after = BundleFixture.ReadAllFiles(directory);

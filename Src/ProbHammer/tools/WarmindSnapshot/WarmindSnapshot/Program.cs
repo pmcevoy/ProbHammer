@@ -2,33 +2,36 @@
 
 if (args.Length == 0 || args[0] != "refresh")
 {
-    Console.Error.WriteLine("usage: WarmindSnapshot refresh [--bundle <file>] [--out <dir>] [--overrides <file>]");
+    Console.Error.WriteLine(
+        "usage: WarmindSnapshot refresh [--bundle <file>]... [--out <dir>] [--raw <dir>] [--overrides <file>]");
     return 2;
 }
 
 var repoRoot = FindRepoRoot();
-var bundlePath = Option("--bundle");
+var bundlePaths = Options("--bundle");
 var outDirectory = Option("--out") ?? Path.Combine(repoRoot, "src", "ProbHammer.Web", "Warmind");
+var rawDirectory = Option("--raw") ?? Path.Combine(repoRoot, "tools", "WarmindSnapshot", "raw");
 var overridesPath = Option("--overrides") ??
                     Path.Combine(repoRoot, "tools", "WarmindSnapshot", "statline-overrides.json");
 
 try
 {
-    string bundleName, bundleSource;
-    if (bundlePath is not null)
+    IReadOnlyList<BundleChunk> chunks;
+    if (bundlePaths.Count > 0)
     {
-        bundleName = Path.GetFileName(bundlePath);
-        bundleSource = await File.ReadAllTextAsync(bundlePath);
+        chunks = bundlePaths.Select(p => new BundleChunk(Path.GetFileName(p), File.ReadAllText(p))).ToList();
     }
     else
     {
         using var http = new HttpClient();
-        (bundleName, bundleSource) = await BundleDownloader.DownloadAsync(http);
-        Console.WriteLine($"Downloaded {bundleName} ({bundleSource.Length:N0} chars)");
+        chunks = await BundleDownloader.DownloadAsync(http);
+        foreach (var chunk in chunks)
+            Console.WriteLine($"Downloaded {chunk.Name} ({chunk.Source.Length:N0} chars)");
     }
 
-    var report = SnapshotRefresh.Run(bundleName, bundleSource, outDirectory,
-        StatlineResolver.FromOverridesFile(overridesPath), DateTimeOffset.UtcNow);
+    var report = SnapshotRefresh.Run(chunks, outDirectory, rawDirectory,
+        StatlineResolver.FromOverridesFile(overridesPath),
+        DateTimeOffset.UtcNow);
     Console.WriteLine(report);
     return 0;
 }
@@ -38,11 +41,10 @@ catch (SnapshotRefreshException e)
     return 1;
 }
 
-string? Option(string name)
-{
-    var index = Array.IndexOf(args, name);
-    return index >= 0 && index + 1 < args.Length ? args[index + 1] : null;
-}
+string? Option(string name) => Options(name).LastOrDefault();
+
+List<string> Options(string name) =>
+    Enumerable.Range(0, args.Length - 1).Where(i => args[i] == name).Select(i => args[i + 1]).ToList();
 
 static string FindRepoRoot()
 {

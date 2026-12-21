@@ -21,12 +21,18 @@ public static class SnapshotStore
     };
 
     /// <summary>Renders every file in memory, then replaces the snapshot; nothing is written if rendering fails.</summary>
-    public static void Write(string directory, NormalizedSnapshot snapshot, string bundleName, string bundleSource,
+    public static void Write(string directory, NormalizedSnapshot snapshot, IReadOnlyList<BundleChunk> chunks,
         DateTimeOffset now)
     {
-        var bundleHash = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(bundleSource)));
+        var chunkList = new JsonArray(chunks.OrderBy(c => c.Name, StringComparer.Ordinal)
+            .Select(c => (JsonNode)new JsonObject
+            {
+                ["name"] = c.Name,
+                ["sha256"] = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(c.Source))),
+            })
+            .ToArray());
         var previous = ReadManifest(directory);
-        var refreshedAt = previous?["bundleSha256"]?.GetValue<string>() == bundleHash
+        var refreshedAt = previous?["chunks"] is { } previousChunks && JsonNode.DeepEquals(previousChunks, chunkList)
             ? previous["refreshedAt"]!.GetValue<string>()
             : now.UtcDateTime.ToString("yyyy-MM-ddTHH:mm:ssZ");
 
@@ -35,8 +41,7 @@ public static class SnapshotStore
             factionDates[Id(faction)] = faction["generatedAt"]!.DeepClone();
         var manifest = new JsonObject
         {
-            ["bundle"] = bundleName,
-            ["bundleSha256"] = bundleHash,
+            ["chunks"] = chunkList,
             ["refreshedAt"] = refreshedAt,
             ["factions"] = factionDates,
         };
@@ -69,7 +74,8 @@ public static class SnapshotStore
     private static JsonObject? ReadObject(string path) =>
         File.Exists(path) ? JsonNode.Parse(File.ReadAllBytes(path))?.AsObject() : null;
 
-    private static byte[] Render(JsonObject node)
+    /// <summary>Indented JSON, LF line endings, a trailing newline, key order kept.</summary>
+    public static byte[] Render(JsonNode node)
     {
         using var buffer = new MemoryStream();
         using (var writer = new Utf8JsonWriter(buffer, WriterOptions))

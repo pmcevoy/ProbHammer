@@ -52,8 +52,10 @@ public class SnapshotNormalizerTests
             StatlineResolver.NoOverrides);
         var units = snapshot.Factions[0]["units"]!.AsArray();
 
-        units.Single(u => u!["id"]!.GetValue<string>() == "scout-squad")!["legends"]!.GetValue<bool>().Should().BeTrue();
-        units.Where(u => u!["id"]!.GetValue<string>() != "scout-squad").Should().OnlyContain(u => u!["legends"] == null);
+        units.Single(u => u!["id"]!.GetValue<string>() == "scout-squad")!["legends"]!.GetValue<bool>().Should()
+            .BeTrue();
+        units.Where(u => u!["id"]!.GetValue<string>() != "scout-squad").Should()
+            .OnlyContain(u => u!["legends"] == null);
     }
 
     [Fact]
@@ -102,9 +104,13 @@ public class SnapshotNormalizerTests
     {
         var directory = BundleFixture.TempDirectory();
 
-        SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides, Now);
+        SnapshotRefresh.Run(BundleFixture.Chunk("index-a.js", BundleFixture.Source), directory,
+            BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now);
         var first = BundleFixture.ReadAllFiles(directory);
-        var report = SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides,
+        var report = SnapshotRefresh.Run(BundleFixture.Chunk("index-a.js", BundleFixture.Source), directory,
+            BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides,
             Now.AddDays(1));
         var second = BundleFixture.ReadAllFiles(directory);
 
@@ -119,14 +125,57 @@ public class SnapshotNormalizerTests
     {
         var directory = BundleFixture.TempDirectory();
 
-        SnapshotRefresh.Run("index-a.js", BundleFixture.Source, directory, StatlineResolver.NoOverrides, Now);
+        SnapshotRefresh.Run(BundleFixture.Chunk("index-a.js", BundleFixture.Source), directory,
+            BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now);
 
         BundleFixture.ReadAllFiles(directory).Keys.Should().BeEquivalentTo(
-            Path.Combine("factions", "black-templars.json"), "weapon-keywords.json", "manifest.json");
-        var manifest = JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "manifest.json")))!;
-        manifest["bundle"]!.GetValue<string>().Should().Be("index-a.js");
+            Path.Combine("factions", "black-templars.json"), Path.Combine("factions", "space-marines.json"),
+            "weapon-keywords.json", "manifest.json");
+        var manifest = Manifest(directory);
+        manifest["chunks"]![0]!["name"]!.GetValue<string>().Should().Be("index-a.js");
         manifest["factions"]!["black-templars"]!.GetValue<string>().Should().Be("2026-12-07");
     }
+
+    [Fact]
+    public void Write_RecordsEveryChunkByNameWithItsHash()
+    {
+        var directory = BundleFixture.TempDirectory();
+        BundleChunk[] chunks = [new("index-a.js", BundleFixture.Source), new("data-11e-a.js", "const x=1;")];
+
+        SnapshotRefresh.Run(chunks, directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now);
+
+        var recorded = Manifest(directory)["chunks"]!.AsArray();
+        recorded.Select(c => c!["name"]!.GetValue<string>()).Should().Equal("data-11e-a.js", "index-a.js");
+        recorded[0]!["sha256"]!.GetValue<string>()
+            .Should().Be("9455369ccc7ee8a0fa87b3a86153aeeeb94f3c3b8cdb2388211f10481863e1da");
+        Manifest(directory).AsObject().Select(kv => kv.Key).Should().NotContain(["bundle", "bundleSha256"]);
+    }
+
+    [Fact]
+    public void Write_KeepsTheRefreshTimeOnlyWhileTheChunksAreUnchanged()
+    {
+        var directory = BundleFixture.TempDirectory();
+        BundleChunk[] chunks = [new("index-a.js", BundleFixture.Source), new("data-11e-a.js", "const x=1;")];
+
+        SnapshotRefresh.Run(chunks, directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now);
+        SnapshotRefresh.Run(chunks.Reverse().ToList(), directory, BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides, Now.AddDays(1));
+        var afterRerun = Manifest(directory)["refreshedAt"]!.GetValue<string>();
+        SnapshotRefresh.Run([chunks[0], new("data-11e-a.js", "const x=2;")], directory,
+            BundleFixture.RawDirectory(directory),
+            StatlineResolver.NoOverrides,
+            Now.AddDays(2));
+        var afterChange = Manifest(directory)["refreshedAt"]!.GetValue<string>();
+
+        afterRerun.Should().Be("2026-12-08T12:00:00Z");
+        afterChange.Should().Be("2026-12-10T12:00:00Z");
+    }
+
+    private static JsonNode Manifest(string directory) =>
+        JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "manifest.json")))!;
 
     private static JsonObject CrusaderSquad() =>
         SnapshotNormalizer.Normalize(BundleTables.Locate(BundleFixture.Source), StatlineResolver.NoOverrides)
