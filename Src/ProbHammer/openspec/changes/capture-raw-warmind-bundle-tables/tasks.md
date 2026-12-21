@@ -22,5 +22,5 @@
 
 - [x] 3.1 Run the refresh against the live site; verify it succeeds, the report lists no unclaimed tables and no missing named tables (or each is explained and resolved), and `raw/` holds the layout in design.md
 - [x] 3.2 Run the full test suite on the refreshed snapshot and fix or explain each failure; verify all tests pass
-- [ ] 3.3 Review the refresh report and git diff with the user, then commit the snapshot and `raw/` on their own, after the tool commit; verify `git status` is clean and the commit holds only `src/ProbHammer.Web/Warmind/` and `tools/WarmindSnapshot/raw/`
+- [x] 3.3 Review the refresh report and git diff with the user, then commit the snapshot and `raw/` on their own, after the tool commit; verify `git status` is clean and the commit holds only `src/ProbHammer.Web/Warmind/` and `tools/WarmindSnapshot/raw/`
 - [x] 3.4 Delete the vnext-ideas entry "Warmind refresh tool needs the new `/app` bundle"; verify it no longer appears in `.claude/vnext-ideas.md`
